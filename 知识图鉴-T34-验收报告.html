@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>知识图鉴 · T34 验收报告（材料技术要求可用化返工）</title>
+<style>
+  :root {
+    --bg: #f5f6f8;
+    --surface: #ffffff;
+    --text: #1c2430;
+    --text-2: #4a5568;
+    --text-3: #7a869a;
+    --border: #e3e7ee;
+    --brand: #3559d8;
+    --brand-light: #edf0fb;
+    --ok: #1f7a4d;
+    --ok-bg: #e8f5ee;
+    --warn: #8a5a00;
+    --warn-bg: #fdf3dd;
+    --stop: #a3341f;
+    --stop-bg: #fdece8;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+    font-size: 15px;
+    line-height: 1.7;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 32px 20px 64px; }
+  header.hero {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 28px 32px;
+    margin-bottom: 22px;
+  }
+  .kicker { font-size: 12.5px; letter-spacing: .08em; color: var(--brand); font-weight: 700; }
+  h1 { font-size: 27px; line-height: 1.35; margin: 6px 0 4px; }
+  .sub { color: var(--text-2); margin: 0 0 16px; }
+  .badges { display: flex; flex-wrap: wrap; gap: 8px; }
+  .badge {
+    display: inline-block; padding: 4px 12px; border-radius: 999px;
+    font-size: 12.5px; font-weight: 600; border: 1px solid transparent;
+  }
+  .badge.pending { background: var(--warn-bg); color: var(--warn); border-color: #f0dca8; }
+  .badge.safe { background: var(--ok-bg); color: var(--ok); border-color: #bfe3ce; }
+  .badge.info { background: var(--brand-light); color: var(--brand); border-color: #ccd6f5; }
+  .badge.stop { background: var(--stop-bg); color: var(--stop); border-color: #f3c8be; }
+  section {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 24px 32px;
+    margin-bottom: 22px;
+  }
+  h2 {
+    font-size: 19px; margin: 0 0 14px; padding-bottom: 10px;
+    border-bottom: 2px solid var(--brand-light);
+  }
+  h3 { font-size: 15.5px; margin: 18px 0 8px; }
+  p { margin: 8px 0; }
+  ul { margin: 8px 0; padding-left: 22px; }
+  li { margin: 5px 0; }
+  .muted { color: var(--text-2); }
+  .small { font-size: 13px; color: var(--text-3); }
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+    font-size: 13px; background: #f1f3f7; border: 1px solid #e3e7ee;
+    border-radius: 5px; padding: 1px 5px; word-break: break-all;
+  }
+  .mono {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+    font-size: 13px; word-break: break-all;
+  }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 14px; }
+  th, td { border: 1px solid var(--border); padding: 9px 11px; text-align: left; vertical-align: top; }
+  th { background: #f7f8fb; font-weight: 600; white-space: nowrap; }
+  td.num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .stat-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 12px; margin: 14px 0 6px;
+  }
+  .stat {
+    border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; background: #fbfcfe;
+  }
+  .stat .v { font-size: 21px; font-weight: 700; color: var(--brand); line-height: 1.3; }
+  .stat .l { font-size: 12.5px; color: var(--text-2); margin-top: 2px; }
+  .check {
+    border: 1px solid var(--border); border-left: 4px solid var(--brand);
+    border-radius: 8px; padding: 12px 16px; margin: 12px 0; background: #fbfcff;
+  }
+  .check .t { font-weight: 700; margin-bottom: 4px; }
+  .check .t .n {
+    display: inline-block; width: 22px; height: 22px; line-height: 22px; text-align: center;
+    border-radius: 50%; background: var(--brand); color: #fff; font-size: 12.5px; margin-right: 8px;
+  }
+  .note {
+    border: 1px solid #f0dca8; background: var(--warn-bg); color: #6b4700;
+    border-radius: 8px; padding: 10px 14px; margin: 12px 0; font-size: 13.5px;
+  }
+  .declare {
+    border: 1px solid #bfe3ce; background: var(--ok-bg);
+    border-radius: 10px; padding: 14px 18px; margin: 6px 0 12px;
+  }
+  .declare strong { color: var(--ok); }
+  .status-ok { color: var(--ok); font-weight: 700; white-space: nowrap; }
+  .status-na { color: var(--warn); font-weight: 700; white-space: nowrap; }
+  footer { color: var(--text-3); font-size: 12.5px; text-align: center; padding: 8px 0 0; }
+  @media (max-width: 640px) {
+    .wrap { padding: 16px 10px 40px; }
+    header.hero, section { padding: 18px 16px; }
+    h1 { font-size: 22px; }
+    th { white-space: normal; }
+  }
+  @media print {
+    body { background: #fff; }
+    .wrap { max-width: none; padding: 0; }
+    header.hero, section { border: none; padding: 0 0 12px; margin-bottom: 14px; }
+    .badge { border: 1px solid #999; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <div class="kicker">知识图鉴 · 使用者验收材料</div>
+    <h1>T34 验收报告：材料技术要求可用化返工</h1>
+    <p class="sub">基线 <span class="mono">main @ b4b9512</span> · 生成日期 2026-12-20 · 只读核查，未改仓库</p>
+    <div class="badges">
+      <span class="badge pending">待使用者验收</span>
+      <span class="badge safe">未部署</span>
+      <span class="badge safe">未改 publish/README.md</span>
+      <span class="badge safe">未升版本号</span>
+      <span class="badge info">预览：http://localhost:8123/</span>
+    </div>
+  </header>
+
+  <section>
+    <h2>一、T34 交付了什么</h2>
+    <p>把材料图鉴里每张材料卡的「工程图技术要求」从一段粗参考，改成<strong>按材料编号独立成文、按工艺场景切换、选好场景即可一键复制</strong>的验收条目。</p>
+
+    <div class="stat-grid">
+      <div class="stat"><div class="v">923</div><div class="l">材料编号（中英各一份，共 1,846 个文件）</div></div>
+      <div class="stat"><div class="v">2,911</div><div class="l">每语言节数（通用＋场景）</div></div>
+      <div class="stat"><div class="v">12,991</div><div class="l">每语言验收条目数</div></div>
+      <div class="stat"><div class="v">3–6</div><div class="l">每节条目数（全部符合）</div></div>
+    </div>
+
+    <ul>
+      <li><strong>独立源文件</strong>：<code>content/图鉴/mat/技术要求/&lt;id&gt;.md</code> 与 <code>技术要求-en/&lt;id&gt;.md</code>；每份为「通用」（必存、首节）＋ 1–3 个适用场景节。场景数分布 1/2/3 ＝ 64/653/206。</li>
+      <li><strong>卡内技术要求框</strong>：标题为「工程图技术要求 — 当前语言材料名」（英文态为 Engineering drawing requirements — 材料英文名）；顶部为场景按钮（44px 高、可键盘操作、打印隐藏），固定显示「通用」＋ 当前场景。</li>
+      <li><strong>一键复制</strong>：复制当前语言标题＋通用＋当前场景条目；纯文本输出，不含 Markdown 符号；首行带材料名，例如「工程图技术要求 — 304 奥氏体不锈钢」。</li>
+      <li><strong>内容口径</strong>：通用节只写可验收的工程要求（成分、性能、检验、判定），不再出现百科介绍、选型建议、对比，也不再有「按图样／按协议」这类还要自己补的空位；跨节不重复；每条完整成句。</li>
+      <li><strong>站内搜索修复</strong>：搜索覆盖小节标题与卡片正文，并按「名称 &gt; 摘要 &gt; 正文」相关度排序；「未注公差」可命中 167 条跨主题结果（含正文独有词）。</li>
+      <li><strong>线上目录版首屏达标</strong>：清单改用 gzip 落盘，英文 46/46 入口首屏 ≤ 5.5 MiB，最重 mat.t1 ＝ 3,481,041 B（上限 5,767,168 B）。</li>
+    </ul>
+
+    <h3>与上一版（线上现版 T6，2026-12-16）的差异</h3>
+    <table>
+      <thead>
+        <tr><th>对比项</th><th>线上现版（T6 · 2026-12-16）</th><th>T34 候选版（待验收）</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>材料技术要求</td><td>每张材料卡一节「工程图技术要求（参考）」，内容粗，通用与场景混在一起</td><td>923 个材料编号独立成文；通用＋场景切换；一键复制可直接贴图样</td></tr>
+        <tr><td>站内搜索</td><td>只检索名称／摘要／小节标题，正文搜不到</td><td>覆盖小节标题与正文，按相关度排序</td></tr>
+        <tr><td>更新日志</td><td>232 条</td><td>236 条</td></tr>
+        <tr><td>单文件 dist</td><td>45,917,907 B / SHA <span class="mono">0C15AA42…</span></td><td>53,725,458 B / SHA <span class="mono">93A4D53F…</span></td></tr>
+        <tr><td>线上目录版</td><td>32 文件 / 45,665,621 B，入口 668,405 B</td><td>32 文件 / 50,658,232 B，入口 693,295 B</td></tr>
+        <tr><td>线上部署</td><td><span class="mono">dep_6b2280f7f2d25d6b20224d07</span></td><td>未部署（线上仍为 T6）</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>二、验收时看哪几处</h2>
+    <p class="muted">打开 <code>http://localhost:8123/</code>，按下面 5 条逐项过一遍即可（约 3–5 分钟）。</p>
+
+    <div class="check">
+      <div class="t"><span class="n">1</span>搜索正文：能搜到以前搜不到的内容</div>
+      <p>进入「材料」图鉴 → 顶栏搜索「未注公差」。预期：出现约 167 条跨主题结果，且包含正文命中的卡片（如 20CrMnTi 的未注公差条目）；再搜「光学面面形」应有结果（旧版为空）。</p>
+    </div>
+
+    <div class="check">
+      <div class="t"><span class="n">2</span>场景切换：一张卡按工艺场景给不同条目</div>
+      <p>打开「304 奥氏体不锈钢」→ 找到「工程图技术要求 — 304 奥氏体不锈钢」框。预期：出现 3 个场景按钮「深冲成形件／焊接件／机加工与表面处理」；默认显示「通用」＋第一个非通用场景；逐个点击，条目随场景变化且当前按钮高亮。</p>
+    </div>
+
+    <div class="check">
+      <div class="t"><span class="n">3</span>一键复制：粘贴出来能直接贴进图样</div>
+      <p>在 304 卡选「焊接件」→ 点复制 → 粘贴到文本编辑器。预期：首行为「工程图技术要求 — 304 奥氏体不锈钢」，其后是「通用」全部条目＋「焊接件」全部条目；纯文本，无 <code>**</code>、<code>-</code>、<code>#</code> 等 Markdown 符号，也不混入未选场景的条目。</p>
+    </div>
+
+    <div class="check">
+      <div class="t"><span class="n">4</span>英文同源：中英标题、场景与内容一致</div>
+      <p>顶栏切到 English → 打开 304 卡。预期：标题为「Engineering drawing requirements — 304 Austenitic Stainless Steel」；场景按钮为 Deep-Drawn Parts／Welded Structures／Machining and Surface Finish；复制内容为全英文且首行带英文材料名。</p>
+    </div>
+
+    <div class="check">
+      <div class="t"><span class="n">5</span>通用节质量：只有验收要求，没有百科或空位</div>
+      <p>打开「HT250」（或任一铸造／热处理类材料卡）看「通用」节：应只有成分、性能、检验、判定这类可验收要求；不出现「是什么」「选型」「对比」类百科段，也不出现「按图样／按协议」等需自己补的空位；每条完整成句。顺手可点顶栏「更新」：日志应为 236 条，含 2026-12-18 的两条（搜索覆盖正文；材料技术要求按编号独立并按场景切换）。</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>三、闸门结果摘要</h2>
+    <p class="muted">以下为基线 <span class="mono">b4b9512</span> 上的实测结果（引擎档全套按 <code>AGENTS.md §8-7</code>）。</p>
+    <table>
+      <thead>
+        <tr><th>闸门 / 检查</th><th>结果</th><th>实测摘要</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><code>收尾.mjs</code>（全量）</td><td class="status-ok">通过</td><td>两遍拼合逐字节一致；线上构建 32 文件 / 48.31 MB（≤ 50 MiB）；线上校验全绿；<code>校验 --strict</code> 五部全过</td></tr>
+        <tr><td><code>校验.mjs --strict</code></td><td class="status-ok">通过（exit 0）</td><td>5 部图鉴失败 0 / 未验 0；<code>#debug</code> 中文、英文均 0 错误 0 警告</td></tr>
+        <tr><td><code>体检.mjs</code>（中文）</td><td class="status-ok">通过</td><td>5 部 × 16 档宽度 × 5 视图 ＝ 400/400</td></tr>
+        <tr><td><code>体检.mjs --lang=en</code></td><td class="status-ok">通过</td><td>400/400</td></tr>
+        <tr><td><code>回归.mjs</code></td><td class="status-ok">通过</td><td>299/299（约 24.6 秒）</td></tr>
+        <tr><td><code>线上回归.mjs</code></td><td class="status-ok">通过</td><td>15/15</td></tr>
+        <tr><td><code>线上体检.mjs</code></td><td class="status-ok">通过</td><td>18 条：PASS 16 / FAIL 0 / 不可验 2（B11 本机无 Firefox、Safari；C15 因 release/ 已删只核步骤）</td></tr>
+        <tr><td><code>期望.mjs --check</code></td><td class="status-ok">一致</td><td>当前产物 / 内容与 <code>engineering/期望.json</code> 一致</td></tr>
+        <tr><td><code>体检文档.mjs</code></td><td class="status-ok">通过</td><td>3 条历史路径警告，不拦提交</td></tr>
+        <tr><td><code>技术要求体检.mjs --limit=0</code></td><td class="status-ok">通过</td><td>923/923 中英有效；2,911 节 / 12,991 条；0 错误 0 警告</td></tr>
+        <tr><td>产物指纹复核</td><td class="status-ok">一致</td><td>53,725,458 B / SHA-256 <span class="mono">93A4D53F…</span>，与 MEMORY §267／§270 记录一致</td></tr>
+      </tbody>
+    </table>
+    <div class="note">
+      <strong>环境说明：</strong>本机 <code>/usr/local/bin/google-chrome</code> 是受管包装器，会拒绝 Chrome 启动参数；跑浏览器类闸门需设 <code>JC_CHROME=/opt/google/chrome/chrome</code>。不设时 <code>校验 --strict</code> 会把 48 项记为未验并报失败——这是环境问题，不是产物问题（已用真实 Chrome 复跑至 exit 0）。
+    </div>
+  </section>
+
+  <section>
+    <h2>四、基线提交与产物指纹</h2>
+    <table>
+      <tbody>
+        <tr><th>仓库 / 分支</th><td>https://github.com/Columbinagi/knowledge-atlas · <code>main</code></td></tr>
+        <tr><th>基线提交</th><td><span class="mono">b4b95121265ed0e6f05ee2c91692b3e226d129a7</span>（父提交 <span class="mono">236554a</span>，交接基线）</td></tr>
+        <tr><th>单文件产物</th><td><code>dist/知识图鉴.html</code> · 53,725,458 B</td></tr>
+        <tr><th>SHA-256（完整）</th><td><span class="mono">93A4D53F4A3A5CE2CE1C5C2A2BF7D5BAB3AFF3C1B07F2544F73C338E28E4CD24</span></td></tr>
+        <tr><th>线上目录版</th><td><code>dist-online/</code> · 32 文件 / 50,658,232 B；入口 index.html 693,295 B / SHA-256 前 16 位 <span class="mono">2F831B9095878CB6</span></td></tr>
+        <tr><th>母版</th><td><code>templates/词条图鉴模板.html</code> · 718,564 B / SHA-256 前 16 位 <span class="mono">C8C0B6EB1C5ECAED</span></td></tr>
+        <tr><th>更新日志</th><td>236 条</td></tr>
+        <tr><th>预览地址</th><td><code>http://localhost:8123/</code>（由 b4b9512 重新构建的副本启动，仅本机可访问）</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>五、已知限制 / 未做事项</h2>
+    <ul>
+      <li>F2：线上拆包版 #debug 误报「CHANGELOG 未定义」</li>
+      <li>F3：英文卡「落后于中文卡」检测</li>
+      <li>F4：分享期清单余项（「更新」未读红点 / 锚点复制）</li>
+      <li>F5：T34 非硬伤边界清理</li>
+    </ul>
+    <h3>验证边界</h3>
+    <ul>
+      <li>Firefox、Safari、iOS 真机、真机触屏未验（本机仅有 Chrome/Chromium）；线上体检 B11 记为「不可验」。</li>
+      <li>全量复制组合（3,976 组合，每语 1,988）为源规则文本复算，0 失败；真实浏览器为抽样验证（76 页、157 次场景切换、157 次剪贴板逐字符一致）。</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>六、发布状态声明</h2>
+    <div class="declare">
+      <strong>未部署、未改 publish、未升版本号。</strong>
+    </div>
+    <ul>
+      <li>未部署：线上仍为 2026-12-16 发布的 T6 版本，部署 ID <span class="mono">dep_6b2280f7f2d25d6b20224d07</span>。</li>
+      <li>未改发布记录：<code>publish/README.md</code> 未动。</li>
+      <li>未升版本号：未打 tag、未改更新日志里程碑号。</li>
+      <li>待使用者明确说「这版可以发」后，才按 <code>AGENTS.md §2-11</code> / <code>§2-18</code> 在验收通过的 main 提交上打附注 tag 并部署。</li>
+    </ul>
+  </section>
+
+  <footer>知识图鉴 · T34 验收报告 · 只读核查生成，未修改仓库内容</footer>
+</div>
+</body>
+</html>
