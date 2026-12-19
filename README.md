@@ -68,11 +68,11 @@ git config core.hooksPath .githooks
 - **骨架来源**：`templates/` 与 `engineering/` 的**权威在本项目**（2026-11-12 起，旧模板仓库已退役）。改引擎纪律见 `AGENTS.md` §8-7
 - **站点版本号**：三段式（如 `v0.1.0`），**只在更新日志的里程碑徽章里标**；站点文件与界面均不显示版本号。口径见 `AGENTS.md` §3
 - **逐版改了什么**：三处源日志（产品 / 各图鉴 / 工程）经 `node engineering/汇总日志.mjs` 合成总日志 `content/更新日志.md`（拼合只读这一份），英文镜像 `content/更新日志-en.md` 逐条对齐
-- **怎么更新**：远端为 GitHub 私有仓库 `https://github.com/Columbinagi/knowledge-atlas`（默认分支 `main`，协作规则见 `AGENTS.md` §2.18）；`git pull` 后按上文「怎么改」本地重新拼合即可
+- **怎么更新**：远端为 GitHub 公开仓库 `https://github.com/Columbinagi/knowledge-atlas`（默认分支 `main`，协作规则见 `AGENTS.md` §2.18）；`git pull` 后按上文「怎么改」本地重新拼合即可
 
 ## 许可证
 
-**未定（默认保留所有权利）** —— 目前为个人学习项目；对外分享与复用方式尚未确定。**如需转载 / 复用，请先联系作者。**
+本项目以 **MIT License** 开源，版权归 **Columbinagi**（GitHub 账号名）所有；许可证全文见 [`LICENSE`](LICENSE)。
 
 ---
 

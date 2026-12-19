@@ -108,7 +108,7 @@ if (CANDIDATES) {
    目的：工具缓存与临时物不要再落进根目录（2026-12 曾有 4 个工具目录长期驻留）。
    ============================================================ */
 {
-  const ALLOW_FILES = new Set([...ROOT_MD, '.gitignore', '.gitattributes']);
+  const ALLOW_FILES = new Set([...ROOT_MD, '.gitignore', '.gitattributes', 'LICENSE']);
   /* tmp/：工程脚本的项目内临时区（lib-temp.mjs 的默认落点，已在 .gitignore）；跑完回归会留下空壳，
      不登记的话它会拦住提交（2026-12-13 Mac 第一轮补）。 */
   const ALLOW_DIRS = new Set(['content', 'engineering', 'templates', 'skills', 'docs', 'dist', 'dist-online',

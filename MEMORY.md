@@ -8,7 +8,7 @@
 > 其余 226 节只保留节号与标题：历史结论原文不在本包，节号保留是为了跨文档引用与节号连续（2026-12-13 T28 打包时清掉了原指针行）。
 >
 > **现行结论（置顶）**：
-> - **§271（2026-12-20）**：云端协作准备 · GitHub 私有仓库 · 文档脱敏 · Git 协作五条（未发布）
+> - **§271（2026-12-20）**：云端协作准备 · GitHub 公开主仓 · 文档脱敏 · MIT 许可证 · Git 协作五条（未发布）
 > - **§270（2026-12-19）**：pstack 整顿批③ · 改动分档闸门 · 派工现场快照（未发布）
 > - **§269（2026-12-19）**：pstack 整顿批② · pstack 中文条款落 AGENTS／SOUL（未发布）
 > - **§268（2026-12-19）**：pstack 整顿批① · 期望表单一来源 · 体检文档基线改上限 · 收尾事实块（未发布、未 git）
@@ -1032,13 +1032,13 @@ T25 代验收时执行方交付单不在本包，PM 在主对话里亲手把线�
 3. **派工现场快照**：新增 `engineering/派工.mjs`——只读输出 git 分支／HEAD／未提交数、产物指纹与字节、期望表是否一致、日志条数与技术要求统计、固定九条指针；PM 贴进外派提示词，省掉手敲核对命令。
 4. **验收**：`闸门.mjs` 三档判档与文档档 `--run` 实测通过；`派工.mjs` 实测输出当前现场（期望表一致）；本批引擎档全套闸门由 `闸门.mjs --run` 跑完 exit 0（收尾全量含 `校验 --strict`、体检中英、回归 299/299、线上回归 15/15、线上体检 PASS 16／FAIL 0／不可验 2、期望表一致、文档门通过）；产物字节零变化（53,725,458 B／`93A4D53F…`）。本批始终未发布。
 
-## 271. 云端协作准备：GitHub 私有仓库 · 文档脱敏 · Git 协作规则（2026-12-20）
+## 271. 云端协作准备：GitHub 主仓（后改公开） · 文档脱敏 · MIT 许可证 · Git 协作规则（2026-12-20）
 
 1. **触发与范围**：使用者要求在接入云端协作前完成六件准备：确认/初始化 Git（`main`）、清理并忽略依赖/构建/缓存/`.env`/密钥、检查脱敏 `AGENTS/USER/MEMORY/SOUL` 并更新本文至当前状态、在 `AGENTS.md` 补 Git 协作规则、建 GitHub 私有仓库并推送、汇报仓库地址/分支/提交号/技术栈/启动方式。产品源、站点产物与发布状态零改动；未发布。
 2. **Git 基线与历史净化**：进场为本地仓库 `main`（9 个本地提交、无远端）。旧历史提交含旧版 `USER.md` 的个人信息与本机路径，直接推上云会保留隐私；处置：在清理后的工作树生成单一初始提交作为云端基线（`main`），旧历史原样保存在本地分支 `backup/pre-cloud`（不推远端，可随时恢复）。
 3. **清理与忽略**：删除根目录工具缓存 `.screenshots/`（空壳，Node fs）；`.trae-*` 不存在；`.gitignore` 补 `node_modules/`、`__pycache__/`、`.env`/`.env.*`（放行 `.env.example`）、`*.pem`/`*.key`/`*.p12`/`*.pfx`/`*.crt`/`*.cer`/`*.keystore`、`.cache/` 等缓存目录与 `.idea/`/`.vscode/`/`.trae-*/`。密钥扫描 0 命中。
 4. **脱敏**：`AGENTS.md` 去掉带本机用户名的 Windows 路径；`USER.md` 去掉年龄/学校/公司名与本机根目录；`MEMORY.md` 去掉本机绝对路径、旧本机占位身份名、内部用户编号（`m` 开头四位编号），历史条目只替换隐私串、不改事实；`SOUL.md` 检查无本机路径与隐私，未改。同步脱敏 `docs/plans/` 7 份归档中的本机用户目录路径、`engineering/工程线台账.md` 旧临时区路径、`template-export/交付说明.md` 敏感词清单、`.workbuddy/memory/2026-12-19.md` 用户编号。
 5. **Git 协作规则落地**：`AGENTS.md` 新增 §2.18（开工前拉主分支 / 改动只进功能分支 / 完成即推送 / 合并后本地拉取 / 上线打 tag 且部署只认 tag）；§2-11 发布口径补「验收通过后打附注 tag `vX.Y.Z`，部署只认该 tag 提交」；外部依赖登记 GitHub 行改为私有仓库；`README.md` 更新远端说明。
-6. **GitHub 私有仓库**：`https://github.com/Columbinagi/knowledge-atlas`（private，2026-12-20 建；默认分支 `main`）。按使用者确认删除原公开示例仓（与现私有主仓曾同名，v0.1.2 示例包，本地 zip 留档），只保留一个私有主仓。Trae CN 内置 GitHub 连接器 OAuth 回调深链被路由到空白 IDE 窗口、MCP 保持 `stopped`（连接器 bug），改用浏览器＋临时 Classic PAT（`repo`＋`delete_repo`，用后在 GitHub 页面删除、不入库）完成；本地干净基线已推送 `main`（提交号见交付汇报）。
+6. **GitHub 主仓与公开**：`https://github.com/Columbinagi/knowledge-atlas`（2026-12-20 建为 private，同日按使用者要求改 **public**；默认分支 `main`）。按使用者确认删除原公开示例仓（v0.1.2 示例包，本地 zip 留档）；同日按使用者确认再删 `glossary-atlas-template`、`project-bootstrap`、`motor-enterprise-flow` 三个旧仓，GitHub 上只保留本主仓。新增根 `LICENSE`（MIT，© 2026 Columbinagi，GitHub 账号名），README 许可证节同步；`engineering/体检文档.mjs` 根目录白名单登记 `LICENSE`，`docs/目录结构.md` 同步。Trae CN 内置 GitHub 连接器 OAuth 回调深链被路由到空白 IDE 窗口、MCP 保持 `stopped`（连接器 bug），改用浏览器＋临时 Classic PAT（用后在 GitHub 页面删除、不入库）完成；本地干净基线已推送 `main`（最终提交号见交付汇报）。
 7. **pstack 归属**：项目自带技能仅 3 个（`skills/`：term-card-draft / term-card-publish / 外派派工）；pstack（poteto-mode）装在本机全局 `~/.agents/skills/`（源 `github.com/cursor/plugins`，本地仓库 `~/Projects/pstack`），未复制进项目。云端协作时给 super agent 该 GitHub 链接并按需安装；本地升级按 `~/.agents/skills/pstack/SKILL.md` 的 `git pull` ＋复制步骤，项目内只保留已吸收进 `AGENTS.md`／`SOUL.md` 的中文条款。
 8. **校验**：文档档闸门（`体检文档.mjs` ＋ `期望.mjs --check`）通过；未发布，站点与 `publish/README.md` 未动。

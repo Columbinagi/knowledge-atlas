@@ -119,8 +119,8 @@
 |---|---|---|
 | 发布站点（Trae 线） | 站点 ID `37p36q6gadr3oarrr5i`；URL `https://knowledge-atlas-hub.traesite.cn/` | 唯一对外分享链接（公开、无需 sharecode）；部署归更新工程师（§2-11） |
 | 发布流程 | `dist-online/` → 使用者确认「这版可以发」→ 更新工程师上传部署 → 线上核对四项 → 记 `publish/README.md` | 核对下载 SHA、根链接、控制台 0 错误、外部请求 0；WorkBuddy 线 2026-12-16 暂停（旧 appId `wbapp_vuNujzjSatltEbYiZACxE2` 留档） |
-| GitHub | **私有主仓** `https://github.com/Columbinagi/knowledge-atlas`（2026-12-20 建，private） | 云端协作主仓：主分支 `main`，规则见 §2.18；旧模板仓库 `glossary-atlas-template` 已退役（使用者 2026-11-12 定） |
-| 开源示例仓 | 已删除（2026-12-20 使用者确认，只保留一个私有主仓） | 原公开示例仓（v0.1.2 示例包，与现私有主仓曾同名）已删；本地留档 `template-export/知识图鉴模板-示例包-v0.1.2.zip`，以后需要开源再重建；**骨架权威仍在本项目 `templates/`** |
+| GitHub | **公开主仓** `https://github.com/Columbinagi/knowledge-atlas`（2026-12-20 建，当日改 public；MIT License，© 2026 Columbinagi） | 云端协作主仓：主分支 `main`，规则见 §2.18；旧模板仓库 `glossary-atlas-template` 已退役并删除（使用者 2026-11-12 定、2026-12-20 删） |
+| 开源示例仓 | 已删除（2026-12-20 使用者确认，只保留一个主仓） | 原公开示例仓（v0.1.2 示例包，与现主仓曾同名）已删；本地留档 `template-export/知识图鉴模板-示例包-v0.1.2.zip`，以后需要开源再重建；**骨架权威仍在本项目 `templates/`** |
 | pstack（poteto-mode，工程工作流技能） | 源仓 `https://github.com/cursor/plugins`（`pstack/` 目录；本机装于全局 `~/.agents/skills/`，不入库） | 本机克隆在项目外，按需升级；云端 super agent 可给 GitHub 链接＋固定 commit（2026-12-20 本机 `37a77f7`）自行安装；项目内只保留已吸收条款（§2-8／§2-10／§2.13、`SOUL.md` 附录 B） |
 
 12. **口径变更流程（2026-11-08 立；起因：三方工作流被旧口径带偏、我按「上游」讲反了方向；2026-12-11 T22 由四步并为三步）**：任何**规则类事实**（三方工作流、版本口径、编号规则、发布口径、分叉归属）变更，三步做完才算改完——
@@ -193,7 +193,7 @@
 
 ## 2.18 Git 与云端协作（2026-12-20 立）
 
-> 适用所有工作间与云端协作的 super agent；远端为 GitHub 私有仓库（地址见 §2-11 外部依赖登记）。**硬约束**：密钥、`.env`、个人隐私绝不入库（`.gitignore` 已兜底）；提交前按 §8-7 闸门分档跑完对应档。
+> 适用所有工作间与云端协作的 super agent；远端为 GitHub 公开仓库（地址见 §2-11 外部依赖登记）。**硬约束**：密钥、`.env`、个人隐私绝不入库（`.gitignore` 已兜底）；提交前按 §8-7 闸门分档跑完对应档。
 
 1. **开工前先拉主分支**：先 `git switch main && git pull --ff-only origin main`，确认工作区干净，再开功能分支动手。
 2. **改动只进功能分支**：不在 `main` 上直接提交；分支命名 `feat/<主题>`／`fix/<主题>`／`docs/<主题>`（一个任务一条分支，基于最新 `main`）。
