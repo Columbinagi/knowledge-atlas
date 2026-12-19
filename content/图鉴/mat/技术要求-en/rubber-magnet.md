@@ -1,0 +1,20 @@
+# Rubber Magnet
+
+## General
+
+- **Materials and mixing**: Rubber magnets shall be formed from magnetic powder and rubber matrix after mixing, with magnetic powder, rubber system, grade and orientation direction stated in writing per batch; compound shall be uniformly mixed with fully dispersed magnetic powder and no undispersed lumps, agglomerates or foreign matter, and poorly mixed compound shall not be formed.
+- **Magnetic property acceptance**: Flux or surface magnetic force of rubber magnets shall be sampled lot by lot with fixed, traceable test points, directions and specimen states; measured values shall meet declared grade values, and lots below the declared limit or with a wrong orientation direction shall not be released.
+- **Hardness and dimensions**: Shore A hardness shall meet the declared grade hardness class within ±5; strip width, thickness or sheet dimensional deviations shall be measured lot by lot against deviations declared in the supply grade, and products with out-of-tolerance hardness or dimensions shall not be released.
+- **Appearance and surface covering**: Products shall undergo 100% appearance inspection with no bubbles, short fill, cracks, scratches or magnetic-powder loss; surface film or paper covering shall be continuous, flat and free from damage or lifting edges, with covering material and width meeting stated purchasing requirements, and products failing appearance or covering shall not be released.
+
+## Extruded Magnetic Strips
+
+- **Extrusion process control**: Extruded magnetic strips shall be formed by die-extruding the mixed compound, with validated, controlled extrusion temperature, die dimensions, haul-off speed and magnetic-powder dispersion; compound shall be free from entrapped air and scorch, and extrudates shall show no bubbles, short fill, waviness, twist or section distortion, with nonconforming semi-finished goods barred from subsequent operations.
+- **Dimensions and bending or winding performance**: Continuous magnetic strips for refrigerator door seals, sensors and cabinet seals shall have width, thickness and length deviations measured lot by lot against declared supply-grade values and shall withstand bending around door frames or supply in coils; strips showing cracks, powder loss, permanent creases or dimensional deviation after bending or winding shall not be released.
+- **Orientation, pole face and flux**: Extruded grades requiring orientation shall receive an orienting magnetic field during forming, and the pole face, orientation direction and magnetized state shall be checked piece by piece; strips with a wrong orientation direction, indistinct pole face or flux below the declared grade value shall not be released.
+
+## Calendered Magnetic Sheets
+
+- **Calendering**: Calendered magnetic sheets shall be formed by calendering the mixed compound under validated, controlled calendering temperature, roll gap, sheet thickness and magnetic-powder dispersion; orientable grades shall receive an orienting magnetic field during calendering, and sheets with bubbles, short fill, abrupt thickness change, creases or powder loss shall not pass to cutting.
+- **Cutting, appearance and dimensions**: Calendered magnetic sheets and die-cut parts for refrigerator magnets, advertising magnets, whiteboard pins, signage and display props shall undergo 100% appearance inspection and dimensional sampling, with clean cut edges free from missing corners, burrs, cracks, bubbles and short fill; length, width, thickness and die-cut profile shall be checked lot by lot against the approved sealed sample, and nonconforming products shall not be released.
+- **Magnetic properties and surface covering**: Flux or surface magnetic force of calendered magnetic sheets shall be sampled lot by lot against declared grade values, with consistent orientation direction and pole face; surface film or paper covering shall be continuous and flat without bubbles, lifted edges or damage, and covering material and width shall meet stated purchasing requirements, with lots failing magnetics or covering rejected.

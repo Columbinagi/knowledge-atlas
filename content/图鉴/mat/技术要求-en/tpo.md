@@ -1,0 +1,22 @@
+# Thermoplastic Polyolefin
+
+## General
+
+- **Pellets and Grade**: TPO pellets shall be uniform in colour and particle size, dry and clean, and shall be free from visible impurities, oil, foreign resin, moisture-induced caking and mechanically damaged granules. Lots whose grade or lot number does not match the delivery documents shall not be fed to production.
+- **Key Property Retesting**: Each lot shall be tested for density, melt mass-flow rate, hardness, tensile strength, elongation at break, flexural modulus and impact strength, and all results shall lie within the ranges stated for the grade. Any result outside its range shall cause rejection of the lot.
+- **Recyclate Control**: Runners, trimmings and verified recyclate shall be melt-reprocessed within the approved blend ratio, after checking grade, elastomer content and contamination. Recyclate from different hardness grades or filler systems, or of unknown origin, shall not be mixed. Any change in blend ratio shall be followed by retesting of low-temperature impact and weathering performance.
+- **Delivery and Traceability**: Each lot shall be accompanied by its grade, lot number, production date, measured key properties and the standard applied. Retained samples and inspection records shall be kept, and lots not inspected or with incomplete records shall not be released.
+
+## Automotive Interior, Exterior and Injection-Moulded Structural Parts
+
+- **Appearance and Soft Touch**: Injection-moulded bumper skins, door trim panels and instrument-panel frames shall have uniform colour and clear grain, with no sink marks, flow lines, bubbles, cracks, stress whitening or oil stains. The soft-touch feel and gloss of skins shall be matched against the approved reference sample, and any deviation shall cause rejection.
+- **Weathering and Stone-Chip Resistance**: Exposed underbody shields and bumpers shall be injection-moulded from an automotive weathering grade containing antioxidant, light stabilizer and carbon black. Weatherability, stone-chip resistance and low-temperature impact shall be tested; after testing there shall be no chalking, cracking, peeling, excessive colour difference or impact fracture.
+- **Feed and Drying**: Before injection moulding the pellets shall be dried to the moisture limit of the grade. The hopper shall not contain foreign resin, recyclate or damp pellets. Grade, lot number and colour shall be checked for each lot, and drying temperature, time and dew point shall be recorded.
+- **Melt, Mould and Demoulding**: Barrel temperature, injection pressure, holding time, mould temperature and cooling time shall be set and recorded. The melt shall not discolour, degrade or form cold slugs. Demoulded parts shall not deform or stick to the mould, and ejection shall not cause stress whitening, cracks or permanent ejection marks.
+
+## Roof Waterproofing Membranes and Sports Surfaces
+
+- **Sheet Forming and Lamination**: TPO sheets for roof waterproofing and sports surfaces shall be of a weathering grade. Extrusion and calendering temperatures, roll temperature, line speed and thickness shall be controlled and recorded. The thickness of the face layer, reinforcement layer and backing layer and their lamination strength shall meet the ordered grade requirements, with no scorched material, bubbles, uneven thickness or delamination.
+- **Welding and Detail Sealing**: Sheet overlaps shall be joined by hot-air welding. Welding temperature, air flow, travel speed and roller pressure shall be established by trial welds for the ambient temperature and sheet thickness. T-joints, corners, pipe roots and terminations shall receive a reinforcing layer and sealing. Welds shall be free from poor fusion, burn-through, edge lifting and pinholes.
+- **Weathering, Mechanical and Seam Verification**: Sheets and sports surfaces shall be tested lot by lot for watertightness, tensile strength, elongation at break, tear strength, low-temperature folding and retained seam peel strength, and shall undergo heat ageing and ultraviolet ageing representative of outdoor service. After testing there shall be no leakage, cracking, delamination or result below the value stated for the grade.
+- **Recycling and Colour Stability**: Reuse of trimmings shall not alter the ratio of weathering additives or the colour, and the recyclate proportion shall not exceed the verified maximum. Lots showing delamination, colour variation, early chalking or cracking shall be traced against recycling records, segregated and excluded from subsequent production.

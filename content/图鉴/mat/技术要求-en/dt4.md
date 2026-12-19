@@ -1,0 +1,24 @@
+# DT4 Electrical Pure Iron
+
+## General
+
+- **Composition and purity**: DT4 electrical pure iron shall use industrial pure iron as base, with carbon content controlled below 0.02% and sulfur, phosphorus, nitrogen and other impurities strictly limited; chemical composition shall be tested by heat with measured values recorded, and heats with carbon above 0.02% or sulfur, phosphorus or nitrogen content impairing magnetic properties shall not be delivered.
+- **Magnetic properties and annealed condition**: DT4 shall be supplied in the annealed soft state and shall not harden by quenching; saturation magnetic induction shall reach the 2.15 T level, and coercivity, permeability and magnetic induction shall be sampled for each batch and measured under direct-current and low-frequency magnetization, with heats below this property class or with abnormal values rejected.
+- **Tolerances and fits**: Unspecified linear dimensional tolerances shall follow class m of GB/T 1804-2000, fit tolerance zones for cores and pole shoes shall conform to GB/T 1800.1-2020, and fit dimensions shall be inspected part by part.
+- **Surface treatment**: DT4 cores and pole shoes shall receive blackening or anti-rust coating; coatings shall be thin, uniform and firmly adherent, free from rust spots, peeling and thick paint build-up; surface treatment shall not noticeably enlarge magnetic circuit gaps or impair magnetic properties.
+- **Inspection and traceability**: The supplier shall provide heat number, chemical composition, annealing condition and magnetic property reports with each batch; coercivity and magnetic induction shall be sampled for each batch, carbon content shall be checked by heat, and magnetic data shall be traceable to heat-treatment batch and annealing furnace run.
+
+## Relays, Solenoid Valves, Yokes and Pole Shoes
+
+- **Relay and solenoid-valve cores**: Relay and solenoid-valve cores shall use DT4 electrical pure iron; under direct-current excitation they shall have low coercivity and high permeability, pull-in and release shall be responsive, and residual magnetism after power-off shall not cause armature sticking or delayed release.
+- **Direct-current yokes**: Direct-current electromagnet yokes shall use DT4; magnetic circuit sections shall be uniform, mating faces shall be finish machined and free from rust, oil and air gaps, yoke flux density shall be checked against the 2.15 T saturation induction level, and high-flux-density sections shall be free from local magnetic saturation.
+- **Electromagnet pole shoes**: Electromagnet pole shoes shall use DT4; pole faces shall be finish machined and demagnetized and be free from burrs, bruises, rust spots and coating build-up; the fit gap between pole shoe and armature shall be uniform, and holding force shall be stable without sticking.
+- **Post-forming annealing of shaped cores**: Shaped cores requiring turning, milling, punching or bending shall use DT4 and receive stress-relief annealing after forming, followed by slow cooling with protection against surface decarburization; after annealing they shall be sampled for coercivity, permeability and hardness, and cores shall be free from cracks, burrs, warpage and magnetic non-uniformity.
+- **AC and high-frequency circuit limits**: Power-frequency alternating-current cores and motor stators and high-frequency switching power-supply cores shall not use DT4.
+- **Carbon-steel and high-hardenability limits**: High-strength, wear-resistant or high-hardenability parts and ordinary carbon-steel parts shall not use DT4 for low-coercivity direct-current magnetic circuits.
+
+## Magnetic Shielding and High-Purity Instrument Magnetic Circuits
+
+- **Magnetic shielding enclosures**: Precision instrument magnetic shielding enclosures shall use DT4 electrical pure iron; the enclosure shall have low coercivity and low remanence, receive annealing after forming while retaining magnetic properties, and be free from cracks, magnetic-leaking seams and local saturation.
+- **Instrument cores and armatures**: Instrument magnetic-circuit cores and armatures shall use the higher-purity grade of DT4 with carbon content within that grade limit; magnetic circuit sections shall have uniform cross-section, mating faces shall be finish machined, machining stress shall be removed by annealing, and assembled gaps shall be free from foreign matter and rust.
+- **Annealing protection and testing**: During annealing of shielding enclosures and instrument magnetic-circuit parts, oxidation, carburization and grain coarsening shall be prevented; after annealing they shall be slowly cooled and tested by batch for coercivity and remanence; shielding enclosures shall be inspected part by part for appearance and dimensions, and deformation and magnetic non-uniformity shall be absent.

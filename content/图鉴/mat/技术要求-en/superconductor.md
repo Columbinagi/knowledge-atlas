@@ -1,0 +1,23 @@
+# Superconducting Material
+
+## General
+
+- **System and critical parameters**: Delivered wire or tape shall identify the NbTi, Nb3Sn or YBCO/REBCO system, and each lot shall be supplied with measured critical temperature, critical magnetic field and critical current density together with test conditions; measured values shall be recorded in the report and shall agree with the values stated on the lot quality certificate.
+- **Wire and tape dimensions and integrity**: Wire diameter or tape thickness and width shall be measured and recorded for each spool; surfaces shall be free of cracks, inclusions, scratches and broken strands, and each spool shall be labelled with lot number, length and joint count.
+- **Critical current**: Each lot shall be tested for critical current at its rated temperature and magnetic field; the voltage criterion, lead arrangement and field direction shall be recorded, and measured critical current shall not be below the value stated on the lot quality certificate.
+- **Insulation and withstand voltage**: The insulation layer shall be continuous and free of pinholes, and insulation resistance and withstand voltage shall be sampled by lot with measured values recorded; insulation appearance shall be inspected before winding, and damaged sections shall not enter winding.
+- **Packaging and certification**: Each delivery shall include a quality certificate stating system, specification, lot number, critical parameters, insulation test results and length; wire and tape shall be packed dry and shall not be exposed to moisture, kinking or excessive bending stress, and package markings shall be legible.
+
+## Magnet Winding and Cryogenic Operation
+
+- **Winding and joints**: When NbTi wire or REBCO tape is wound into a magnet, winding tension and bend radius shall be recorded, and the tape shall show no twist or edge damage; each joint shall be measured for resistance and its position recorded, and joint resistance in long REBCO magnets shall not exceed the value stated on the lot quality certificate.
+- **Impregnation and interlayer insulation**: Windings shall be vacuum impregnated and cured, with the resin filling densely and free of voids, delamination and run-out; interlayer insulation and withstand voltage shall be checked layer by layer and recorded, and magnet geometry and field shape shall be measured and recorded for each magnet.
+- **Quench protection**: Each magnet shall be equipped with quench detection, heater-driven normal-zone propagation and energy-dump circuits, and its detection threshold and dump time shall be recorded; operating temperature, magnetic field and current density shall retain margin, and the magnet shall not run at the critical edge.
+- **Cryogenic system**: The magnet shall be cooled by liquid helium or a closed-cycle cryocooler, and the cooling system shall reach the magnet's rated operating temperature with continuous records; low helium level or cryocooler trip shall trigger an alarm and safe energy dump, and winding insulation and joint resistance shall be checked before restart.
+
+## Weak-Signal, High-Field and Quantum Operation
+
+- **Operating field and system**: A magnet shall run continuously at a stable field of 1.5–3 T with central field and stability recorded; research and fusion magnets above 15 T shall use combined Nb3Sn and REBCO windings, and high-field operation at higher temperature shall use REBCO tape, with no system exceeding its rated field and temperature limits.
+- **Operating point and logging**: A superconducting magnet shall operate within the working region bounded by critical temperature, critical magnetic field and critical current density, and shall be shut down if any parameter leaves that region; the operating log shall record temperature, magnetic field, current density and voltage signals.
+- **Weak-signal and quantum devices**: Materials for SQUIDs and superconducting qubits shall be tested under 10⁻¹⁴ T-class weak-field measurement and low-noise coherence requirements, and shall be free of magnetic-particle contamination and surface defects; each lot shall be supplied with noise spectra, critical current and post-thermal-cycle performance records.
+- **Room-temperature claims**: The supplier shall not substitute unreplicated room-temperature superconductivity claims for measured critical parameters; each lot shall be accepted on measured critical temperature, critical magnetic field and critical current density, and material below the values stated on its quality certificate shall not be delivered.

@@ -1,0 +1,25 @@
+# Phenolic Resin (PF)
+
+## General
+
+- **Type and incoming material**: PF phenolic resin shall be identified as thermoplastic novolac or thermosetting resol, with grade, hardener, flow and shelf life checked per lot; damp, caked or expired material shall not be charged, and lots with nonconforming grade or curing system shall not be released.
+- **Cure schedule**: For moulding, lamination or bonding, mould temperature, pressure, breathing cycles and cure time shall be set within a window giving full cure without bubbles or discolouration and recorded; under-cured parts shall not be demoulded, and parts with insufficient cure, cracks or discolouration shall not be released.
+- **Heat resistance and application limits**: Cured PF parts shall serve up to 150–180 °C; transparent parts, light-colour appearance parts and high-impact load-bearing parts shall not use ordinary PF grades, and impact areas shall use fibre- or rubber-toughened grades.
+- **Appearance**: Material or parts shall have uniform colour and clean surfaces, free of visible inclusions, oil, bubbles, cracks, short shots, scorch marks and mechanical damage affecting performance; parts with such defects or damage shall not be released.
+- **Dimensions and tolerances**: Nominal dimensions, thickness and permissible deviations of parts shall be measured per piece to the limits confirmed on the sealed sample; unnoted dimensional tolerances shall be checked against the same limits, and where a tolerance is otherwise marked, that tolerance governs; parts with out-of-tolerance dimensions, insufficient thickness or warpage shall not be released.
+- **Inspection and traceability**: The supplier shall provide a quality certificate per lot stating material grade, lot number, production date, key property results and the test standards applied; each lot shall retain a sample and inspection records, traceable to raw-material lot, cure schedule and test results, and nonconforming lots shall not be released.
+
+## Compression-Molded Electrical and Friction Parts
+
+- **Electrical and friction parts**: Electrical housings, sockets, compression-moulded insert parts, brake pads and grinding-wheel binders shall use the corresponding compression-moulding PF grade; metal inserts shall be tight and leak-free, and heat, flame, impact, friction and wear and dimensional stability shall be tested per lot against the grade specification, with any failing item rejected.
+- **Moulding compound and pretreatment**: Compression moulding shall use the corresponding PF moulding grade; powder or premix shall be dry, loose and free of lumps, accurately weighed and checked per lot; damp, caked or contaminated compound shall not be charged.
+- **Charging and pressing**: Charge weight, mould temperature, pressure and holding time shall be confirmed on first articles and recorded; parts shall cure densely without under-pressure, short shots or excess flash, and parts with any such defect or poor cure shall not be released.
+- **Post-cure and demoulding**: Parts requiring post-cure shall be cured to the confirmed temperature profile; after demoulding and post-treatment there shall be no cracking, blistering or discolouration, and parts with these defects or curing outside the profile shall not be released and shall trigger tracing of cure records.
+- **Dimensions and appearance**: Critical dimensions, wall thickness and flatness shall be checked per lot; surfaces shall be free of bubbles, inclusions, flow marks and short shots, flash shall be cleanly trimmed, and parts with out-of-tolerance dimensions or flatness, insufficient wall thickness or residual flash shall not be released.
+
+## Adhesives and Laminated Products
+
+- **Lamination and bonding**: Laminates, fibre-reinforced moulding compounds, foundry resin sand, acid-resistant mortar and water-resistant structural adhesives shall use the corresponding PF resin grade; ratio, resin content and hot-press or cure profile shall be recorded, and bond strength, water and acid resistance and appearance shall be tested per lot against the grade specification, with any failing item rejected.
+- **Resin ratio and impregnation**: PF resin or prepreg shall be prepared to the specified ratio and resin content; reinforcement shall be dry, spread and uniformly impregnated without resin-starved or resin-rich areas, and prepreg with damp fibre, poor spread or uneven resin shall not enter lay-up.
+- **Lay-up and orientation**: Ply orientation and sequence shall follow the verified lay-up schedule; plies shall not be misplaced, omitted or interleaved with foreign matter, ply count shall be checked per part, and parts with misplacement, omission, foreign matter or wrong ply count shall not enter curing.
+- **Curing and temperature**: Cure temperature, heating rate, pressure and dwell shall fully cure the resin and be recorded continuously; under-cured parts shall not be demoulded, parts showing delamination, blistering, cracks or under-cure signs after demoulding shall not be released, and cure curves shall be traced.

@@ -1,0 +1,21 @@
+# Chlorinated Rubber
+
+## General
+
+- **Film-forming resin and chlorine content**: Chlorinated rubber shall be a solvent-soluble resin that forms a film by solvent evaporation after single-component application; each batch quality certificate shall state grade and chlorine content, and batches insoluble in the specified solvent, unable to form a film or inconsistent with the certificate in grade or chlorine content shall not be charged.
+- **Temperature and prohibited media**: Chlorinated rubber coatings shall not be exposed to service temperatures reaching 100 °C, and shall not enter hot environments at or above that temperature; they shall not contact aromatic, ketone or ester solvents continuously, exterior trim requiring high colour retention, or low-VOC waterborne coating lines.
+- **Coats and dry film thickness**: Each coat shall be metered with coating consumption recorded, and dry film thickness shall be measured point by point after each coat and shall not fall below the lower limit marked for the product; thin coatings shall be recoated and re-measured, and work still below the lower limit after recoating shall not be delivered.
+- **Appearance and barrier testing**: Coated parts shall receive 100% appearance inspection, and pin holes, runs, misses, blistering or cracking shall be rejected; adhesion and chloride-ion and moisture barrier indices shall be sampled and measured against the declared product indices, and nonconforming work shall not be delivered.
+
+## Anticorrosion Coatings
+
+- **Heavy-duty and marine coatings**: Heavy-duty topcoats for steel structures, chemical plant and offshore steel structures, ship waterline paints and primers, and swimming-pool coatings shall use chlorinated rubber systems; coatings shall resist acid, alkali and salt spray and shall not lift, wrinkle, blister or peel during multicoat recoating.
+- **Film formation and thickness**: Anticorrosion coatings shall dry to a film after single-component application, and each coat shall be recoated only after surface drying and with no oil contamination or damage; the applied quantity of every coat shall be recorded, total dry film thickness shall be measured pointwise against the declared product lower limit, and thin work shall not proceed to the next operation.
+- **Coated-work appearance and adhesion**: Finished anticorrosion work shall receive 100% appearance and thickness-point inspection, and primer and topcoat shall be free from exposed base, runs, checking and peeling; adhesion shall be sampled on flat areas, edges and welds, and components failing the index or showing appearance defects shall not be delivered.
+- **Substrate preparation and recoat compatibility**: Before painting, rust, mill scale, oil, water and loose old coating shall be removed from the substrate, and primer shall be applied only after surface cleanliness and roughness pass inspection; the primer shall be compatible with the chlorinated rubber topcoat, and wet, oily or damaged coatings shall not be overcoated.
+
+## Road Markings and Flame-Retardant Coatings
+
+- **Road marking paints**: Grade, chlorine content and pigment-filler ratio of road marking paint shall be checked and recorded lot by lot, and actual coating quantity shall be metered section by section; the film shall be uniform and free from pin holes and runs, and dry film thickness shall be measured section by section against the declared product indices.
+- **Flame-retardant coatings and documents**: Coatings requiring flame or fire resistance shall use high-chlorine chlorinated rubber; flame-retardant class, test method and measured results shall be listed and checked item by item in the delivery documents, no flame-retardant class shall be claimed on chlorine content alone, and the number of coats and film thickness shall be checked and recorded piece by piece.
+- **Application ventilation and inspection**: Solvent-borne chlorinated rubber coating shall be carried out in ventilated workplaces complying with solvent-borne coating safety requirements; low-VOC waterborne coating lines shall not use chlorinated rubber; appearance shall be fully inspected, dry film thickness and adhesion sampled, and work failing the declared product indices or showing pin holes, runs or misses shall not be delivered.

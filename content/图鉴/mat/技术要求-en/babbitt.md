@@ -1,0 +1,30 @@
+# Tin-Based Babbitt Alloy
+
+## General
+
+- **Grade and chemical composition**: Tin-based babbitt is a tin-antimony-copper ternary bearing alloy; grade ZSnSb11Cu6 shall meet the chemical composition and hardness requirements of GB/T 1174, the supplier shall provide measured composition and hardness results batch by batch, and batches failing composition or hardness shall not be accepted.
+- **As-cast condition and structure**: Tin-based babbitt shall serve in the as-cast condition without strengthening heat treatment; the as-cast structure shall be uniform and free from severe segregation, porosity and inclusions, and castings showing severe segregation, porosity or inclusions in metallographic inspection shall not be delivered.
+- **Steel-backed bimetallic form**: Tin-based babbitt shall be supplied as bimetallic bearings with a thin lining on a steel back and shall not serve alone as a load-bearing structural member; unsupported alloy blocks shall not enter load-bearing bearings, and steel-back-to-lining bond quality shall be included in inspection records.
+- **Quality certification and traceability**: The supplier shall provide a quality certificate stating grade, heat number, chemical composition, hardness and bond-inspection results, and each bearing shall be traceable to its heat and casting lot; bearings lacking certificates or heat correspondence shall not be accepted.
+
+## Turbine and Compressor Bearings
+
+- **Journal and thrust bearings**: Journal and thrust bearings of steam turbines, gas turbines and centrifugal compressors shall use tin-based babbitt linings, with bearing surfaces free from cracks, gas pores, slag inclusions and scratches; bearings with cracks, gas pores, slag inclusions or scratches on working surfaces shall not be installed in units.
+- **High-speed light-load duty and oil stability**: High-speed light-load turbine and compressor bearings shall use tin-based babbitt linings and maintain stable oil supply and oil temperature without oil interruption or over-temperature operation; bearings experiencing oil interruption, over-limit oil temperature or abnormal pad temperature shall be shut down, inspected and have damaged linings replaced.
+- **Impact, heavy load and high-temperature restriction**: Bearings under impact heavy load or operating near 150°C shall not use tin-based babbitt; tin-based babbitt bearings already in such service shall be replaced with a bearing material capable of withstanding the corresponding impact or temperature.
+- **Lubrication reliability restriction**: Tin-based babbitt bearings shall not serve where lubrication is unreliable or dry starts are frequent, and units whose oil-supply system cannot ensure stable supply shall not enter service with tin-based babbitt bearings.
+
+## Large Motors, Marine Engines and Crosshead Bearings
+
+- **Large motor and marine main-engine bearings**: Large motor and marine main-engine bearings shall use tin-based babbitt linings that are continuous and complete, without exposed steel backing, local spalling or through-thickness cracks; bearings showing exposed backing, local spalling or through-thickness cracks shall not be installed.
+- **Segmented and thrust pads**: Segmented and thrust pads of large motors shall use tin-based babbitt linings with precision-scraped surfaces, and pads shall be removable and individually marked, free from uneven wear, scratches and separation; pads with uneven wear, scratches or separation shall not be delivered, and contact condition shall be rechecked pad by pad after installation.
+- **Reciprocating-compressor crosshead bearings**: Crosshead bearings of reciprocating compressors shall use tin-based babbitt linings with complete working surfaces free from embedded hard particles, scoring and spalling; crosshead bearings with embedded hard particles, scoring or spalling on working surfaces shall not be installed.
+- **Oil-impregnated bearing restriction**: Small oil-impregnated bearing parts shall not use tin-based babbitt; lots found producing such small parts from tin-based babbitt shall be rejected and segregated and shall not be delivered mixed with conforming bearings or bearing assemblies.
+
+## Bimetallic Bearing Manufacture and Inspection
+
+- **Steel-back thin-lining thickness**: Tin-based babbitt linings shall be made as a thin lining on a steel back with thickness 0.5–2 mm, uniform, thin and dense; bearings outside 0.5–2 mm or with obvious local thickness unevenness shall not be delivered, and actual thickness shall be recorded piece by piece.
+- **Shell-to-housing fit**: The fit tolerance zone between bearing shell back and housing bore shall conform to GB/T 1800.1-2020, fit dimensions shall be inspected and recorded piece by piece; parts outside the fit tolerance zone or with back bruises or deformation affecting seating shall not be delivered, and mating surfaces shall seat well after installation.
+- **Lining finish machining and roughness**: Lining bores shall be finish-bored or precision-scraped, with roughness parameters and values inspected to GB/T 1031-2009 and recorded, free from tool marks, scratches and scoring; surfaces failing roughness or showing tool marks, scratches or scoring shall be reworked and re-inspected, and bearings still failing shall not be delivered.
+- **Complete bond-quality inspection**: Bond quality between lining and steel back shall be fully inspected piece by piece by tapping or ultrasonic testing, with no separation or poor bonding; bearings with abnormal tapping sound, abnormal ultrasonic signals or local separation shall be scrapped and shall not be delivered after concealment by weld repair, filling or local recasting.
+- **Density of cast or sintered lining**: After casting or sintering, linings shall be free from gas pores, slag inclusions, cracks and separation, and bonding surfaces shall be clean without oil or oxide scale; bearings with pores, slag, cracks or oil or oxide scale on bonding surfaces shall be reworked and re-inspected for bond quality and density.

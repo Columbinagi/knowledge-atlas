@@ -1,0 +1,24 @@
+# Thermoplastic Polyurethane (TPU)
+
+## General
+
+- **Grade hardness and type**: TPU parts shall be checked against the grade for polyether or polyester type and Shore hardness; one part shall not mix pellets of different hardness or type, and color or flame-retardant masterbatch shall be checked for base-resin compatibility.
+- **Heat, compression and hydrolysis**: Long-term service temperature shall stay below 80 °C; continuously compressed seals shall be tested for compression set, polyester grades in hot-wet or hydrolytic service shall pass hydrolysis testing, and grades failing verification shall not be delivered.
+- **Drying and molded appearance**: TPU pellets shall be dried below the moisture limit confirmed on first articles before injection or extrusion with actual records kept; molded parts shall be well filled, and appearance faces shall show no flow marks, bubbles, silver streaks, black specks, discoloration or visible sinks.
+- **Supply appearance**: The material or product shall be delivered with uniform color and a clean surface, free of visible inclusions, oil stains, bubbles, cracks and mechanical damage affecting performance.
+- **Dimensions and tolerances**: Nominal dimensions, thickness and permissible deviations shall be measured and recorded per part or lot, unmarked tolerances shall be accepted within measured limits confirmed on the accepted first article, explicit tolerances shall govern, and critical fit dimensions after elastic recovery stabilizes shall stay within confirmed limits.
+- **Inspection and traceability**: Each lot shall be accompanied by a quality certificate stating at least the material grade, lot number, production date, key property results and governing standard; a retained sample and inspection record shall be kept for every lot, and nonconforming lots shall not be released.
+
+## Injection-Molded Footwear and Protective Parts
+
+- **Hardness and impact recovery**: Footwear soles, phone cases and goggle frames shall meet the grade's hardness and low-temperature impact ratings; parts shall be free of short shots, sinks, ejection whitening and cracks, and transparent parts shall use an approved non-yellowing grade with moisture controlled.
+- **Appearance-face cleanliness**: Transparent or high-gloss parts shall be molded in a clean environment; Thermoplastic Polyurethane (TPU) resin shall be free of black specks, color variation and undispersed additives, and the machine shall be fully purged on color changes.
+- **Drying and bubbles**: Transparent parts shall be thoroughly dried before molding, the melt shall carry no moisture or air, and parts shall be free of internal bubbles, haze, silver streaks and cold slugs.
+- **Mold surface and gloss**: Cavity surfaces shall remain polished or carry the specified texture without scratches, rust or residual release agent, and part gloss and light transmittance shall be checked against the approved sample.
+
+## Extruded Hoses, Films and Sheaths
+
+- **Resin drying and plasticization**: Thermoplastic polyurethane extrusion pellets shall be dehumidified and dried as specified by grade, hoppers shall be kept warm against moisture regain, polyester and polyether types shall not be mixed or cross-contaminated, extrusion shall plasticize steadily, and melt shall not overheat, degrade, hydrolyze, blacken or bubble; regrind shall not impair hose wall thickness, clarity or mechanical properties.
+- **Hose and film extrusion and wall thickness**: Extruding hoses, flat or blown film or cable sheaths shall control barrel and die temperature, melt pressure, die gap, air ring or internal cooling, haul-off and sizing; hose inside and outside diameters, wall thickness and concentricity shall be stable, film thickness and width even, sheaths tightly covering without eccentricity, and products free of bubbles, gels, draw resonance, necking, longitudinal streaks and thin spots.
+- **Flexibility, abrasion and hydrolysis resistance**: Products shall be tested for Shore hardness, tensile strength, elongation at break, tear, abrasion, flex and compression set; pneumatic and hydraulic hoses shall pass proof, burst and impulse tests, films shall be checked for dart impact, tear and heat seal, polyester products for strength retention after damp-heat, hot-water or hydrolytic ageing, and sheaths for cold bend and oil resistance, with failing lots withheld.
+- **Dimensions, appearance and marking**: Dimensions, wall thickness, length, roll diameter and ends of hoses, films and sheaths shall be sampled per lot; surfaces shall be smooth with uniform color and free of degradation yellow spots, scorch, inclusions, pinholes, bubbles, scratches and water stains, winding and packing shall avoid flattening, sharp kinks and blocking, and marking shall state grade, ester or ether type, size, lot and date with extrusion and inspection records retained.

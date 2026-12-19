@@ -1,0 +1,21 @@
+# Polypropylene Fiber (PP)
+
+## General
+
+- **PP feed and density**: Polypropylene fiber is formed by melt spinning polypropylene and has a density of 0.91 g/cm³, lower than polyester and nylon. Equal volumes are lighter than polyester or nylon, and the fiber floats in water. On delivery check the PP grade, fiber form, linear density and batch number; reject other synthetic fibers supplied as PP.
+- **Moisture, chemicals and mildew**: The PP macromolecule is a pure hydrocarbon chain without hydrophilic groups; it absorbs almost no water, resists acids, alkalis and many chemical media, and resists mildew. Dyeing is difficult and the hand feels stiff. Measure and record moisture absorption, chemical resistance and mildew results for each batch.
+- **Melting and softening limits**: PP melts at 165–173 °C and softens at 140–160 °C, a low range among synthetic fibers. Exclude it from high-temperature service and over-temperature processing. Heat-setting, drying and lamination shall stay below the softening point; exclude PP from fiber or fabric in contact with hot heat sources, steam pipes or open flame.
+- **Fiber forms and batch testing**: Supply forms include staple fiber, filament and nonwoven grades; woven-bag flat yarn follows a separate forming route and is not replaced directly by staple or filament. Check linear density, tenacity, elongation and gauge per batch; add a dispersion-uniformity test for anti-crack fiber. File test records with batch numbers and reject nonconforming batches.
+
+## Geotextiles, Filtration, Rope Nets and Protective Hygiene Products
+
+- **Geotextiles, filters and membrane protection**: Geotextiles, filter cloths and geomembrane protection layers use PP for chemical resistance, negligible water absorption and mildew resistance. Check product data, lap width and lap direction; accept no misplaced or missed laps and keep the cover continuous. Do not lay torn, frayed or ripped cloth back into the works.
+- **Rope nets and fishing nets**: Rope nets and fishing nets use PP fiber, which resists rot and keeps its strength; it gains no weight from immersion and does not sag loose. After twisting, weaving and knotting, check monofilament or multifilament linear density, breaking strength and knot strength. Require firm knots without slip or looseness and reject low-strength fiber.
+- **Disposable protection and hygiene**: Disposable protective articles, mask nonwoven and hygiene-product surface nonwoven use melt-spun PP fiber. Products shall be free of irritating odor and fluorescence, pass hygiene-index tests, and be checked by batch against test reports and batch numbers. Keep storage clean, dry and isolated from contamination.
+
+## Concrete Anti-Cracking, Dyeing, Hot Service and Outdoor Weathering
+
+- **Concrete anti-crack fine fiber**: Concrete anti-crack reinforcement uses 20–40 μm polypropylene fine fiber added at low dosage. Mixing shall give uniform dispersion without lumps, bundles or missed fiber. Sample the fresh mix for fiber dispersion and unit-volume dosage before casting; reject lumpy mixes and verify fiber tenacity, elongation and batch test data.
+- **Garments and dope dyeing**: Garments do not use PP fiber: dyeing is very difficult and color cards are limited. Colored household textiles and garments that require dyeing use only dope-dyed PP. Check the shade, batch and colorfastness report; PP shall not serve as a dyeable garment fabric or replace dyeable fiber.
+- **High temperature and heat processing**: Exclude PP from high-temperature, heat-processing and heat-source-adjacent uses. With a melting point of 165–173 °C and softening point of 140–160 °C, heat setting, drying, pressing and lamination shall stay below the softening point; overheating causes softening, shrinkage, melting and strength loss. Textiles facing steam, flues or hot equipment surfaces use heat-resistant fiber.
+- **Outdoor stress and UV aging**: Long-term outdoor stress without a light stabilizer excludes PP; ultraviolet aging rapidly degrades tenacity. Weather-grade PP shall contain a light stabilizer and carry UV or weathering test reports matching the production batch. Embrittled, faded or strength-lost parts shall not remain in load-bearing or safety-protection service.

@@ -1,0 +1,30 @@
+# ZCuSn10P1 Cast Tin Bronze
+
+## General
+
+- **Grade and chemical composition**: ZCuSn10P1 shall conform to GB/T 1176, with about 10% tin, about 1% phosphorus and copper as the balance; the supplier shall provide composition results for each heat and batch, and ZCuSn10Pb1 or ZCuSn10Zn2 shall not substitute.
+- **Supply and service condition**: ZCuSn10P1 castings shall be delivered and put into service in the as-cast condition without solution aging or other strengthening heat treatment, and the condition shall be stated in the quality certificate; castings subjected to solution aging or strengthening heat treatment shall be rejected.
+- **Unspecified casting dimensional tolerances**: Unspecified casting dimensional tolerances shall follow DCTG 9 of GB/T 42124.3-2025. Castings shall receive appearance and dimensional inspection batch by batch, castings outside specified tolerance zones without possible correction shall not be delivered, and fitting faces to be machined shall retain machining allowance.
+- **Hardness testing**: Castings shall undergo Brinell hardness testing to GB/T 231.1-2018 at points clear of casting defects, with measured values listed in quality certificates by batch; castings not meeting the ZCuSn10P1 grade hardness requirements shall not be delivered, and abnormal batches shall be segregated for recheck.
+- **Inspection and traceability**: The supplier shall test chemical composition and mechanical properties heat by heat and batch by batch, providing inspection reports with each batch, and castings shall retain traceable heat markings and inspection records; castings with missing reports, unclear heat markings or failed tests shall not be delivered.
+
+## Castings
+
+- **Casting method and complete contours**: Medium-to-large complex blanks such as heavy-duty low-speed bushings, worm-wheel rims and lead-screw nuts shall be integrally cast in sand or metal molds with complete contours and adequate density; castings with missing contour, underfilling or insufficient density shall not be weld-repaired and delivered.
+- **Melt treatment and filling quality**: Before pouring, the melt shall be refined and deoxidized, and thin walls and fine details shall fill completely without cold shuts, misruns, cracks, shrinkage cavities or slag inclusions; castings with cold shuts, cracks, shrinkage cavities or slag inclusions shall be segregated as scrap and not enter machining.
+- **Stress-relief annealing**: Castings with high dimensional stability requirements shall undergo stress-relief annealing before rough machining, with heating temperature, holding time and cooling method recorded; castings with deformation, cracks or dimensional error after annealing shall not be delivered, and re-measured dimensions shall be recorded by batch.
+- **Casting inspection and flaw detection**: Castings shall receive appearance and dimensional inspection batch by batch, and important castings shall be sampled for density and undergo nondestructive inspection per batch with results recorded; castings with cracks, shrinkage porosity, gas pores, slag inclusions or out-of-limit indications shall be segregated and not delivered with defects concealed by surface grinding.
+
+## Bushings, Worm Wheels and Lead Screws
+
+- **Heavy-duty low-speed sliding pairs**: Heavy-duty low-speed bushings, worm-wheel rims and lead-screw nuts shall use ZCuSn10P1 and form lubricated sliding pairs with hardened journals; assembled fitting surfaces shall show no oil-starvation traces, and unlubricated dry-friction service shall not use these bushings.
+- **Abrasive embeddability**: Sliding pairs exposed to small amounts of foreign abrasive particles shall use ZCuSn10P1; bushings shall embed hard particles and prevent severe journal scratching from embedded grit, and bushings with severe abrasive scratches or hard particles pressed into fitting faces shall not be delivered.
+- **High-speed light-load restriction**: High-speed light-load bearings shall not use ZCuSn10P1 bushings, and high-tin bronze bushings shall not substitute; where ZCuSn10P1 bushings are found installed in high-speed light-load bearings, they shall be removed and replaced and assembly stopped.
+- **Impact and off-center load restriction**: Bushings under high impact loads or pronounced off-center loading shall not use ZCuSn10P1, and bushings under off-center loading shall not be delivered in untested material; assembly batches found misusing such bushings shall be segregated for re-inspection.
+- **Running-in and contact**: Bushings, worm wheels and lead-screw working pairs shall be run in with uniform working-surface contact, free from uneven wear, seizure, adhesive scratching and spalling; pairs showing uneven wear, seizure, adhesive scratching or spalling after running in shall not be delivered, and repaired pairs shall be re-run-in and re-inspected.
+
+## Machining and Inspection
+
+- **Bushing bore roughness**: Finish-bored bushing bores shall achieve Ra 1.6 μm, with roughness parameters and values inspected to GB/T 1031-2009 and recorded piece by piece; bushings with bore scratches, tool-adhesion marks or out-of-limit roughness shall be reworked and rechecked, and those still failing shall not be delivered.
+- **Finished machined surfaces**: Finish-machined fitting faces shall be free from cracks, shrinkage cavities, gas pores, slag inclusions and scratches, edges shall be deburred, and chips and oil residue shall be removed after cleaning; bushings exposing shrinkage cavities, gas pores or slag inclusions in machining shall not have them concealed by grinding and shall be segregated as scrap.
+- **Density and flaw detection**: Load-bearing working surfaces of important bushings shall undergo density testing and nondestructive inspection piece by piece, free from shrinkage porosity, gas pores and slag inclusions; results shall be recorded per piece and archived by batch, and bushings with internal defects or out-of-limit indications shall be segregated and not delivered.

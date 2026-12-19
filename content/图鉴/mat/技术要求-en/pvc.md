@@ -1,0 +1,28 @@
+# Polyvinyl Chloride
+
+## General
+
+- **Grade and formulation**: PVC resin shall be a vinyl chloride polymer containing about 57% chlorine; each lot shall be checked for grade, lot number, viscosity number or melt index and test report. Plasticizer content in rigid compounds shall not exceed the marked upper limit, and actual weighings of plasticizer and heat stabilizer in flexible compounds shall be recorded and meet the marked recipe; other resins or regrind shall not be mixed in.
+- **Heat and decomposition**: Ordinary rigid PVC shall not exceed 60–70°C in continuous service, and shall not serve low-temperature impact below -30°C or continuous pressure above 60°C; compounds shall contain adequate heat stabilizer and lubricant, and processing shall produce no decomposition, yellowing, burned particles or hydrogen chloride odor.
+- **Chemical and smoke limits**: PVC shall pass a self-extinguishing test after flame removal, and smoke density and flue-gas corrosivity shall be tested below the marked limits; ordinary PVC compounds shall not serve low-smoke, low-corrosivity duty. Parts shall not contact ketones, esters, aromatics or chlorinated hydrocarbon solvents, and food-contact or hot-service compounds shall pass plasticizer migration tests with migration not exceeding the applicable food-contact limits.
+- **Supply appearance**: Resin or parts shall have uniform color and clean surfaces, free of visible inclusions, oil, bubbles, cracks and mechanical damage affecting performance; flexible parts shall show no exudation, blooming or blocking.
+- **Dimensions and tolerances**: Marked nominal dimensions, thickness and permissible deviations shall be met; unspecified dimensions of molded parts shall meet the general class of GB/T 47067-2026, while extruded pipe, profile and film thickness, diameter and straightness shall be measured per lot against marked nominal values and deviation limits, with any other marked tolerance governing.
+- **Inspection and traceability**: Each lot shall carry a certificate stating grade, lot number, production date, measured key properties and the designation and number of each test standard applied; tensile strength, elongation at break, low-temperature impact, migration resistance, heat ageing and electrical properties shall be tested per lot for the corresponding product type, with retained samples and records, and nonconforming lots shall not be released.
+
+## Extruded Rigid Profiles and Pipes
+
+- **Rigid extrusion compounds**: Building water and drainage pipes, conduit, rigid window profiles and sheets shall use rigid extrusion or pipe-grade PVC, and non-pipe grade resin or regrind shall not be added; window profiles shall contain a weathering package and the compound shall pass thermal-stability and weathering validation, with no burned particles, discoloration or cracking.
+- **Pipe and profile dimensions**: Outside diameter, wall thickness, roundness, straightness and length of extruded pipes, profiles and sheets shall be measured and recorded per lot; measured values shall fall within the marked nominal values and permissible deviations, and minimum wall thickness shall not fall below the marked lower limit.
+- **Extrusion and sizing control**: Barrel and die temperatures, vacuum sizing, cooling-water temperature and haul-off speed shall be recorded and kept stable; pipe and profile surfaces shall be free of bubbles, burned particles, scratches, dents, eccentricity and bamboo-like rings, and profile weld corners shall not crack.
+
+## Injection-Molded Fittings and Housings
+
+- **Rigid injection molding**: Rigid PVC fittings and conduit housings shall use injection-grade compounds; barrel temperature, injection pressure, holding pressure and cooling time shall be set within the first-article confirmed processing window and recorded, and gates and ejectors shall leave no burning, cold-slug marks or cracks.
+- **Feed and moisture**: Before injection, grade, lot number and color shall be checked, and resin shall be dried to the moisture limit published for the grade; the hopper shall be sealed, and other resins, regrind or damp pellets shall not be mixed in, with damp or caked material rejected.
+- **Socket dimensions and appearance**: Socket-fit dimensions, wall thickness, roundness and threads shall be inspected per lot, with no leakage or binding after assembly; parts shall be free of short shots, shrinkage voids, bubbles, silver streaks, burn spots, scratches and marked color difference.
+
+## Flexible Films and Cable Sheaths
+
+- **Flexible film forming**: Flexible PVC film shall be produced from accurately weighed plasticizer, heat stabilizer and lubricant in the marked recipe, with actual ratio recorded; roll and melt temperatures, draw ratio and cooling during calendering or blowing shall be stable, gauge uniform, and film free of bubbles, gels, fish eyes, streaks and marked color variation, with no plasticizer exudation or surface migration.
+- **Cable sheath extrusion**: Flexible PVC cable sheathing compound shall be cable grade; extrusion temperature, line speed, die and cooling trough shall be set for the cable size and recorded, conductors shall be dry and oil-free, and sheath thickness, minimum wall and eccentricity shall be tested per lot, with no bubbles, pinholes, burned particles, detachment, holes or exposed cores.
+- **Service temperature and ageing**: Flexible film and sheathing shall pass low-temperature impact or brittleness, migration resistance, oil resistance, heat ageing and electrical tests at their service temperatures; retained tensile strength and elongation after ageing shall meet marked limits, and compounds and lots for the two uses shall be labeled separately without mixing or substitution.

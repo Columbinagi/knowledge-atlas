@@ -1,0 +1,22 @@
+# Prefabricated Directly Buried Insulated Pipe
+
+## General
+
+- **Coaxial three-layer build**: Prefabricated buried insulated pipe combines a steel service pipe, rigid polyurethane foam insulation and high-density polyethylene casing coaxially. Inspect each arrival for size, insulation thickness, casing wall, coaxiality, pipe ends, anticorrosion layer, ovality and eccentricity; reject missing layers, debonding and crushing.
+- **Factory foamed insulation**: Inject foam into closed molds at the factory to stable closed-cell content and thickness; on site only complete joint welding, joint sealing and backfill. Never replace factory-insulated pipe with site-poured or sprayed insulation. Use wide slings and protect pipe ends and casing in transport and lifting.
+- **Closed cells and leakage tests**: Check per lot the rigid foam closed-cell content, water absorption, density and thermal data plus casing quality certificates. Spark-test every casing for pinholes, scratches and leakage; closed-cell content, absorption and spark testing are mandatory acceptance items. Record pipe number, lot and joint.
+- **Casing damage response**: A damaged casing lets water ruin the polyurethane insulation: protect against impacts, cuts and long storage at all stages from transport to trenching. Repair specified damage and repeat spark testing; when medium temperature exceeds polyurethane limits, ordinary prefabricated buried pipe shall not continue in service.
+
+## District Heating, District Cooling and Road Burials
+
+- **District heating mains**: Direct burial of city district-heating mains requires completed thermal-movement and thrust calculations. Weld and test service-pipe joints, clean and dry them, inject dense polyurethane foam and seal with heat-shrink sleeves or matching casing. Before closure verify foam has no voids and casing continuity is complete.
+- **Cooling and industrial heat**: Medium and operating temperature of district-cooling and industrial heat pipes shall remain within the permissible range of the polyurethane or modified insulation. Verify foam thickness, closed-cell content and casing environmental stress resistance. Before backfill, finish weld testing, joint foaming and spark inspection on every joint.
+- **Direct burial under roads**: Where trenchless-open excavation is restricted along city roads, check cover depth, pavement traffic loads, backfill particle size and compaction. Envelope the pipe in a continuous sand bed free of stones and voids; compact backfill in layers so casing suffers no rock point loads, machinery damage or water immersion.
+- **Joint sealing and inspection**: Test the field weld before foaming and sealing with heat-shrink sleeves, checking insulation moisture, ambient temperature and humidity before and after. Sleeves shall overlap evenly without lifted edges or blisters; spark-test the restored casing and record every numbered joint.
+
+## Overhead, High-Temperature Steam and Adverse Ground
+
+- **No overhead use of buried pipe**: Never expose direct-buried pipe overhead. Overhead runs use rock-wool insulation with metal cladding, fixed and sliding supports and thermal compensation, protected from long-term UV and mechanical damage. Where routing changes to overhead, replace with overhead insulation and recheck supports and anticorrosion.
+- **High-temperature steam burial**: Do not use ordinary polyurethane prefabricated buried pipe for high-temperature steam beyond its temperature limit; use a steel-casing steel steam-pipe composite system. Insulation shall tolerate heat using microporous calcium silicate, rock wool or aerogel as specified, with moisture vents and sealed anticorrosion, never carbonized insulation.
+- **Frequent service and branches**: Do not use ordinary direct-buried insulated pipe for sections requiring frequent maintenance or having many branches; use overhead or trench routing. Install thrust blocks, compensators, valve chambers and branch tees, with locations and sizes set by the verified thermal-movement and thrust calculations; complete insulation and corrosion protection, and keep valve packing and drains from wetting insulation.
+- **Groundwater and corrosive soils**: High groundwater, corrosive soils or locations without waterproofing and cathodic protection exclude ordinary direct-buried pipe. Thicken casing, provide cathodic protection, spark inspection and moisture vents or use steel-casing steel systems; keep casing and sacrificial anodes safe from damage and strongly corrosive groundwater.

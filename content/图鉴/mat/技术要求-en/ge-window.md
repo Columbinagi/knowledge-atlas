@@ -1,0 +1,22 @@
+# Germanium Window
+
+## General
+
+- **Material and specifications**: Germanium windows shall be machined from single-crystal or polycrystalline germanium into windows, lenses or prisms; crystal form, dimensions, figure, parallelism, chamfer and edge shall meet specification limits, deliveries shall include material, dimensional and appearance records, and cracks, chips and inclusions are prohibited.
+- **Band and transmission**: Germanium windows shall exhibit high transmittance in the 8–14 µm long-wave infrared with refractive index about 4.0 and opacity to visible and near-infrared light; operating band and temperature shall enter acceptance, transmission curves shall be sampled per batch against grade limits, and increased absorption or low transmission shall bar delivery.
+- **Antireflection coatings**: Bare germanium has about 36% reflection loss per surface; both window surfaces shall receive antireflection coatings, with ZnS or diamond-like carbon systems reducing reflection in the working band to grade limits; coating adhesion, abrasion resistance, humidity resistance and uniformity shall pass, and peeling, scratching or excess reflectance shall bar delivery.
+- **Appearance and figure**: Window surfaces shall be free of scratches, digs, chips, cracks and contamination; figure accuracy, parallelism and chamfer shall be inspected piece by piece against specification limits, edges with stress concentration and material with layering or inclusions shall not be released, and inspection data shall be retained with the lot.
+- **Cleaning and storage**: Germanium windows shall be kept clean and protected from moisture, scratches and impact; storage, handling and transport shall use lint-free gloves and dedicated spacers, dry wiping and hard-object contact are prohibited, and chipped, cracked, coating-damaged or transmission-degraded windows shall not be installed.
+
+## Thermal imaging and infrared thermometry
+
+- **Thermal-imaging windows**: Thermal-imager windows and long-wave infrared lenses shall use germanium grades transmitting at 8–14 µm; transmittance in the human thermal-radiation peak band and imaging uniformity shall meet lens limits, and ghosting, fogging, scratches or excess transmission loss shall bar installation.
+- **Thermometry and gas detection**: Windows for infrared thermometry, gas detection and spectrometers shall have the measured band checked against their transmission curves; surface reflection and ghost images shall be controlled, and post-assembly transmittance, signal-to-noise ratio and temperature-measurement error shall meet instrument limits, with exceeding units recoated or replaced.
+- **Mounting and protection**: Brittle germanium windows shall be mounted with specified cushioning washers and torque to prevent uneven clamping, edge impact and thermal shock; rapid heating or cooling and local compression shall not cause cracks, and after mounting appearance, transmittance and imaging performance shall be inspected, with chipped or cracked units barred from delivery.
+- **Acceptance**: Appearance (scratches, chips, digs), figure and transmission curves shall be inspected item by item; coating adhesion, abrasion resistance and humidity resistance shall be sampled per type, and after mounting transmittance and imaging or thermometric performance shall be checked, with failing results barring delivery.
+
+## Long-wave lasers and infrared fiber windows
+
+- **CO2 lasers**: Optics for long-wave lasers such as the 10.6 µm CO2 laser shall account for absorption and thermal-lensing effects; antireflection coating laser-damage threshold and thermal stability shall meet grade limits, and insufficient cooling or cleanliness causing thermal distortion, coating ablation or fracture shall bar use.
+- **Infrared fiber windows**: Infrared fiber windows and gas-laser output windows shall be inspected for end-face sealing, surface coating and mechanical clamping; tightening torque and cushioning shall prevent leakage and stress birefringence, and units failing airtightness, transmittance or polarization uniformity shall not be installed.
+- **Use limits**: Germanium windows shall not serve visible or near-infrared imaging; high-temperature windows lose transmittance as free-carrier absorption increases, and conditions beyond the grade's temperature or band range shall not use them, with thermally induced transmission loss, coating failure or fracture requiring retirement and replacement.

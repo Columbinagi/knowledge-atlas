@@ -1,0 +1,26 @@
+# SEBS Hydrogenated Styrenic Elastomer
+
+## General
+
+- **Material and grade**: SEBS shall be hydrogenated styrene-ethylene-butylene-styrene block copolymer with saturated molecular chains; the quality certificate shall state styrene content, Shore hardness, melt flow rate and white-oil and PP ratios, SBS shall not substitute, and lots with a mismatched grade or composition shall not be charged.
+- **Weathering and media resistance**: SEBS shall pass ozone, ultraviolet and thermal-oxidative ageing tests without cracking, chalking, marked hardening or discolouration after ageing; it shall not contact mineral oil or aromatic solvents long term and shall not serve high-temperature, high-pressure sealing; products exceeding swelling limits or becoming tacky or cracked after oil or solvent contact shall not be released.
+- **Appearance and dimensions**: Product surfaces shall be free from exudation, tackiness, cracks, bloom and marked colour variation, with hardness and feel matching the reference sample; injection-moulded or extruded dimensions shall be measured lot by lot against the approved sealed sample, white-oil and PP ratios shall be checked lot by lot against the approved base proportion, and products deviating in ratio or showing surface exudation shall not be released.
+- **Inspection and traceability**: Each lot shall be checked for grade, hardness, tensile strength, elongation at break and post-ageing properties with the lot number recorded; medical and food-contact parts shall provide conformity documents and be tested lot by lot for exudates, and lots failing tests or lacking conformity documents shall not be released.
+
+## Injection-Moulded and Overmoulded Parts
+
+- **Overmoulding interface strength**: PP or ABS hard-substrate overmoulded parts shall pass peel or pull-out tests with no interface delamination, separation, blistering or tearing; insert location and second-stage injection temperature shall be controlled and recorded, and parts below the stated interface strength or with interface defects shall not be released.
+- **Soft-touch surface appearance**: Soft-touch overmoulded surfaces of phone cases, grips and sports equipment shall undergo 100% inspection with no flow marks, sink marks, cold slugs, ejector marks or stains; grain, matt or gloss finish shall match the reference sample, and parts differing in colour, gloss or texture shall not be released.
+- **Dimensions, demoulding and assembly**: Injection-moulded parts shall control shrinkage and warpage and be free from stress whitening, distortion or tearing on demoulding; wall thickness, mounting holes and clips shall be measured lot by lot against the approved sealed sample, clips shall pass fit or insertion-withdrawal tests, and parts with dimensional deviation, warpage or assembly failure shall not be released.
+
+## Medical and Food-Contact Parts
+
+- **Formula and raw-material compliance**: Medical tubing, medical seals and food-grade sealing strips shall use medical-grade or food-grade grades, with white oil and additives meeting applicable regulations and supplier conformity certificates on file; recycled material shall not be used, lots with nonconforming grade or additives or with recycled material shall not be charged, and raw-material lot numbers shall be traceable.
+- **Exudate and extractable control**: Medical and food-contact parts shall be tested lot by lot for exudates and extractables, with results within regulatory or declared product limits; surfaces shall be free from exudation, tackiness and odour, lots failing tests or showing odour shall not be released, and lot traceability records shall be retained.
+- **Conformity documents and sterilization validation**: Medical parts shall provide biocompatibility evaluation documents and food-contact parts a food-contact conformity declaration; grades intended for high-temperature, high-pressure sterilization shall be validated for post-sterilization hardness, tensile properties and dimensions, and products outside declared property ranges or distorted in dimension after sterilization shall not be released.
+
+## Outdoor Weathering Products
+
+- **Weathering validation**: Outdoor soft-rubber parts shall pass xenon-arc or ultraviolet ageing and ozone ageing tests without cracking, chalking, marked discolouration or hardening, and property retention shall meet declared grade values; grades and lots failing any weathering test shall not be released or delivered for outdoor service.
+- **Exudation and ageing deformation control**: Outdoor parts shall have controlled white-oil and PP ratios and after thermal ageing shall show no tackiness, bloom, shrinkage or cracking; surfaces shall not exude substances that contaminate adjacent parts, and lots showing exudation, dimensional shrinkage, cracking or contamination of adjacent parts after ageing shall not be released.
+- **Outdoor media and temperature limits**: Outdoor parts in long-term oil or solvent contact shall not use SEBS, nor shall SEBS serve high-temperature, high-pressure sealing; outdoor parts that swell, lose sealing function, harden or crack in oil or solvent exposure or high-temperature, high-pressure service tests shall not be released.

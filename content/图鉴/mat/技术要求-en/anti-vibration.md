@@ -1,0 +1,23 @@
+# Rubber Anti-Vibration Mount
+
+## General
+
+- **Structure and vulcanised bonding**: A rubber anti-vibration mount shall be an isolation element with rubber body and metal skeleton vulcanised as one piece, composed of rubber body, metal skeleton and connector; rubber-to-metal bonding faces shall be vulcanised together and shall not be bonded afterward or debond; skeleton type shall match the loading direction, with compression, shear or inclined construction adopted for the vibration direction.
+- **Hardness and dimensions**: Shore A hardness shall be in the 40–70 grade with ±5 tolerance; dimensions shall be measured and recorded piece by piece, untoleranced linear dimensions shall follow the m grade of GB/T 1804-2000, with any otherwise specified tolerance governing, and nonconforming hardness or dimensions shall bar delivery.
+- **Static stiffness and damping**: Static stiffness and damping shall be measured and recorded piece by piece and shall meet the declared product grade; rubber hardness shall not replace static stiffness measurement, and values outside the grade shall bar delivery.
+- **Appearance and bond inspection**: Appearance shall be free from bubbles and short rubber, and skeleton bond faces shall not debond; appearance shall be inspected 100%, hardness and static stiffness sampled per lot, with measured values, batch number and decision recorded, and nonconforming lots shall not be released.
+- **Fatigue and service limits**: Fatigue life shall be verified by type test, after which cracks, debonding or excessive permanent deformation shall not occur; locations above 150°C shall not use rubber mounts and shall use wire-mesh isolation pads, locations below 2 Hz shall use air springs, and locations also subject to large shock and displacement shall use hydraulic mounts or air springs.
+
+## Equipment Isolation and Instrument Platforms
+
+- **Engine and compressor feet**: Engine and compressor feet shall use rubber anti-vibration mounts; static stiffness and damping of each foot mount shall be measured and recorded piece by piece, and after installation no abnormal vibration transmission, skew or rubber-to-metal debonding shall occur.
+- **Fans, pumps and air-conditioning units**: Foundation isolation for fans, pumps and air-conditioning units shall use rubber anti-vibration mounts; continuous steady-state vibration shall be blocked, mounting faces shall be level with uniform load, and mounts shall show no eccentric loading, excessive shear deformation or debonding.
+- **Precision instrument platforms**: Precision instrument platforms shall use rubber anti-vibration mounts for passive isolation; natural frequency, isolation efficiency and horizontal stability shall be measured and recorded item by item against instrument requirements, and values not meeting the requirements shall bar delivery.
+- **Isolation acceptance**: After installation, equipment isolation shall be accepted in running tests, with equal compression at all isolation points and no warping or suspension; vibration transmitted to the foundation or platform shall be controlled, and abnormal vibration, rubbing or loosened fasteners shall be rectified and re-inspected.
+
+## Suspended In-Vehicle Modules and Meters
+
+- **In-vehicle electronic modules**: Suspended mounting of in-vehicle electronic modules shall use rubber anti-vibration mounts; static stiffness shall be checked for each mount against module weight, mounting attitude and allowable displacement, and isolation shall be accepted for low-frequency small-amplitude duty; looseness, deflection or resonance shall not occur.
+- **Precision meters**: Suspended mounting of precision in-vehicle meters shall use rubber anti-vibration mounts; static stiffness and mounting-point displacement shall be measured and recorded, and after fitting meters shall not shake, deflect or contact adjacent parts at idle, under braking or on road test.
+- **Suspension-point inspection**: Suspension points shall be loaded uniformly, and screws or clips shall be tightened to the torque requirement; mounts shall be free from cracks, short rubber, bubbles and skeleton bond debonding, with appearance, dimensions, hardness and static stiffness checked piece by piece; nonconforming mounts shall not be fitted to vehicles.
+- **In-vehicle verification**: After fitting, isolation shall be checked at idle, acceleration, braking and road test; in-vehicle modules and meters shall show no abnormal noise, looseness or resonance, and mounts shall not suffer permanent deformation, debonding or cracking; anomalies shall be replaced and re-verified.

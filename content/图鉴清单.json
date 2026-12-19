@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "collectionId": "nev-knowledge-atlas",
+  "title": "知识图鉴",
+  "outFile": "知识图鉴.html",
+  "defaultAtlas": "nev",
+  "maxAtlases": 8,
+  "maxBytes": 67108864,
+  "atlases": [
+    {
+      "id": "nev",
+      "code": 1,
+      "contentRoot": "图鉴/nev",
+      "color": "#3559d8",
+      "mark": "bolt"
+    },
+    {
+      "id": "elec",
+      "code": 4,
+      "contentRoot": "图鉴/elec",
+      "color": "#6D28D9",
+      "mark": "chip",
+      "numbering": {
+        "digits": 3,
+        "step": 2,
+        "max": 900
+      }
+    },
+    {
+      "id": "motor",
+      "code": 5,
+      "contentRoot": "图鉴/motor",
+      "color": "#B91C1C",
+      "mark": "magnet",
+      "numbering": {
+        "digits": 3,
+        "step": 2,
+        "max": 999
+      }
+    },
+    {
+      "id": "mat",
+      "code": 2,
+      "contentRoot": "图鉴/mat",
+      "color": "#B45309",
+      "mark": "gear",
+      "numbering": {
+        "digits": 3,
+        "step": 2,
+        "max": 2099
+      }
+    },
+    {
+      "id": "craft",
+      "code": 3,
+      "contentRoot": "图鉴/craft",
+      "color": "#0F766E",
+      "mark": "wrench",
+      "numbering": {
+        "digits": 3,
+        "step": 2,
+        "max": 900
+      }
+    }
+  ]
+}

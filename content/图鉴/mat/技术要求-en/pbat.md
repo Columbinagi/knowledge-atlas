@@ -1,0 +1,37 @@
+# PBAT Polybutylene Adipate Terephthalate
+
+## General
+
+- **Chemical composition and incoming resin**: PBAT shall be a terpolymer polyester condensed from adipic acid, terephthalic acid and 1,4-butanediol, with aliphatic butylene adipate segments and aromatic butylene terephthalate segments in the molecular chain; incoming resin shall be checked for grade, comonomer ratio, lot and test report.
+
+- **Mechanics and processability**: PBAT has elongation at break of several hundred percent, good flexibility, a modest melting point and melt strength meeting blown-film requirements; neat resin has limited stiffness and heat resistance, so rigid load-bearing parts shall use blends with PLA, starch or mineral filler, and neat PBAT shall not replace engineering plastics.
+
+- **Feedstock and appearance**: PBAT resin is mainly petrochemical and shall be accepted on industrial composting degradation performance, not bio-based content; supply shall be pale-yellow to milky-white pellet in blown-film, injection and blending grades, pellets shall be dry, clean and free of contamination and caking, and grade, melt flow rate and moisture shall be checked per lot with test reports retained.
+
+- **Service limits**: PBAT shall be limited to single-use and short-cycle biodegradable articles and shall not serve long-term load-bearing, prolonged outdoor weathering or high-temperature duties; highly transparent rigid cups and hot-fill tableware above 100°C shall use PLA, CPLA, PP or PET, food-contact film and lids shall use compliant grades with hygiene and industrial composting certificates checked, and ordinary landfill or open environments shall not serve as degradation acceptance conditions.
+
+- **Thickness and dimensional acceptance**: Thickness deviation, width, roll length and bag dimensions of PBAT film shall be measured per lot and recorded, and film shall not use molded-part tolerance classes; unspecified tolerances of injection-molded and rigid blend parts shall be measured piece by piece after first-article confirmation against the limits fixed by that confirmation, and appearance surfaces shall be free of gels, bubbles, silver streaks, black specks or obvious color deviation.
+
+## Blown-Film Bags and Agricultural Mulch Film
+
+- **Articles and film construction**: Shopping bags, refuse sacks, courier bags, cushioning film and agricultural mulch film shall use blown-film grade PBAT monolayer or blends with PLA and starch, with film thickness, width, bag length and load rating reaching limits confirmed on the sealing sample; food-contact bags shall use food-grade resin with hygiene test reports checked, and industrial composting certification shall be retained per lot.
+
+- **Blown-film extrusion**: PBAT pellets shall be dried first; extrusion temperature, screw speed, blow-up ratio, draw ratio, cooling-air flow and winding tension shall be set within a bubble-stable, non-decomposing window and recorded per roll; the bubble shall be stable with uniform transverse thickness and adequate cooling, free of gels, fish eyes, streaks, blocking, bubbles or creases, the line shall be purged on material or colour changes, and rolls shall be stored dry and away from light.
+
+- **Film properties and heat sealing**: Film tensile strength, elongation at break, dart drop, right-angle tear and heat-seal strength shall be sampled per batch, with sealing temperature, pressure and dwell conforming to the film construction and thickness process and samples retained; bag seals shall be flat and free of weak seals, trapped air, creases, burn-through and leaks, bags shall pass vacuum leak or lifting load tests, and failed rolls and bags shall be isolated.
+
+- **Appearance and tolerances**: Film surfaces shall be flat and uniform in colour, clear bags free of haze patches, flow lines and black specks, and film free of bubbles, gels, creases, scratches, contamination or odour; bag openings, handle holes and seal dimensions shall be measured and recorded per batch within limits confirmed on the accepted first article, thickness, width and bag length deviations shall be checked per roll against first-article confirmation, and moulded-part tolerance classes shall be excluded.
+
+- **Degradation and service limits**: Agricultural mulch film, shopping bags and courier bags shall disintegrate and mineralise under industrial composting or dedicated composting collection, with degradation verified by composting test reports and lot; ambient soil, seawater and ordinary landfill shall not serve as degradation acceptance conditions, PBAT shall not serve long-term outdoor weathering parts, mulch thickness and coverage period shall be controlled, and used film shall be collected for industrial composting.
+
+## PLA-Blend Injection Moulding and Composite Packaging
+
+- **Product scope**: PBAT blends with PLA, starch or mineral fillers shall be injection-moulded into rigid meal boxes, lids, cutlery, trays and sheet, and blends with PLA or starch shall be blown into film for courier bags, cushioning film, composite packaging and food-contact lids; blend grade, ratio, compatibiliser and duty shall conform to the confirmed formula sheet and be recorded per lot, and food-contact parts shall use food-grade feedstock with hygiene test reports checked.
+
+- **Blending and compatibilisation**: Before PBAT is blended with PLA, starch and fillers, every component shall be accurately metered and recorded; PLA and starch shall be dried to the set moisture ceiling based on measured moisture, and compatibiliser or reactive chain extender dosage shall be recorded per lot; twin-screw temperature, speed, feeding order, vacuum venting and pelletising shall be set within a window yielding uniform dispersion without unmelted particles or agglomerates and actual values recorded, with blend moisture controlled and ratio, melt flow index and test report checked per lot.
+
+- **Injection moulding**: When moulding rigid meal boxes, lids and cutlery from the blend, melt temperature, mould temperature, injection pressure, holding and cooling time shall be set within a window giving full fill without trapped gas or marked weld lines and actual values recorded; demoulded parts shall be inspected for dimensions and appearance piece by piece, warped, sunken, silver-streaked, bubbled or off-colour parts shall not be packed, and the barrel shall be purged with first-piece confirmation on material change.
+
+- **Lamination and heat sealing**: In composite packaging with PBAT blend film, printing, dry lamination or extrusion coating, curing and slitting temperatures, line speeds, coat weights and times shall be confirmed by first-article peel and heat-seal tests and recorded per roll; composite bags shall be free of excess solvent residue, odour, delamination or peeling, seals shall be free of trapped air, weak seals or leaks, and food-contact laminates shall be checked for food-contact compliance test reports for inks, adhesives and resins.
+
+- **Tolerances and appearance**: Unspecified dimensional tolerances of injection-moulded meal boxes, lids and sheet shall be measured piece by piece after first-article confirmation and recorded within limits fixed by that confirmation; sheet thickness deviation shall be measured per roll and recorded, rigid parts shall have flat, uniform surfaces free of short shots, sinks, silver streaks, black specks, burns, obvious colour deviation or flash, injection flash and gate residue shall be trimmed and fully inspected, and clear parts shall be free of haze and bubbles.

@@ -1,0 +1,22 @@
+# Aerogel
+
+## General
+
+- **Material identity and delivery form**: Delivered material shall be silica-based, carbon-based or polymer-based aerogel and shall be identified as granules, fiber-reinforced felt or board; the supplier shall provide a quality certificate stating the skeleton composition, density and form with each lot, and different forms shall not be mixed.
+- **Thermal conductivity**: The thermal conductivity of room-temperature silica aerogel felt and board shall be in the 0.015–0.022 W/(m·K) band and shall not exceed the upper end of that band; test mean temperature, measurement direction and moisture state shall be recorded for each lot.
+- **Hydrophobicity and moisture state**: Each lot shall be tested for hydrophobic grade or moisture content and the measured value recorded; native hydrophilic material shall not be installed directly as a moisture-proof or cryogenic insulation layer, and material that has absorbed moisture or pulverized shall not be installed.
+- **Dimensions and appearance**: Thickness and width of felt and board shall be measured and recorded for each lot, with thickness uniform and free of local thinning; felt shall be free of holes, delamination and obvious dusting, board shall be free of through-cracks, and granular fill shall be free of fiber lumps and foreign matter.
+- **Packaging and marking**: Each package shall state the skeleton composition, form, hydrophobic or hydrophilic type, temperature grade, lot number and production date; packaging shall protect against moisture and compression, and the quality certificate shall state thermal conductivity, density and test results.
+
+## Felt and Board Wrapping and Moisture Proofing
+
+- **Substrate preparation and wrapping**: Before wrapping pipes or equipment, the substrate shall be clean, dry and free of rust; felt or board shall fit closely to curved surfaces, seams shall be staggered and sealed with temperature-resistant tape, the outer jacket shall not crush the insulation layer, and the wrapping shall have no through-gaps.
+- **Fixing and load restriction**: Aerogel shall not serve as a load-bearing structural member; the insulation layer shall be fixed with independent supports or fasteners that do not penetrate the felt or board, and load-bearing brackets shall connect directly to the equipment shell and remain separated from the insulation layer.
+- **Moisture barrier installation**: The moisture barrier shall be installed in dry conditions; before wrapping, the moisture content of felt and board shall be measured and confirmed to be in a dry state and recorded, and material that has absorbed moisture shall not be wrapped; hydrophobic material shall be installed on cryogenic pipes and damp locations, all lap seams shall be sealed, and appearance and moisture state shall be checked after completion.
+- **Wrapping thickness and acceptance**: The wrapping shall continuously cover the entire insulated surface; installed thickness shall be measured and thermal-conductivity sampling results recorded, with no local thinning or voids; adhesives and sealants shall have the same temperature grade as the insulation and shall not contaminate it.
+
+## Protection under High Temperature and Harsh Media
+
+- **High-temperature radiation control**: High-temperature insulation locations shall use high-temperature aerogel containing carbon black or an opacifier or reinforced with ceramic fiber, the service temperature shall not exceed the upper limit of its temperature grade, and thermal-conductivity test records shall accompany the lot.
+- **Strong alkali and compressed zones**: Silica aerogel shall not be installed in long-term strong-alkali service; aerogel felt and board shall not be installed in locations under sustained compression or high-frequency friction, and exposed wear-prone surfaces shall have a wear-resistant protective layer.
+- **Special functional grades**: Carbon-based aerogel for electrodes or adsorption carriers shall be tested for specific surface area, electrical conductivity and impurity content, and measured values recorded; polymer-based aerogel for flexible insulation shall be tested for flexibility and strength and shall not crack or dust after bending.

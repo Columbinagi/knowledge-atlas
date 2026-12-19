@@ -1,0 +1,19 @@
+# IF Interstitial-Free Steel
+
+## General
+
+- **Composition and formability**: IF steel shall have an ultra-low-carbon base with niobium and titanium stabilizing elements; interstitial carbon and nitrogen content shall be tested by heat with measured values recorded; the plastic strain ratio r-value shall reach the 1.8 grade, and the work-hardening exponent n-value shall be tested batch by batch and recorded, with heats below the 1.8 r-value grade or with low or unstable n-values rejected.
+- **Supply and heat treatment**: IF steel shall be supplied as cold-rolled coil in the continuously annealed or batch-annealed and temper-rolled condition, and the supply condition shall be stated in the quality certificate.
+- **Thickness and flatness**: Thickness and flatness of cold-rolled coil shall be measured coil by coil with values recorded, and coils with thickness outside the nominal range or sheet surfaces showing waviness, buckles or creases shall not be delivered.
+- **Surface quality and roughness**: IF steel surfaces shall be free from cracks, laminations, scale, scratches and stretcher strains; outer-panel grade surfaces shall be temper-rolled, and roughness parameters and values shall conform to GB/T 1031-2009.
+- **Mechanical properties**: IF steel shall be tested batch by batch for yield strength, elongation after fracture, r-value and n-value with measured values recorded; batches with excessive yield strength, insufficient elongation, an r-value below the 1.8 grade or a low n-value shall not be delivered.
+- **Inspection and traceability**: The supplier shall provide heat and batch numbers, chemical composition and test reports for mechanical properties, r-value and n-value with each batch; surface quality shall be visually inspected coil by coil, and each coil shall retain its traceable coil number and annealing batch number.
+
+## Automotive Body Panels and Appliance Exterior Parts
+
+- **Automotive outer panels**: Automotive outer door panels, fenders, side panels and hoods shall use IF steel; blanks shall be blanked, drawn and trimmed, stamped parts shall receive no subsequent heat treatment, and heavily drawn areas shall be free from cracks, wrinkles, necking and stretcher strains.
+- **Outer-grade galvanized sheet**: Outer-panel grade galvanized base sheet shall use galvanized IF steel; the coating shall be electrodeposited or hot-dip formed on the cold-rolled substrate and shall adhere uniformly without peeling, bare spots, powdering or flaking; the surface shall be phosphated before painting, and exposed surfaces shall be free from visible scratches, zinc dross and roll marks.
+- **Appliance panels**: Exterior parts of refrigerators, washing machines and other appliances shall use IF steel; formed parts shall be free from waviness, roll marks, stretcher strains and local dents, surface roughness shall remain uniform, and forming cracks shall be sampled during batch production.
+- **Pre-paint treatment**: Automotive outer panels and appliance panels shall undergo degreasing, phosphating and surface coating before painting; coatings shall adhere firmly and be free from pinholes, craters and exposed base, and painted outer panels shall be free from runs, particles and color variation.
+- **Strength and bake-hardening limits**: Structural parts whose primary requirement is load-bearing strength and outer panels requiring a significant strength gain after paint baking shall not use IF steel.
+- **Deep drawing**: Deep drawing shall use die clearance and radii matched to sheet thickness and r-value directionality; blank-holder force, friction coefficient and lubrication parameters shall be determined by die trials, and formed parts shall be free from wrinkling, tearing, excessive thinning and excessive springback; unspecified dimensional tolerances of stamped parts shall follow class m of GB/T 1804-2000.

@@ -1,0 +1,471 @@
+#!/usr/bin/env node
+/* 线上构建（P2 · B1，2026-12-11）
+   作用：把自用单文件 dist/知识图鉴.html 拆成「壳 + 清单 + 数据块 + 日志」的线上目录版 dist-online/。
+   约束：只读 dist，只写 dist-online/ 与临时报告；零依赖（只用 Node 内置模块）；不改任何源文件。
+   用法：node engineering/线上构建.mjs
+*/
+import fs from 'node:fs';
+import path from 'node:path';
+import crypto from 'node:crypto';
+import zlib from 'node:zlib';
+import { isDeepStrictEqual } from 'node:util';
+import { fileURLToPath } from 'node:url';
+import { isAppleDouble } from './lib-fs.mjs';
+import { loadMergeRules, jsonCard } from './lib-merge.mjs';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const SRC = path.join(ROOT, 'dist', '知识图鉴.html');
+const OUT = path.join(ROOT, 'dist-online');
+const DATA = path.join(OUT, 'data');
+const TMP = process.env.XSFZ_TMP || '';
+const REPORT = TMP ? path.join(TMP, 'report.json') : '';
+const ISLAND_TAG = '<script type="text/plain" id="atlasSrc">';
+
+/* 输入基线：不写死 SHA —— 收尾里 dist 刚被重拼合，只要「构建前后一致」即可 */
+const LIMIT = { files: 99, bytes: 50 * 1024 * 1024, shell: Math.round(1.2 * 1024 * 1024) };
+
+const report = {
+  generatedAt: new Date().toISOString(),
+  source: { path: 'dist/知识图鉴.html', bytes: 0, sha256Before: '', sha256After: '' },
+  shell: { bytes: 0, targetBytes: LIMIT.shell },
+  chunks: [], manifests: [], changelogs: [], firstScreen: [],
+  totals: { files: 0, bytes: 0, mib: 0 },
+  checks: [],
+  matSplit: { mode: '', reason: '' },
+  status: 'PENDING'
+};
+
+/* 运行时辅助（不进报告）：每部默认主题落在哪一块 */
+const defaultChunkUrl = {};
+
+const sha256 = (buf) => crypto.createHash('sha256').update(buf).digest('hex').toUpperCase();
+const mb = (n) => (n / 1048576).toFixed(2) + ' MB';
+const check = (name, pass, detail) => { report.checks.push({ name, pass: !!pass, detail }); return !!pass; };
+
+function main() {
+  /* ---------- 1. 读输入并核对基线 ---------- */
+  const rawBuf = fs.readFileSync(SRC);
+  report.source.bytes = rawBuf.length;
+  report.source.sha256Before = sha256(rawBuf);
+  const raw = rawBuf.toString('utf8');
+
+  /* ---------- 2. 定位数据岛与 ATLAS_LIBRARY ---------- */
+  const tagAt = raw.indexOf(ISLAND_TAG);
+  if (tagAt < 0) throw new Error('找不到数据岛标签');
+  const islandStart = tagAt + ISLAND_TAG.length;
+  const islandEnd = raw.indexOf('</script>', islandStart);
+  if (islandEnd < 0) throw new Error('数据岛没有闭合');
+  const island = raw.slice(islandStart, islandEnd);
+  if (island.length < 30000000) throw new Error('数据岛长度异常：' + island.length);
+
+  const libVar = raw.indexOf('var ATLAS_LIBRARY = ');
+  if (libVar < 0) throw new Error('找不到 ATLAS_LIBRARY');
+  const libStart = raw.indexOf('{', libVar);
+  const libEnd = matchBrace(raw, libStart);
+  if (libStart < islandEnd) throw new Error('数据岛与库定义位置异常');
+  const lib = JSON.parse(raw.slice(libStart, libEnd + 1));
+  if (lib.schemaVersion !== 2) throw new Error('schemaVersion 不是 2：' + lib.schemaVersion);
+  const atlasIds = lib.atlases.map(a => a.id);
+  check('图鉴注册表读取', atlasIds.length === 5 && atlasIds.join(',') === 'nev,elec,motor,mat,craft', atlasIds.join(','));
+
+  /* ---------- 3. 输出目录：只清理本脚本自己生成的 index.html 与 data/ ---------- */
+  fs.mkdirSync(OUT, { recursive: true });
+  fs.rmSync(DATA, { recursive: true, force: true });
+  fs.rmSync(path.join(OUT, 'index.html'), { force: true });
+  fs.mkdirSync(DATA, { recursive: true });
+
+  /* ---------- 4. 每部切块：zh 原样；en 构建期预合并（方案A，2026-12-15）；mat 按主题 ---------- */
+  const rules = loadMergeRules();
+  const chunksByAtlas = {};
+  const enIndexByAtlas = {};
+  let matPlan = null;
+  for (const atlas of lib.atlases) {
+    chunksByAtlas[atlas.id] = { zh: [], en: [] };
+    if (atlas.id === 'mat') {
+      /* 中英两边都连续才拆；任一边不连续 → 整部回退（不混用两种粒度） */
+      const zhGroups = matTopicGroups(atlas, atlas.KB_TERMS, atlas.KB_INDEX);
+      const enGroups = matTopicGroups(atlas, atlas.KB_TERMS_EN, atlas.KB_INDEX_EN);
+      matPlan = (zhGroups && enGroups) ? { zh: zhGroups, en: enGroups } : null;
+      report.matSplit.mode = matPlan ? 'topic' : 'single';
+      report.matSplit.reason = matPlan
+        ? `中英各自按主题连续（各 ${zhGroups.length} 个主题块）`
+        : 'mat 主题在岛内不连续（中文或英文有一边不连续），回退整部一块';
+    }
+    /* zh：中文原卡逐字符从岛内切片，口径完全不变 */
+    const zhIdx = atlas.KB_INDEX || [];
+    if (zhIdx.length) {
+      assertContiguous(atlas.id, 'zh', zhIdx);
+      if (atlas.id === 'mat' && matPlan) {
+        for (const g of matPlan.zh) {
+          const text = island.slice(g.base, g.end);
+          if (text.length !== g.chars) throw new Error('mat 主题块长度不符：' + g.topic);
+          chunksByAtlas[atlas.id].zh.push(writeChunk(`${atlas.id}.zh.${g.topic}`, text, g.base, g.from, g.to));
+        }
+      } else {
+        const first = zhIdx[0], last = zhIdx[zhIdx.length - 1];
+        const base = first.off, end = last.off + last.len;
+        chunksByAtlas[atlas.id].zh.push(writeChunk(`${atlas.id}.zh`, island.slice(base, end), base, 0, zhIdx.length - 1));
+      }
+    }
+    /* en：把运行时 mergeTerm(zhFull, enFull) 的结果在构建期固化。
+       原始 en 索引仍保留在 lib 里供下方等价自检；manifest 写新索引；en 块自 0 起独立连续编号。 */
+    const enBuilt = buildMergedEnglish(atlas, island, rules, (atlas.id === 'mat' && matPlan) ? matPlan.en : null);
+    enIndexByAtlas[atlas.id] = enBuilt.index;
+    chunksByAtlas[atlas.id].en = enBuilt.chunks;
+  }
+
+  /* 所有块按 base 排序，保证 __chunks 数组顺序与小节一致 */
+  for (const id of Object.keys(chunksByAtlas)) {
+    for (const lang of ['zh', 'en']) chunksByAtlas[id][lang].sort((a, b) => a.base - b.base);
+  }
+
+  /* ---------- 5. 清单、日志（在移除字段前写，保持原样） ---------- */
+  for (const atlas of lib.atlases) {
+    const manifest = {
+      KB_TERMS: atlas.KB_TERMS,
+      KB_TERMS_EN: atlas.KB_TERMS_EN,
+      KB_INDEX: atlas.KB_INDEX,
+      KB_INDEX_EN: enIndexByAtlas[atlas.id],
+      __chunks: chunksByAtlas[atlas.id]
+    };
+    const file = path.join(DATA, atlas.id + '.manifest.json');
+    /* T33 首屏修正（2026-12-18）：mat 英文主题 t1 在加入独立技术要求后，壳＋未压缩清单＋英文块
+       达 6,125,345 B，超 5.5 MiB 首屏硬线。清单体积是重复传输的大头，改用 Node 内置 zlib 的
+       gzip 落盘，浏览器 kbLoadManifest 按 gzip 魔数解压再用原 JSON；URL 与字段完全不变。 */
+    const manifestBuf = zlib.gzipSync(Buffer.from(JSON.stringify(manifest), 'utf8'), { level: 9 });
+    fs.writeFileSync(file, manifestBuf);
+    report.manifests.push({ atlas: atlas.id, url: 'data/' + atlas.id + '.manifest.json', bytes: fs.statSync(file).size, cards: (atlas.KB_TERMS || []).length, encoding: 'gzip' });
+    /* 记录默认主题（landing）所在的中文块，供首屏估算 */
+    const terms = atlas.KB_TERMS, idx = atlas.KB_INDEX;
+    if (terms && idx) {
+      let pos = -1;
+      for (let i = 0; i < idx.length; i++) { if (termTopic(atlas, terms[i]) === atlas.DEFAULT_TOPIC) { pos = i; break; } }
+      const hit = pos >= 0 ? chunksByAtlas[atlas.id].zh.find(c => c.cards[0] <= pos && pos <= c.cards[1]) : null;
+      if (hit) defaultChunkUrl[atlas.id] = hit.url;
+    }
+  }
+  const logs = [
+    { url: 'data/changelog.zh.json', arr: lib.CHANGELOG },
+    { url: 'data/changelog.en.json', arr: lib.CHANGELOG_EN }
+  ];
+  for (const l of logs) {
+    const arr = Array.isArray(l.arr) ? l.arr : [];
+    const file = path.join(DATA, path.basename(l.url));
+    fs.writeFileSync(file, JSON.stringify(arr), 'utf8');
+    report.changelogs.push({ url: l.url, items: arr.length, bytes: fs.statSync(file).size });
+  }
+
+  /* ---------- 6. 壳：清空数据岛 + 移除四字段/顶层日志 + 注入 __manifest/__chunks/build ---------- */
+  verifySamples(lib, island, chunksByAtlas, enIndexByAtlas);   /* 抽样必须在移除字段前跑 */
+  verifyReassemble(lib, island, chunksByAtlas, enIndexByAtlas, rules);   /* en 逐卡等价：也要在原索引仍在时读岛 */
+  for (const atlas of lib.atlases) {
+    /* 壳里保留「条数」两个数字：首页卡片计数不读清单也能显示（清单仍按需） */
+    atlas.__termCount = (atlas.KB_TERMS || []).length;
+    atlas.__termCountEn = (atlas.KB_TERMS_EN || []).length;
+    delete atlas.KB_TERMS;
+    delete atlas.KB_TERMS_EN;
+    delete atlas.KB_INDEX;
+    delete atlas.KB_INDEX_EN;
+    atlas.__manifest = 'data/' + atlas.id + '.manifest.json';
+    atlas.__chunks = chunksByAtlas[atlas.id];
+  }
+  delete lib.CHANGELOG;
+  delete lib.CHANGELOG_EN;
+  lib.__changelog = { zh: 'data/changelog.zh.json', en: 'data/changelog.en.json' };
+  lib.build = { mode: 'split', sourceSha: report.source.sha256Before, sourceBytes: rawBuf.length };
+
+  const libText = escapeInlineJson(JSON.stringify(lib));
+  const shell = raw.slice(0, islandStart) + raw.slice(islandEnd, libStart) + libText + raw.slice(libEnd + 1);
+  if (!shell.includes('function kbIsland')) throw new Error('壳损坏：引擎取岛函数缺失');
+  if (shell.indexOf('"KB_INDEX"') >= 0 || shell.indexOf('"KB_TERMS"') >= 0) throw new Error('壳里仍残留卡片清单字段');
+  if (!shell.includes('<script type="text/plain" id="atlasSrc"></script>')) throw new Error('数据岛未清空');
+  fs.writeFileSync(path.join(OUT, 'index.html'), shell, 'utf8');
+  report.shell.bytes = fs.statSync(path.join(OUT, 'index.html')).size;
+
+  /* ---------- 7. 自检 ---------- */
+  verifySizes(atlasIds);
+
+  /* dist 前后一致 */
+  const afterBuf = fs.readFileSync(SRC);
+  report.source.sha256After = sha256(afterBuf);
+  check('dist 输入未改动（SHA 前后一致）', report.source.sha256After === report.source.sha256Before && afterBuf.length === rawBuf.length,
+    `${report.source.sha256Before} → ${report.source.sha256After}`);
+
+  check('壳 ≤1.2 MB', report.shell.bytes <= LIMIT.shell, mb(report.shell.bytes) + ' / ' + mb(LIMIT.shell));
+  check('文件数 ≤99', report.totals.files <= LIMIT.files, report.totals.files + ' 个');
+  check('总量 ≤50 MiB', report.totals.bytes <= LIMIT.bytes, mb(report.totals.bytes) + ' / 50 MiB');
+  check('mat 按主题拆块', report.matSplit.mode === 'topic', report.matSplit.mode + '：' + report.matSplit.reason);
+
+  const allPass = report.checks.every(c => c.pass);
+  report.status = allPass ? 'PASS' : 'FAIL';
+  return allPass ? 0 : 2;
+}
+
+/* 单块写盘并登记 */
+function writeChunk(stem, text, base, from, to) {
+  const name = stem + '.txt';
+  const file = path.join(DATA, name);
+  fs.writeFileSync(file, text, 'utf8');
+  const bytes = fs.statSync(file).size;
+  const item = { atlas: stem.split('.')[0], lang: stem.split('.')[1], url: 'data/' + name, base, chars: text.length, bytes, cards: [from, to] };
+  report.chunks.push(item);
+  return { url: item.url, base, chars: item.chars, bytes, cards: [from, to] };
+}
+
+/* 方案A（2026-12-15）：英文完整卡构建期预合并。
+   - 原卡从数据岛按「改前」的 zh / en 索引各切一次并 JSON.parse；
+   - 合并调用母版同一块规则（lib-merge.mjs 抽取），产出 JSON.stringify(mergeTerm(zh, en))；
+   - 组内首尾相接写块；新 en 索引自 0 起按块顺序连续编号（不映射岛内，与 zh 索引相互独立）。
+   - groups 为 matPlan.en 时按主题分组，否则整部一块。 */
+function buildMergedEnglish(atlas, island, rules, groups) {
+  const id = atlas.id;
+  const enIdx = atlas.KB_INDEX_EN || [], terms = atlas.KB_TERMS_EN || [];
+  const zhIdx = atlas.KB_INDEX || [], zhTerms = atlas.KB_TERMS || [];
+  if (enIdx.length !== terms.length) throw new Error(`${id}.en 索引/清单长度不一致：${enIdx.length}/${terms.length}`);
+  if (!enIdx.length) return { chunks: [], index: [] };
+  assertContiguous(id, 'en', enIdx);
+  const zhPos = Object.create(null);
+  for (let i = 0; i < zhTerms.length; i++) zhPos[zhTerms[i].id] = i;
+  const cards = new Array(enIdx.length);
+  for (let i = 0; i < enIdx.length; i++) {
+    if (enIdx[i].id !== terms[i].id) throw new Error(`${id}.en 索引与清单 id 不一致 @${i}`);
+    const zpos = zhPos[terms[i].id];
+    if (zpos === undefined) throw new Error(`${id}.en 缺少中文底卡：${terms[i].id}`);
+    const ze = zhIdx[zpos], ee = enIdx[i];
+    const zh = JSON.parse(island.slice(ze.off, ze.off + ze.len));
+    const en = JSON.parse(island.slice(ee.off, ee.off + ee.len));
+    cards[i] = JSON.stringify(rules.mergeTerm(zh, en));
+  }
+  const ranges = groups || [{ topic: '', from: 0, to: enIdx.length - 1 }];
+  const index = new Array(enIdx.length);
+  const chunks = [];
+  let base = 0, next = 0;
+  for (const g of ranges) {
+    if (g.from !== next || g.to < g.from || g.to >= enIdx.length) throw new Error(`${id}.en 分组不连续：${g.from}-${g.to}，期望从 ${next}`);
+    let text = '', local = 0;
+    for (let i = g.from; i <= g.to; i++) {
+      const item = cards[i];
+      index[i] = { id: terms[i].id, off: base + local, len: item.length };
+      text += item;
+      local += item.length;
+    }
+    const stem = g.topic ? `${id}.en.${g.topic}` : `${id}.en`;
+    chunks.push(writeChunk(stem, text, base, g.from, g.to));
+    base += text.length;
+    next = g.to + 1;
+  }
+  if (next !== enIdx.length) throw new Error(`${id}.en 分组未覆盖全部卡片：${next}/${enIdx.length}`);
+  for (let i = 1; i < index.length; i++) {
+    if (index[i].off !== index[i - 1].off + index[i - 1].len) throw new Error(`${id}.en 新索引不连续 @${i}`);
+  }
+  return { chunks, index };
+}
+
+/* 段内检查：索引按 off 严格首尾相接 */
+function assertContiguous(id, lang, idx) {
+  let prev = null;
+  for (const it of idx) {
+    if (prev !== null && it.off !== prev) throw new Error(`${id}.${lang} 卡片不连续：${prev} → ${it.off}`);
+    prev = it.off + it.len;
+  }
+}
+
+/* 主题归属：与引擎 topicOfTerm 同口径（有 cat 走 CATEGORIES.topic，否则 topic，再退默认主题） */
+function termTopic(atlas, t) {
+  if (!t) return null;
+  if (t.cat) {
+    const c = (atlas.CATEGORIES || []).find(x => x.id === t.cat);
+    if (c) return c.topic;
+  }
+  return t.topic || atlas.DEFAULT_TOPIC;
+}
+
+/* mat：按 topicOfTerm 口径分组，要求每组连续且只出现一次 */
+function matTopicGroups(atlas, terms, idx) {
+  const groups = [];
+  const seen = new Set();
+  for (let i = 0; i < idx.length; i++) {
+    const tp = termTopic(atlas, terms[i]);
+    if (!tp) return null;
+    const it = idx[i];
+    const cur = groups[groups.length - 1];
+    if (cur && cur.topic === tp) {
+      if (it.off !== cur.end) return null;        /* 同主题但中间夹了别的卡 → 不连续 */
+      cur.end = it.off + it.len;
+      cur.chars += it.len;
+      cur.to = i;
+    } else {
+      if (seen.has(tp)) return null;              /* 同一主题出现第二段 → 不连续 */
+      seen.add(tp);
+      groups.push({ topic: tp, from: i, to: i, base: it.off, end: it.off + it.len, chars: it.len });
+    }
+  }
+  return groups;
+}
+
+/* 逐部逐语言自检：
+   - zh：落盘块按 base 拼回，与数据岛对应段逐字符比对（原口径不变）；
+   - en（方案A）：预合并后不再对岛逐字符。逐卡从块里 JSON.parse，与「用改前原索引从岛取的中/英原卡」
+     重新 mergeTerm 的结果 isDeepStrictEqual；并核块覆盖 0..n-1、索引与块 base 连续、卡数一致。 */
+function verifyReassemble(lib, island, chunksByAtlas, enIndexByAtlas, rules) {
+  let enCards = 0, totalEn = 0;
+  for (const atlas of lib.atlases) {
+    const id = atlas.id;
+    totalEn += (atlas.KB_TERMS_EN || []).length;
+    {
+      const list = chunksByAtlas[id].zh;
+      if (list.length) {
+        const text = list.map(c => fs.readFileSync(path.join(OUT, c.url), 'utf8')).join('');
+        const base = list[0].base;
+        const end = list[list.length - 1].base + list[list.length - 1].chars;
+        const same = text === island.slice(base, end);
+        const charsEq = text.length === (end - base);
+        check(`拼回一致 ${id}.zh`, same && charsEq,
+          `块数=${list.length} base=${base} chars=${text.length} span=${end - base} 逐字符=${same}`);
+      }
+    }
+    const list = chunksByAtlas[id].en;
+    if (!list.length) continue;
+    const idx = enIndexByAtlas[id] || [];
+    const terms = atlas.KB_TERMS_EN || [];
+    const zhTerms = atlas.KB_TERMS || [], zhIdx = atlas.KB_INDEX || [];
+    const origEnIdx = atlas.KB_INDEX_EN || [];
+    const zhPos = Object.create(null);
+    for (let i = 0; i < zhTerms.length; i++) zhPos[zhTerms[i].id] = i;
+    let continuous = list[0].base === 0, coverage = idx.length === terms.length;
+    let parsed = true, equal = true, n = 0;
+    let prevEnd = 0, nextPos = 0;
+    for (const c of list) {
+      if (c.base !== prevEnd) continuous = false;
+      prevEnd = c.base + c.chars;
+      if (c.cards[0] !== nextPos) coverage = false;
+      nextPos = c.cards[1] + 1;
+      const text = fs.readFileSync(path.join(OUT, c.url), 'utf8');
+      if (text.length !== c.chars) coverage = false;
+      for (let i = c.cards[0]; i <= c.cards[1]; i++) {
+        n++;
+        const e = idx[i], term = terms[i], oe = origEnIdx[i];
+        if (!e || !term || e.id !== term.id || !oe) { coverage = false; continue; }
+        const local = e.off - c.base;
+        if (local < 0 || local + e.len > text.length) { coverage = false; continue; }
+        let got;
+        try { got = JSON.parse(text.substr(local, e.len)); } catch (err) { parsed = false; continue; }
+        const zpos = zhPos[e.id];
+        if (zpos === undefined) { coverage = false; continue; }
+        const ze = zhIdx[zpos];
+        const zh = JSON.parse(island.slice(ze.off, ze.off + ze.len));
+        const en = JSON.parse(island.slice(oe.off, oe.off + oe.len));
+        if (!isDeepStrictEqual(got, jsonCard(rules.mergeTerm(zh, en)))) equal = false;
+      }
+    }
+    if (nextPos !== idx.length || n !== terms.length || idx.length !== terms.length) coverage = false;
+    for (let i = 1; i < idx.length; i++) {
+      if (idx[i].off !== idx[i - 1].off + idx[i - 1].len) coverage = false;
+    }
+    enCards += n;
+    check(`英文块预合并等价 ${id}.en`, continuous && coverage && parsed && equal,
+      `块数=${list.length} 卡数=${n}/${terms.length} 连续=${continuous} 覆盖=${coverage} 解析=${parsed} deepEqual=${equal}`);
+  }
+  check('英文预合并逐卡等价合计', enCards === totalEn, `${enCards}/${totalEn} 张`);
+}
+
+/* 每块首/末卡单独 JSON.parse，核对 id 与清单一致；en 的索引与文本都来自新（预合并）块 */
+function verifySamples(lib, island, chunksByAtlas, enIndexByAtlas) {
+  let ok = 0, total = 0;
+  for (const atlas of lib.atlases) {
+    for (const lang of ['zh', 'en']) {
+      const idx = lang === 'zh' ? atlas.KB_INDEX : enIndexByAtlas[atlas.id];
+      for (const c of (chunksByAtlas[atlas.id][lang] || [])) {
+        const text = lang === 'zh' ? island : fs.readFileSync(path.join(OUT, c.url), 'utf8');
+        for (const pos of c.cards) {
+          total++;
+          const e = idx[pos];
+          /* zh 索引是岛内全局偏移（直接在 island 切）；en 新索引是块序列偏移（先折算 local） */
+          const at = lang === 'zh' ? e.off : e.off - c.base;
+          if (at < 0 || at + e.len > text.length) continue;
+          const obj = JSON.parse(text.substr(at, e.len));
+          if (obj.id === e.id) ok++;
+        }
+      }
+    }
+  }
+  check('抽样 JSON.parse（每块首/末卡）', ok === total, `${ok}/${total} 通过`);
+}
+
+/* 汇总体积/文件数 + 首屏估算（壳＋该部清单＋默认主题所在块） */
+function verifySizes(atlasIds) {
+  const files = [];
+  (function walk(dir) {
+    for (const ent of fs.readdirSync(dir, { withFileTypes: true })) {
+      if (isAppleDouble(ent.name)) continue;
+      const p = path.join(dir, ent.name);
+      if (ent.isDirectory()) walk(p); else files.push(p);
+    }
+  })(OUT);
+  report.totals.files = files.length;
+  report.totals.bytes = files.reduce((s, f) => s + fs.statSync(f).size, 0);
+  report.totals.mib = Number((report.totals.bytes / 1048576).toFixed(3));
+  report.chunkTable = report.chunks.map(c => `${c.url} ${mb(c.bytes)}`);
+  for (const id of atlasIds) {
+    const url = defaultChunkUrl[id] || (report.chunks.find(c => c.atlas === id && c.lang === 'zh') || {}).url;
+    const first = report.chunks.find(c => c.url === url);
+    const manifest = report.manifests.find(m => m.atlas === id);
+    if (!first || !manifest) continue;
+    const bytes = report.shell.bytes + manifest.bytes + first.bytes;
+    report.firstScreen.push({ atlas: id, shell: report.shell.bytes, manifest: manifest.bytes, chunk: first.bytes, chunkUrl: first.url, total: bytes, mib: Number((bytes / 1048576).toFixed(2)) });
+  }
+}
+
+/* JSON 内联到 <script> 前转义，避免提前闭合与行分隔符问题 */
+function escapeInlineJson(text) {
+  return text.replace(/</g, '\\u003c').replace(/\u2028/g, '\\u2028').replace(/\u2029/g, '\\u2029');
+}
+
+/* 从 '{' 起做括号配对（跳过字符串），返回配对 '}' 的下标 */
+function matchBrace(text, start) {
+  let depth = 0, inStr = false, esc = false;
+  for (let i = start; i < text.length; i++) {
+    const c = text[i];
+    if (inStr) {
+      if (esc) esc = false;
+      else if (c === '\\') esc = true;
+      else if (c === '"') inStr = false;
+      continue;
+    }
+    if (c === '"') { inStr = true; continue; }
+    if (c === '{') depth++;
+    else if (c === '}') { depth--; if (depth === 0) return i; }
+  }
+  throw new Error('JSON 括号不配对');
+}
+
+/* ---------- 运行 + 落盘报告 ---------- */
+let code = 1;
+try {
+  code = main();
+} catch (err) {
+  report.status = 'FAIL';
+  report.error = String((err && err.stack) || err);
+  console.error('构建失败：' + err.message);
+}
+if (REPORT) {
+  try {
+    fs.mkdirSync(TMP, { recursive: true });
+    fs.writeFileSync(REPORT, JSON.stringify(report, null, 2), 'utf8');
+  } catch (e) {
+    console.error('报告落盘失败：' + e.message);
+  }
+}
+printSummary();
+process.exit(code);
+
+function printSummary() {
+  console.log('状态：' + report.status + (report.error ? '（' + report.error.split('\n')[0] + '）' : ''));
+  console.log('壳：' + report.shell.bytes + ' B（' + mb(report.shell.bytes) + '）');
+  console.log('块数：' + report.chunks.length + '；清单：' + report.manifests.length + '；日志：' + report.changelogs.length);
+  console.log('文件总数：' + report.totals.files + '；总量：' + report.totals.bytes + ' B（' + mb(report.totals.bytes) + '）');
+  console.log('mat：' + report.matSplit.mode + ' · ' + report.matSplit.reason);
+  console.log('首屏估算：' + report.firstScreen.map(f => f.atlas + '=' + f.mib + 'MB').join(' | '));
+  for (const c of report.checks) console.log((c.pass ? '[PASS] ' : '[FAIL] ') + c.name + ' — ' + c.detail);
+  if (REPORT) console.log('报告：' + REPORT);
+}
