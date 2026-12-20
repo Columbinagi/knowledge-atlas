@@ -35,38 +35,29 @@ function walkFiles(dir, out = []) {
   return out;
 }
 
-/* 材料技术要求全量形状（与 回归.mjs T 组同一口径：中英同构才取数） */
+/* 材料技术要求全量形状（双语收缩 2026-12-20：技术要求仅中文进入视图，闸门只以中文源为准；
+   英文技术要求目录仅留档，不再参与期望计算） */
 function techReqShape() {
   const atlasDir = path.join(ROOT, 'content', '图鉴', 'mat');
   const zh = parseKnowledgeDir(path.join(atlasDir, '知识库'));
-  const en = parseKnowledgeDir(path.join(atlasDir, '知识库-en'));
   attachTechReq(zh, loadTechReqMap(atlasDir, 'zh'));
-  attachTechReq(en, loadTechReqMap(atlasDir, 'en'));
-  const shape = (terms) => {
-    const out = { ids: 0, sections: 0, items: 0, scene1: 0, scene2: 0, scene3: 0, items3: 0, items4: 0, items5: 0, items6: 0 };
-    for (const term of terms) {
-      if (term.id === 'overview') continue;
-      out.ids++;
-      const ss = (term.techReq && term.techReq.sections) || [];
-      out.sections += ss.length;
-      const scenes = ss.length - 1;
-      if (scenes === 1) out.scene1++;
-      else if (scenes === 2) out.scene2++;
-      else if (scenes === 3) out.scene3++;
-      for (const s of ss) {
-        const n = (s.items || []).length;
-        out.items += n;
-        if (n >= 3 && n <= 6) out['items' + n]++;
-      }
+  const out = { ids: 0, sections: 0, items: 0, scene1: 0, scene2: 0, scene3: 0, items3: 0, items4: 0, items5: 0, items6: 0 };
+  for (const term of zh) {
+    if (term.id === 'overview') continue;
+    out.ids++;
+    const ss = (term.techReq && term.techReq.sections) || [];
+    out.sections += ss.length;
+    const scenes = ss.length - 1;
+    if (scenes === 1) out.scene1++;
+    else if (scenes === 2) out.scene2++;
+    else if (scenes === 3) out.scene3++;
+    for (const s of ss) {
+      const n = (s.items || []).length;
+      out.items += n;
+      if (n >= 3 && n <= 6) out['items' + n]++;
     }
-    return out;
-  };
-  const zs = shape(zh);
-  const es = shape(en);
-  if (JSON.stringify(zs) !== JSON.stringify(es)) {
-    throw new Error('中英技术要求统计不一致（zh ' + JSON.stringify(zs) + '／en ' + JSON.stringify(es) + '）：先跑校验.mjs --strict');
   }
-  return { zhTerms: zh.length, enTerms: en.length, ...zs };
+  return { zhTerms: zh.length, ...out };
 }
 
 /* 当前产物与内容的快照事实（--update / --check / --print 与收尾共用） */

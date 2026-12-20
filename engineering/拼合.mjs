@@ -16,7 +16,7 @@ export function buildSite({
   templatePath = process.env.JC_TEMPLATE ? path.resolve(process.env.JC_TEMPLATE) : path.join(ROOT, 'templates', '词条图鉴模板.html'),
   outPath
 } = {}) {
-  const library = loadAtlasLibrary(contentDir);
+  const library = loadAtlasLibrary(contentDir, { templatePath });
   const atlas = library.atlases.find(item => item.id === library.defaultAtlas);
   /* 产物名唯一来源（2026-11-14 起合集优先）：图鉴清单.json 的 outFile → 该部 SITE_META.outFile → brandName */
   const target = outPath || path.join(ROOT, 'dist', outputFileName(atlas, library));

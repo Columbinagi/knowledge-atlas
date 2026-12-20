@@ -1,18 +1,18 @@
 {
   "_说明": "产物与内容快照期望的唯一来源（2026-12-19 整顿批）。可机算项跑 node engineering/期望.mjs --update 重算；matSearch.hits 是浏览器搜索词「未注公差」的命中数，机算不了，人工维护。",
   "dist": {
-    "bytes": 53725458,
-    "sha256": "93A4D53F4A3A5CE2CE1C5C2A2BF7D5BAB3AFF3C1B07F2544F73C338E28E4CD24"
+    "bytes": 28337611,
+    "sha256": "FC88F868720C3B82B897631E9A2C66D9A62DB5C03C075DD7FF3EFBD5E4389851"
   },
   "online": {
-    "files": 32,
-    "bytes": 50658232,
-    "indexBytes": 693295,
-    "indexSha256": "2F831B9095878CB68E4DB83EC375CE7D397AA557521577996797647874F28D64"
+    "files": 31,
+    "bytes": 45656545,
+    "indexBytes": 693290,
+    "indexSha256": "062359F0604F5788A07B8F0B76F978282303EB8F09063726099EE20FA5897B24"
   },
   "template": {
-    "bytes": 718564,
-    "sha256": "C8C0B6EB1C5ECAED4F3BC34C844ADF9C4AD797942114DB852F14B51415A35DED"
+    "bytes": 718606,
+    "sha256": "641744C1E770DD5C0B43B5222FB25863972521F7D75497A2FA470F65975DBAA8"
   },
   "changelogEntries": 236,
   "matSearch": {
@@ -20,7 +20,6 @@
   },
   "techReq": {
     "zhTerms": 924,
-    "enTerms": 924,
     "ids": 923,
     "sections": 2911,
     "items": 12991,

@@ -3,6 +3,7 @@ import path from 'node:path';
 import vm from 'node:vm';
 import { parseKnowledgeDir, parseChangelogMd, deepEqual } from './lib-md.mjs';
 import { loadTechReqMap, attachTechReq } from './lib-tech-req.mjs';
+import { loadMergeRules } from './lib-merge.mjs';
 
 const SLUG = /^[a-z0-9][a-z0-9-]{0,63}$/;
 const isSlug = value => typeof value === 'string' && SLUG.test(value);
@@ -133,8 +134,9 @@ export function readAtlasConfig(contentDir, entry) {
   return JSON.parse(JSON.stringify(config));
 }
 
-export function loadAtlasLibrary(contentDir) {
+export function loadAtlasLibrary(contentDir, { templatePath } = {}) {
   const registry = readAtlasRegistry(contentDir);
+  const mergeRules = loadMergeRules(templatePath);
   const atlases = registry.atlases.map(entry => {
     const dir = atlasContentDir(contentDir, entry);
     const config = readAtlasConfig(contentDir, entry);
@@ -157,18 +159,19 @@ export function loadAtlasLibrary(contentDir) {
     const english = parseKnowledgeDir(path.join(dir, '知识库-en'), { optional: true, allowStageLess: true, topicOrder, topicOf });
     const zhTerms = parseKnowledgeDir(path.join(dir, '知识库'), { topicOrder, topicOf });
     /* T33（2026-12-17）：工程图技术要求（材料图鉴专用数据，目录可暂缺）——
-       按语言分别读 技术要求/ 与 技术要求-en/，挂到**同语言**词条的 techReq 字段（与全卡同层）。
-       它只在完整卡 JSON 里，不在轻清单（manifestOf 白名单不含该字段）：随数据岛 / split 分块按需到达，
-       不进首屏清单、不改 schemaVersion。已有文件语法/结构错误在这里直接抛错；缺文件留给 校验 --strict 覆盖检查。 */
+       双语收缩（2026-12-20）：只读中文目录挂到中文词条；技术要求-en 不再进入英文视图与产物。 */
     attachTechReq(zhTerms, loadTechReqMap(dir, 'zh'));
-    if (english.length) attachTechReq(english, loadTechReqMap(dir, 'en'));
+    /* 双语收缩（2026-12-20）：英文只保留标题/简介/标签/题干与选项，技术要求和长文一律回退中文底卡；
+       在构建入口先裁剪 KB_TERMS_EN，让英文长文、英文图解与英文技术要求不再进入产物。 */
+    const englishKept = english.length ? english.map(term => mergeRules.contractEnTerm(term)) : [];
     return {
       id: entry.id, code: entry.code, color: entry.color, mark: entry.mark,
       ...config,
       KB_TERMS: zhTerms,
-      KB_TERMS_EN: english.length ? english : null,
+      KB_TERMS_EN: englishKept.length ? englishKept : null,
       CHANGELOG: log('更新日志.md'),
-      CHANGELOG_EN: log('更新日志-en.md')
+      /* 双语收缩（2026-12-20）：更新日志只中文，不再加载英文镜像 */
+      CHANGELOG_EN: null
     };
   });
   return {

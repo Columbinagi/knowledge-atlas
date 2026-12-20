@@ -8,6 +8,7 @@
 > 其余 226 节只保留节号与标题：历史结论原文不在本包，节号保留是为了跨文档引用与节号连续（2026-12-13 T28 打包时清掉了原指针行）。
 >
 > **现行结论（置顶）**：
+> - **§272（2026-12-20）**：双语收缩 · 英文只留界面与短字段 · 仅中文板块显式标注 · 未发布
 > - **§271（2026-12-20）**：云端协作准备 · GitHub 公开主仓 · 文档脱敏 · MIT 许可证 · Git 协作五条（未发布）
 > - **§270（2026-12-19）**：pstack 整顿批③ · 改动分档闸门 · 派工现场快照（未发布）
 > - **§269（2026-12-19）**：pstack 整顿批② · pstack 中文条款落 AGENTS／SOUL（未发布）
@@ -1042,3 +1043,14 @@ T25 代验收时执行方交付单不在本包，PM 在主对话里亲手把线�
 6. **GitHub 主仓与公开**：`https://github.com/Columbinagi/knowledge-atlas`（2026-12-20 建为 private，同日按使用者要求改 **public**；默认分支 `main`）。按使用者确认删除原公开示例仓（v0.1.2 示例包，本地 zip 留档）；同日按使用者确认再删 `glossary-atlas-template`、`project-bootstrap`、`motor-enterprise-flow` 三个旧仓，GitHub 上只保留本主仓。新增根 `LICENSE`（MIT，© 2026 Columbinagi，GitHub 账号名），README 许可证节同步；`engineering/体检文档.mjs` 根目录白名单登记 `LICENSE`，`docs/目录结构.md` 同步。Trae CN 内置 GitHub 连接器 OAuth 回调深链被路由到空白 IDE 窗口、MCP 保持 `stopped`（连接器 bug），改用浏览器＋临时 Classic PAT（用后在 GitHub 页面删除、不入库）完成；本地干净基线已推送 `main`（最终提交号见交付汇报）。
 7. **pstack 归属**：项目自带技能仅 3 个（`skills/`：term-card-draft / term-card-publish / 外派派工）；pstack（poteto-mode）装在本机全局 `~/.agents/skills/`（源 `github.com/cursor/plugins`，本地仓库 `~/Projects/pstack`），未复制进项目。云端协作时给 super agent 该 GitHub 链接并按需安装；本地升级按 `~/.agents/skills/pstack/SKILL.md` 的 `git pull` ＋复制步骤，项目内只保留已吸收进 `AGENTS.md`／`SOUL.md` 的中文条款。
 8. **校验**：文档档闸门（`体检文档.mjs` ＋ `期望.mjs --check`）通过；未发布，站点与 `publish/README.md` 未动。
+
+## 272. 双语收缩：英文只留界面与短字段 · 仅中文板块显式标注（2026-12-20）
+
+1. **触发与范围**：使用者 2026-12-20 决定立即执行双语收缩，不再等下一版。目标：英文只保留**完整**的界面／导航／按钮与**部分**卡片内容（卡片标题与简介、标签、题目题干与选项）；**仅中文**的技术要求整块、长文与参数、标准条款、图解、更新日志与仓库内部文档。英文模式遇到仅中文板块直接显示中文并标注「该板块仅中文」，英文页顶部固定提示「英文内容截至 2026-12-20，部分板块仅中文」，不保留旧英文假装同步。分支 `feat/双语收缩` 从 `next` 拉出，不改 `main`、不部署、不改 `publish/README.md`、不升站点版本号。
+2. **构建／模板层过滤（不逐张改 1559 张英文卡）**：母版 `@@KB-MERGE-BEGIN@@…END@@` 增 `contractEnTerm()` 白名单；`mergeTerm(zh,en)` 只从英文源卡取 `name/nameEn/scenario/definition/prereqs/aliases/topic/cat` 与 `quiz{q,options,answer}`，其余（`techReq/defNote/sections/demo/demoCtl/usage/anatomy/variants/scenes/flow/confusions/aiPrompt/next/refs/图形/quiz.explain`）一律保留中文底卡；合并结果保留 `nameZh` 供中文标题搜索与中文技术要求标题使用。`engineering/lib-merge.mjs` 导出 `contractEnTerm`；`engineering/lib-atlas.mjs` 在构建入口裁剪 `KB_TERMS_EN`、不再挂载/读取 `技术要求-en`、`CHANGELOG_EN` 固定 `null`；`engineering/线上构建.mjs` 不再生成 `changelog.en.json`（`__changelog = { zh }`）。英文源卡与 `技术要求-en`、`更新日志-en.md` 保留在库内作留档，不进入英文视图/产物。
+3. **界面与标注**：母版新增 `#enNotice`（仅 en 显示）、`cnOnlyBadge()/cnOnlyBlock()`；详情页技术要求整块固定中文（`工程图技术要求 — 中文材料名`、通用/适用场景/复制按钮/冒号全中文，场景与条目取中文 `techReq`），理解要点、图解、正文分点、常见混淆、选择题解析、AI 提示、使用场景、组成结构、常见变体、典型场景、接下来学什么、延伸阅读、总览分区、对比要点、卡片与速览图解均标注「该板块仅中文」；更新日志 `changelogView()` 固定返回中文、月份中文、标题旁标注；英文页顶部固定截止提示。删除未再使用的英文技术要求界面文案（保留复制成功 toast 的英文 UI）。
+4. **搜索复核（T34 修复保留）**：搜索仍覆盖全卡标题/摘要/小节标题/混淆标题/正文并按相关度排序；英文视图因保留中文长文并新增 `nameZh`，中文与英文标题、正文都可搜。实测单文件版与线上拆包版：`未注公差` 中文 167 条／英文 167 条（均含 HT250）；`电池` 106／106；`Gray Cast Iron` 英文 9 条；`HT250` 12／12。回归 F 组新增 3 条英文搜索断言（中文正文、中文标题、英文标题的顺序与命中）；线上回归新增 ⑨-b 英文 `未注公差` 167 条且只补 7 个 `mat.en.t*.txt`（不拉 zh 块）。
+5. **闸门与期望调整**：`校验.mjs` 英文分册只解析并裁剪为保留板块；中文技术要求为唯一进入视图版本（`技术要求-en` 缺失/不同构不再判负，错误仍按已到位文件报）；更新日志英文不再读取/强校验；总览图规范英文只验回退中文图解；`mergedForPlainLinks/t21Merged` 改用母版合并规则。`期望.mjs` 技术要求形状只以中文源为准（`zhTerms`）；`回归.mjs` U 组改验英文界面中文技术要求整块＋「该板块仅中文」标注，T 组只审中文源；`线上回归` ⑪ 只校验 1 个中文日志文件；`线上体检` C13 期望线上文件数 32→31；`线上构建/线上校验` 数据岛长度下限 30M→10M（岛 13.4M 字符）。`期望.json` 更新：`dist` 28,337,611 B／SHA256 `FC88F868720C3B82B897631E9A2C66D9A62DB5C03C075DD7FF3EFBD5E4389851`；`dist-online/` 31 文件／45,656,545 B，入口 693,290 B／`062359F0604F5788A07B8F0B76F978282303EB8F09063726099EE20FA5897B24`；模板 718,606 B／`641744C1E770DD5C0B43B5222FB25863972521F7D75497A2FA470F65975DBAA8`；更新日志 236 条；`matSearch.hits` 167。
+6. **文档同步**：`AGENTS.md` §4 双语口径；`CONTRACT.md` §二/§三/§五/§六（完整／部分／仅中文、白名单字段、`nameZh`、日志仅中文、§六 变更行）；`README.md` 当前规模口径＋双语口径＋英文日志留档说明；`PRD.md` §四/§六/§七；`content/内容规范.md` §3.1/§7。
+7. **闸门（引擎档全套，2026-12-20）**：`闸门.mjs --run` exit 0——收尾（两遍拼合一致 16,675,712 字符／28,337,611 B；线上构建 PASS；线上校验 54/54；`校验 --strict` 五部失败 0／未验 0）；体检中英各 5 部×16 档×5 视图 400/400；回归 311/311；线上回归 16/16（含 ⑨-b 英文「未注公差」167 条）；线上体检 PASS 16／FAIL 0／不可验 2（B11 无 Firefox/Safari、C15 release 已删）；期望检查一致；根文档层体检通过。
+8. **未发布**：未合并 `main`、未部署、未改 `publish/README.md`、未升站点版本号。

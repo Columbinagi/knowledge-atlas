@@ -1036,6 +1036,17 @@ async function groupF(browser, sites) {
 
     await typeSearch('zzzznotfound', '!!document.querySelector(".empty-tip") && document.querySelectorAll("#topicView .card[data-card]").length === 0');
     eq('F', '不存在的词如实 0 条并显示空态', await page.evalRaw('!!document.querySelector(".empty-tip") && document.querySelectorAll("#topicView .card[data-card]").length === 0'), true);
+
+    /* 双语收缩（2026-12-20）：英文界面仍可搜中文正文（仅中文板块直接显示中文）与中英文标题；
+       夹具 alpha-two 的「未注公差」只在中文 sections（英文视图回退中文），中文标题走 nameZh 保留。 */
+    await page.reloadWithHash('#topic=ta2&atlas=alp&lang=en', 'F/英文搜索');
+    await page.waitFor('window.KBAtlas.current() === "alp" && document.documentElement.lang === "en" && !!document.querySelector("#topicView .card[data-card]")', WAIT_MS, 'F/英文搜索-列表');
+    await typeSearch('未注公差', '!!document.querySelector(".search-meta") && document.querySelectorAll("#topicView .card[data-card]").length === 1');
+    eq('F', '英文界面搜中文正文（未注公差）命中 alpha-two（仅中文正文仍参与检索）', await searchCardIds(), ['alpha-two']);
+    await typeSearch('阿尔法一号', '!!document.querySelector(".search-meta") && document.querySelectorAll("#topicView .card[data-card]").length === 2');
+    eq('F', '英文界面搜中文标题（阿尔法一号）：名称命中仍排在正文命中前', await searchCardIds(), ['alpha-one', 'alpha-two']);
+    await typeSearch('Alpha One', '!!document.querySelector(".search-meta") && document.querySelectorAll("#topicView .card[data-card]").length === 2');
+    eq('F', '英文界面搜英文标题（Alpha One）：名称命中仍排在正文命中前', await searchCardIds(), ['alpha-one', 'alpha-two']);
   } finally {
     await page.send('Target.closeTarget', { targetId: page.targetId }).catch(() => {});
   }
@@ -1977,6 +1988,7 @@ function t33Probe() {
   return { view: true, visible: !view.hidden, techBoxCount: boxes.length, reqBoxCount: reqBoxes.length, docSecCount: docSecs.length,
     boxIsSection: box.tagName === 'SECTION', boxClass: String(box.className), ariaLabelledby: box.getAttribute('aria-labelledby'),
     h3Id: h3 ? h3.id : '', h3Text: txt(h3), h3Tag: h3 ? h3.tagName : '',
+    badge: head ? txt(head.querySelector('.cn-only-tag')) : '',
     copyText: txt(copyBtn), copyType: copyBtn ? copyBtn.getAttribute('type') : '', copyCount: arr(head, '.copy-btn').length,
     copyDataCopy: copyBtn ? copyBtn.getAttribute('data-copy') : null, copyDataTech: copyBtn ? copyBtn.getAttribute('data-tech-copy') : null,
     copyHeight: cr ? cr.height : 0, copyWidth: cr ? cr.width : 0, copyLeft: cr ? cr.left : 0, copyRight: cr ? cr.right : 0,
@@ -2015,6 +2027,8 @@ async function t33AssertView(p, model, sceneIndex, tag) {
   var expGroups = t33ExpectedGroups(model, sceneIndex);
   eq('U', tag + '：模块存在且唯一 — #termView 内 1 个 section.doc-sec.req-box.tech-box[data-tech-req]（保留 doc-sec 给 TOC/样式，aria-labelledby 指向 h3）',
     [info.visible, info.techBoxCount, info.boxIsSection, info.boxClass, info.ariaLabelledby, info.h3Id, info.h3Tag], [true, 1, true, 'doc-sec req-box tech-box', 'techReqTitle', 'techReqTitle', 'H3']);
+  eq('U', tag + '：仅中文标注 — ' + (model.lang === 'en' ? '英文界面显示「该板块仅中文」' : '中文界面不渲染标注'),
+    info.badge, model.lang === 'en' ? '该板块仅中文' : '');
   eq('U', tag + '：T34 页面 h3=当前语言「标题 — 材料名」→「' + t33Heading(model) + '」；「复制当前要求」按钮（button type=button，沿用 .copy-btn，走新 data-tech-copy 不撞旧 data-copy）',
     [info.h3Text, info.copyText, info.copyType, info.copyCount, info.copyDataTech, info.copyDataCopy], [t33Heading(model), u.copy, 'button', 1, '1', null]);
   eq('U', tag + '：放正文主段最前（首个 .doc-sec，早于其余正文节），且旧「参考」标题/旧复制按钮/第二个 .req-box 均不出现',
@@ -2149,13 +2163,18 @@ async function groupU(browser) {
     eq('U', 'auditTechReq：中英同构比对逐节条目数（zh General 3 vs en General 4）→ errors 报中英结构不一致，不算覆盖缺口',
       [mm.errors.length >= 1, mm.errors.some(function(x){ return x.indexOf('中英结构不一致') >= 0 && x.indexOf('条目数') >= 0 && x.indexOf('4') >= 0 && x.indexOf('3') >= 0; }), mm.missing.length], [true, true, 0]);
 
-    /* ---------- 2. 真实内容建临时站：ht250 / m42 的 zh+en 源 -------- */
+    /* ---------- 2. 真实内容建临时站：ht250 / m42（双语收缩后技术要求整块仅中文，英文界面也读中文源） -------- */
     var ZH = { ht250: t33ReadSource('zh', 'ht250'), m42: t33ReadSource('zh', 'm42') };
-    var EN = { ht250: t33ReadSource('en', 'ht250'), m42: t33ReadSource('en', 'm42') };
-    eq('U', '真实样张：ht250 zh 3 节（通用+2 场景），en 3 节同构；m42 zh 3 节，en 3 节同构；含轴值均 3–6 条',
-      [ZH.ht250.scenes.length, EN.ht250.scenes.length, ZH.ht250.general.items.length === EN.ht250.general.items.length, ZH.m42.scenes.length, EN.m42.scenes.length, ZH.m42.general.items.length === EN.m42.general.items.length,
-        ZH.ht250.scenes.every(function(s, i){ return s.items.length === EN.ht250.scenes[i].items.length; }), ZH.m42.scenes.every(function(s, i){ return s.items.length === EN.m42.scenes[i].items.length; })],
-      [2, 2, true, 2, 2, true, true, true]);
+    eq('U', '真实样张（中文源，唯一进入视图的技术要求）：ht250 3 节（通用+2 场景）、m42 3 节；含轴值均 3–6 条',
+      [ZH.ht250.scenes.length, ZH.m42.scenes.length, ZH.ht250.general.items.length >= 3, ZH.m42.general.items.length >= 3],
+      [2, 2, true, true]);
+    /* 英文 VIEW 模型：块内仍中文（标题/材料名/场景/条目全取中文）；仅界面语言是 en，复制反馈走 UI 英文 toast */
+    var T33_UI_ENVIEW = { title: '工程图技术要求', copy: '复制当前要求', copied: T33_UI.en.copied, sceneLabel: '适用场景', sep: '：' };
+    function t33EnViewModel(zhModel, id) {
+      return { lang: 'en', id: id, title: t33CardName('en', id), name: zhModel.name, ui: T33_UI_ENVIEW,
+        general: zhModel.general, scenes: zhModel.scenes };
+    }
+    var EN = { ht250: t33EnViewModel(ZH.ht250, 'ht250'), m42: t33EnViewModel(ZH.m42, 'm42') };
     tmp = makeTempDir('atlas-techreq-ui-');
     var file = path.join(tmp, 'site.html');
     var built = buildSite({ contentDir: path.join(ROOT, 'content'), outPath: file, templatePath: TEMPLATE });
@@ -2176,11 +2195,11 @@ async function groupU(browser) {
     eq('U', 'zh m42：切换后键盘焦点回到所选场景按钮（重渲不丢操作位置，focus 同名 button）', infoZh.sceneButtons.filter(function(b){ return b.active; }).map(function(b){ return b.text; }), [zhSecond]);
     await t33CopyCheck(p, ZH.m42, 1, 'zh m42 切换后');
 
-    /* ---------- 4. 界面语言菜单切 en：保留 m42 词条、重新渲染英文 techReq 并默认首个英文场景 ---------- */
+    /* ---------- 4. 界面语言菜单切 en：保留 m42 词条；技术要求整块回退中文并带「该板块仅中文」标注 ---------- */
     var enSwitched = await t33SwitchLang(p, EN.m42, 'zh→en m42');
     if (!enSwitched) await t33Open(p, 'm42', 'en', EN.m42.title, 'U/en m42 回退冷开');
     var infoEn = await t33AssertView(p, EN.m42, 0, 'zh→en m42 后（en）');
-    eq('U', 'zh→en m42：重渲后场景选中回到英文默认第一个非通用场景「' + EN.m42.scenes[0].name + '」，不沿用中文场景名', [infoEn.activeScene, infoEn.sceneButtons.filter(function(b){ return b.pressed; }).map(function(b){ return b.text; })], [EN.m42.scenes[0].name, [EN.m42.scenes[0].name]]);
+    eq('U', 'zh→en m42：重渲后技术要求的场景选中回到中文默认第一个非通用场景「' + EN.m42.scenes[0].name + '」（不保留旧英文技术要求）', [infoEn.activeScene, infoEn.sceneButtons.filter(function(b){ return b.pressed; }).map(function(b){ return b.text; })], [EN.m42.scenes[0].name, [EN.m42.scenes[0].name]]);
     await t33CopyCheck(p, EN.m42, 0, 'en m42 默认');
     var enSecond = EN.m42.scenes[1].name;
     await p.click('#termView [data-tech-req="1"] .tech-scene[data-tech-scene=' + JSON.stringify(enSecond) + ']');
@@ -2263,29 +2282,32 @@ function t33FullShape(terms, general) {
 }
 async function groupT(browser) {
   if (!wantGroup('T')) return;
-  console.log('\n[T] T33：材料技术要求全量源数据契约（923 个材料编号 × 中英；T32 旧参考节回归已退役）');
+  console.log('\n[T] T33：材料技术要求全量源数据契约（双语收缩 2026-12-20：技术要求仅中文进入视图，闸门只审中文源）');
   var atlasDir = path.join(ROOT, 'content', '图鉴', 'mat');
   var S = snapshot.techReq;
   var zhTerms = parseKnowledgeDir(path.join(atlasDir, '知识库'));
-  var enTerms = parseKnowledgeDir(path.join(atlasDir, '知识库-en'));
-  eq('T', '全量词条数：zh ' + S.zhTerms + ' / en ' + S.enTerms + '（含 overview）', [zhTerms.length, enTerms.length], [S.zhTerms, S.enTerms]);
+  eq('T', '全量词条数：zh ' + S.zhTerms + '（含 overview）', zhTerms.length, S.zhTerms);
   var expected = zhTerms.filter(function(t){ return t.id !== 'overview'; }).map(function(t){ return t.id; }).sort();
-  var enExpected = enTerms.filter(function(t){ return t.id !== 'overview'; }).map(function(t){ return t.id; }).sort();
-  eq('T', '待配技术要求的材料编号：' + S.ids + ' 个，中英 id 集合一致，overview 除外', [expected.length, expected.join('\n') === enExpected.join('\n'), expected.indexOf('overview') < 0], [S.ids, true, true]);
+  eq('T', '待配技术要求的材料编号：' + S.ids + ' 个，overview 除外', [expected.length, expected.indexOf('overview') < 0], [S.ids, true]);
   var aud = auditTechReq(atlasDir, { ids: zhTerms.map(function(t){ return t.id; }) });
-  eq('T', '全量源审计：expected/zhValid/enValid/bothValid = ' + S.ids + '，errors 0，missing 0', [aud.stats.expected, aud.stats.zhValid, aud.stats.enValid, aud.stats.bothValid, aud.stats.zhFiles, aud.stats.enFiles, aud.errors.length, aud.missing.length], [S.ids, S.ids, S.ids, S.ids, S.ids, S.ids, 0, 0]);
-  var legacyIds = zhTerms.concat(enTerms).filter(function(t){ return (t.sections || []).some(function(s){ return isLegacyReqHeading(s.h); }); }).map(function(t){ return t.id; });
-  eq('T', '旧「工程图技术要求（参考）」节：中英 0 残留（源卡已迁出）', legacyIds.length, 0);
-  var zhMap = loadTechReqMap(atlasDir, 'zh'), enMap = loadTechReqMap(atlasDir, 'en');
-  eq('T', '独立源文件恰按 ' + S.ids + ' 个编号加载：zh/en 各 ' + S.ids + ' 个 key，无 overview、无多余 id，两语 key 一致', [Object.keys(zhMap).length, Object.keys(enMap).length, Object.prototype.hasOwnProperty.call(zhMap, 'overview'), Object.keys(zhMap).sort().join('\n') === expected.join('\n'), Object.keys(enMap).sort().join('\n') === expected.join('\n')], [S.ids, S.ids, false, true, true]);
-  attachTechReq(zhTerms, zhMap); attachTechReq(enTerms, enMap);
-  var zs = t33FullShape(zhTerms, '通用'), es = t33FullShape(enTerms, 'General');
-  var oz = zhTerms.filter(function(t){ return t.id === 'overview' && t.techReq; }).length, oe = enTerms.filter(function(t){ return t.id === 'overview' && t.techReq; }).length;
-  eq('T', S.ids + ' 张中英材料词条均挂上同语言 techReq；overview 0；第一非通用场景可回退（overview 无模块、其他 ' + S.ids + ' 有）', [zs.entries, zs.missing, es.entries, es.missing, oz, oe], [S.ids, 0, S.ids, 0, 0, 0]);
-  eq('T', '结构硬约束（中英各自）：通用在首节且唯一、场景 1–3 个、每节 3–6 条、标签与正文非空且无换行 — 违例全 0', [zs.generalFirstBad, zs.sceneBad, zs.itemsBad, zs.textBad, es.generalFirstBad, es.sceneBad, es.itemsBad, es.textBad], [0, 0, 0, 0, 0, 0, 0, 0]);
-  eq('T', '节数与场景分布（中英同）：总节 ' + S.sections + '；场景数 1/2/3 = ' + S.scene1 + '/' + S.scene2 + '/' + S.scene3 + '；无 0 或 >3', [zs.sections, zs.scene1, zs.scene2, zs.scene3, zs.otherScene, es.sections, es.scene1, es.scene2, es.scene3, es.otherScene], [S.sections, S.scene1, S.scene2, S.scene3, 0, S.sections, S.scene1, S.scene2, S.scene3, 0]);
-  eq('T', '每节条目数分布（中英同）；合计 ' + S.items + ' 条：3/4/5/6 条 = ' + S.items3 + '/' + S.items4 + '/' + S.items5 + '/' + S.items6, [zs.items3, zs.items4, zs.items5, zs.items6, es.items3, es.items4, es.items5, es.items6], [S.items3, S.items4, S.items5, S.items6, S.items3, S.items4, S.items5, S.items6]);
-  eq('T', '中英条目合计一致且等于期望表 items', [zs.items3 * 3 + zs.items4 * 4 + zs.items5 * 5 + zs.items6 * 6, es.items3 * 3 + es.items4 * 4 + es.items5 * 5 + es.items6 * 6], [S.items, S.items]);
+  eq('T', '全量源审计（中文为准）：expected/zhValid/zhFiles = ' + S.ids + '，errors 0，missingZh 0（英文目录仅留档、不作闸门）',
+    [aud.stats.expected, aud.stats.zhValid, aud.stats.zhFiles, aud.errors.length, aud.missingZh.length], [S.ids, S.ids, S.ids, 0, 0]);
+  var legacyIds = zhTerms.filter(function(t){ return (t.sections || []).some(function(s){ return isLegacyReqHeading(s.h); }); }).map(function(t){ return t.id; });
+  eq('T', '旧「工程图技术要求（参考）」节：中文源 0 残留（源卡已迁出）', legacyIds.length, 0);
+  var zhMap = loadTechReqMap(atlasDir, 'zh');
+  eq('T', '独立源文件恰按 ' + S.ids + ' 个编号加载：zh ' + S.ids + ' 个 key，无 overview、无多余 id',
+    [Object.keys(zhMap).length, Object.prototype.hasOwnProperty.call(zhMap, 'overview'), Object.keys(zhMap).sort().join('\n') === expected.join('\n')], [S.ids, false, true]);
+  attachTechReq(zhTerms, zhMap);
+  var zs = t33FullShape(zhTerms, '通用');
+  var oz = zhTerms.filter(function(t){ return t.id === 'overview' && t.techReq; }).length;
+  eq('T', S.ids + ' 张材料词条均挂上中文 techReq；overview 0；第一非通用场景可回退', [zs.entries, zs.missing, oz], [S.ids, 0, 0]);
+  eq('T', '结构硬约束（中文）：通用在首节且唯一、场景 1–3 个、每节 3–6 条、标签与正文非空且无换行 — 违例全 0',
+    [zs.generalFirstBad, zs.sceneBad, zs.itemsBad, zs.textBad], [0, 0, 0, 0]);
+  eq('T', '节数与场景分布：总节 ' + S.sections + '；场景数 1/2/3 = ' + S.scene1 + '/' + S.scene2 + '/' + S.scene3 + '；无 0 或 >3',
+    [zs.sections, zs.scene1, zs.scene2, zs.scene3, zs.otherScene], [S.sections, S.scene1, S.scene2, S.scene3, 0]);
+  eq('T', '每节条目数分布；合计 ' + S.items + ' 条：3/4/5/6 条 = ' + S.items3 + '/' + S.items4 + '/' + S.items5 + '/' + S.items6,
+    [zs.items3, zs.items4, zs.items5, zs.items6], [S.items3, S.items4, S.items5, S.items6]);
+  eq('T', '条目合计等于期望表 items', zs.items3 * 3 + zs.items4 * 4 + zs.items5 * 5 + zs.items6 * 6, S.items);
 }
 
 /* ==================== 5. 主流程 ==================== */

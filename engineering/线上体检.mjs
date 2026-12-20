@@ -877,7 +877,8 @@ function c13(browserFile) {
     const walk = (dir) => { for (const e of fs.readdirSync(dir, { withFileTypes: true })) { if (isAppleDouble(e.name)) continue; const f = path.join(dir, e.name); if (e.isDirectory()) walk(f); else { onlineFiles++; onlineBytes += fs.statSync(f).size; } } };
     walk(od);
   }
-  const ok = Object.values(steps).every(s => s.code === 0) && shaCopy === shaReal && onlineFiles === 32;
+  /* 双语收缩（2026-12-20）：去掉 changelog.en.json，线上目录版文件数 32 → 31 */
+  const ok = Object.values(steps).every(s => s.code === 0) && shaCopy === shaReal && onlineFiles === 31;
   const added = steps['线上构建.mjs'].ms + steps['线上校验.mjs'].ms;
   add('C13', '双产物维护成本：收尾全量／--quick 实测耗时', ok ? 'PASS' : 'FAIL',
     '隔离副本实测（' + work + '）：' + Object.entries(steps).map(([k, v]) => k + ' ' + (v.ms / 1000).toFixed(1) + ' s（退出码 ' + v.code + '）').join('；')

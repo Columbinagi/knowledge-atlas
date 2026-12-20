@@ -368,6 +368,15 @@ body.is-home .atlas-stack .atlas-layer[data-depth="4"]{--rot:-23.5deg}
 .resume-bar .rb-x{display:inline-flex;align-items:center;justify-content:center;flex:none;width:28px;height:28px;padding:0;border:0;border-radius:6px;background:transparent;
   color:var(--text-2);cursor:pointer;font-size:12px;font-family:inherit;line-height:28px}
 .resume-bar .rb-x:hover{background:var(--bg-hover);color:var(--text)}
+/* 双语收缩（2026-12-20）：英文页顶部截止说明 + 仅中文板块标注 */
+.en-notice{max-width:1440px;margin:0 auto;padding:10px 24px 0;font-size:13px;line-height:1.5;color:var(--text-2)}
+.en-notice[hidden]{display:none}
+.cn-only-tag{display:inline-flex;align-items:center;margin-left:8px;padding:2px 8px;border-radius:999px;
+  background:var(--bg-soft);box-shadow:inset 0 0 0 1px var(--border);color:var(--text-3);
+  font-size:11.5px;font-weight:600;line-height:1.5;vertical-align:middle;white-space:nowrap}
+.cn-only-block{display:flex;justify-content:flex-start;width:100%;margin:0 0 8px}
+.cn-only-block .cn-only-tag{margin-left:0}
+.card-demo .card-cn-tag{position:absolute;top:6px;left:6px;z-index:2;margin:0;font-size:10px;padding:1px 6px;pointer-events:none}
 
 /* ---------- 布局：左栏是目录（一级主题 + 本主题分类），内容区在右 ---------- */
 .catalog-layout{display:grid;grid-template-columns:var(--catalog-side) minmax(0,1fr);gap:var(--catalog-gap);
@@ -2838,6 +2847,8 @@ html[data-theme="dark"] .home-card{--hc-ink:color-mix(in srgb,var(--home-c) 42%,
 
 <!-- v5（2026-09-27）：「继续上次」横幅（B1 简版）——本机 localStorage 记忆，无账号体系；内容由 syncResumeBar() 填充 -->
 <div class="resume-bar" id="resumeBar" hidden></div>
+<!-- 双语收缩（2026-12-20）：英文页顶部固定提示，仅 en 显示；文案保留中文原样 -->
+<div class="en-notice" id="enNotice" hidden>英文内容截至 2026-12-20，部分板块仅中文</div>
 
 <div class="debug-report" id="debugReport" hidden></div>
 <div class="debug-list" id="debugList" hidden></div>
@@ -3692,10 +3703,9 @@ var I18N_EN = {
   copyMd: 'Copy as Markdown', copiedMd: 'Copied as Markdown', copied: 'Copied',
   copyFail: 'Copy failed — please select the text manually',
   copyWord: 'Copy', quizAgain: 'Try again',
-  /* T33：工程图技术要求模块（材料图鉴）——标题 / 复制按钮 / 成功反馈 / 场景切换组标签 */
-  techReqTitle: 'Engineering drawing requirements', techReqHeading: 'Engineering drawing requirements — {name}',
-  techCopy: 'Copy current requirements',
-  techCopied: 'Current requirements copied', techSceneLabel: 'Application scenario',
+  /* 双语收缩（2026-12-20）：技术要求整块仅中文（模块内的标题/按钮/场景标签不再走英文表）；
+     仅保留复制成功反馈的界面文案。旧英文技术要求标题/按钮文案已停用。 */
+  techCopied: 'Current requirements copied',
   favAdd: 'Save: {n}', favRemove: 'Remove from saved: {n}',
   favToastOn: 'Saved: {n}', favToastOff: 'Removed from saved: {n}',
   exitFavView: 'Exit favorites', favViewLabel: 'Saved terms ({n})', favWord: 'Saved',
@@ -3871,6 +3881,8 @@ function setLang(l){
 function applyLangDom(){
   var zh = state.lang !== 'en';
   document.documentElement.lang = zh ? 'zh-CN' : 'en';
+  var enNotice = el('enNotice');
+  if (enNotice) enNotice.hidden = zh;
   /* v5：折叠菜单——按钮显示当前语言短标签，菜单项用 aria-checked 标记选中 */
   var lbl = el('langLabel');
   if (lbl) lbl.textContent = zh ? '中文' : 'EN';
@@ -4230,7 +4242,7 @@ function kbLoadLogs(){
     jobs.push(job);
   }
   one('zh', map.zh);
-  one('en', map.en);
+  /* 双语收缩（2026-12-20）：更新日志只中文，不再加载英文日志 */
   return Promise.all(jobs);
 }
 /* 从 hash 推断这次导航要备哪些东西 */
@@ -4433,16 +4445,29 @@ function kbLightById(id){
   for (var i = 0; i < all.length; i++){ if (all[i].id === id) return all[i]; }
   return null;
 }
-/* @@KB-MERGE-BEGIN@@（engineering/lib-merge.mjs 从母版抽取本块：构建期预合并与运行时合并共用同一键表；改键表只改这里） */
-var TV_TEXT_KEYS = ['scenario', 'definition', 'defNote', 'prereqs', 'aliases',
-  'demoAnswer', 'demoNote', 'sections', 'confusions', 'quiz', 'aiPrompt', 'next', 'refs',
-  'secH', 'confNames', 'techReq'];   /* B5：轻清单的小节标题 / 混淆项名——英文态合并与搜索语料要用；全卡无此两键，v1 行为不变 */
-/* T33：techReq（工程图技术要求，仅材料图鉴）与 sections 同级——是语言专属的文字数据，必须进合并键表：
-   单文件版英文态运行时 mergeTerm 取英文分册的 techReq；线上拆包版英文块正是构建期 mergeTerm 的成品，
-   改这里（lib-merge.mjs 直接抽取本块）即两路同步。它不在轻清单（manifestOf 白名单），只在完整卡里。 *//* 逐项合并：zh 项为底，EN 项覆盖 textKeys（文字）与 imgKeys（图形）指定字段；
-   两类都没给就整体保留 zh —— 即「英文图可按需渐进提供，没提供就显示中文图」。
-   pairName：该项是 name / nameEn 成对的（如常见变体）——EN 给了 name 就不沿用 zh 的 nameEn，
-   否则会出现「3-in-1 3-in-1」这种同一个英文名显示两遍。 */
+/* @@KB-MERGE-BEGIN@@（engineering/lib-merge.mjs 从母版抽取本块：构建期预合并与运行时合并共用同一口径；改口径只改这里）
+   双语收缩（2026-12-20）：英文只保留「卡片标题、简介/短文案、标签、题目题干与选项」；
+   技术要求整块、长文与参数、标准条款、图解、更新日志一律中文（取中文底卡，不再用英文分册覆盖）。
+   英文源卡（知识库-en / 技术要求-en）保留在库内，但长文字段与 techReq 不进入英文视图与产物。 */
+var TV_TEXT_KEYS = ['scenario', 'definition', 'prereqs', 'aliases'];
+/* 英文白名单：只从英文源卡挑出保留字段；其余字段（含 quiz.explain）一律回退中文底卡。 */
+function contractEnTerm(en){
+  if (!en || typeof en !== 'object') return null;
+  var out = {}, keys = ['id', 'name', 'nameEn', 'scenario', 'definition', 'prereqs', 'aliases', 'topic', 'cat'], i, k;
+  for (i = 0; i < keys.length; i++){
+    k = keys[i];
+    if (en[k] !== undefined && en[k] !== null) out[k] = en[k];
+  }
+  if (en.quiz && typeof en.quiz === 'object'){
+    var q = {}, has = false;
+    if (en.quiz.q !== undefined && en.quiz.q !== null){ q.q = en.quiz.q; has = true; }
+    if (en.quiz.options !== undefined && en.quiz.options !== null){ q.options = en.quiz.options; has = true; }
+    if (en.quiz.answer !== undefined && en.quiz.answer !== null){ q.answer = en.quiz.answer; has = true; }
+    if (has) out.quiz = q;
+  }
+  return out;
+}
+/* 逐项合并（保留给旧数据/兼容用）：zh 项为底，EN 项覆盖指定键 */
 function mergeItems(zhList, enList, textKeys, imgKeys, pairName){
   var out = [];
   for (var i = 0; i < zhList.length; i++){
@@ -4463,57 +4488,37 @@ function mergeItems(zhList, enList, textKeys, imgKeys, pairName){
 }
 function mergeUsageSide(zhSide, enSide){
   if (!zhSide || !enSide) return zhSide;
-  var list = [];
-  for (var i = 0; i < zhSide.length; i++){
-    var it = { text: (enSide[i] && enSide[i].text) ? enSide[i].text : zhSide[i].text };
-    /* v5（2026-09-20）：mock 是图——EN 给了英文图就用英文图，否则保留中文图 */
-    var mock = (enSide[i] && enSide[i].mock) ? enSide[i].mock : zhSide[i].mock;
-    if (mock !== undefined) it.mock = mock;
-    list.push(it);
-  }
-  return list;
+  return zhSide;
 }
 function mergeTerm(zh, en){
-  var out = {}, k;
+  var out = {}, k, i;
   for (k in zh){ if (zh.hasOwnProperty(k)) out[k] = zh[k]; }
   if (!en) return out;
-  /* name / nameEn 同源：name 翻成英文后不沿用 zh 的 nameEn，否则标题会重复显示同一英文名 */
-  if (en.name){ out.name = en.name; out.nameEn = en.nameEn || ''; }
-  for (var i = 0; i < TV_TEXT_KEYS.length; i++){
-    var key = TV_TEXT_KEYS[i];
-    if (en[key] !== undefined && en[key] !== null) out[key] = en[key];
+  var c = contractEnTerm(en);
+  if (!c) return out;
+  /* name / nameEn 同源：英文标题取英文源卡的 name，不沿用中文 nameEn */
+  if (c.name){ out.name = c.name; out.nameEn = c.nameEn || ''; }
+  for (i = 0; i < TV_TEXT_KEYS.length; i++){
+    k = TV_TEXT_KEYS[i];
+    if (c[k] !== undefined && c[k] !== null) out[k] = c[k];
   }
-  /* v5（2026-09-20）：图形字段改为「EN 提供则覆盖」——英文分册可写英文版图，缺则保留中文图 */
-  if (en.demo !== undefined && en.demo !== null) out.demo = en.demo;
-  if (en.demoCtl !== undefined && en.demoCtl !== null) out.demoCtl = en.demoCtl;
-  if (en.usage && out.usage){
-    out.usage = {
-      do: mergeUsageSide(out.usage.do, en.usage.do),
-      dont: mergeUsageSide(out.usage.dont, en.usage.dont)
-    };
+  /* 中文名随卡保留：英文态搜索中文标题与「技术要求整块中文」标题要用；不进轻清单契约但可进合并结果 */
+  if (zh && zh.name) out.nameZh = zh.name;
+  /* 题目只保留题干与选项（含答案下标）；解析一律回退中文底卡 */
+  if (c.quiz){
+    var zq = (out.quiz && typeof out.quiz === 'object') ? out.quiz : {}, nq = {};
+    for (k in zq){ if (zq.hasOwnProperty(k)) nq[k] = zq[k]; }
+    if (c.quiz.q !== undefined) nq.q = c.quiz.q;
+    if (c.quiz.options !== undefined) nq.options = c.quiz.options;
+    if (c.quiz.answer !== undefined) nq.answer = c.quiz.answer;
+    out.quiz = nq;
   }
-  if (en.variants && out.variants) out.variants = mergeItems(out.variants, en.variants, ['name', 'nameEn', 'desc'], ['mock'], true);
-  if (en.scenes && out.scenes) out.scenes = mergeItems(out.scenes, en.scenes, ['cap'], ['shot']);
-  if (en.flow && out.flow && out.flow.steps){
-    var f = { steps: mergeItems(out.flow.steps, en.flow.steps, ['tag', 'sub'], ['mock']) };
-    f.title = en.flow.title || out.flow.title;
-    f.note = en.flow.note || out.flow.note;
-    f.current = en.flow.current || out.flow.current;
-    out.flow = f;
-  }
-  if (en.anatomy && out.anatomy){
-    out.anatomy = {
-      stage: (en.anatomy.stage !== undefined && en.anatomy.stage !== null) ? en.anatomy.stage : out.anatomy.stage,
-      parts: (en.anatomy.parts && en.anatomy.parts.length) ? en.anatomy.parts : out.anatomy.parts
-    };
-  }
-  /* T33：工程图技术要求是语言专属数据（zh / en 各一份）——英文分册缺 techReq 时不能沿用中文要求，
-     否则英文界面会显示中文条目；缺英文文件属于覆盖缺口，由 校验 --strict 报，不在 UI 里混语言回落。 */
-  if (en.techReq === undefined || en.techReq === null) delete out.techReq;
+  /* 其余（techReq / defNote / demo / demoCtl / sections / confusions / aiPrompt / usage /
+     anatomy / variants / scenes / flow / next / refs）一律保留中文底卡，英文分册对应字段不进入 */
   return out;
 }
 /* @@KB-MERGE-END@@ */
-/* v2 轻清单也走这同一个合并：mergeTerm 是通用逐键覆盖，secH / confNames 已列入 TV_TEXT_KEYS；zh 态直接返回清单 */
+/* v2 轻清单也走这同一个合并：zh 态直接返回清单 */
 function termsView(){
   if (state.lang !== 'en' || typeof KB_TERMS_EN === 'undefined' || !KB_TERMS_EN) return KB_TERMS;
   if (tvCache && tvCacheLang === state.lang) return tvCache;
@@ -4684,6 +4689,9 @@ function fmt(s){
   });
 }
 function el(id){ return document.getElementById(id); }
+/* 双语收缩（2026-12-20）：仅中文板块在英文界面直接显示中文并标注；中文界面不渲染标注 */
+function cnOnlyBadge(){ return state.lang === 'en' ? '<span class="cn-only-tag">该板块仅中文</span>' : ''; }
+function cnOnlyBlock(){ return state.lang === 'en' ? '<div class="cn-only-block">' + cnOnlyBadge() + '</div>' : ''; }
 
 /* ---------- v4：标题模板 ----------
    占位符：{name} {nameEn} {topic} {q} {brand}；未提供的占位符原样保留，
@@ -5292,7 +5300,7 @@ function kbZhById(id){
 /* v5（2026-09-28 工程线体检 D1 修复）：命中语料构建抽出（字段清单与语言无关）——
    两套语料必须同构再合并；首版只并了「名称/英文名/别名」，被回归断言实测抓出漏角（正文里的命中缺失） */
 function searchPartsOf(x){
-  var parts = [x.name, x.nameEn, x.scenario, x.definition, x.defNote, (x.aliases || []).join(' ')];
+  var parts = [x.name, x.nameZh, x.nameEn, x.scenario, x.definition, x.defNote, (x.aliases || []).join(' ')];
   /* B5：轻清单项没有 sections / confusions，只有 secH（各节标题）/ confNames（各混淆项名）——有则用，无则照旧读全卡字段 */
   var heads = x.secH, names = x.confNames, i, j;
   if (!heads && x.sections){ heads = []; for (i = 0; i < x.sections.length; i++) heads.push(x.sections[i].h); }
@@ -5345,14 +5353,14 @@ function searchEntryOf(idx, term, zhRaw){
   for (s = 0; s < sources.length; s++){
     x = sources[s];
     if (!x) continue;
-    nameParts.push(String(x.name || ''), String(x.nameEn || ''));
+    nameParts.push(String(x.name || ''), String(x.nameZh || ''), String(x.nameEn || ''));
     if (x.aliases && x.aliases.length) nameParts.push(x.aliases.join(' '));
-    var pn = [String(x.name || ''), String(x.nameEn || '')].concat(x.aliases && x.aliases.length ? x.aliases : []);
+    var pn = [String(x.name || ''), String(x.nameZh || ''), String(x.nameEn || '')].concat(x.aliases && x.aliases.length ? x.aliases : []);
     for (k = 0; k < pn.length; k++){ var pv = pyiOf(pn[k]); if (pv) pyParts.push(pv); }
     metaParts.push(String(x.scenario || ''), String(x.definition || ''), String(x.defNote || ''));
     for (k in x){
       if (!Object.prototype.hasOwnProperty.call(x, k)) continue;
-      if (/^(?:id|name|nameEn|aliases|scenario|definition|defNote|topic|cat|idx)$/.test(k)) continue;
+      if (/^(?:id|name|nameZh|nameEn|aliases|scenario|definition|defNote|topic|cat|idx)$/.test(k)) continue;
       if (SEARCH_SKIP_KEY.test(k)) continue;
       searchCollectText(x[k], bodyParts, 0);
     }
@@ -5540,11 +5548,13 @@ function renderScanPreview(id, announce){
     (t.definition ? '<p class="scan-definition">' + fmt(t.definition) + '</p>' : '');
   if (t.demo){
     var visual = t.demoCtl ? demoSnapshot(t.demo, t.demoCtl.init || 0) : t.demo;
-    h += '<div class="scan-visual"><div class="card-demo" aria-hidden="true"><div class="dk-canvas">' + visual + '</div></div></div>';
+    h += '<div class="scan-visual"><div class="card-demo" aria-hidden="true">' +
+      (state.lang === 'en' ? '<span class="cn-only-tag card-cn-tag">该板块仅中文</span>' : '') +
+      '<div class="dk-canvas">' + visual + '</div></div></div>';
   }
   var points = defNoteItems(t);
   if (points.length){
-    h += '<div class="scan-points"><h3>' + ts('scanPoints', '先抓住这几点') + '</h3><ul>';
+    h += '<div class="scan-points"><h3>' + ts('scanPoints', '先抓住这几点') + cnOnlyBadge() + '</h3><ul>';
     for (var p = 0; p < Math.min(points.length, 3); p++) h += '<li>' + fmt(points[p]) + '</li>';
     h += '</ul></div>';
   }
@@ -5600,7 +5610,7 @@ function cardHtml(t, idx){
     '</div>' +
     (t.scenario ? '<div class="card-quote">' + hlQ(t.scenario) + '</div>' : '') +
     '<div class="card-demo" aria-hidden="true">' +
-      (demoHtml ? '<div class="dk-canvas">' + demoHtml + '</div>' : '') +
+      (demoHtml ? (state.lang === 'en' ? '<span class="cn-only-tag card-cn-tag">该板块仅中文</span>' : '') + '<div class="dk-canvas">' + demoHtml + '</div>' : '') +
     '</div>' +
   '</article>';
 }
@@ -5743,7 +5753,7 @@ function renderOverviewView(freshEntry){
     demo = '<div class="ov-visual"><div class="ov-visual-glow" aria-hidden="true"></div>' +
       '<div class="ov-visual-stack" aria-hidden="true"><i></i><i></i></div>' +
       '<figure class="ov-demo"><div class="ov-demo-canvas">' + t0.demo + '</div>' +
-      (t0.demoNote ? '<figcaption class="ov-demo-cap">' + fmt(ovRefLine(t0.demoNote)) + '</figcaption>' : '') +
+      (t0.demoNote ? '<figcaption class="ov-demo-cap">' + cnOnlyBadge() + fmt(ovRefLine(t0.demoNote)) + '</figcaption>' : '') +
       '</figure></div>';
   }
   var secs = '', serial = 0;
@@ -5792,7 +5802,7 @@ function renderOverviewView(freshEntry){
     var sid = 'ovSec' + serial;
     secs += '<section class="ov-sec' + (freshEntry ? ' is-enter' : '') + '" style="--si:' + (serial - 1) + '" aria-labelledby="' + sid + '">' +
       '<header class="ov-sec-hd">' +
-      '<p class="ov-sec-kicker"><i aria-hidden="true">' + (serial < 10 ? '0' : '') + serial + '</i>' + esc(kicker) + '</p>' +
+      '<p class="ov-sec-kicker"><i aria-hidden="true">' + (serial < 10 ? '0' : '') + serial + '</i>' + esc(kicker) + cnOnlyBadge() + '</p>' +
       '<h2 id="' + sid + '">' + esc(head) + '</h2></header>' +
       '<div class="ov-sec-main">' + body + extra + '</div></section>';
   }
@@ -5989,40 +5999,15 @@ function appendSectionsProgressive(view, parts, token){
    明细文字支持 [[id|互链]]（与词条正文同一 fmt 机制）；骨架走 ts()。
    v5（2026-09-29 更新日志英文版）：en 模式取 var CHANGELOG_EN（content/更新日志-en.md 注入），
    与中文按「日期 + 同日序号」逐条对齐、缺条回退中文；月份标签走 clMonthLabel()（en=September 2026）。 */
-/* v5（2026-09-29）：更新日志的语言感知取数——en 模式在中文表上覆盖英文条目（按「日期 + 同日序号」匹配；
-   英文缺条或字段缺失逐项回退中文）；zh 模式直返 CHANGELOG。渲染层不感知语言。 */
+/* 双语收缩（2026-12-20）：更新日志归属仅中文板块——en 模式也直接返回中文日志，
+   不再读取 CHANGELOG_EN，避免旧英文镜像假装同步。 */
 function changelogView(){
-  var zh = (typeof CHANGELOG !== 'undefined' && CHANGELOG instanceof Array) ? CHANGELOG : [];
-  var en = (typeof CHANGELOG_EN !== 'undefined' && CHANGELOG_EN instanceof Array) ? CHANGELOG_EN : null;
-  if (state.lang !== 'en' || !en || !en.length) return zh;
-  var map = {}, cnt = {};
-  for (var i = 0; i < en.length; i++){
-    var e = en[i] || {}, d = String(e.date || '');
-    cnt[d] = (cnt[d] || 0) + 1;
-    map[d + '#' + cnt[d]] = e;
-  }
-  var out = [], zc = {};
-  for (var j = 0; j < zh.length; j++){
-    var z = zh[j] || {}, zd = String(z.date || '');
-    zc[zd] = (zc[zd] || 0) + 1;
-    var m = map[zd + '#' + zc[zd]];
-    if (!m){ out.push(z); continue; }
-    out.push({
-      date: z.date,
-      version: m.version || z.version,
-      title: m.title || z.title,
-      items: (m.items && m.items.length) ? m.items : z.items,
-      terms: (m.terms && m.terms.length) ? m.terms : z.terms,
-      kind: m.kind || z.kind
-    });
-  }
-  return out;
+  return (typeof CHANGELOG !== 'undefined' && CHANGELOG instanceof Array) ? CHANGELOG : [];
 }
-/* v5（2026-09-29）：月份标签——zh「2026 年 9 月」/ en「September 2026」（仅 changelog 侧栏使用） */
+/* 更新日志只中文：月份标签在两种界面语言下都用中文格式 */
 var CL_MONTHS_EN = ['January','February','March','April','May','June','July','August','September','October','November','December'];
 function clMonthLabel(mk){
   var y = mk.split('-')[0], m = parseInt(mk.split('-')[1], 10);
-  if (state.lang === 'en') return (CL_MONTHS_EN[m - 1] || m) + ' ' + y;
   return y + ' 年 ' + m + ' 月';
 }
 /* T15 重开（2026-12-06，使用者拍板）：**合集级日志页不提供跳部入口**——
@@ -6123,7 +6108,7 @@ function renderChangelogView(){
       '<nav class="cl-crumb" aria-label="Breadcrumb"><a href="' + esc(crumbHref) + '">' + esc(crumbName) + '</a>' +
       '<span class="sep">/</span><span class="cur">' + ts('clTitle', '更新日志') + '</span></nav>' +
       '<div class="topic-heading"><h1>' + ts('clTitle', '更新日志') + '</h1><span class="cnt">' +
-      ts('clCount', shown.length + ' 条动态', { n: shown.length }) + '</span></div>' +
+      ts('clCount', shown.length + ' 条动态', { n: shown.length }) + '</span></div>' + cnOnlyBlock() +
       '<p class="cl-subtitle">' + ts('clSubtitle', '记录每一次词条收录、功能改进与学习路线进展。') + '</p>' +
       filterHtml;
   if (!shown.length){
@@ -6470,7 +6455,7 @@ function compareCol(t){
     fmt(t.definition) + '</p></div>';
   var pts = defNoteItems(t);
   if (pts.length){
-    h += '<div class="cmp-pts"><span class="lbl">' + ts('cmpPtsLabel', '详解要点') + '</span><ul>';
+    h += '<div class="cmp-pts"><span class="lbl">' + ts('cmpPtsLabel', '详解要点') + cnOnlyBadge() + '</span><ul>';
     for (var i = 0; i < pts.length; i++) h += '<li>' + fmt(pts[i]) + '</li>';
     h += '</ul></div>';
   }
@@ -6654,7 +6639,7 @@ function heroHtml(t){
    组淡入（与参考站 detail-body-enter 同构），词条间左右滑动时随正文一起滑（参考站亦如此）。 */
 function demoHtml(t){
   if (!t.demo) return '';
-  var h = '<div class="dh-demo"><div class="demo-main">';
+  var h = '<div class="dh-demo"><div class="demo-main">' + cnOnlyBlock();
   /* v5（2026-09-27 体验批次·件 3）：demo 可视区包 .zoomable（点击放大；可发现性靠 zoom-in 光标与 title）。
      v5（2026-09-27 返工）：右上角放大角标按使用者反馈删除（嫌多余、影响美观）。
      demoCtl 的操作按钮留在 .zoomable 外，点按钮不触发放大 */
@@ -6681,7 +6666,7 @@ function demoHtml(t){
 
 function sectionsHtml(t){
   if (!t.sections || !t.sections.length) return '';
-  var h = '<section class="detail-section"><div class="sec-title">' + esc(MT('sections')) + '</div>';
+  var h = '<section class="detail-section"><div class="sec-title">' + esc(MT('sections')) + cnOnlyBadge() + '</div>';
   for (var i = 0; i < t.sections.length; i++){
     var s = t.sections[i];
     if (isReqCopyHeading(s.h)){
@@ -6783,7 +6768,8 @@ function reqCopyText(s){
 function hasTechReq(t){
   return !!(t && t.techReq && t.techReq.sections && t.techReq.sections.length);
 }
-function techGeneralName(){ return state.lang === 'en' ? 'General' : '通用'; }
+/* 双语收缩（2026-12-20）：技术要求整块仅中文，通用节名固定中文「通用」 */
+function techGeneralName(){ return '通用'; }
 function techSectionsOf(t){
   var info = { general: [], scenes: [], scene: null };
   if (!hasTechReq(t)) return info;
@@ -6822,21 +6808,22 @@ function techDisplayGroups(info){
    材料名用当前语言完整卡的 t.name；英文走 I18N_EN.techReqHeading 的 {name} 占位，
    中文缺省串按 ts() 约定在调用处拼好实际名字。空名（缺字段的防御分支）退回基础标题。 */
 function techReqHeading(t){
-  var name = t && t.name != null ? String(t.name) : '';
-  if (!name) return ts('techReqTitle', '工程图技术要求');
-  return ts('techReqHeading', '工程图技术要求 — ' + name, { name: name });
+  /* 双语收缩（2026-12-20）：技术要求整块仅中文，标题与材料名都取中文（t.nameZh 保留中文底卡名） */
+  var name = t && t.nameZh != null ? String(t.nameZh) : (t && t.name != null ? String(t.name) : '');
+  if (!name) return '工程图技术要求';
+  return '工程图技术要求 — ' + name;
 }
 function techReqHtml(t){
   if (!hasTechReq(t)){ runTechScene(t); return ''; }
   var info = runTechScene(t);
   var title = techReqHeading(t);
-  var sep = state.lang === 'en' ? ': ' : '：';
+  var sep = '：';
   var h = '<section class="doc-sec req-box tech-box" data-tech-req="1" aria-labelledby="techReqTitle">' +
-    '<div class="req-head"><h3 id="techReqTitle">' + esc(title) + '</h3>' +
-    '<button type="button" class="copy-btn" data-tech-copy="1">' + esc(ts('techCopy', '复制当前要求')) + '</button></div>' +
+    '<div class="req-head"><h3 id="techReqTitle">' + esc(title) + '</h3>' + cnOnlyBadge() +
+    '<button type="button" class="copy-btn" data-tech-copy="1">复制当前要求</button></div>' +
     '<div class="req-body tech-body">';
   if (info.scenes.length){
-    var sceneLabel = ts('techSceneLabel', '适用场景');
+    var sceneLabel = '适用场景';
     h += '<div class="tech-scenes" role="group" aria-label="' + esc(sceneLabel) + '">' +
       '<span class="tech-scenes-label" aria-hidden="true">' + esc(sceneLabel) + '</span>';
     for (var i = 0; i < info.scenes.length; i++){
@@ -6862,7 +6849,7 @@ function techReqHtml(t){
 function techReqCopyText(t){
   if (!hasTechReq(t)) return '';
   var info = runTechScene(t);
-  var sep = state.lang === 'en' ? ': ' : '：';
+  var sep = '：';
   var out = [techReqHeading(t)];
   var groups = techDisplayGroups(info);
   for (var g = 0; g < groups.length; g++){
@@ -6891,7 +6878,7 @@ function usageHtml(t){
     return '<div class="usage-box ' + mode + '"><h3><span class="mark">' + (mode === 'use' ? '✓' : '✕') +
       '</span>' + esc(title) + '</h3><ul>' + lis + '</ul></div>';
   }
-  return '<section class="detail-section"><div class="sec-title">' + esc(MT('usage')) + '</div>' +
+  return '<section class="detail-section"><div class="sec-title">' + esc(MT('usage')) + cnOnlyBadge() + '</div>' +
     '<div class="usage-grid">' + box('use', MT('usageDo'), t.usage.do) + box('dont', MT('usageDont'), t.usage.dont) +
     '</div></section>';
 }
@@ -6910,7 +6897,7 @@ function anatomyHtml(t){
       (p.pd ? '<span class="pd">' + esc(p.pd) + '</span>' : '') +
       '</div>';
   }
-  return '<section class="detail-section anat-wrap"><div class="sec-title">' + esc(MT('anatomy')) +
+  return '<section class="detail-section anat-wrap"><div class="sec-title">' + esc(MT('anatomy')) + cnOnlyBadge() +
     '<span style="font-size:12px;color:var(--text-3);font-weight:400">' + esc(ts('anatHint', '（点部件看它在图里的位置，Esc 取消定位）')) + '</span></div>' +
     '<div class="anat-stage">' + (t.anatomy.stage || '') + '</div>' +
     '<div class="anat-parts">' + parts + '</div></section>';
@@ -6959,7 +6946,7 @@ function variantsHtml(t){
       (v.mock ? '<div class="var-mock">' + v.mock + '</div>' : '') +
       '</div>';
   }
-  return '<section class="detail-section"><div class="sec-title">' + esc(MT('variants')) + '</div>' +
+  return '<section class="detail-section"><div class="sec-title">' + esc(MT('variants')) + cnOnlyBadge() + '</div>' +
     '<div class="var-grid">' + cards + '</div></section>';
 }
 
@@ -6970,7 +6957,7 @@ var flowIdx = 0;
 function flowHtml(t){
   if (!t.flow || !t.flow.steps || !t.flow.steps.length) return '';
   return '<section class="detail-section flow-wrap" data-flow="' + esc(t.id) + '">' +
-    '<div class="sec-title">' + esc(t.flow.title || MT('flow')) +
+    '<div class="sec-title">' + esc(t.flow.title || MT('flow')) + cnOnlyBadge() +
     /* T21②：主线位置说明不在可点容器内 ⇒ 走 fmt()（裸 [[id]] 落成可点词条名） */
     '<span class="flow-note">' + fmt(t.flow.note || ts('flowNote', '高亮步骤为当前术语负责的位置，可左右切换')) + '</span></div>' +
     '<div class="flow-stage"><div class="flow-tag"></div><div class="fs-body"></div></div>' +
@@ -7020,7 +7007,7 @@ function scenesHtml(t){
     items += '<div class="scene-item"><div class="scene-cap">' + esc(t.scenes[i].cap) + '</div>' +
       '<div class="scene-shot">' + (t.scenes[i].shot || '') + '</div></div>';
   }
-  return '<section class="detail-section scenes"><div class="sec-title">' + esc(MT('scenes')) + '</div>' +
+  return '<section class="detail-section scenes"><div class="sec-title">' + esc(MT('scenes')) + cnOnlyBadge() + '</div>' +
     '<div class="scene-list">' + items + '</div></section>';
 }
 
@@ -7032,7 +7019,7 @@ function confusionsHtml(t){
     cards += '<div class="conf-card"><b>vs ' + fmt(t.confusions[i].name) + '</b><p>' +
       fmt(t.confusions[i].say) + '</p></div>';
   }
-  return '<section class="detail-section"><div class="sec-title">' + esc(MT('confusions')) + '</div>' +
+  return '<section class="detail-section"><div class="sec-title">' + esc(MT('confusions')) + cnOnlyBadge() + '</div>' +
     '<div class="conf-grid">' + cards + '</div></section>';
 }
 
@@ -7047,7 +7034,7 @@ function quizHtml(t){
     '<div class="quiz-wrap" data-quiz="1"><div class="quiz-q">' + esc(t.quiz.q) + '</div>' +
     '<div class="quiz-opts">' + opts + '</div>' +
     /* T21②：选择题解析不在可点容器内 ⇒ 走 fmt()（裸 [[id]] 落成可点词条名；解析默认 display:none，作答后才可见） */
-    (t.quiz.explain ? '<div class="quiz-exp">' + fmt(t.quiz.explain) + '</div>' : '') +
+    (t.quiz.explain ? '<div class="quiz-exp">' + cnOnlyBadge() + fmt(t.quiz.explain) + '</div>' : '') +
     '<button type="button" class="quiz-again" data-quiz-again="1">' + ts('quizAgain', '再试一次') + '</button>' +
     '</div></section>';
 }
@@ -7056,7 +7043,7 @@ function aiPromptHtml(t){
   if (!t.aiPrompt) return '';
   /* T21②：显示走 fmt()（不在可点容器内 ⇒ 裸 [[id]] 落成可点词条名）；
      复制属性走 esc(plainLinks(...))——所见即所得，且属性值必须再 esc()，否则会引入属性注入／裸引号风险 */
-  return '<section class="detail-section"><div class="sec-title">' + esc(MT('aiPrompt')) + '</div>' +
+  return '<section class="detail-section"><div class="sec-title">' + esc(MT('aiPrompt')) + cnOnlyBadge() + '</div>' +
     '<div class="aip"><p>' + fmt(t.aiPrompt) + '</p>' +
     '<button type="button" class="copy-btn" data-copy="' + esc(plainLinks(t.aiPrompt)) + '">' + ts('copyWord', '复制') + '</button></div></section>';
 }
@@ -7077,7 +7064,7 @@ function nextHtml(t){
     chips += '<span class="next-chip" tabindex="0" role="link" data-term="' + esc(id) + '"><i class="ni">' + seq + '</i>' + esc(nt.name) + note + '</span>';
   }
   if (!chips) return '';
-  return '<section class="detail-section"><div class="sec-title">' + esc(MT('next')) + '</div>' +
+  return '<section class="detail-section"><div class="sec-title">' + esc(MT('next')) + cnOnlyBadge() + '</div>' +
     '<div class="next-row">' + chips + '</div></section>';
 }
 
@@ -7095,7 +7082,7 @@ function refsHtml(t){
           '<span>' + esc(t.refs[i].url) + '</span>'
         : name) + '</div>';
   }
-  return '<section class="detail-section"><div class="sec-title">' + esc(MT('refs')) + '</div>' +
+  return '<section class="detail-section"><div class="sec-title">' + esc(MT('refs')) + cnOnlyBadge() + '</div>' +
     '<div class="ref-list">' + items + '</div></section>';
 }
 
@@ -7418,7 +7405,7 @@ function renderTermView(){
      选择题/告诉 AI 在中部，常见变体位于组成结构之后、场景之前 */
   var notes = defNoteItems(t), notesHtml = '';
   if (notes.length){
-    notesHtml = '<section class="detail-section reading-notes"><h2 class="sec-title">' + ts('scanPoints', '理解要点') + '</h2><ul>';
+    notesHtml = '<section class="detail-section reading-notes"><h2 class="sec-title">' + ts('scanPoints', '理解要点') + cnOnlyBadge() + '</h2><ul>';
     for (var ni = 0; ni < notes.length; ni++) notesHtml += '<li>' + fmt(notes[ni]) + '</li>';
     notesHtml += '</ul></section>';
   }

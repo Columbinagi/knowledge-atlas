@@ -55,7 +55,7 @@ ok('壳数据岛已清空', !!islandMatch && islandMatch[1].trim() === '', islan
 
 /* 拼回基准必须取 dist（自用单文件）里的数据岛原文，不是壳里的空岛 */
 const distIslandMatch = distText.match(/<script type="text\/plain" id="atlasSrc">([\s\S]*?)<\/script>/);
-ok('dist 数据岛可定位', !!distIslandMatch && distIslandMatch[1].length > 30000000,
+ok('dist 数据岛可定位', !!distIslandMatch && distIslandMatch[1].length > 10000000,
   distIslandMatch ? '字符数 ' + distIslandMatch[1].length : '找不到数据岛');
 const island = distIslandMatch ? distIslandMatch[1] : '';
 
@@ -128,7 +128,8 @@ for (const atlas of (lib ? lib.atlases : [])) {
     ok('清单 __chunks 与壳一致 ' + atlas.id, JSON.stringify(m.__chunks) === JSON.stringify(atlas.__chunks), '');
   }
 }
-const logFiles = ['changelog.zh.json', 'changelog.en.json'];
+/* 双语收缩（2026-12-20）：更新日志只中文，只校验中文日志文件 */
+const logFiles = ['changelog.zh.json'];
 for (const f of logFiles) {
   const file = path.join(DATA, f);
   let arr = null;

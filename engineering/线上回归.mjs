@@ -259,6 +259,23 @@ try {
     add('⑨ 中文搜索命中正文（' + MAT_HITS + ' 条；名称 HT250 与正文命中 20CrMnTi 均在）且只补 zh 块', meta.indexOf(MAT_HITS + ' 条结果') >= 0 && onlyZh && newNames.length === 7,
       meta + '；新增数据请求 ' + newData.length + '（' + newNames.join(', ') + '，' + sumBytes(newData) + ' B）');
   }
+  /* ⑨-b 英文界面搜索（双语收缩 2026-12-20）：中文正文/中文标题仍在英文视图可搜且按相关度排序；
+     样例「未注公差」在 mat 英文态应命中 167 条（含 ht250），只补 en 块、不拉 zh 块。 */
+  {
+    const p = await browser.newPage('search-en');
+    await fresh(p, ONLINE_URL, '#topic=t3&atlas=mat&lang=en');
+    await p.waitFor('document.documentElement.lang === "en" && !!document.querySelector("#topicView .card")', WAIT, 'mat 英文列表');
+    const before = await getHits();
+    await p.evalRaw('(function(){var i=document.getElementById("searchInput");i.value="未注公差";i.dispatchEvent(new Event("input",{bubbles:true}));return 1})()');
+    await p.waitFor('!!document.querySelector(".search-meta") && document.querySelectorAll("#topicView .card[data-card]").length === ' + MAT_HITS + ' && !!document.querySelector(\'#topicView [data-card="ht250"]\')', WAIT, 'mat 英文全文搜索结果');
+    const meta = (await p.text('.search-meta')).replace(/\s+/g, ' ').trim();
+    const newData = dataHits((await getHits()).slice(before.length));
+    const newNames = newData.map(x => relName(x.url));
+    const onlyEn = newNames.length > 0 && newNames.every(n => /^data\/mat\.en\.t\d+\.txt$/.test(n));
+    add('⑨-b 英文界面搜索命中中文正文（' + MAT_HITS + ' 条含 ht250）且只补 en 块',
+      meta.indexOf(MAT_HITS + ' results') >= 0 && onlyEn && newNames.length === 7,
+      meta + '；新增数据请求 ' + newData.length + '（' + newNames.join(', ') + '，' + sumBytes(newData) + ' B）');
+  }
   /* ⑩ 英文按需：只新增 en 块 */
   {
     const p = await browser.newPage('en');
@@ -286,16 +303,16 @@ try {
     add('⑩-b 英文冷开只请求 1 个英文数据块（0 个 zh 块）', JSON.stringify(names) === JSON.stringify(want) && en === 1 && zh === 0 && p.errors().length === 0,
       names.join(' , ') + '；英文块 ' + en + '；zh 块 ' + zh + '；' + sumBytes(h) + ' B（冷开首屏）');
   }
-  /* ⑪ 更新日志条数与只拉 2 个日志文件（条数读 engineering/期望.json 的 changelogEntries） */
+  /* ⑪ 更新日志条数与只拉 1 个中文日志文件（双语收缩 2026-12-20：更新日志仅中文；条数读 engineering/期望.json） */
   {
     const p = await browser.newPage('log');
     await fresh(p, ONLINE_URL, '#changelog');
     await p.waitFor('!!document.querySelector(".cl-entry")', WAIT, '日志条目');
     const entries = await p.count('.cl-entry');
     const h = await getHits();
-    const logs = h.filter(x => /changelog\.(zh|en)\.json$/.test(urlPath(x.url)));
+    const logs = h.filter(x => /changelog\.zh\.json$/.test(urlPath(x.url)));
     const chunks = h.filter(x => /\.txt$/.test(urlPath(x.url)));
-    add('⑪ 更新日志 ' + LOG_ENTRIES + ' 条且只拉 2 个日志文件', entries === LOG_ENTRIES && logs.length === 2 && chunks.length === 0,
+    add('⑪ 更新日志 ' + LOG_ENTRIES + ' 条且只拉中文日志文件', entries === LOG_ENTRIES && logs.length === 1 && chunks.length === 0,
       entries + ' 条；日志 ' + logs.length + '；块 ' + chunks.length + '；' + sumBytes(h) + ' B');
   }
   /* ⑫ file:// 线上版：提示且不崩 */

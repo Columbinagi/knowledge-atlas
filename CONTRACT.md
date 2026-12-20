@@ -20,7 +20,7 @@
 - 必填字段：`id`、`name`、`definition`；缺任一即校验失败。
 - **序列化往返逐字段一致**：`lib-md.mjs` 的 `parseKnowledgeDir` → `serializeTerms` → 读回，必须无损（校验①卡）。
 - 字段表与写作纪律：`content/内容规范.md` §3–§5（本文件不复制，防止两份漂移）。
-- **可选字段 `techReq`（2026-12-18 T33；材料技术要求）**：`{sections:[{name,items:[{label,text}]}]}`，由同语言独立文件 `content/图鉴/mat/技术要求/<id>.md`（英文 `技术要求-en/<id>.md`）合入，正文不手写此字段。只出现在完整卡，**不进轻清单**、不改 `schemaVersion`；中英各自独立，英文缺 `techReq` 不继承中文。文件格式与写作纪律见 `content/内容规范.md` §3.1。
+- **可选字段 `techReq`（2026-12-18 T33；2026-12-20 双语收缩改口径）**：`{sections:[{name,items:[{label,text}]}]}`，只由**中文**独立文件 `content/图鉴/mat/技术要求/<id>.md` 合入，正文不手写此字段。只出现在完整卡，**不进轻清单**、不改 `schemaVersion`。**技术要求整块仅中文**：英文视图也读取并显示这份中文 `techReq`（标注「该板块仅中文」），不再挂载 `技术要求-en/<id>.md`；英文目录仅留档、不进入英文视图与产物，其缺失/不同构不判负。文件格式与写作纪律见 `content/内容规范.md` §3.1。
 
 ## 三、站点配置契约
 
@@ -63,7 +63,8 @@
 - 每部的 `content/图鉴/<id>/站点配置.js` 仍含原名原义的 `SITE_META` / `TOPICS` / `DEFAULT_TOPIC` / `CATEGORIES`，以 `↓↓↓↓↓↓` / `↑↑↑↑↑↑` 标记圈定。词条字段不变；卡号在所属主题内唯一，id、互链在所属图鉴内唯一和有效，卡片 ID（图鉴代号-主题代号-卡号）全项目唯一。图鉴代号在 `图鉴清单.json`、主题代号在 `TOPICS[].code`，均定死不复用。
 - 装配生成 `ATLAS_LIBRARY`：含schemaVersion、collectionId、defaultAtlas、maxAtlases、maxBytes、atlases。每个运行时图鉴含id、color、mark和原名的SITE_META、TOPICS、DEFAULT_TOPIC、CATEGORIES、KB_TERMS、KB_TERMS_EN、CHANGELOG、CHANGELOG_EN；不把本机内容路径写入产物。**（这是 `schemaVersion` 1 的形状；2026-12-03 起拼合注入 v2，见下方「数据区 v2」各条。）**
 - **`ATLAS_LIBRARY` 数据区 v2（2026-12-03，B5 按需解析）**：拼合注入的数据区由「一个巨型对象字面量（五部全量卡片 ≈31.5 MB，启动时一次性求值）」改为**三件**——启动即求值的**轻清单**、不执行的**数据岛**、按卡切片的**偏移索引**；`schemaVersion` 随之升 **2**。卡片字段契约（§二）、Markdown 源、编号规则、路由与 hash、收藏 / 进度分键、`图鉴清单.json`（其 `schemaVersion` 仍为 1，是另一套号）均不变。设计与实测见 `docs/plans/2026-12-03-B5按需解析-改造小方案.md`。
-- **v2 轻清单 `KB_TERMS` / `KB_TERMS_EN`**：仍是数组、仍叫原名、仍与完整卡片**同序**；每项只含下表字段（源卡上没有的键不出现）。搜索语料、扫描预览、卡片壳、收藏 / 日志词卡只读这一层，**不触发任何卡片正文解析**。该部无英文分册时 `KB_TERMS_EN` 为 `null`（与 v1 同）。
+- **v2 轻清单 `KB_TERMS` / `KB_TERMS_EN`**：仍是数组、仍叫原名、仍与完整卡片**同序**；每项只含下表字段（源卡上没有的键不出现）。搜索语料、扫描预览、卡片壳、收藏 / 日志词卡只读这一层，**不触发任何卡片正文解析**。该部无英文分册时 `KB_TERMS_EN` 为 `null`（与 v1 同）。**双语收缩（2026-12-20）起**：`KB_TERMS_EN` 只由英文源卡经白名单裁剪后产出（`id/name/nameEn/scenario/definition/prereqs/aliases/topic/cat/quiz{q,options,answer}`），英文长文/图解/技术要求不再进入英文清单、数据岛与英文块；英文视图的其余字段一律回退中文底卡。
+- **双语口径（2026-12-20，双语收缩）**：英文只保留**完整**的界面、导航、按钮，以及**部分**卡片内容的英文——卡片标题（`name/nameEn`）、简介/短文案（`scenario/definition`）、标签（`prereqs/aliases`）、题目题干与选项（`quiz.q/options`，答案下标同）；**仅中文**的板块为技术要求整块（`techReq`）、长文与参数（`defNote/sections/demoAnswer/demoNote/usage/anatomy/variants/scenes/flow/confusions/aiPrompt/next/refs` 与图解 `demo/demoCtl` 等）、标准条款（正文章节与技术要求的条文）、更新日志（`CHANGELOG`）与仓库内部文档。英文模式遇到仅中文板块直接显示中文并标注「该板块仅中文」，英文页顶部固定提示「英文内容截至 2026-12-20，部分板块仅中文」；不保留旧英文假装同步（`CHANGELOG_EN` 不再进入产物）。整体按板块标注「完整／部分／仅中文」，不强求 1:1 镜像；中文改动只对标记「完整」的板块产生英文同步义务。
 
 | 键 | 取自完整卡片的 | 用途 |
 |---|---|---|
@@ -71,7 +72,7 @@
 | `secH` | `sections[].h`（各节标题数组） | 英文态并入中文语料时要覆盖到中文小节名；无 `sections` 则无此键 |
 | `confNames` | `confusions[].name`（各混淆项名数组） | 同上（混淆项名）；无 `confusions` 则无此键 |
 
-- **v2 数据岛**：主 `<script>` 之前的 `<script type="text/plain" id="atlasSrc">…</script>`（id 固定 `atlasSrc`，引擎按 id 取文本）。内容＝每张卡片的**完整 JSON 原文**（单层 `JSON.stringify`）按「部 → 该部中文卡（声明序）→ 该部英文卡（声明序）」逐张拼接，卡与卡之间**无分隔符**；转义与 `var ATLAS_LIBRARY` 声明同一套（`lib-atlas.mjs` 的 `escapeJson`：`<` → `\u003c`，故岛内**不可能出现 `</script`**；U+2028 / U+2029 同样转义）。开标签后紧贴内容、不留空白，保证浏览器读到的 `textContent` 与拼合时的字符串逐字相同、偏移有效。浏览器只把它当文本节点，**不构造 JS 对象**。
+- **v2 数据岛**：主 `<script>` 之前的 `<script type="text/plain" id="atlasSrc">…</script>`（id 固定 `atlasSrc`，引擎按 id 取文本）。内容＝每张卡片的 **JSON 原文**（单层 `JSON.stringify`）按「部 → 该部中文卡（声明序）→ 该部英文卡（声明序）」逐张拼接，卡与卡之间**无分隔符**；转义与 `var ATLAS_LIBRARY` 声明同一套（`lib-atlas.mjs` 的 `escapeJson`：`<` → `\u003c`，故岛内**不可能出现 `</script`**；U+2028 / U+2029 同样转义）。**双语收缩（2026-12-20）起**中文卡为完整原文，英文卡为 `contractEnTerm()` 白名单裁剪后的短字段卡（英文长文/图解/技术要求不再进入数据岛）。开标签后紧贴内容、不留空白，保证浏览器读到的 `textContent` 与拼合时的字符串逐字相同、偏移有效。浏览器只把它当文本节点，**不构造 JS 对象**。
 - **v2 偏移索引 `KB_INDEX` / `KB_INDEX_EN`**：每部各一个数组 `[{id, off, len}]`，与各自清单**同序同长**；`off` / `len` 是该卡 JSON 原文在岛文本中的起始下标与长度（**JS 字符串下标，即 UTF-16 码元**），引擎 `slice` 后 `JSON.parse`。无英文分册时 `KB_INDEX_EN` 为 `null`。
 - **v2 更新日志：顶层一份（条件归一）**：各部 `CHANGELOG` / `CHANGELOG_EN` 彼此 `deepEqual` 时（本项目即此——拼合只读同一份总日志），只在 `ATLAS_LIBRARY` 顶层写 `CHANGELOG` / `CHANGELOG_EN` 各**一份**，各部条目里不再重复；各部**不一致**时（派生项目回退读各部旧日志的情形）仍留在各部、顶层不写。引擎两种形状都认：先顶层、后本部（`atlasLogOf`），不丢任何一条。
 - **v1 兼容分支（＝升号的迁移说明与旧数据兼容路径）**：`schemaVersion: 1` 为改前格式——各部 `KB_TERMS` 是完整卡片、无 `KB_INDEX`、日志在各部。引擎守卫同时接受 1 / 2，**无 `KB_INDEX` 即视 `KB_TERMS` 为完整卡片**（母版示例数据区刻意保持 v1，双击母版可开；旧格式产物引擎仍可开）。序列化器侧：`serializeAtlasLibrary(library)` 单参仍输出 v1（`多图鉴测试.mjs` 钉住此行为），拼合显式传 `{schemaVersion: 2}`。**回滚只需回退序列化器并重拼合**，引擎无需回退。
@@ -85,13 +86,13 @@
 ### 线上目录产物（split 模式，2026-12-11 新增）
 
 - **只影响线上目录版**：`dist-online/index.html` ＋ `dist-online/data/*`；**自用单文件产物不写本节任何字段**，v2 契约与加载路径完全不变。
-- **壳字段**：`ATLAS_LIBRARY.build = { mode:'split', sourceSha, sourceBytes }`；每部 `__manifest` 指向 `data/<id>.manifest.json`；每部 `__chunks = { zh:[…], en:[…] }`；顶层 `__changelog = { zh, en }`。壳内**不得**再含 `KB_TERMS` / `KB_TERMS_EN` / `KB_INDEX` / `KB_INDEX_EN` / `CHANGELOG` / `CHANGELOG_EN`。
+- **壳字段**：`ATLAS_LIBRARY.build = { mode:'split', sourceSha, sourceBytes }`；每部 `__manifest` 指向 `data/<id>.manifest.json`；每部 `__chunks = { zh:[…], en:[…] }`；顶层 `__changelog = { zh }`（2026-12-20 双语收缩：更新日志仅中文，不再生成 `changelog.en.json`）。壳内**不得**再含 `KB_TERMS` / `KB_TERMS_EN` / `KB_INDEX` / `KB_INDEX_EN` / `CHANGELOG` / `CHANGELOG_EN`。
 - **清单文件**：`data/<id>.manifest.json` ＝ `{ KB_TERMS, KB_TERMS_EN, KB_INDEX, KB_INDEX_EN, __chunks }`，字段语义同 §二；进入该部前按需 fetch 并合并。
-- **数据块**：`data/<id>.<lang>[.<topic>].txt`。每块元数据 `{ url, base, chars, bytes, cards:[起,止] }`，`cards` 为覆盖的清单下标闭区间（mat 按主题多块，其余部单块），引擎按 `local = off - base` 切片。**中文块**（口径不变）：内容为 v2 数据岛对应段落的**原样子串**（UTF-8 写出，不做任何重排）；`KB_INDEX.off` 为岛内全局偏移，`base` 为该段在岛内的全局起始偏移（JS 字符串下标）。**拆包版英文块（方案 A，2026-12-15）**：内容为构建期对英文原卡调用 `mergeTerm(zh原卡, en原卡)` 的 JSON 可序列化结果（逐张 `JSON.stringify` 后首尾相接），**不再是**数据岛原样子串；`KB_INDEX_EN` 与 `__chunks.en[].base` 是该部英文独立从 0 起算的合并后字符流（mat 按主题连续），`off` 为流内偏移、`len` 为字符数。中英两套索引相互独立。**单文件版仍中英原卡、英文态运行时 `mergeTerm` 合并**（数据形态不变）；`#debug` 的 `need.all` 仍按需读中英全量。
-- **完整性**：中文块构建期逐部逐字拼回必须与数据岛对应段**逐字符一致**（原口径）；英文块须逐卡 `JSON.parse` 后与 `JSON.parse(JSON.stringify(mergeTerm(zh原卡, en原卡)))` 深相等（`jsonCard` 归一，JSON 值模型；1559/1559）并核对 `chars/bytes`。运行时只校验 `bytes`（SHA256 留在构建期检查）。
-- **合并规则唯一来源（方案 A，2026-12-15）**：`templates/词条图鉴模板.html` 的 `/* @@KB-MERGE-BEGIN@@ */ … /* @@KB-MERGE-END@@ */` 标记块（`TV_TEXT_KEYS`／`mergeItems`／`mergeUsageSide`／`mergeTerm`）；`engineering/lib-merge.mjs` 从母版读该块供构建与线上校验共用。改合并键表只改母版该块。
+- **数据块**：`data/<id>.<lang>[.<topic>].txt`。每块元数据 `{ url, base, chars, bytes, cards:[起,止] }`，`cards` 为覆盖的清单下标闭区间（mat 按主题多块，其余部单块），引擎按 `local = off - base` 切片。**中文块**（口径不变）：内容为 v2 数据岛对应段落的**原样子串**（UTF-8 写出，不做任何重排）；`KB_INDEX.off` 为岛内全局偏移，`base` 为该段在岛内的全局起始偏移（JS 字符串下标）。**拆包版英文块（方案 A，2026-12-15；2026-12-20 双语收缩）**：内容为构建期对（中文底卡 + 裁剪后的英文短字段）调用 `mergeTerm(zh原卡, en原卡)` 的 JSON 可序列化结果（逐张 `JSON.stringify` 后首尾相接），长文/技术要求取中文底卡且带 `nameZh`；`KB_INDEX_EN` 与 `__chunks.en[].base` 是该部英文独立从 0 起算的合并后字符流（mat 按主题连续），`off` 为流内偏移、`len` 为字符数。中英两套索引相互独立。**单文件版仍中英原卡、英文态运行时 `mergeTerm` 合并**（英文数据岛已裁剪）；`#debug` 的 `need.all` 仍按需读中英全量。
+- **完整性**：中文块构建期逐部逐字拼回必须与数据岛对应段**逐字符一致**（原口径）；英文块须逐卡 `JSON.parse` 后与 `JSON.parse(JSON.stringify(mergeTerm(zh原卡, en原卡)))` 深相等（`jsonCard` 归一，JSON 值模型；1559/1559，英文原卡已按白名单裁剪）并核对 `chars/bytes`。运行时只校验 `bytes`（SHA256 留在构建期检查）。
+- **合并规则唯一来源（方案 A，2026-12-15；双语收缩 2026-12-20）**：`templates/词条图鉴模板.html` 的 `/* @@KB-MERGE-BEGIN@@ */ … /* @@KB-MERGE-END@@ */` 标记块（`TV_TEXT_KEYS`／`contractEnTerm`／`mergeTerm` 等）；`engineering/lib-merge.mjs` 从母版读该块供构建、校验与线上校验共用。英文白名单与回退规则只改母版该块。
 - **平台上限**：文件数 ≤99、总量 ≤50 MiB（Trae StaticWeb，截至 2026-12-11）；任一项超限即构建失败。
-- **技术要求 `techReq`（2026-12-18 T33）**：只在完整卡（中英各自语言），不进轻量 `manifestOf()`（`MANIFEST_KEYS` 白名单不含它），也不改数据区 `schemaVersion`。单文件版随全卡数据岛按需读；split 版随当前语言块到位，`searchCorpusReady` 等需正文的路径只备当前语言块，英文态不拉中文块。运行时 `mergeTerm` 合并英文字段，英文原卡无 `techReq` 时删除不继承中文。
+- **技术要求 `techReq`（2026-12-18 T33；2026-12-20 双语收缩）**：整块仅中文——只在完整卡里保留中文 `techReq`，不进轻量 `manifestOf()`（`MANIFEST_KEYS` 白名单不含它），也不改数据区 `schemaVersion`。单文件版随中文底卡按需读；split 版英文块预合并时也带中文 `techReq`，英文态只拉英文块、不拉中文块；英文 `技术要求-en` 不进入视图与产物。更新日志同理仅中文（`CHANGELOG_EN` 不再加载/输出）。
 
 ## 四、母版契约（templates/词条图鉴模板.html，V6）
 
@@ -122,13 +123,14 @@
 ## 五、产物契约
 
 - 输出 = `dist/知识图鉴.html`：**单文件、零外部请求**；数据区勿手改。数据区（2026-12-03 起为 v2 结构）由两处组成：head 内主脚本之前的 `<script type="text/plain" id="atlasSrc">` **数据岛**（全部卡片 JSON 原文，不执行）＋ `var ATLAS_LIBRARY` 声明（`schemaVersion: 2`，只含轻清单与偏移索引）；两处都由 `拼合.mjs` 生成、**均勿手改**（下次拼合会覆盖），字段与偏移口径见 §三。
-- 更新日志：**产品级一份**——`content/更新日志.md` ＋ `更新日志-en.md`（按「日期＋同日序号」逐条对齐），由 `engineering/汇总日志.mjs` 汇总三处**源日志**生成：`content/产品更新日志.md`（项目经理，跨部/版本号）、`engineering/更新日志.md`（引擎工程师）、`content/图鉴/<atlas-id>/更新日志.md`（各部图鉴工程师）。**拼合只读总日志**，切哪部图鉴都是同一份，**产物中也只存一份**（`ATLAS_LIBRARY` 顶层；2026-12-03 起随 B5 日志去重——此前每部各注入一份相同副本，共 5 份。派生项目若回退读各部旧日志且各部不同，仍按部存，见 §三）；`vX.Y.Z` 只出现在总日志的里程碑条目里，源日志只写日期；**内容类条目在总日志里一律带「【图鉴名】」前缀**（不分日期，取该部 `brandName`），源日志不必手写；工程/产品条目不标。解析格式见 `lib-md.mjs` `parseChangelogMd`。
+- 更新日志：**产品级一份**——`content/更新日志.md`（2026-12-20 双语收缩起**仅中文进入产物与英文视图**；`更新日志-en.md` 仅留档、不再加载），由 `engineering/汇总日志.mjs` 汇总三处**源日志**生成：`content/产品更新日志.md`（项目经理，跨部/版本号）、`engineering/更新日志.md`（引擎工程师）、`content/图鉴/<atlas-id>/更新日志.md`（各部图鉴工程师）。**拼合只读总日志**，切哪部图鉴都是同一份，**产物中也只存一份**（`ATLAS_LIBRARY` 顶层；2026-12-03 起随 B5 日志去重——此前每部各注入一份相同副本，共 5 份。派生项目若回退读各部旧日志且各部不同，仍按部存，见 §三）；`vX.Y.Z` 只出现在总日志的里程碑条目里，源日志只写日期；**内容类条目在总日志里一律带「【图鉴名】」前缀**（不分日期，取该部 `brandName`），源日志不必手写；工程/产品条目不标。解析格式见 `lib-md.mjs` `parseChangelogMd`。
 - 收尾流程（内容线每次交付）：改卡片 → `node engineering/拼合.mjs` → `node engineering/校验.mjs`（0 错误才算完成）。
 
 ## 六、变更记录
 
 | 日期 | 变更 | 原因 |
 |---|---|---|
+| 2026-12-20 | **双语收缩（契约变更）**：§二 `techReq` 改为只由中文 `技术要求` 合入、英文目录仅留档不进入视图；§三 新增双语口径（完整／部分／仅中文）与截止日期 2026-12-20；`KB_TERMS_EN` 改为白名单裁剪字段，英文长文/图解/技术要求不再进入英文视图与产物；英文更新日志停用（split `__changelog` 仅 `zh`，不再生成 `changelog.en.json`）；`mergeTerm` 改为按 `contractEnTerm` 白名单合并并用 `nameZh` 保留中文标题检索；闸门与期望同步（英文检查只覆盖保留板块，允许仅中文回退） | 使用者 2026-12-20 决定执行双语收缩：英文只留界面/导航/按钮与标题/简介/标签/题干选项，其余仅中文并在英文态显示中文＋「该板块仅中文」标注，页顶标注截止日期；不再逐张改 1559 张英文卡，改在构建/模板层过滤 |
 | 2026-12-19 | **整顿批③（工程脚本，非契约变更）**：新增 `engineering/闸门.mjs`（改动分档判闸门：文档档／内容档／引擎档，`--paths`／`--run`）与 `engineering/派工.mjs`（派工现场快照）；`期望.mjs` 导出 `diffFacts`；`AGENTS.md` §8-7／§2.13 改按改动面分档（引擎档仍含四道闸门＋线上回归／线上体检）；`docs/目录结构.md` 登记。字段契约零改动、产物字节零变化、未发布 | 减少重复劳动：改一行文档不再跑全套 800 秒闸门；外派前现场核对一条命令 |
 | 2026-12-19 | **整顿批①（工程脚本，非契约变更）**：新增 `engineering/期望.mjs`＋`期望.json` 作为产物/内容快照期望唯一来源（线上体检／线上回归／回归改读它）；`engineering/体检文档.mjs` ④ 基线锁定改一次性上限；`收尾.mjs` 末尾打印收尾事实块；`docs/目录结构.md` 登记新文件。字段契约零改动，产物字节零变化，未发布 | 减少重复人工：快照期望不再三处手改、文档加字不再抬基线触发动脚本、收尾数字只从一处抄 |
 | 2026-12-19 | **T34 材料技术要求可用化返工验收**：§四补内容返工记录；全量 923 id×中英 1,846 文件、2,911 节／12,991 条（场景 64/653/206；条数 474/947/1159/331）；`技术要求体检` 0 error 0 warning；回归期望 298、线上回归「未注公差」136→167、`线上体检` EXPECT 更新为最终产物；第五轮独立复检 PASS_WITH_FINDINGS（3,976 组合 0 失败、Edge 76 页／157 场景切换／157 剪贴板）；最终 dist 53,725,458 B／`93A4D53F…`、dist-online 32 文件／50,658,232 B；`engineering/体检文档.mjs` baseline 按实上调（检查逻辑未动）；未发布 | T33 独立复检 FAIL 后按使用者批准，按 F1–F6 全量重写并验收；字段契约未动 |

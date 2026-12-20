@@ -56,7 +56,8 @@ function main() {
   const islandEnd = raw.indexOf('</script>', islandStart);
   if (islandEnd < 0) throw new Error('数据岛没有闭合');
   const island = raw.slice(islandStart, islandEnd);
-  if (island.length < 30000000) throw new Error('数据岛长度异常：' + island.length);
+  /* 双语收缩（2026-12-20）：英文分册只保留短字段，数据岛从 ~31M 降到 ~13M 字符；下限改为防损坏的 10M */
+  if (island.length < 10000000) throw new Error('数据岛长度异常：' + island.length);
 
   const libVar = raw.indexOf('var ATLAS_LIBRARY = ');
   if (libVar < 0) throw new Error('找不到 ATLAS_LIBRARY');
@@ -144,9 +145,9 @@ function main() {
       if (hit) defaultChunkUrl[atlas.id] = hit.url;
     }
   }
+  /* 双语收缩（2026-12-20）：更新日志只中文，不再输出英文日志文件 */
   const logs = [
-    { url: 'data/changelog.zh.json', arr: lib.CHANGELOG },
-    { url: 'data/changelog.en.json', arr: lib.CHANGELOG_EN }
+    { url: 'data/changelog.zh.json', arr: lib.CHANGELOG }
   ];
   for (const l of logs) {
     const arr = Array.isArray(l.arr) ? l.arr : [];
@@ -171,7 +172,7 @@ function main() {
   }
   delete lib.CHANGELOG;
   delete lib.CHANGELOG_EN;
-  lib.__changelog = { zh: 'data/changelog.zh.json', en: 'data/changelog.en.json' };
+  lib.__changelog = { zh: 'data/changelog.zh.json' };
   lib.build = { mode: 'split', sourceSha: report.source.sha256Before, sourceBytes: rawBuf.length };
 
   const libText = escapeInlineJson(JSON.stringify(lib));

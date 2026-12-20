@@ -18,8 +18,10 @@ import { readAtlasRegistry, atlasContentDir, selectAtlas, readAtlasConfig, outpu
 import { makeTempDir } from './lib-temp.mjs';
 import { collectSources, mergeEntries, parseBlocks, staleSources } from './汇总日志.mjs';
 import { auditTechReq, attachTechReq, legacyReqIds } from './lib-tech-req.mjs';
+import { loadMergeRules } from './lib-merge.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const MERGE_RULES = loadMergeRules();
 const CONTENT_ROOT = path.join(ROOT, 'content');
 const registry = readAtlasRegistry(CONTENT_ROOT);
 const atlasArgs = process.argv.slice(2).filter(a => a.startsWith('--atlas='));
@@ -177,13 +179,16 @@ if (terms && terms.length){
   else console.log('✓ 往返无损：' + terms.length + ' 条卡片「写出 → 读回」逐字段一致');
 }
 
-/* ①-c 英文分册（可缺）：解析并对照 id——只报告不判负，悬空 id 由引擎 #debug 拦截 */
+/* ①-c 英文分册（可缺）：解析并对照 id——只报告不判负，悬空 id 由引擎 #debug 拦截。
+   双语收缩（2026-12-20）：英文只保留标题/简介/标签/题干与选项；长文与技术要求不再进入英文视图，
+   这里先按母版合并规则同源契约裁剪，后续产物装配与数据岛按裁剪后的英文卡逐卡比对。 */
 try {
-  termsEn = parseKnowledgeDir(path.join(CONTENT_DIR, '知识库-en'), { optional: true, allowStageLess: true, topicOrder: config.TOPICS.map(t => t.id), topicOf });
+  const rawEn = parseKnowledgeDir(path.join(CONTENT_DIR, '知识库-en'), { optional: true, allowStageLess: true, topicOrder: config.TOPICS.map(t => t.id), topicOf });
+  termsEn = rawEn.map(t => MERGE_RULES.contractEnTerm(t));
   if (termsEn.length){
     const zhIds = new Set((terms || []).map(t => t.id));
     const miss = termsEn.filter(t => !zhIds.has(t.id)).map(t => t.id);
-    console.log('✓ 英文分册：' + termsEn.length + ' 条' + (miss.length ? '（⚠ id 不在中文表：' + miss.join(', ') + '）' : ''));
+    console.log('✓ 英文分册：' + termsEn.length + ' 条（双语收缩：仅保留标题/简介/标签/题目题干与选项）' + (miss.length ? '（⚠ id 不在中文表：' + miss.join(', ') + '）' : ''));
   } else {
     console.log('· 英文分册：无（KB_TERMS_EN = null，英文模式回退中文）');
   }
@@ -201,31 +206,32 @@ if (terms && terms.length){
   const trAudit = auditTechReq(CONTENT_DIR, { ids: terms.map(t => t.id), exemptIds: ['overview'] });
   const techApplies = atlas.id === 'mat' || trAudit.zh.exists || trAudit.en.exists;
   if (techApplies){
+    /* 双语收缩（2026-12-20）：技术要求整块仅中文——只把中文技术要求挂到中文词条；
+       英文技术要求目录（技术要求-en）不再进入英文视图，其覆盖缺口不再判负（源文件保留在库内）。 */
     attachTechReq(terms, trAudit.zh.entries);
-    attachTechReq(termsEn, trAudit.en.entries);
     const trStats = trAudit.stats;
-    console.log('· 工程图技术要求：中文 ' + trStats.zhValid + '/' + trStats.expected + '，英文 ' + trStats.enValid + '/' + trStats.expected + '（非 overview 词条）');
+    console.log('· 工程图技术要求：中文 ' + trStats.zhValid + '/' + trStats.expected + '（中文为唯一进入视图的版本；英文源留档 ' + trStats.enValid + '/' + trStats.expected + '，不进英文视图）');
     if (trAudit.errors.length){
       for (const msg of trAudit.errors.slice(0, 30)) console.log('✗ 技术要求：' + msg);
       if (trAudit.errors.length > 30) console.log('  …另有 ' + (trAudit.errors.length - 30) + ' 项');
       fail++;
-    } else if (trStats.zhValid || trStats.enValid){
-      console.log('✓ 技术要求：已到位文件的语法、id 与中英同构有效');
+    } else if (trStats.zhValid){
+      console.log('✓ 技术要求：已到位文件的语法、id 与结构有效');
     }
-    if (trAudit.missingZh.length || trAudit.missingEn.length){
-      const sampleIds = [...new Set(trAudit.missingZh.concat(trAudit.missingEn))].slice(0, 12).join(', ');
-      console.log('⚠ 技术要求覆盖缺口：缺中文 ' + trAudit.missingZh.length + ' 条、缺英文 ' + trAudit.missingEn.length + ' 条（如 ' + sampleIds + ' 等）');
+    if (trAudit.missingZh.length){
+      const sampleIds = trAudit.missingZh.slice(0, 12).join(', ');
+      console.log('⚠ 技术要求覆盖缺口：缺中文 ' + trAudit.missingZh.length + ' 条（如 ' + sampleIds + ' 等）');
       if (STRICT && atlas.id === 'mat'){
-        console.log('✗ --strict：材料图鉴非 overview 的 ' + trStats.expected + ' 条必须全部有 zh+en 技术要求文件'); fail++;
+        console.log('✗ --strict：材料图鉴非 overview 的 ' + trStats.expected + ' 条必须全部有中文技术要求文件'); fail++;
       } else if (atlas.id === 'mat'){
         console.log('  覆盖检查在 --strict 下为硬闸；非严格模式 / 开发阶段先不判失败');
       }
-    } else if (!trAudit.errors.length && trStats.zhValid === trStats.expected && trStats.enValid === trStats.expected){
-      console.log('✓ 技术要求：非 overview 全部 ' + trStats.expected + ' 条 zh+en 覆盖齐全');
+    } else if (!trAudit.errors.length && trStats.zhValid === trStats.expected){
+      console.log('✓ 技术要求：非 overview 全部 ' + trStats.expected + ' 条中文覆盖齐全（英文目录仅留档，不进入英文视图）');
     }
     const legacyTechIds = legacyReqIds(terms);
-    const trCoverageComplete = !trAudit.errors.length && !trAudit.missingZh.length && !trAudit.missingEn.length &&
-      trStats.zhValid === trStats.expected && trStats.enValid === trStats.expected;
+    const trCoverageComplete = !trAudit.errors.length && !trAudit.missingZh.length &&
+      trStats.zhValid === trStats.expected;
     if (legacyTechIds.length){
       const strictLegacy = STRICT && atlas.id === 'mat' && trCoverageComplete;
       console.log((strictLegacy ? '✗' : '⚠') + ' 旧版「工程图技术要求（参考）」仍残留 ' + legacyTechIds.length + ' 张（如 ' + legacyTechIds.slice(0, 8).join(', ') + '）；有新 techReq 的词条详情页已隐藏旧节' +
@@ -283,41 +289,11 @@ if (terms && clLoaded && Array.isArray(changelog)){
   else console.log('✓ 更新日志：' + changelog.length + ' 条，词条引用全部有效');
 }
 
-/* ①-e 更新日志英文（2026-09-29 起 = content/图鉴/<图鉴id>/更新日志-en.md，可选文件）——
-   与中文按「日期 + 同日序号」逐条对齐；对不上中文 / 引用悬空 / 中文残留 = fail；
-   缺条（中文有、英文无）= fail（中英同补是纪律；引擎侧仅回退中文、不报错） */
-let changelogEn = null, clEnLoaded = false;
-try {
-  const clEnFile = fs.existsSync(COLLECTION_LOG_EN) ? COLLECTION_LOG_EN : path.join(CONTENT_DIR, '更新日志-en.md');
-  if (fs.existsSync(clEnFile)){
-    changelogEn = parseChangelogMd(fs.readFileSync(clEnFile, 'utf8'));
-    clEnLoaded = true;
-  }
-} catch (e){ console.log('✗ 更新日志英文解析失败：' + e.message); fail++; }
-
-if (terms && clEnLoaded && Array.isArray(changelogEn)){
-  const enZhCount = {};
-  (Array.isArray(changelog) ? changelog : []).forEach(c => { const d = String((c || {}).date || ''); enZhCount[d] = (enZhCount[d] || 0) + 1; });
-  const enIds = ALL_TERM_IDS;
-  const enCount = {}, badEn = [];
-  let enErr = 0;
-  const CJK = /[\u4e00-\u9fff]/;
-  changelogEn.forEach((c, i) => {
-    const tag = 'EN 第 ' + (i + 1) + ' 条';
-    const d = String((c || {}).date || '');
-    enCount[d] = (enCount[d] || 0) + 1;
-    if (!/^\d{4}-\d{2}-\d{2}$/.test(d)){ badEn.push(tag + ' date'); enErr++; }
-    else if (!enZhCount[d] || enCount[d] > enZhCount[d]){ badEn.push(tag + ' 日期对不上中文：' + d + '（同日第 ' + enCount[d] + ' 条）'); enErr++; }
-    if (!c || !c.title){ badEn.push(tag + ' title'); enErr++; }
-    if (c && Array.isArray(c.terms)){ for (const id of c.terms) if (!enIds.has(id)){ badEn.push(tag + ' ' + id); enErr++; } }
-    if (CJK.test(String((c || {}).title || '') + ' ' + ((c || {}).items || []).join(' '))){ badEn.push(tag + ' 含中文字符'); enErr++; }
-  });
-  let enMissing = 0;
-  for (const d of Object.keys(enZhCount)) if ((enCount[d] || 0) < enZhCount[d]) enMissing++;
-  if (enErr){ console.log('✗ 更新日志英文：' + badEn.slice(0, 6).join('、') + (badEn.length > 6 ? ' 等' : '') + '（对齐/引用/中文残留）'); fail++; }
-  else if (enMissing){ console.log('✗ 更新日志英文：有 ' + enMissing + ' 组日期未对齐中文（缺条；中英需同补）'); fail++; }
-  else console.log('✓ 更新日志英文：' + changelogEn.length + ' 条，与中文逐条对齐、无中文残留');
-}
+/* ①-e 更新日志英文（双语收缩 2026-12-20 起退役）——
+   更新日志归属仅中文板块：英文模式直接显示中文日志并标注「该板块仅中文」；
+   源文件 更新日志-en.md 仅留档，不进入产物、不再作对齐/覆盖硬闸。 */
+let changelogEn = null;
+console.log('· 更新日志英文：双语收缩后更新日志仅中文，不再读取/强制校验英文镜像');
 
 /* ①-f 词条清单闸门（2026-10-02 立，使用者提出「每开一个对话就重新选题、容易失控」）——
    `content/图鉴/<图鉴id>/词条清单.md` 是内容线的**唯一选题依据**：清单里有的才写，清单外的先加行再写。
@@ -1686,9 +1662,14 @@ function headlessFloatGate(){
   const t0zh = (terms || []).find(t => t.topic === 't0');
   if (!t0zh){ console.log('✗ 总览图规范：中文库找不到 topic=t0 的词条'); fail++; }
   else checkOne(t0zh, '中文', false);
+  /* 双语收缩（2026-12-20）：英文视图图解回退中文图——不再校验英文分册的 demo/demoNote 规范 */
   const t0en = (termsEn || []).find(t => t.topic === 't0');
-  if (t0en) checkOne(t0en, '英文', true);
-  else console.log('⏸ 总览图规范（英文）：本图鉴无英文分册，跳过');
+  if (t0en && t0zh){
+    const merged = MERGE_RULES.mergeTerm(t0zh, t0en);
+    const okFallback = merged.demo === t0zh.demo && merged.demoNote === t0zh.demoNote;
+    if (okFallback) console.log('✓ 总览图规范（英文界面）：图解与图注回退中文底卡（仅中文板块）');
+    else { console.log('✗ 总览图规范（英文界面）：英文视图应回退中文图解/图注，实测不一致'); fail++; }
+  } else console.log('· 总览图规范（英文界面）：本图鉴无英文分册，直接显示中文');
 }
 
 /* ③-q 自测答案面（T17 · 2026-12-06 新增，additive；既有断言零改动）
@@ -1830,14 +1811,8 @@ function mergedForPlainLinks(lang){
   for (const t of termsEn) idx.set(t.id, t);
   return zh.map(t => {
     const e = idx.get(t.id);
-    if (!e) return { id: t.id, name: t.name, topic: t.topic, definition: t.definition, scenario: t.scenario };
-    return {
-      id: t.id,
-      name: e.name || t.name,
-      topic: t.topic,
-      definition: (e.definition !== undefined && e.definition !== null) ? e.definition : t.definition,
-      scenario: (e.scenario !== undefined && e.scenario !== null) ? e.scenario : t.scenario
-    };
+    const m = e ? MERGE_RULES.mergeTerm(t, e) : t;
+    return { id: m.id, name: m.name, topic: m.topic, definition: m.definition, scenario: m.scenario };
   });
 }
 function headlessPracticePlainLinks(lang, topicIds){
@@ -2003,36 +1978,9 @@ function t21Merged(lang){
   if (lang !== 'en' || !termsEn.length) return zh;
   const idx = new Map();
   for (const t of termsEn) idx.set(t.id, t);
-  const side = (zs, es) => (zs || []).map((it, i) => {
-    const en = es ? es[i] : null;
-    const o = Object.assign({}, it);
-    if (en){ if (en.text) o.text = en.text; if (en.mock) o.mock = en.mock; }
-    return o;
-  });
-  const items = (zs, es, keys) => (zs || []).map((it, i) => {
-    const en = es ? es[i] : null;
-    const o = Object.assign({}, it);
-    if (en) for (const k of keys) if (en[k] !== undefined && en[k] !== null) o[k] = en[k];
-    return o;
-  });
   return zh.map(z => {
     const e = idx.get(z.id);
-    if (!e) return z;
-    const o = Object.assign({}, z);
-    for (const k of ['name', 'scenario', 'definition', 'defNote', 'demoAnswer', 'demoNote', 'sections',
-      'confusions', 'quiz', 'aiPrompt', 'next', 'refs', 'prereqs', 'aliases']){
-      if (e[k] !== undefined && e[k] !== null) o[k] = e[k];
-    }
-    if (e.usage && z.usage) o.usage = { do: side(z.usage.do, e.usage.do), dont: side(z.usage.dont, e.usage.dont) };
-    if (e.variants && z.variants) o.variants = items(z.variants, e.variants, ['name', 'nameEn', 'desc', 'mock']);
-    if (e.flow && z.flow && z.flow.steps){
-      const f = Object.assign({}, z.flow);
-      f.steps = items(z.flow.steps, e.flow.steps, ['tag', 'sub', 'mock']);
-      if (e.flow.title) f.title = e.flow.title;
-      if (e.flow.note) f.note = e.flow.note;
-      o.flow = f;
-    }
-    return o;
+    return e ? MERGE_RULES.mergeTerm(z, e) : z;
   });
 }
 function headlessDetailLinks(lang, ids){
