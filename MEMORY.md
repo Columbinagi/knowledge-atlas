@@ -1035,11 +1035,11 @@ T25 代验收时执行方交付单不在本包，PM 在主对话里亲手把线�
 
 ## 271. 云端协作准备：GitHub 主仓（后改公开） · 文档脱敏 · MIT 许可证 · Git 协作规则（2026-12-20）
 
-1. **触发与范围**：使用者要求在接入云端协作前完成六件准备：确认/初始化 Git（`main`）、清理并忽略依赖/构建/缓存/`.env`/密钥、检查脱敏 `AGENTS/USER/MEMORY/SOUL` 并更新本文至当前状态、在 `AGENTS.md` 补 Git 协作规则、建 GitHub 私有仓库并推送、汇报仓库地址/分支/提交号/技术栈/启动方式。产品源、站点产物与发布状态零改动；未发布。
+1. **触发与范围**：使用者要求在接入云端协作前完成六件准备：确认/初始化 Git（`main`）、清理并忽略依赖/构建/缓存/`.env`/密钥、检查脱敏 `AGENTS/USER/MEMORY/SOUL` 并更新本文至当前状态、在 `AGENTS.md` 补 Git 协作规则、建 GitHub 私有仓库并推送、汇报仓库地址/分支/提交号/技术栈/启动方式。产品源、站点产物与发布状态零改动；未发布。［历史注］私有仓库口径已废，已被 GitHub 公开主仓取代（现行见 AGENTS.md §2-11）。
 2. **Git 基线与历史净化**：进场为本地仓库 `main`（9 个本地提交、无远端）。旧历史提交含旧版 `USER.md` 的个人信息与本机路径，直接推上云会保留隐私；处置：在清理后的工作树生成单一初始提交作为云端基线（`main`），旧历史原样保存在本地分支 `backup/pre-cloud`（不推远端，可随时恢复）。
 3. **清理与忽略**：删除根目录工具缓存 `.screenshots/`（空壳，Node fs）；`.trae-*` 不存在；`.gitignore` 补 `node_modules/`、`__pycache__/`、`.env`/`.env.*`（放行 `.env.example`）、`*.pem`/`*.key`/`*.p12`/`*.pfx`/`*.crt`/`*.cer`/`*.keystore`、`.cache/` 等缓存目录与 `.idea/`/`.vscode/`/`.trae-*/`。密钥扫描 0 命中。
 4. **脱敏**：`AGENTS.md` 去掉带本机用户名的 Windows 路径；`USER.md` 去掉年龄/学校/公司名与本机根目录；`MEMORY.md` 去掉本机绝对路径、旧本机占位身份名、内部用户编号（`m` 开头四位编号），历史条目只替换隐私串、不改事实；`SOUL.md` 检查无本机路径与隐私，未改。同步脱敏 `docs/plans/` 7 份归档中的本机用户目录路径、`engineering/工程线台账.md` 旧临时区路径、`template-export/交付说明.md` 敏感词清单、`.workbuddy/memory/2026-12-19.md` 用户编号。
-5. **Git 协作规则落地**：`AGENTS.md` 新增 §2.18（开工前拉主分支 / 改动只进功能分支 / 完成即推送 / 合并后本地拉取 / 上线打 tag 且部署只认 tag）；§2-11 发布口径补「验收通过后打附注 tag `vX.Y.Z`，部署只认该 tag 提交」；外部依赖登记 GitHub 行改为私有仓库；`README.md` 更新远端说明。
+5. **Git 协作规则落地**：`AGENTS.md` 新增 §2.18（开工前拉主分支 / 改动只进功能分支 / 完成即推送 / 合并后本地拉取 / 上线打 tag 且部署只认 tag）；§2-11 发布口径补「验收通过后打附注 tag `vX.Y.Z`，部署只认该 tag 提交」；外部依赖登记 GitHub 行改为私有仓库；`README.md` 更新远端说明。［历史注］私有仓库口径已废，已被 GitHub 公开主仓取代（现行见 AGENTS.md §2-11）。
 6. **GitHub 主仓与公开**：`https://github.com/Columbinagi/knowledge-atlas`（2026-12-20 建为 private，同日按使用者要求改 **public**；默认分支 `main`）。按使用者确认删除原公开示例仓（v0.1.2 示例包，本地 zip 留档）；同日按使用者确认再删 `glossary-atlas-template`、`project-bootstrap`、`motor-enterprise-flow` 三个旧仓，GitHub 上只保留本主仓。新增根 `LICENSE`（MIT，© 2026 Columbinagi，GitHub 账号名），README 许可证节同步；`engineering/体检文档.mjs` 根目录白名单登记 `LICENSE`，`docs/目录结构.md` 同步。Trae CN 内置 GitHub 连接器 OAuth 回调深链被路由到空白 IDE 窗口、MCP 保持 `stopped`（连接器 bug），改用浏览器＋临时 Classic PAT（用后在 GitHub 页面删除、不入库）完成；本地干净基线已推送 `main`（最终提交号见交付汇报）。
 7. **pstack 归属**：项目自带技能仅 3 个（`skills/`：term-card-draft / term-card-publish / 外派派工）；pstack（poteto-mode）装在本机全局 `~/.agents/skills/`（源 `github.com/cursor/plugins`，本地仓库 `~/Projects/pstack`），未复制进项目。云端协作时给 super agent 该 GitHub 链接并按需安装；本地升级按 `~/.agents/skills/pstack/SKILL.md` 的 `git pull` ＋复制步骤，项目内只保留已吸收进 `AGENTS.md`／`SOUL.md` 的中文条款。
 8. **校验**：文档档闸门（`体检文档.mjs` ＋ `期望.mjs --check`）通过；未发布，站点与 `publish/README.md` 未动。
