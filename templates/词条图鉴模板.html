@@ -316,6 +316,12 @@ body.is-home .atlas-stack .atlas-layer[data-depth="4"]{--rot:-23.5deg}
    参考站实测：导航项悬停 #fafafa、当前项 #f4f4f5，都是底色块、没有下划线 —— 照此改。
    这样「下划线」只表示品牌可点，不再与"你在哪一页"混淆。 */
 .nav-links a.current{background:var(--bg-hover);color:var(--text);font-weight:650}
+/* 批次3（2026-12-28）·更新日志未读红点：绝对定位在链接文字右上角，不占布局（不改导航高度 / 间距）。
+   文字包一层 .nav-lbl 作定位参照（只在「有未读」时才渲染这层），红点 7px；
+   语义走 role=img + aria-label / title，不靠颜色；窄屏在链接自身内边距里，不外溢。 */
+.nav-links a .nav-lbl{position:relative;display:inline-block}
+.nav-links a .cl-unread{position:absolute;top:-3px;right:-6px;width:7px;height:7px;border-radius:50%;
+  background:var(--red);box-shadow:0 0 0 1.5px var(--bg);pointer-events:none}
 .nav-search{margin-left:auto;display:flex;align-items:center;gap:10px;flex:0 1 380px;min-width:0;height:36px;
   border:1px solid var(--border);border-radius:999px;padding:0 16px;
   background:color-mix(in srgb, var(--surface) 94%, transparent);
@@ -606,6 +612,22 @@ body.is-term .main{max-width:var(--detail-max);margin:0 auto;padding:28px 32px 0
 /* v4.1：分节标题英文副题（CATEGORIES[].nameEn 有值才渲染，分隔点由 CSS 补） */
 .cat-section h2 .sec-en{font-style:normal;font-size:13px;font-weight:400;color:var(--text-3)}
 .cat-section h2 .sec-en:before{content:"· ";color:var(--text-3)}
+/* 批次3（2026-12-28）·分类小节锚点复制：按钮跟在标题末尾，不换行、不撑高标题行（不改编排）。
+   视觉是小胶囊（.sec-copy-txt，22px 高 < 标题行高）；按钮本体是 44px 高的透明热区，上下各 −11px
+   外边距抵消，标题行的外框高度与原来一致（align-self:center 居中的是外边距盒，圆心不变）。
+   为什么不用 ::before 外扩：线上体检 B8 量的是控件自身的 getBoundingClientRect，伪元素不算数
+   （首版 66×22 判 FAIL）；真实元素盒才能让自动化与读屏都拿到 44×44。
+   焦点环必须画在按钮本体上：校验 ③-l 量的是控件自身的计算环（solid 2px ＋品牌色），画在内层 span
+   会让按钮退回浏览器默认环（首版 5 部各判 1 项失败）。 */
+.cat-section h2 .sec-copy{position:relative;flex:none;align-self:center;margin:-11px 0 -11px 2px;padding:0;
+  min-width:44px;height:44px;border:0;background:transparent;display:flex;align-items:center;justify-content:center;
+  font:inherit;cursor:pointer}
+.cat-section h2 .sec-copy .sec-copy-txt{display:inline-flex;align-items:center;padding:1px 8px;
+  border:1px solid var(--border);border-radius:999px;background:var(--bg-soft);color:var(--text-3);
+  font-size:12px;font-weight:400;line-height:18px;letter-spacing:0;white-space:nowrap}
+.cat-section h2 .sec-copy:hover .sec-copy-txt{background:var(--bg-hover);color:var(--text-2)}
+.cat-section h2 .sec-copy:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.cat-section h2 .sec-copy.is-done .sec-copy-txt{color:var(--green-deep);border-color:var(--green-border);background:var(--green-chip-bg)}
 .card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--card-gap)}
 /* 2026-11-05：分节只有 1 张卡时，原先是 3 列网格里的 1/3 宽，右侧留一大片空白（使用者反馈「宽度不一样」）。
    单卡改单列 + 居中限宽，读起来是"只有一条"，而不是"缺了两条"。 */
@@ -3701,6 +3723,9 @@ var I18N_EN = {
   changeTopic: 'Switch topic', backToList: 'Back to topic list',
   prevTerm: 'Previous: {n}', nextTerm: 'Next: {n}',
   copyMd: 'Copy as Markdown', copiedMd: 'Copied as Markdown', copied: 'Copied',
+  /* 批次3（2026-12-28）：更新日志未读红点 + 分类小节锚点复制 */
+  clUnread: 'Unread updates',
+  secCopy: 'Copy link', secCopyAria: 'Copy section link', secCopied: 'Copied',
   copyFail: 'Copy failed — please select the text manually',
   copyWord: 'Copy', quizAgain: 'Try again',
   /* 双语收缩（2026-12-20）：技术要求整块仅中文（模块内的标题/按钮/场景标签不再走英文表）；
@@ -4258,7 +4283,7 @@ function kbNeedOfHash(raw, forcedLang){
   for (var i = 0; i < parts.length; i++){
     var p = parts[i];
     if (p === 'debug') debug = true;
-    else if (!p || /^q=/.test(p) || /^lang=/.test(p)) continue;
+    else if (!p || /^q=/.test(p) || /^lang=/.test(p) || /^sec=/.test(p)) continue;   /* 批次3：sec= 不参与备块判定 */
     else rest.push(p);
   }
   var body = rest.join('&');
@@ -4357,7 +4382,7 @@ function kbViewSig(raw){
   var route = splitAtlasHash(raw || '');
   var parts = route.body.split('&'), body = [];
   for (var i = 0; i < parts.length; i++){
-    if (!parts[i] || /^lang=/.test(parts[i])) continue;
+    if (!parts[i] || /^lang=/.test(parts[i]) || /^sec=/.test(parts[i])) continue;   /* 批次3：sec= 不算视图变化 */
     body.push(parts[i]);
   }
   return (route.explicit ? route.id : '') + '|' + body.join('&');
@@ -5616,16 +5641,102 @@ function cardHtml(t, idx){
   '</article>';
 }
 
-/* v4.1：可选英文副题（CATEGORIES[].nameEn）+ data-catsec（供侧栏 scrollspy 定位） */
+/* v4.1：可选英文副题（CATEGORIES[].nameEn）+ data-catsec（供侧栏 scrollspy 定位）
+   批次3（2026-12-28）：带锚点 id 的分节在标题末尾加「复制链接」按钮（见 secShareUrl 的 URL 口径）。 */
 function sectionHtml(title, list, anchorId, titleEn, catKey){
   if (!list.length) return '';
   var cards = '';
   for (var i = 0; i < list.length; i++) cards += cardHtml(list[i], i);
+  var copyBtn = '';
+  if (anchorId){
+    var copyTip = ts('secCopyAria', '复制本节链接');
+    copyBtn = '<button type="button" class="sec-copy" data-seccopy="' + esc(anchorId) + '"' +
+      ' aria-label="' + esc(copyTip) + '" title="' + esc(copyTip) + '">' +
+      '<span class="sec-copy-txt">' + esc(ts('secCopy', '复制链接')) + '</span></button>';
+  }
   return '<section class="cat-section"' + (anchorId ? ' id="' + anchorId + '"' : '') +
     (catKey ? ' data-catsec="' + esc(catKey) + '"' : '') +
     '><h2>' + esc(title) + (titleEn ? '<em class="sec-en">' + esc(titleEn) + '</em>' : '') +
-    '<span class="cnt">' + ts('termsUnit', list.length + ' 个词条', { n: list.length }) + '</span></h2>' +
+    '<span class="cnt">' + ts('termsUnit', list.length + ' 个词条', { n: list.length }) + '</span>' + copyBtn + '</h2>' +
     '<div class="card-grid' + (list.length === 2 ? ' pair' : (list.length === 1 ? ' single' : '')) + '">' + cards + '</div></section>';
+}
+
+/* ==================== 批次3（2026-12-28）·分类小节锚点复制 ====================
+   URL 口径（复合 hash）：#<当前视图体>&atlas=<id>&lang=<lg>&sec=<小节锚点 id>
+   · 为什么不复制裸 #cat-x：裸锚点不含路由（atlas / topic / lang），打开后落回默认视图；
+     且 isAtlasViewHash 判它不是视图哈希，hashchange 直接早退、不重渲。
+   · 为什么不用查询参数：本引擎的路由全在 hash 上，?sec= 会让「同一份地址两种状态」，刷新与分享都不稳。
+   · sec= 不是视图路由：parseHash / kbNeedOfHash / kbViewSig 都把它剥掉，视图判定不受影响。
+   · 打开后由 paint() 消费 pendingSec 滚到该小节；地址栏保留 sec=（可再次复制）。 */
+var pendingSec = '';
+function secParamOf(raw){
+  var m = String(raw || '').match(/[#&]sec=([^&]+)/);
+  if (!m) return '';
+  try { return decodeURIComponent(m[1]); } catch (e){ return m[1]; }
+}
+function hashWithSec(hash, secId){
+  var parts = String(hash || '').replace(/^#/, '').split('&'), body = [];
+  for (var i = 0; i < parts.length; i++){
+    if (parts[i] && !/^sec=/.test(parts[i])) body.push(parts[i]);
+  }
+  return '#' + body.concat(['sec=' + encodeURIComponent(secId)]).join('&');
+}
+function secShareUrl(anchorId){
+  if (!anchorId) return '';
+  /* 路由按当前 state 重算（hashOf 含 atlas / topic / lang / q / debug），再挂上小节锚点 */
+  return String(location.href || '').split('#')[0] + hashWithSec(hashOf(), anchorId);
+}
+function secCopyDone(btn){
+  if (!btn) return;
+  var txt = btn.querySelector('.sec-copy-txt');
+  if (txt) txt.textContent = ts('secCopied', '已复制');
+  btn.classList.add('is-done');
+  if (btn._secTimer) clearTimeout(btn._secTimer);
+  btn._secTimer = setTimeout(function(){
+    if (txt) txt.textContent = ts('secCopy', '复制链接');
+    btn.classList.remove('is-done');
+    btn._secTimer = 0;
+  }, 1500);
+}
+function copySecLink(anchorId, btn){
+  if (!anchorId) return;
+  var url = secShareUrl(anchorId);
+  /* 失败一律静默降级：不提示、不报错、不跳页（复制本就是锦上添花） */
+  function legacy(){
+    var ta = document.createElement('textarea');
+    ta.value = url;
+    ta.setAttribute('readonly', 'readonly');
+    ta.style.cssText = 'position:fixed;top:0;left:0;opacity:0';
+    document.body.appendChild(ta);
+    var ok = false;
+    try { ta.select(); ok = !!document.execCommand('copy'); } catch (e){ ok = false; }
+    document.body.removeChild(ta);
+    if (ok) secCopyDone(btn);
+    else { try { if (btn) btn.focus({ preventScroll: true }); } catch (e){} }
+  }
+  if (navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(url).then(function(){ secCopyDone(btn); }, legacy);
+  } else legacy();
+}
+/* 深链带来的小节锚点：渲染后滚到该小节（scroll-margin-top 保证不被钉顶导航遮住）。
+   分节是分帧补进来的（appendSectionsProgressive），所以要等目标出现；列表重渲即作废。
+   落位后再补两刀（各 60ms）：① 同文档改 hash 时，浏览器对「无匹配 fragment」会把页面滚回顶部，
+   正好压在我们这次滚动上；② ≥1101px 的卡片走 content-visibility:auto，首帧后高度会从估算变真实。 */
+function scrollToSecAnchor(id){
+  if (!id) return;
+  var token = listRenderToken, tries = 0, hits = 0;
+  (function attempt(){
+    if (token !== listRenderToken) return;      /* 列表已重渲：这次锚点作废 */
+    var sec = document.getElementById(id);
+    if (sec){
+      sec.scrollIntoView({ behavior: 'auto', block: 'start' });
+      if (++hits >= 3) return;
+      setTimeout(attempt, 60);
+      return;
+    }
+    if (hits > 0 || ++tries > 60) return;       /* 出现过又消失＝列表换了；一直没出现＝静默放弃 */
+    setTimeout(attempt, 16);
+  })();
 }
 
 /* ==================== 2026-11-29 五部总览独立页（t0 页面级总览）====================
@@ -8081,6 +8192,8 @@ function parseHash(){
   var parts = route.body.split('&'), rest = [], lang = state.lang;
   state.debug = false;
   state.q = '';
+  /* 批次3：小节锚点 sec= 不进视图体（rest），只记给 paint() 渲染后消费一次 */
+  pendingSec = '';
   for (var i = 0; i < parts.length; i++){
     var part = parts[i];
     if (part === 'debug') state.debug = true;
@@ -8088,6 +8201,8 @@ function parseHash(){
       try { state.q = decodeURIComponent(part.slice(2)); } catch (e){ state.q = part.slice(2); }
     } else if (/^lang=/.test(part)){
       if (/^lang=(en|zh)$/.test(part)) lang = part.slice(5);
+    } else if (/^sec=/.test(part)){
+      pendingSec = secParamOf('&' + part);
     } else if (part) rest.push(part);
   }
   setLang(lang);
@@ -8905,6 +9020,9 @@ function paint(){
   if (!state.home) renderSideNav();
   syncNavCurrent();         /* v5（任务书①）：顶栏 current 跟随视图 */
   syncTermsNav();           /* 2026-11-24：顶栏「词条」的 href / data-topic 跟随当前视图（切库过渡里会先烘一版旧值） */
+  /* 批次3（2026-12-28）：打开更新日志即写入已读日期；红点状态真的翻转时才重渲导航 */
+  if (state.changelog) clMarkRead();
+  syncClUnreadDot();
   /* v5（2026-09-26 使用者反馈）：changelog 是页面级视图——body 挂 is-changelog 后整页隐藏侧栏、主区居中。
      v5（2026-09-27 体验批次）：自测 / 对比同为页面级视图，复用同一整页形态（任务书拍板） */
   document.body.classList.toggle('is-home', !!state.home);
@@ -8999,6 +9117,13 @@ function paint(){
       pendingCatGoto = null;
       if (psec) psec.scrollIntoView({ behavior: 'smooth', block: 'start' });
     }
+    /* 批次3：深链带来的小节锚点——渲染后滚到该小节。
+       只在地址栏仍带这个 sec= 且当前是普通列表视图时消费，避免陈旧值在别的视图里误触发。 */
+    if (pendingSec){
+      var secId = pendingSec;
+      pendingSec = '';
+      if (!ovPage && !state.q && !state.favOnly && secParamOf(location.hash) === secId) scrollToSecAnchor(secId);
+    }
     if (returnFocusId){
       /* v4：卡片标题已是链接，焦点要落在链接上（卡片本身不可聚焦） */
       var fc = el('topicView').querySelector('[data-card="' + returnFocusId + '"] .card-link');
@@ -9046,6 +9171,11 @@ function paint(){
   /* v5（2026-10-08 续 16 修复·F3-lite）：记下「这一屏是什么视图」，供下次进词条时当返回目标 */
   lastRenderedHash = hashOf();
   if (!location.hash || isAtlasViewHash(location.hash)){
+    /* 批次3：地址栏保留小节锚点 sec=（仅普通列表视图），保证「打开后仍可再次复制」；
+       其余视图一律按 hashOf() 归一，不把锚点带进详情 / 日志 / 自测 / 搜索的地址。 */
+    var keepSec = (!state.term && !state.home && !state.changelog && !state.practice && !state.compare &&
+      !state.favOnly && !state.q) ? secParamOf(location.hash) : '';
+    if (keepSec) lastRenderedHash = hashWithSec(lastRenderedHash, keepSec);
     try { history.replaceState(null, '', lastRenderedHash); } catch (e){}
     routedHash = location.hash;
   }
@@ -9258,6 +9388,11 @@ function bindEvents(){
         var tocRes = tocParts();
         var tocNode = tocRes ? tocRes.nodes[parseInt(ds.toc, 10)] : null;
         if (tocNode) scrollToTocNode(tocNode);
+        return;
+      }
+      if (ds.seccopy){                   /* 批次3（2026-12-28）：复制本节链接（完整 URL：路由 + 小节锚点） */
+        ev.stopPropagation();
+        copySecLink(ds.seccopy, node);
         return;
       }
       if (ds.catgoto){                   /* v4.1：侧栏分类目录，平滑滚动到对应分节 */
@@ -10400,6 +10535,61 @@ function syncNavCurrent(){
 }
 /* v5（2026-09-28 工程线体检 D2 修复）：顶栏导航渲染独立成函数——initShell 首渲、applyLangDom 切语言重渲共用。
    label 走 NAV_LABEL_EN 对照（缺则回退中文）；渲染后同步 current 高亮（重渲会清掉旧类名） */
+/* ==================== 批次3（2026-12-28）·更新日志未读红点 ====================
+   口径：CHANGELOG 最新条目日期 > 本机已读日期（localStorage kbtpl_cl_read_v1）⇒ 显示红点。
+   · 首次访问没有已读记录：以当前最新条目为基线写入，不显示红点；之后有新条目才显示。
+   · 打开 #changelog 即写入已读日期，红点消失；刷新后不再出现。
+   · 日期口径与 #debug 自检一致（clDateRx = YYYY-MM-DD），取全量条目里的最大值，不猜顺序。
+   · 拆包版优先读构建期注入的 ATLAS_LIBRARY.__changelog.latest（线上构建.mjs 写入），
+     首屏不为了红点把整份日志拉进来；单文件版没有注入值时从 CHANGELOG 数组现算。
+   · localStorage 不可用（隐私模式 / 被禁用）时静默降级：不显示红点、不报错。 */
+var CL_READ_KEY = 'kbtpl_cl_read_v1';
+var clDateRx = /^\d{4}-\d{2}-\d{2}$/;
+function clLatestDate(){
+  var inj = (ATLAS_LIBRARY && ATLAS_LIBRARY.__changelog && ATLAS_LIBRARY.__changelog.latest) || '';
+  if (clDateRx.test(inj)) return inj;
+  var list = (typeof CHANGELOG !== 'undefined' && CHANGELOG instanceof Array) ? CHANGELOG : [];
+  var best = '';
+  for (var i = 0; i < list.length; i++){
+    var d = String((list[i] || {}).date || '');
+    if (clDateRx.test(d) && d > best) best = d;
+  }
+  return best;
+}
+function clReadDate(){
+  try {
+    var v = localStorage.getItem(CL_READ_KEY) || '';
+    return clDateRx.test(v) ? v : '';
+  } catch (e){ return ''; }
+}
+function clMarkRead(){
+  var latest = clLatestDate();
+  if (!latest) return;
+  try { localStorage.setItem(CL_READ_KEY, latest); } catch (e){ /* 静默降级 */ }
+}
+function clHasUnread(){
+  var latest = clLatestDate();
+  if (!latest) return false;                    /* 没有可比较的日期：不显示 */
+  var read = clReadDate();
+  if (!read){ clMarkRead(); return false; }     /* 首次访问：以当前最新条目为基线 */
+  return latest > read;
+}
+function clNavLabelHtml(label){
+  if (state.changelog || !clHasUnread()) return esc(label);   /* 更新日志视图内不显示 */
+  var tip = esc(ts('clUnread', '有未读更新'));
+  return '<span class="nav-lbl">' + esc(label) +
+    '<i class="cl-unread" role="img" aria-label="' + tip + '" title="' + tip + '"></i></span>';
+}
+/* 只在红点状态真的翻转时重渲导航（其余时候一个 DOM 都不动） */
+function syncClUnreadDot(){
+  var box = el('navLinks');
+  if (!box) return;
+  var a = box.querySelector('a[data-nav="changelog"]');
+  if (!a) return;
+  var has = !!a.querySelector('.cl-unread');
+  var want = !state.changelog && clHasUnread();
+  if (has !== want) renderNavLinks();
+}
 function renderNavLinks(){
   var links = '';
   for (var i = 0; i < (SITE_META.navLinks || []).length; i++){
@@ -10412,6 +10602,8 @@ function renderNavLinks(){
        属性只参与首页过滤，不改其他视图的渲染结果。 */
     var navKind = !l.href ? 'terms'
       : (l.href.indexOf('#changelog') === 0 ? 'changelog' : (l.href.indexOf('#practice') === 0 ? 'practice' : 'page'));
+    /* 批次3：只有「更新日志」这一项可能带未读红点 */
+    var labelHtml = navKind === 'changelog' ? clNavLabelHtml(label) : esc(label);
     if (l.href){
       /* v5（2026-09-26 任务书①）：data-topic 只挂 #topic= 开头的链接——它们靠主题委托切换；
          #changelog 等页面级路由不带它，走原生 hash 导航（否则会被上面的主题委托拦下，链接失效） */
@@ -10419,9 +10611,9 @@ function renderNavLinks(){
       links += '<a' + cls + ' data-nav="' + navKind + '" href="' + esc(l.href) + '"' +
         (isTopicLink ? ' data-topic="' + esc(state.topic) + '"' : '') +
         (l.external || /^https?:/i.test(l.href) ? ' target="_blank" rel="noopener noreferrer"' : '') +
-        '>' + esc(label) + '</a>';
+        '>' + labelHtml + '</a>';
     } else {
-      links += '<a' + cls + ' data-nav="' + navKind + '" href="' + esc(termsNavHref()) + '" data-topic="' + esc(termsNavTarget()) + '">' + esc(label) + '</a>';
+      links += '<a' + cls + ' data-nav="' + navKind + '" href="' + esc(termsNavHref()) + '" data-topic="' + esc(termsNavTarget()) + '">' + labelHtml + '</a>';
     }
   }
   el('navLinks').innerHTML = links;

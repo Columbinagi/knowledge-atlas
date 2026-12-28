@@ -155,6 +155,14 @@ function main() {
     fs.writeFileSync(file, JSON.stringify(arr), 'utf8');
     report.changelogs.push({ url: l.url, items: arr.length, bytes: fs.statSync(file).size });
   }
+  /* 批次3（2026-12-28）：构建期注入「最新条目日期」——首页 / 词条页的未读红点据此判断，
+     不必为了红点把整份日志拖进首屏（母版优先读 __changelog.latest，缺失才回退现算 CHANGELOG）。
+     口径与母版一致：只认 YYYY-MM-DD，取全量条目里的最大值（不猜顺序）。 */
+  const logLatest = (Array.isArray(lib.CHANGELOG) ? lib.CHANGELOG : [])
+    .map(c => String((c || {}).date || ''))
+    .filter(d => /^\d{4}-\d{2}-\d{2}$/.test(d))
+    .sort()
+    .pop() || '';
 
   /* ---------- 6. 壳：清空数据岛 + 移除四字段/顶层日志 + 注入 __manifest/__chunks/build ---------- */
   verifySamples(lib, island, chunksByAtlas, enIndexByAtlas);   /* 抽样必须在移除字段前跑 */
@@ -172,7 +180,7 @@ function main() {
   }
   delete lib.CHANGELOG;
   delete lib.CHANGELOG_EN;
-  lib.__changelog = { zh: 'data/changelog.zh.json' };
+  lib.__changelog = { zh: 'data/changelog.zh.json', latest: logLatest };
   lib.build = { mode: 'split', sourceSha: report.source.sha256Before, sourceBytes: rawBuf.length };
 
   const libText = escapeInlineJson(JSON.stringify(lib));

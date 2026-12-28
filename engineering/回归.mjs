@@ -50,7 +50,7 @@ const optValue = name => {
   const hit = argv.find(a => a.startsWith('--' + name + '='));
   return hit ? hit.slice(name.length + 3) : '';
 };
-const GROUPS = ['A', 'B', 'C', 'D', 'E', 'F', 'H', 'I', 'T', 'U'];
+const GROUPS = ['A', 'B', 'C', 'D', 'E', 'F', 'H', 'I', 'T', 'U', 'V'];
 const ONLY = new Set((optValue('only') || '').toUpperCase().split(',').map(s => s.trim()).filter(Boolean));
 const badGroup = [...ONLY].find(g => !GROUPS.includes(g));
 if (badGroup) {
@@ -2310,6 +2310,139 @@ async function groupT(browser) {
   eq('T', '条目合计等于期望表 items', zs.items3 * 3 + zs.items4 * 4 + zs.items5 * 5 + zs.items6 * 6, S.items);
 }
 
+/* V · v1.12.0 批次3（2026-12-28）：更新日志未读红点（出现 / 消失）＋分类小节锚点复制（round-trip）
+   夹具自带一条 2026-11-08 的日志条目，单文件版上验两件事；线上拆包版（构建期注入 __changelog.latest）
+   由 engineering/线上体检.mjs 的 A9 覆盖。 */
+async function groupV(browser, sites) {
+  if (!wantGroup('V')) return;
+  console.log('\n[V] 未读红点（出现 / 消失）与小节锚点复制（round-trip）');
+  const site = sites[sites.length - 1];
+  const base = pathToFileURL(site.file).href;
+  const CL_LINK = "#navLinks a[data-nav='changelog']";
+  const DOT = CL_LINK + ' .cl-unread';
+  const BTN = "button.sec-copy[data-seccopy='cat-ca1']";
+  const page = await browser.newPage(base + '#topic=ta1&atlas=alp&lang=zh', 'V');
+  try {
+    /* —— A：未读红点 —— */
+    /* 首访：清掉已读记录后冷开 → 以当前最新条目为基线，不显示红点 */
+    await page.clearStorage();
+    await page.reloadWithHash('#topic=ta1&atlas=alp&lang=zh', 'V/首访');
+    eq('V', '首访：无已读记录时不显示红点', await page.waitSoft('!!document.querySelector("' + DOT + '")', 1200), false);
+    eq('V', '首访：已读基线 = 最新条目日期', await page.evalRaw('localStorage.getItem("kbtpl_cl_read_v1")'), '2026-11-08');
+
+    /* 有新条目：把已读日期改旧 → 冷开出现红点（aria-label / title 齐全，不靠颜色） */
+    await page.evalRaw('localStorage.setItem("kbtpl_cl_read_v1","2026-01-01")');
+    await page.reloadWithHash('#topic=ta1&atlas=alp&lang=zh', 'V/未读');
+    const dotShown = await page.waitSoft('!!document.querySelector("' + DOT + '")', 5000);
+    check(nextId('V'), '未读：红点出现', dotShown, dotShown ? '' : '5 秒内没等到 .cl-unread');
+    if (dotShown) {
+      eq('V', '未读：红点 aria-label（中文）', await page.evalRaw('document.querySelector("' + DOT + '").getAttribute("aria-label")'), '有未读更新');
+      /* 引擎把 title 统一收进 data-tip（全站自绘提示），所以提示文字取 title 或 data-tip */
+      eq('V', '未读：红点提示文字（title→data-tip）',
+        await page.evalRaw('(function(){var d=document.querySelector("' + DOT + '");return d.getAttribute("title")||d.getAttribute("data-tip")||"";})()'),
+        '有未读更新');
+      const geo = await page.evalJson('(function(){var d=document.querySelector("' + DOT + '"),r=d.getBoundingClientRect(),cs=getComputedStyle(d);'
+        + 'var a=d.closest("a"),o=document.querySelector("#navLinks a[data-nav=\'practice\']");'
+        + 'return {w:Math.round(r.width*100)/100,h:Math.round(r.height*100)/100,pos:cs.position,'
+        + 'linkH:a.getBoundingClientRect().height,otherH:o?o.getBoundingClientRect().height:0};})()');
+      check(nextId('V'), '未读：红点 6–8px', geo.w >= 6 && geo.w <= 8 && geo.h >= 6 && geo.h <= 8, geo.w + '×' + geo.h);
+      eq('V', '未读：红点绝对定位（不占导航布局）', geo.pos, 'absolute');
+      check(nextId('V'), '未读：导航项高度不变（与相邻项一致）', Math.abs(geo.linkH - geo.otherH) <= 1,
+        geo.linkH + ' vs ' + geo.otherH);
+    }
+
+    /* 英文界面同样生效 */
+    await page.reloadWithHash('#topic=ta1&atlas=alp&lang=en', 'V/未读英文');
+    const enDot = await page.waitSoft('!!document.querySelector("' + DOT + '")', 5000);
+    check(nextId('V'), '未读（英文界面）：红点出现', enDot, enDot ? '' : '5 秒内没等到 .cl-unread');
+    if (enDot) eq('V', '未读（英文界面）：aria-label', await page.evalRaw('document.querySelector("' + DOT + '").getAttribute("aria-label")'), 'Unread updates');
+
+    /* 窄屏不溢出（红点落在链接自身内边距里） */
+    await page.viewport(320, VIEW_H, false);
+    await page.reloadWithHash('#topic=ta1&atlas=alp&lang=zh', 'V/窄屏');
+    await page.waitSoft('!!document.querySelector("' + DOT + '")', 5000);
+    const ov = await page.evalJson(EX_OVERFLOW);
+    check(nextId('V'), '窄屏 320：带红点无横向溢出', ov.scroll <= ov.client, JSON.stringify(ov));
+    await page.clearViewport();
+
+    /* 打开 #changelog → 写入已读、红点消失；刷新后不再出现 */
+    await page.reloadWithHash('#changelog&lang=zh', 'V/日志');
+    const dotGone = await page.waitSoft('!document.querySelector("' + DOT + '")', 5000);
+    check(nextId('V'), '打开更新日志：红点消失', dotGone, dotGone ? '' : '红点仍在');
+    eq('V', '打开更新日志：已读日期 = 最新条目日期', await page.evalRaw('localStorage.getItem("kbtpl_cl_read_v1")'), '2026-11-08');
+    await page.reloadWithHash('#topic=ta1&atlas=alp&lang=zh', 'V/读后');
+    eq('V', '读后冷开：红点不再出现', await page.waitSoft('!!document.querySelector("' + DOT + '")', 1200), false);
+  } finally {
+    await page.send('Target.closeTarget', { targetId: page.targetId }).catch(() => {});
+  }
+
+  /* —— B：小节锚点复制 —— */
+  /* 无头环境不保证剪贴板可写：把两条复制通路都换成「捕获 + 成功」，好让断言读到真正复制出去的地址。
+     引擎自身的失败降级（静默）不在这里验 —— 本组只验 URL 口径与交互。 */
+  const STUB_COPY = '(function(){window.__copied="";'
+    + 'var cap=function(t){window.__copied=String(t);return Promise.resolve();};'
+    + 'try{if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText=cap;}'
+    + 'else{Object.defineProperty(navigator,"clipboard",{value:{writeText:cap},configurable:true});}}catch(e){}'
+    + 'try{document.execCommand=function(cmd){if(cmd==="copy"){var ta=document.querySelector("textarea[readonly]");'
+    + 'if(ta)window.__copied=ta.value;return true;}return false;};}catch(e){}'
+    + 'return 1;})()';
+  const pageB = await browser.newPage(base + '#topic=ta1&atlas=alp&lang=zh', 'V/复制');
+  let copied = '';
+  try {
+    await pageB.waitFor('!!document.querySelector("' + BTN + '")', 6000, '复制按钮出现');
+    eq('V', '复制按钮：aria-label（中文）', await pageB.evalRaw('document.querySelector("' + BTN + '").getAttribute("aria-label")'), '复制本节链接');
+    eq('V', '复制按钮：原生 button（键盘可聚焦）', await pageB.evalRaw('document.querySelector("' + BTN + '").tagName'), 'BUTTON');
+    /* 触控热区必须是真实元素盒（线上体检 B8 量控件自身矩形，伪元素外扩不算数）；胶囊与标题行不得被撑高 */
+    const hit = await pageB.evalJson('(function(){var b=document.querySelector("' + BTN + '"),r=b.getBoundingClientRect(),'
+      + 'p=b.querySelector(".sec-copy-txt").getBoundingClientRect(),h=b.closest("h2").getBoundingClientRect();'
+      + 'return {w:Math.round(r.width*100)/100,hh:Math.round(r.height*100)/100,pw:Math.round(p.width*100)/100,'
+      + 'ph:Math.round(p.height*100)/100,h2:Math.round(h.height*100)/100};})()');
+    check(nextId('V'), '复制按钮：触控热区 ≥44×44（真实元素盒，非伪元素外扩）', hit.w >= 44 && hit.hh >= 44, hit.w + '×' + hit.hh);
+    check(nextId('V'), '复制按钮：胶囊仍 22px 高、标题行未被撑高', hit.ph <= 24 && hit.h2 <= 40,
+      '胶囊 ' + hit.pw + '×' + hit.ph + '；标题行高 ' + hit.h2);
+    await pageB.evalRaw(STUB_COPY);
+    const hashBefore = await pageB.evalRaw('location.hash');
+    await pageB.click(BTN);
+    const gotCopy = await pageB.waitSoft('window.__copied.length > 0', 3000);
+    copied = await pageB.evalRaw('window.__copied');
+    check(nextId('V'), '复制出的 URL 同时带路由（atlas/topic/lang）与小节锚点',
+      gotCopy && /^file:\/\//.test(copied) && /[#&]topic=ta1/.test(copied) && /[#&]atlas=alp/.test(copied) &&
+      /[#&]lang=zh/.test(copied) && /[#&]sec=cat-ca1/.test(copied), copied || '（没捕获到复制内容）');
+    eq('V', '点复制按钮：不跳页（地址栏不变）', await pageB.evalRaw('location.hash'), hashBefore);
+    eq('V', '复制成功：按钮显示「已复制」', await pageB.evalRaw('document.querySelector("' + BTN + ' .sec-copy-txt").textContent'), '已复制');
+    await sleep(1700);
+    eq('V', '约 1.5 秒后按钮文案复原', await pageB.evalRaw('document.querySelector("' + BTN + ' .sec-copy-txt").textContent'), '复制链接');
+  } finally {
+    await pageB.send('Target.closeTarget', { targetId: pageB.targetId }).catch(() => {});
+  }
+
+  /* round-trip：把复制出的地址整页冷开（矮视口，逼出真实滚动） */
+  const pageC = await browser.newPage('', 'V/round-trip');
+  try {
+    await pageC.viewport(900, 360, false);
+    await pageC.navigate(copied, 'V/round-trip');
+    await pageC.waitFor('!!document.getElementById("cat-ca1")', 8000, '目标分节出现');
+    const landed = await pageC.waitSoft('(function(){var s=document.getElementById("cat-ca1");if(!s)return false;'
+      + 'var r=s.getBoundingClientRect(),nav=parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--nav-h"))||60;'
+      + 'return window.scrollY>0 && r.top>=nav-1 && r.top<=nav+60;})()', 6000);
+    check(nextId('V'), '打开复制链接：滚到该小节且不被钉顶导航遮挡', landed,
+      await pageC.evalRaw('(function(){var s=document.getElementById("cat-ca1");var r=s?s.getBoundingClientRect():null;'
+        + 'return "scrollY=" + window.scrollY + " top=" + (r?Math.round(r.top):"无") + " hash=" + location.hash;})()'));
+    const hashNow = await pageC.evalRaw('location.hash');
+    check(nextId('V'), '打开后地址栏仍带路由与 sec=（可再次复制）',
+      /[#&]sec=cat-ca1/.test(hashNow) && /[#&]topic=ta1/.test(hashNow) && /[#&]atlas=alp/.test(hashNow), hashNow);
+    await pageC.evalRaw(STUB_COPY);
+    await pageC.click(BTN);
+    const reCopied = await pageC.waitSoft('window.__copied.length > 0', 3000);
+    eq('V', 'round-trip 稳定：落地后再复制一次，地址与原链接一致',
+      reCopied ? await pageC.evalRaw('window.__copied') : '（没捕获到复制内容）', copied);
+    const errs = browser.clientErrors.filter(e => String(e.scope || '').indexOf('V') === 0);
+    eq('V', '本组控制台 0 错误', errs.length, 0);
+  } finally {
+    await pageC.send('Target.closeTarget', { targetId: pageC.targetId }).catch(() => {});
+  }
+}
+
 /* ==================== 5. 主流程 ==================== */
 async function main() {
   const started = Date.now();
@@ -2350,6 +2483,7 @@ async function main() {
     await runGroup('I', () => groupI(browser, fixture.sites));
     await runGroup('T', () => groupT(browser));
     await runGroup('U', () => groupU(browser));
+    await runGroup('V', () => groupV(browser, fixture.sites));
   } catch (error) {
     if (!fatal) { fatal = error; fatalKind = 'unknown'; }
   } finally {
