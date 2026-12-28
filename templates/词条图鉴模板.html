@@ -4283,8 +4283,9 @@ function kbNeedOfHash(raw, forcedLang){
     if (!route.explicit && !debug && ATLAS_LIBRARY.atlases.length > 1) need.kind = 'home';
     else { need.kind = debug ? 'debug' : 'topic'; need.topic = atlas.DEFAULT_TOPIC; }
   }
-  /* #debug 逐卡自检：一次性备齐该部中英全部块 */
+  /* #debug 逐卡自检：一次性备齐该部中英全部块；自检含 CHANGELOG 校验，须先加载中文日志再 renderDebug */
   if (debug && need.kind !== 'home' && need.kind !== 'changelog' && need.kind !== 'fav') need.all = true;
+  if (debug) need.changelog = true;
   /* T33 搜索：跨全部主题的完整卡正文参与检索。线上 split 版只补当前语言的块
      （与语言按需口径一致；不把另一语言的数据拖进首屏）；#debug 仍按上一行的 need.all 走。 */
   if (need.kind !== 'home' && need.kind !== 'none' && /[#&]q=/.test(String(raw || ''))) need.search = true;

@@ -514,9 +514,10 @@ async function a7(browser) {
   const warnItems = await p.evalRaw('document.querySelectorAll(".debug-item .lv.warn").length');
   const h = await getHits();
   const errs = p.errors().length + p.exceptions().length;
-  const ok = report.length > 0 && errs === 0;
-  add('A7', '线上版 #debug 能跑通且 0 console 错误', ok ? 'PASS' : 'FAIL',
-    '报告「' + report + '」；明细 ' + items + ' 条（错误 ' + errItems + '／警告 ' + warnItems + '）；拉取 ' + hitNames(h) + '；errors ' + errs);
+  const clMissing = report.indexOf('CHANGELOG 未定义') >= 0;
+  const ok = report.length > 0 && errs === 0 && !clMissing;
+  add('A7', '线上版 #debug 能跑通、0 console 错误且无 CHANGELOG 未定义误报', ok ? 'PASS' : 'FAIL',
+    '报告「' + report + '」；明细 ' + items + ' 条（错误 ' + errItems + '／警告 ' + warnItems + '）；CHANGELOG 未定义＝' + (clMissing ? '有' : '无') + '；拉取 ' + hitNames(h) + '；errors ' + errs);
   raw.A7 = { report, items, errItems, warnItems, hits: h.map(x => relName(x.url)), errs };
 }
 
