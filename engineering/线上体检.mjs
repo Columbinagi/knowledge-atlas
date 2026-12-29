@@ -521,6 +521,109 @@ async function a7(browser) {
   raw.A7 = { report, items, errItems, warnItems, hits: h.map(x => relName(x.url)), errs };
 }
 
+/* A9（v1.12.0 批次3 · 2026-12-28）：线上拆包版的两件事——
+   ① 未读红点读的是构建期注入的 __changelog.latest：词条页全程不请求 data/changelog.zh.json；
+   ② 小节锚点复制在拆包版可用：sec= 不参与备块判定，深链冷开后滚到该小节、地址栏保留 sec=。 */
+async function a9(browser) {
+  const m = manifest('nev');
+  const log = decodeManifestBuf(fs.readFileSync(path.join(ONLINE, 'data', 'changelog.zh.json')));
+  const latest = log.map(c => String((c || {}).date || '')).filter(d => /^\d{4}-\d{2}-\d{2}$/.test(d)).sort().pop() || '';
+  const topic = [...new Set(m.KB_TERMS.filter(t => t.cat && t.topic && t.topic !== 't0').map(t => t.topic))][0] || 't1';
+  const p = await browser.newPage('A9');
+  await p.viewport(DESKTOP);
+  const DOT = "#navLinks a[data-nav='changelog'] .cl-unread";
+  const BTN = '#topicView .cat-section .sec-copy';
+  const STUB = '(function(){window.__copied="";'
+    + 'var cap=function(t){window.__copied=String(t);return Promise.resolve();};'
+    + 'try{if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText=cap;}'
+    + 'else{Object.defineProperty(navigator,"clipboard",{value:{writeText:cap},configurable:true});}}catch(e){}'
+    + 'try{document.execCommand=function(cmd){if(cmd==="copy"){var ta=document.querySelector("textarea[readonly]");'
+    + 'if(ta)window.__copied=ta.value;return true;}return false;};}catch(e){}'
+    + 'return 1;})()';
+  const ls = (k) => '(function(){try{return localStorage.getItem(' + q(k) + ')||""}catch(e){return ""}})()';
+  const detail = [];
+  const fails = [];
+  const need = (ok, name, info) => { if (!ok) fails.push(name); detail.push(name + '＝' + (ok ? 'PASS' : 'FAIL') + (info ? '（' + info + '）' : '')); };
+
+  /* ① 首访：不显示红点，并把基线写成最新条目日期；全程不拉日志文件 */
+  await fresh(p, ONLINE_HOME, '#topic=' + topic + '&atlas=nev&lang=zh');
+  await p.waitFor('!!document.querySelector("#topicView .card")', WAIT, '主题列表');
+  const baseDate = await p.evalRaw(ls('kbtpl_cl_read_v1'));
+  const firstDot = await p.evalRaw('!!document.querySelector(' + q(DOT) + ')');
+  const pulled1 = (await getHits()).filter(x => /changelog/.test(relName(x.url))).length;
+  need(!firstDot, '首访无红点');
+  need(baseDate === latest, '首访基线＝最新条目日期', baseDate + ' / 期望 ' + latest);
+  need(pulled1 === 0, '首访不拉日志文件', '请求日志 ' + pulled1 + ' 次');
+
+  /* 有新条目：把已读日期改旧 → 红点出现（aria-label + 提示文字 + 尺寸），仍不拉日志文件 */
+  await p.evalRaw('(function(){try{localStorage.setItem("kbtpl_cl_read_v1","2000-01-01")}catch(e){};return 1})()');
+  await resetHits();
+  await p.navigate(ONLINE_HOME + '?r=' + Date.now() + '#topic=' + topic + '&atlas=nev&lang=zh');
+  await p.waitFor('!!document.querySelector(' + q(DOT) + ')', WAIT, '未读红点');
+  const dot = await p.evalJson('(function(){var d=document.querySelector(' + q(DOT) + ');if(!d)return null;var r=d.getBoundingClientRect();'
+    + 'return {aria:d.getAttribute("aria-label"),tip:d.getAttribute("title")||d.getAttribute("data-tip"),'
+    + 'w:Math.round(r.width*10)/10,h:Math.round(r.height*10)/10};})()');
+  const pulled2 = (await getHits()).filter(x => /changelog/.test(relName(x.url))).length;
+  need(!!dot, '未读红点出现');
+  need(dot && dot.aria === '有未读更新', '红点 aria-label', dot ? dot.aria : '无');
+  need(dot && dot.tip === '有未读更新', '红点提示文字', dot ? dot.tip : '无');
+  need(dot && dot.w >= 6 && dot.w <= 8 && dot.h >= 6 && dot.h <= 8, '红点 6–8px', dot ? dot.w + '×' + dot.h : '无');
+  need(pulled2 === 0, '未读判定不拉日志文件', '请求日志 ' + pulled2 + ' 次');
+
+  /* 打开 #changelog：红点消失、已读日期更新为最新 */
+  await p.navigate(ONLINE_HOME + '?r=' + Date.now() + '#changelog&lang=zh');
+  await p.waitFor('!document.querySelector(' + q(DOT) + ')', WAIT, '红点消失');
+  const afterRead = await p.evalRaw(ls('kbtpl_cl_read_v1'));
+  need(afterRead === latest, '打开更新日志后已读＝最新', afterRead);
+
+  /* ② 小节锚点复制（拆包版）：按钮在、点它不跳页、复制出的地址带路由 + sec= */
+  await fresh(p, ONLINE_HOME, '#topic=' + topic + '&atlas=nev&lang=zh');
+  await p.waitFor('!!document.querySelector(' + q(BTN) + ')', WAIT, '复制按钮');
+  const secId = await p.evalRaw('document.querySelector(' + q(BTN) + ').getAttribute("data-seccopy")');
+  const btnAria = await p.evalRaw('document.querySelector(' + q(BTN) + ').getAttribute("aria-label")');
+  await p.evalRaw(STUB);
+  const hashBefore = await p.evalRaw('location.hash');
+  await p.click(BTN);
+  const got = await p.waitSoft('window.__copied.length>0', 4000);
+  const copied = await p.evalRaw('window.__copied');
+  const hashAfter = await p.evalRaw('location.hash');
+  need(btnAria === '复制本节链接', '按钮 aria-label', btnAria);
+  need(got && /[#&]topic=/.test(copied) && /[#&]atlas=nev/.test(copied) && /[#&]lang=zh/.test(copied)
+    && /[#&]sec=/.test(copied), '复制出的地址带路由与 sec=', copied || '（没捕获到）');
+  need(hashAfter === hashBefore, '点按钮不跳页', hashAfter);
+
+  /* 深链冷开（新开一页）：仍按主题备块、滚到该小节、地址栏保留 sec= */
+  const LAND = '(function(){var s=document.getElementById(' + q(secId) + ');if(!s)return false;'
+    + 'var r=s.getBoundingClientRect(),nav=parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--nav-h"))||60;'
+    + 'return r.top>=nav-1 && r.top<=nav+60;})()';
+  const geo = '(function(){var s=document.getElementById(' + q(secId) + ');var r=s?s.getBoundingClientRect():null;'
+    + 'return "top=" + (r?Math.round(r.top):"无") + " scrollY=" + Math.round(window.scrollY);})()';
+  const p2 = await browser.newPage('A9');
+  await p2.viewport(DESKTOP);
+  await resetHits();
+  await p2.navigate(copied);
+  await p2.waitFor('!!document.getElementById(' + q(secId) + ')', WAIT, '目标分节（冷开）');
+  const landed = await p2.waitSoft(LAND, 8000);
+  const hashNow = await p2.evalRaw('location.hash');
+  const names = (await getHits()).map(x => relName(x.url));
+  const zhChunks = names.filter(n => /^data\/nev\.zh/.test(n));
+  const errs = p2.errors().length + p2.exceptions().length;
+  need(landed, '深链冷开滚到该小节且不被钉顶导航遮挡', await p2.evalRaw(geo));
+  need(/[#&]sec=/.test(hashNow) && /[#&]topic=/.test(hashNow) && /[#&]atlas=nev/.test(hashNow), '冷开后地址栏保留路由与 sec=', hashNow);
+  need(zhChunks.length > 0, '冷开仍按主题备块（sec= 不干扰）', zhChunks.join(' , ') || '无 zh 块');
+  need(errs === 0, '控制台 0 错误', 'errors ' + errs);
+
+  /* 同文档粘贴（只改 hash，不重载）：同样要落到该小节 */
+  await p.navigate(copied);
+  await p.waitFor('!!document.getElementById(' + q(secId) + ')', WAIT, '目标分节（同文档）');
+  const landed2 = await p.waitSoft(LAND, 8000);
+  need(landed2, '同文档改 hash 也滚到该小节', await p.evalRaw(geo));
+
+  add('A9', '拆包版：未读红点读注入日期（不拉日志）＋小节锚点复制 round-trip', fails.length === 0 ? 'PASS' : 'FAIL',
+    '主题 ' + topic + '／小节 ' + secId + '；' + detail.join('；'));
+  raw.A9 = { topic, secId, latest, baseDate, afterRead, dot, copied, hashNow, names, zhChunks, errs, landed, landed2, fails };
+}
+
 /* ---------- B 组 · 真实使用条件 ---------- */
 const EX_TOUCH = `(function(){
   var CAND = 'a[href],button,input,select,textarea,[role="button"],[role="link"],[role="option"],[role="menuitemradio"],[tabindex="0"],[data-card]';
@@ -1000,6 +1103,7 @@ if (want('A5')) await guard('A5', '载入失败与断网降级', () => withBrows
 if (want('A6')) await guard('A6', '英文深链冷开', () => withBrowser(a6));
 if (want('A7')) await guard('A7', '#debug', () => withBrowser(a7));
 if (want('A8')) await guard('A8', '英文全部主题入口首屏', () => withBrowser(a8));
+if (want('A9')) await guard('A9', '未读红点＋锚点复制（拆包版）', () => withBrowser(a9));
 if (want('B8')) await guard('B8', '手机档', () => withBrowser(b8));
 if (want('B9')) await guard('B9', '限速实测', () => b9(browserFile));
 if (want('B10')) await guard('B10', '回访', () => b10(browserFile));
