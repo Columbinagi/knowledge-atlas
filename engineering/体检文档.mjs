@@ -16,6 +16,7 @@ import { builtinModules } from 'node:module';
 import { fileURLToPath } from 'node:url';
 import { collectSources, mergeEntries, parseBlocks, staleSources } from './汇总日志.mjs';
 import { isAppleDouble } from './lib-fs.mjs';
+import { validateTaskList } from './任务清单.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const QUIET = process.argv.includes('--quiet');
@@ -403,6 +404,24 @@ if (CANDIDATES) {
     fail('⑫', `母版文件名是「${htmls[0]}」：AGENTS.md §8-1 要求文件名不含版本号或引擎代号，统一叫「词条图鉴模板.html」，代号只写在内部头注。`);
   } else {
     stats['⑫ 母版唯一性'] = '唯一且文件名合规';
+  }
+}
+
+/* ============================================================
+   ⑬ 任务清单结构（2026-12-30 立，复用 engineering/任务清单.mjs 同源函数）
+   目的：ROADMAP §一 任务清单是唯一权威，表头 7 列、每行 7 格、状态/难度/量值域、
+     T 编号唯一且不回收、不设执行顺序列、未立项候选不混入任务表——这些原来只写在
+     口径文字里，靠 PM 手抄与目检；现在与 --check 用同一份校验，结构一变就红。
+   ============================================================ */
+{
+  if (mdText['ROADMAP.md'] === null) {
+    fail('⑬', 'ROADMAP.md 缺失，无法校验任务清单结构：先补回 ROADMAP.md。');
+  } else {
+    const r = validateTaskList(mdText['ROADMAP.md']);
+    for (const e of r.errors) fail('⑬', `ROADMAP.md 任务清单结构：${e} 修法见 ROADMAP.md §一 口径块，改完跑 node engineering/任务清单.mjs --check。`);
+    for (const w of r.warnings) warn('⑬', `ROADMAP.md 任务清单：${w}`);
+    const s = r.stats;
+    stats['⑬ 任务清单结构'] = `任务 ${s.total} 项（✅ ${s.completed}／◉ ${s.pending}／◐ ${s.doing}／○ ${s.paused}／⏸ ${s.last}${s.legacy ? '／历史取代 ' + s.legacy : ''}），候选 ${r.candidates.length} 条，错误 ${r.errors.length} 个`;
   }
 }
 
