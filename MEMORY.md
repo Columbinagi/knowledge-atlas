@@ -1061,4 +1061,4 @@
 4. **规则同步**：`AGENTS.md` §2-11／§8-7、`CONTRACT.md` §五（检查命令、触发时机、缺条目即红；发布只走 Trae、外派只做开发/构建）、`skills/外派派工/SKILL.md`（改母版默认带期望.json＋CONTRACT＋ROADMAP、建 PR 用 REST API 或 gh、体检 broken 先单点复测、发布任务只发 Trae）；`ROADMAP.md` 加 T37 行并更新「下一步」。
 5. **瘦身与归档**：`CONTRACT.md` 61,424 B → 56,433 B（§四 里与 §六 重复的 T30／T31／T32／整顿批叙述压成索引指针，§六 变更记录一字未删）；`MEMORY.md` 迁出 §245／§246／§247／§249／§251／§254 六节到 `archive/MEMORY-历史-滚动-20261229.md`（只迁不删、原位留指针、节号不动），`docs/目录结构.md` 补登记。
 6. **闸门**：引擎档性能段与剩余机检已实测全绿（总 exit 0）——`体检.mjs` 中文 400/400 组合（broken 0，exit 0）、`体检.mjs --lang=en` 英文 400/400 组合（broken 0，exit 0）、`回归.mjs` 337/337（exit 0）、`线上回归.mjs` 16/16 PASS（exit 0）、`线上体检.mjs` PASS 17 / FAIL 0 / 不可验 2（B11 Firefox/Safari、C15 回退可执行性，exit 0）、`期望.mjs --check` 一致（exit 0）、`体检文档.mjs` 通过（exit 0）；前轮已绿 `体检日志.mjs` exit 0、`收尾.mjs --quick` exit 0（汇总 240 条／产物 28,350,293 B）。
-7. **状态**：引擎档全绿，待 PM 验收（分支 `fix/v1.12.1-rules`；未升版本号、未打 tag、未部署、未合并 `main`）。
+7. **状态**：已合并 `main`（PR #6，merge 提交 `a3ff0e6`）；tag `v1.12.1`；未部署。
