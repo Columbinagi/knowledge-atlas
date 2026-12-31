@@ -2892,6 +2892,126 @@ body.is-find .main{max-width:1080px;margin:0 auto}
   .fd-row,.fd-req{min-height:44px}
 }
 @media print{.fd-facets,.fd-entries,.fd-more{display:none}}
+/* ============================================================
+   T41 体验补齐（2026-12-31）：加载态 · 空态与错误态 · 移动端 · 键盘可达 · 对比框
+   纪律：动效只动 transform / opacity（§8-6）；新增可点控件在触屏档一律 ≥44px（与全站口径一致）；
+   本块写在 T40 之后，窄屏抽屉规则靠「同优先级后者胜」覆盖 .fd-facets 的 position:static。
+   ============================================================ */
+
+/* ---------- ① 首屏骨架：静态 HTML 里就有的占位，paint() 落地即移除（#bootSkel） ---------- */
+.boot-skel{max-width:1080px;margin:0 auto;padding:22px 32px 96px}
+.boot-skel[hidden]{display:none}
+.boot-skel i{position:relative;display:block;overflow:hidden;border-radius:8px;background:var(--bg-soft)}
+.boot-skel i::after{content:"";position:absolute;inset:0;background:var(--border-light);opacity:0;animation:bootPulse 1.2s var(--ease) infinite}
+.boot-skel-h{height:30px;width:min(320px,60%)}
+.boot-skel-p{height:14px;width:min(520px,90%);margin-top:12px}
+.boot-skel-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:26px}
+.boot-skel-card{height:210px;border-radius:var(--radius-lg)}
+@keyframes bootPulse{0%,100%{opacity:0}50%{opacity:.55}}
+@media (max-width:1100px){.boot-skel-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:700px){.boot-skel{padding:16px 16px 64px}.boot-skel-grid{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.boot-skel i::after{animation:none}}
+
+/* ---------- ② 图片懒加载占位与加载失败（内容里出现 <img> 时生效；本站图解以 inline SVG 为主） ---------- */
+img[data-kb-img="loading"]{background:var(--bg-soft);min-height:120px}
+img[data-kb-img="error"]{display:none}
+.kb-img-fail{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;min-height:120px;
+  padding:14px;border:1px dashed var(--border);border-radius:10px;background:var(--bg-soft);color:var(--text-3);
+  font-size:13px;line-height:1.6;text-align:center}
+.kb-img-retry{display:inline-flex;align-items:center;justify-content:center;min-height:34px;padding:6px 14px;
+  border:1px solid var(--border);border-radius:999px;background:var(--surface);color:var(--text-2);font:inherit;font-size:12.5px;cursor:pointer}
+.kb-img-retry:hover{border-color:var(--brand);color:var(--brand)}
+.kb-img-retry:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* ---------- ③ 空态与错误态的统一入口按钮（搜索无结果 / 收藏为空 / 自检失败） ---------- */
+.emp{padding:48px 20px}
+.emp-h{margin:0;font-size:17px;font-weight:650;color:var(--text)}
+.emp-p{margin:8px 0 16px;font-size:13.5px;line-height:1.7;color:var(--text-3)}
+.emp-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.emp-btn{display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:8px 16px;
+  border:1px solid var(--border);border-radius:999px;background:transparent;color:var(--text-2);font:inherit;font-size:13px;cursor:pointer}
+.emp-btn--pri{border-color:var(--brand);background:var(--brand);color:var(--on-brand)}
+.emp-btn:hover{border-color:var(--brand);color:var(--brand)}
+.emp-btn--pri:hover{background:var(--brand-hover);color:var(--on-brand)}
+.emp-btn:focus-visible,.dbg-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.dbg-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.dbg-btn{display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:8px 16px;
+  border:1px solid var(--border);border-radius:999px;background:var(--surface);color:var(--text-2);font:inherit;font-size:13px;cursor:pointer}
+.dbg-btn:hover{border-color:var(--brand);color:var(--brand)}
+
+/* ---------- ④ 对比框（本批只做选择与托盘；矩阵留给 T42） ---------- */
+.cmp-add{flex:none;display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border:0;border-radius:8px;
+  background:transparent;color:var(--text-3);cursor:pointer;transition:color .15s,background .15s}
+.cmp-add:hover{background:var(--bg-hover);color:var(--brand)}
+.cmp-add[aria-pressed="true"]{color:var(--brand);background:var(--brand-light)}
+.cmp-add svg{width:17px;height:17px}
+.cmp-add:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.cmp-tray{position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--surface);border-top:1px solid var(--border);
+  box-shadow:0 -8px 24px -14px rgba(16,24,40,.45)}
+.cmp-tray[hidden]{display:none}
+.cmp-tray-in{display:flex;align-items:center;gap:10px;max-width:1080px;margin:0 auto;padding:10px 16px}
+.cmp-tray-n{flex:none;font-size:12.5px;color:var(--text-3);white-space:nowrap}
+.cmp-tray-list{display:flex;gap:8px;flex:1 1 auto;min-width:0;overflow-x:auto;scrollbar-width:thin}
+.cmp-chip{display:inline-flex;align-items:center;gap:6px;flex:none;max-width:230px;min-height:36px;padding:4px 4px 4px 12px;
+  border:1px solid var(--border);border-radius:999px;background:var(--bg-soft);color:var(--text);font-size:12.5px}
+.cmp-chip-t{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cmp-chip-x{flex:none;display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border:0;border-radius:999px;
+  background:transparent;color:var(--text-3);font:inherit;font-size:15px;line-height:1;cursor:pointer}
+.cmp-chip-x:hover{background:var(--bg-hover);color:var(--text)}
+.cmp-chip-x:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.cmp-tray-btn{flex:none;display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:8px 16px;
+  border:1px solid var(--border);border-radius:999px;background:transparent;color:var(--text-2);font:inherit;font-size:13px;cursor:pointer}
+.cmp-tray-btn--pri{border-color:var(--brand);background:var(--brand);color:var(--on-brand)}
+.cmp-tray-btn:hover{border-color:var(--brand);color:var(--brand)}
+.cmp-tray-btn--pri:hover{background:var(--brand-hover);color:var(--on-brand)}
+.cmp-tray-btn:focus-visible,.cmp-go-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+/* 托盘占位：只把文档底部撑长，不移动已有内容 —— 底部对比栏因此永远不遮最后一张卡 */
+.cmp-tray-spacer{height:var(--cmp-tray-h,0px)}
+.cmp-go-mask{position:fixed;inset:0;z-index:70;background:rgba(16,24,40,.45)}
+.cmp-go-mask[hidden]{display:none}
+.cmp-go{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:71;width:min(560px,calc(100vw - 32px));
+  max-height:calc(100vh - 48px);overflow-y:auto;padding:20px 20px 22px;border:1px solid var(--border);border-radius:16px;
+  background:var(--surface);box-shadow:0 20px 60px rgba(16,24,40,.32)}
+.cmp-go[hidden]{display:none}
+.cmp-go-h{margin:0;font-size:17px;font-weight:650;color:var(--text)}
+.cmp-go-p{margin:8px 0 12px;font-size:13.5px;line-height:1.75;color:var(--text-2)}
+.cmp-go-list{margin:0 0 14px;padding-left:20px;font-size:13px;line-height:1.8;color:var(--text-2)}
+.cmp-go-url{display:block;width:100%;margin:0 0 14px;padding:8px 10px;border:1px solid var(--border);border-radius:8px;
+  background:var(--bg-soft);color:var(--text-3);font-family:var(--mono);font-size:11.5px;overflow-wrap:anywhere}
+.cmp-go-actions{display:flex;flex-wrap:wrap;gap:8px}
+.cmp-go-btn{display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:8px 16px;
+  border:1px solid var(--border);border-radius:999px;background:transparent;color:var(--text-2);font:inherit;font-size:13px;cursor:pointer}
+.cmp-go-btn--pri{border-color:var(--brand);background:var(--brand);color:var(--on-brand)}
+.cmp-go-btn:hover{border-color:var(--brand);color:var(--brand)}
+.cmp-go-btn--pri:hover{background:var(--brand-hover);color:var(--on-brand)}
+
+/* ---------- ⑤ 移动端：筛选抽屉（≤1023 收进底部抽屉；桌面保持常驻左栏，形态不变） ---------- */
+.fd-filter-btn,.fd-drawer-head,.fd-mask{display:none}
+@media (max-width:1023px){
+  .fd-filter-btn{display:inline-flex;align-items:center;gap:6px;min-height:44px;margin-top:12px;padding:8px 16px;
+    border:1px solid var(--border);border-radius:999px;background:var(--surface);color:var(--text-2);font:inherit;font-size:13.5px;cursor:pointer}
+  .fd-filter-btn[aria-expanded="true"]{border-color:var(--brand);color:var(--brand)}
+  .fd-filter-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+  .fd-drawer-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px}
+  .fd-drawer-t{font-size:14px;font-weight:650;color:var(--text)}
+  .fd-drawer-x{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:0 12px;
+    border:1px solid var(--border);border-radius:999px;background:transparent;color:var(--text-2);font:inherit;font-size:13px;cursor:pointer}
+  .fd-drawer-x:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+  /* 抽屉用 display 开合（不用 transform 位移）：关着时里面的芯片既不可见也不可聚焦，
+     键盘 Tab 不会掉进一个看不见的面板；也不依赖过渡动画在无头环境里跑完。 */
+  .fd-facets{display:none;position:fixed;left:0;right:0;bottom:0;z-index:65;max-height:82vh;overflow-y:auto;
+    padding:14px 16px 22px;border:0;border-radius:16px 16px 0 0;box-shadow:0 -12px 40px rgba(16,24,40,.3)}
+  .fd-facets.is-open{display:block}
+  .fd-mask{display:block;position:fixed;inset:0;z-index:64;background:rgba(16,24,40,.45)}
+  .fd-mask[hidden]{display:none}
+}
+
+/* ---------- ⑥ 触屏档热区：新增控件一律 ≥44px（口径同全站：320/390/414 三档 <44px 可点控件数为 0） ---------- */
+@media (any-pointer:coarse){
+  .card-head .cmp-add,.scan-row .cmp-add{width:44px;height:44px}
+  .cmp-chip-x{width:44px;height:44px}
+  .cmp-tray-btn,.cmp-go-btn,.emp-btn,.dbg-btn,.kb-img-retry,.fd-filter-btn,.fd-drawer-x{min-height:44px;min-width:44px}
+}
 </style>
 </head>
 <body>
@@ -2987,7 +3107,13 @@ body.is-find .main{max-width:1080px;margin:0 auto}
     <div class="side-title" id="sideTitleCat" hidden>分类</div>
     <nav id="catList" aria-label="分类目录" hidden></nav>
   </aside>
-  <main class="main" id="mainArea" tabindex="-1">
+  <main class="main" id="mainArea" tabindex="-1" aria-busy="true">
+    <!-- T41（2026-12-31）首屏骨架：脚本落地前就有的占位，避免白屏；paint() 首次落地即移除（bootSettled）。
+         aria-hidden —— 读屏不念占位；main 上的 aria-busy 在同一时刻摘掉。 -->
+    <div class="boot-skel" id="bootSkel" aria-hidden="true">
+      <i class="boot-skel-h"></i><i class="boot-skel-p"></i>
+      <div class="boot-skel-grid"><i class="boot-skel-card"></i><i class="boot-skel-card"></i><i class="boot-skel-card"></i></div>
+    </div>
     <div id="topicView"></div>
     <div id="termView" hidden></div>
     <footer class="site-footer" id="siteFooter"></footer>
@@ -2997,6 +3123,13 @@ body.is-find .main{max-width:1080px;margin:0 auto}
 <div class="drawer-mask" id="drawerMask"></div>
 <button type="button" class="back-top" id="backTop" aria-label="回到顶部" title="回到顶部" disabled><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"></path><path d="M5 12l7-7 7 7"></path></svg></button>
 <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+<!-- T41（2026-12-31）对比框：本批只做「选择 + 托盘 + 可分享」，矩阵留给 T42。
+     托盘为空时整块 hidden；#cmpSpacer 只把文档底部撑长（不移动已有内容），保证底部对比栏不遮最后一张卡。 -->
+<div class="cmp-tray" id="cmpTray" role="region" aria-label="对比框" hidden></div>
+<div class="cmp-tray-spacer" id="cmpSpacer" aria-hidden="true"></div>
+<div class="cmp-go-mask" id="cmpGoMask" hidden></div>
+<div class="cmp-go" id="cmpGo" role="dialog" aria-modal="true" aria-labelledby="cmpGoTitle" hidden></div>
 
 <!-- v5（2026-09-27 体验批次·件 3）：示意图放大遮罩（任务书定稿 DOM；✕ 关闭钮 32px 圆 + 14px 线条叉 SVG） -->
 <div class="zoom-mask" id="zoomMask" hidden>
@@ -3823,7 +3956,20 @@ var I18N_EN = {
   copyMd: 'Copy as Markdown', copiedMd: 'Copied as Markdown', copied: 'Copied',
   /* 批次3（2026-12-28）：更新日志未读红点 + 分类小节锚点复制 */
   clUnread: 'Unread updates',
-  secCopy: 'Copy link', secCopyAria: 'Copy section link', secCopied: 'Copied',
+  /* T41（2026-12-31）：可见文案与 aria-label 统一成同一句 */
+  secCopy: 'Copy link', secCopied: 'Copied',
+  /* T41：空态与错误态入口、对比框、筛选抽屉（界面骨架双语；卡片内容不翻） */
+  noMatchH: 'No terms match “{q}”', noMatchP: 'Try a different keyword, or clear the search to go back to the list.',
+  favEmptyH: 'Nothing saved yet',
+  empSearch: 'Try another keyword', empClear: 'Clear search', empRetry: 'Reload', empList: 'Back to term list',
+  imgFail: 'Image failed to load', imgRetry: 'Reload',
+  cmpAdd: 'Add to compare: {n}', cmpRemove: 'Remove from compare: {n}', cmpAdded: 'In the compare tray',
+  cmpAddTip: 'Add to compare (up to 4)', cmpCount: 'Compare {n} / 4', cmpClear: 'Clear', cmpGo: 'Compare',
+  cmpFull: 'The compare tray holds up to 4 — remove one first',
+  cmpGoH: 'The comparison matrix is not live yet',
+  cmpGoP: 'This batch only ships the compare tray: your picks are already in the address bar and can be copied and shared. The side-by-side matrix lands in the next batch (T42).',
+  cmpShare: 'Copy share link', cmpGoClose: 'Keep picking',
+  fdCleared: 'Filters cleared',
   copyFail: 'Copy failed — please select the text manually',
   copyWord: 'Copy', quizAgain: 'Try again',
   /* 双语收缩（2026-12-20）：技术要求整块仅中文（模块内的标题/按钮/场景标签不再走英文表）；
@@ -4381,7 +4527,7 @@ function kbNeedOfHash(raw, forcedLang){
   for (var i = 0; i < parts.length; i++){
     var p = parts[i];
     if (p === 'debug') debug = true;
-    else if (!p || /^q=/.test(p) || /^lang=/.test(p) || /^sec=/.test(p)) continue;   /* 批次3：sec= 不参与备块判定 */
+    else if (!p || /^q=/.test(p) || /^lang=/.test(p) || /^sec=/.test(p) || /^cmp=/.test(p)) continue;   /* 批次3：sec= 不参与备块判定；T41：cmp= 同理 */
     else rest.push(p);
   }
   var body = rest.join('&');
@@ -4486,7 +4632,7 @@ function kbViewSig(raw){
   var route = splitAtlasHash(raw || '');
   var parts = route.body.split('&'), body = [];
   for (var i = 0; i < parts.length; i++){
-    if (!parts[i] || /^lang=/.test(parts[i]) || /^sec=/.test(parts[i])) continue;   /* 批次3：sec= 不算视图变化 */
+    if (!parts[i] || /^lang=/.test(parts[i]) || /^sec=/.test(parts[i]) || /^cmp=/.test(parts[i])) continue;   /* 批次3：sec= 不算视图变化；T41：cmp= 同理 */
     body.push(parts[i]);
   }
   return (route.explicit ? route.id : '') + '|' + body.join('&');
@@ -5778,7 +5924,8 @@ function cardHtml(t, idx){
     var summary = plainLinks(String(t.definition || t.scenario || ''));
     return '<article class="scan-row" data-card="' + esc(t.id) + '"><button type="button" class="scan-pick card-link" data-preview="' + esc(t.id) + '" aria-controls="scanPreview" aria-pressed="false">' +
       '<span class="scan-name">' + hlQ(t.name) + (t.nameEn ? '<small>' + hlQ(t.nameEn) + '</small>' : '') + '</span>' +
-      '<span class="scan-summary">' + hlQ(summary) + '</span></button>' + favBtn(t.id) + '</article>';
+      '<span class="scan-summary">' + hlQ(summary) + '</span></button>' + favBtn(t.id) +
+      cmpAddBtn(cmpAid(), t.id, t.name) + '</article>';
   }
   var delay = Math.min((idx || 0) * 35, 420);
   /* B5：图卡要画 demo / demoCtl（重字段）——清单项在此按需 materialize（当屏主题逐卡解析）；速览分支只用轻字段，不解析 */
@@ -5794,6 +5941,7 @@ function cardHtml(t, idx){
         ' href="' + esc(atlasHref(requestedAtlasId, '#term=' + t.id)) + '">' + hlQ(t.name) +
         (t.nameEn ? '<span>' + hlQ(t.nameEn) + '</span>' : '') + '</a></h3>' +
       favBtn(t.id) +
+      cmpAddBtn(cmpAid(), t.id, t.name) +
     '</div>' +
     (t.scenario ? '<div class="card-quote">' + hlQ(t.scenario) + '</div>' : '') +
     '<div class="card-demo" aria-hidden="true">' +
@@ -5810,7 +5958,8 @@ function sectionHtml(title, list, anchorId, titleEn, catKey){
   for (var i = 0; i < list.length; i++) cards += cardHtml(list[i], i);
   var copyBtn = '';
   if (anchorId){
-    var copyTip = ts('secCopyAria', '复制本节链接');
+    /* T41：统一复制文案 —— 可见文字与 aria-label 一致（都是「复制链接」） */
+    var copyTip = ts('secCopy', '复制链接');
     copyBtn = '<button type="button" class="sec-copy" data-seccopy="' + esc(anchorId) + '"' +
       ' aria-label="' + esc(copyTip) + '" title="' + esc(copyTip) + '">' +
       '<span class="sec-copy-txt">' + esc(ts('secCopy', '复制链接')) + '</span></button>';
@@ -5845,7 +5994,7 @@ function hashWithSec(hash, secId){
 function secShareUrl(anchorId){
   if (!anchorId) return '';
   /* 路由按当前 state 重算（hashOf 含 atlas / topic / lang / q / debug），再挂上小节锚点 */
-  return String(location.href || '').split('#')[0] + hashWithSec(hashOf(), anchorId);
+  return String(location.href || '').split('#')[0] + hashWithCmp(hashWithSec(hashOf(), anchorId));   /* T41：分享链接带上对比框已选 */
 }
 function secCopyDone(btn){
   if (!btn) return;
@@ -6124,7 +6273,10 @@ function renderTopicView(){
       /* v4：结果条数用读屏区播报（视觉计数已在上方，避免重复朗读） */
       '<div class="sr-only" role="status" aria-live="polite" aria-atomic="true">' + ts('foundUnit', '找到 ' + shown + ' 条结果', { n: shown }) + '</div>';
     if (!shown){
-      html += '<div class="empty-tip">' + ts('noMatch', '没有匹配「' + esc(state.q) + '」的词条，换个关键词试试。', { q: esc(state.q) }) + '</div>';
+      /* T41：空态要有明确提示 + 下一步入口（改用关键词 / 清除搜索 / 刷新重试）；保留 .empty-tip 类以兼容既有断言 */
+      html += empBlockHtml('search',
+        ts('noMatchH', '没有匹配「' + state.q + '」的词条', { q: state.q }),
+        ts('noMatchP', '换个关键词试试，或者清掉搜索词回到列表。'));
     } else {
       var groups = [];
       for (var ti = 0; ti < TOPICS.length; ti++){
@@ -6159,7 +6311,7 @@ function renderTopicView(){
     shown = favList.length;
     html += '<div class="topic-heading"><h1>' + esc(MT('favList')) + '</h1><span class="cnt">' + ts('itemsUnit', shown + ' 个', { n: shown }) + '</span></div>';
     html += sectionHtml(ts('favoritedSec', '已收藏'), favList);
-    if (!shown) html += '<div class="empty-tip">' + ts('favEmpty', '还没有收藏——点词条卡片右上角的星标收藏。') + '</div>';
+    if (!shown) html += empBlockHtml('fav', ts('favEmptyH', '还没有收藏'), ts('favEmpty', '还没有收藏——点词条卡片右上角的星标收藏。'));
   } else {
     var topic = topicById(state.topic) || TOPICS[0];
     var all = termsOfTopic(topic.id);
@@ -6253,7 +6405,7 @@ function appendSectionsProgressive(view, parts, token){
     if (chunk){
       host.insertAdjacentHTML('beforeend', chunk);
       var start = host.childNodes[host.childNodes.length - 1];
-      if (start && start.nodeType === 1) scopeAtlasLinks(start);
+      if (start && start.nodeType === 1){ scopeAtlasLinks(start); kbImgScan(start); }   /* T41：补进来的分节也要过一遍图片占位 */
     }
     /* 用 setTimeout 而不是 rAF：页面在后台/无头环境时 rAF 会被节流甚至不触发，
        会导致只渲染出第一节（2026-11-14 校验实测：sections=1，断言降级为未验）。 */
@@ -7093,7 +7245,8 @@ function techReqHtml(t){
   var sep = '：';
   var h = '<section class="doc-sec req-box tech-box" data-tech-req="1" aria-labelledby="techReqTitle">' +
     '<div class="req-head"><h3 id="techReqTitle">' + esc(title) + '</h3>' + cnOnlyBadge() +
-    '<button type="button" class="copy-btn" data-tech-copy="1">复制当前要求</button></div>' +
+    /* T41：可见文字与 aria-label 一致（都是「复制当前要求」） */
+    '<button type="button" class="copy-btn" data-tech-copy="1" aria-label="复制当前要求" title="复制当前要求">复制当前要求</button></div>' +
     '<div class="req-body tech-body">';
   if (info.scenes.length){
     var sceneLabel = '适用场景';
@@ -8401,7 +8554,7 @@ function syncTermsNav(){
   if (a.getAttribute('data-topic') !== target) a.setAttribute('data-topic', target);
 }
 function updateHash(){
-  var target = hashOf();
+  var target = hashWithCmp(hashOf());   /* T41：导航时把对比框已选一并带上，地址栏不丢 */
   if (location.hash !== target) location.hash = target;
   else renderApp();
 }
@@ -8430,6 +8583,8 @@ function parseHash(){
       if (/^lang=(en|zh)$/.test(part)) lang = part.slice(5);
     } else if (/^sec=/.test(part)){
       pendingSec = secParamOf('&' + part);
+    } else if (/^cmp=/.test(part)){
+      /* T41：对比框已选不是视图路由——只记给 cmpRestore（启动时读），不进视图体 */
     } else if (part) rest.push(part);
   }
   setLang(lang);
@@ -9397,8 +9552,11 @@ function fdGroupOpen(f, dim){
 }
 /* 三个分面组。details/summary 是原生折叠：键盘可达、无 JS 也能开合，触屏档给 44px 热区。 */
 function fdFacetsHtml(f, cntMat, cntProc, cntScn, scenes){
-  var h = '<aside class="fd-facets" aria-label="筛选条件">', i, k, g;
+  var h = '<aside class="fd-facets" id="fdFacets" aria-label="筛选条件">', i, k, g;
   var picked = f.mat.length + f.proc.length + f.scn.length + (f.req ? 1 : 0);
+  /* T41：窄屏筛选抽屉的抬头与关闭钮（桌面由 CSS 隐藏，形态不变）；触发钮渲染在 fd-head */
+  h += '<div class="fd-drawer-head"><span class="fd-drawer-t">筛选条件</span>' +
+    '<button type="button" class="fd-drawer-x" data-fd-drawer="close">完成</button></div>';
   h += '<div class="fd-tools"><span class="fd-picked">' + esc(picked ? '已选 ' + picked + ' 项' : '还没选条件') + '</span>' +
     '<button type="button" class="fd-clear" data-fd-clear="all"' + (picked ? '' : ' disabled') + '>清除全部</button></div>';
   var groups = fdMatGroups();
@@ -9451,15 +9609,21 @@ function renderFindView(keepScroll){
   for (i = 0; i < results.length; i++){ if (results[i].aid === 'mat') matN++; else craftN++; }
   var cntMat = fdCounts(pool, f, 'mat'), cntProc = fdCounts(pool, f, 'proc'), cntScn = fdCounts(pool, f, 'scn');
   var scenes = fdSceneList(cntScn);
+  var picked = f.mat.length + f.proc.length + f.scn.length + (f.req ? 1 : 0);
   var h = '<div class="fd-view"><header class="fd-head"><p class="fd-eyebrow">发现' + cnOnlyBadge() + '</p>' +
     '<h1 class="fd-title">从想找什么，直接找到卡片</h1>' +
-    '<p class="fd-lead">按材料、工艺、场景组合筛选；条件会写进地址栏，可以直接复制分享。</p></header>' +
-    '<div class="fd-body">' + fdFacetsHtml(f, cntMat, cntProc, cntScn, scenes) + fdResultsHtml(results, f, matN, craftN) + '</div></div>';
+    '<p class="fd-lead">按材料、工艺、场景组合筛选；条件会写进地址栏，可以直接复制分享。</p>' +
+    /* T41：窄屏把筛选收进底部抽屉（桌面隐藏此钮，左栏常驻） */
+    '<button type="button" class="fd-filter-btn" data-fd-drawer="open" aria-expanded="false" aria-controls="fdFacets">筛选' +
+    (picked ? '（已选 ' + picked + ' 项）' : '') + '</button></header>' +
+    '<div class="fd-body">' + fdFacetsHtml(f, cntMat, cntProc, cntScn, scenes) + fdResultsHtml(results, f, matN, craftN) + '</div>' +
+    '<div class="fd-mask" data-fd-mask="1" hidden></div></div>';
   var y = window.scrollY || window.pageYOffset || 0;
   view.innerHTML = h;
   view.hidden = false;
   el('termView').hidden = true;
   scopeAtlasLinks(view);
+  fdDrawerSync();          /* T41：重渲后把筛选抽屉的开关状态补回去（选条件不该把抽屉关掉） */
   if (keepScroll) window.scrollTo(0, y);
   document.title = withCollection('发现');
 }
@@ -9534,7 +9698,7 @@ function fdResultsHtml(results, f, matN, craftN){
 /* 条件变更 → 写回 URL（replaceState：不污染返回键）→ 就地重渲（保留滚动位置与键盘焦点） */
 function fdApply(focusKey){
   if (!state.find) return;
-  var target = collectionHref(findHashOf(state.find));
+  var target = hashWithCmp(collectionHref(findHashOf(state.find)));   /* T41：对比框已选一并留在地址栏 */
   try { history.replaceState(null, '', target); } catch (e){ location.hash = target; }
   routedHash = location.hash;
   lastRenderedHash = location.hash;
@@ -9753,8 +9917,341 @@ function relHtml(t){
   if (!blocks.length) return '';
   return '<section class="detail-section rel-sec" data-rel="1"><div class="sec-title">相关卡片' + cnOnlyBadge() + '</div>' + blocks.join('') + '</section>';
 }
+/* ==================== T41 体验补齐（2026-12-31） ====================
+   五块：① 首屏骨架收尾 ② 图片懒加载占位与失败重试 ③ 空态/错误态入口
+        ④ 对比框（本批只做选择 + 托盘 + URL 分享；矩阵留给 T42） ⑤ 移动端筛选抽屉与 Esc 清筛选
+   纪律：ES5、零依赖、单文件零外部请求；不改内容数据、不新增卡片正文。
+   URL 口径：对比框已选写进 `cmp=<atlas>:<id>,…`（与 sec= 同款「非视图参数」——
+   parseHash / kbNeedOfHash / kbViewSig 一律剥掉，paint 末尾再挂回，地址栏因此可分享、刷新不丢）。 */
+
+/* ---------- ① 首屏骨架：paint() 落地即收 ---------- */
+function bootSettled(){
+  var sk = el('bootSkel');
+  if (sk && sk.parentNode) sk.parentNode.removeChild(sk);
+  var m = el('mainArea');
+  if (m && m.getAttribute('aria-busy')) m.removeAttribute('aria-busy');
+}
+/* 每次落版后统一收尾：对比框托盘重画（名字可能随切部变化）+ 扫一遍新出现的 <img>（扫 body：托盘、占位面板里新增的也算） */
+function t41AfterPaint(){
+  cmpRender();
+  kbImgScan(document.body);
+}
+
+/* ---------- ② 图片：懒加载 + 占位 + 失败重试（内容里出现 <img> 时生效；本站图解以 inline SVG 为主） ---------- */
+function kbImgMark(img, st){ if (img) img.setAttribute('data-kb-img', st); }
+function kbImgFail(img){
+  if (!img || img.getAttribute('data-kb-img-failed')) return;
+  img.setAttribute('data-kb-img-failed', '1');
+  kbImgMark(img, 'error');
+  var box = document.createElement('span');
+  box.className = 'kb-img-fail';
+  box.setAttribute('role', 'img');
+  box.setAttribute('aria-label', ts('imgFail', '图片加载失败'));
+  box.innerHTML = '<span>' + esc(ts('imgFail', '图片加载失败')) + '</span>' +
+    '<button type="button" class="kb-img-retry" data-kb-img-retry="1">' + esc(ts('imgRetry', '刷新重试')) + '</button>';
+  if (img.parentNode) img.parentNode.insertBefore(box, img.nextSibling);
+}
+function kbImgScan(root){
+  if (!root || !root.getElementsByTagName) return;
+  var imgs = root.getElementsByTagName('img'), i, img;
+  for (i = 0; i < imgs.length; i++){
+    img = imgs[i];
+    /* 懒加载 / 解码标记每次都补齐（哪怕状态已经由 load / error 监听器写好） */
+    if (!img.getAttribute('loading')) img.setAttribute('loading', 'lazy');
+    if (!img.getAttribute('decoding')) img.setAttribute('decoding', 'async');
+    if (img.getAttribute('data-kb-img')) continue;
+    if (img.complete){
+      if (img.naturalWidth > 0) kbImgMark(img, 'loaded');
+      else kbImgFail(img);
+    } else kbImgMark(img, 'loading');
+  }
+}
+function kbImgRetry(box){
+  var img = box ? box.previousSibling : null;
+  while (img && img.tagName !== 'IMG') img = img.previousSibling;
+  if (!img) return;
+  var src = img.getAttribute('src') || '';
+  if (box.parentNode) box.parentNode.removeChild(box);
+  img.removeAttribute('data-kb-img-failed');
+  kbImgMark(img, 'loading');
+  /* 先摘再挂：同值 setAttribute 不一定重新发起请求；仍失败会再次落到 kbImgFail（提示不消失） */
+  img.removeAttribute('src');
+  setTimeout(function(){ img.setAttribute('src', src); }, 0);
+}
+
+/* ---------- ③ 空态与错误态的统一入口（提示 + 下一步按钮） ---------- */
+function empBlockHtml(kind, title, text){
+  var h = '<div class="empty-tip emp" role="status"><h2 class="emp-h">' + esc(title) + '</h2>' +
+    '<p class="emp-p">' + esc(text) + '</p><div class="emp-actions">';
+  if (kind === 'search'){
+    h += '<button type="button" class="emp-btn emp-btn--pri" data-emp="search">' + esc(ts('empSearch', '改用关键词')) + '</button>' +
+      '<button type="button" class="emp-btn" data-emp="clear">' + esc(ts('empClear', '清除搜索')) + '</button>' +
+      '<button type="button" class="emp-btn" data-emp="retry">' + esc(ts('empRetry', '刷新重试')) + '</button>';
+  } else if (kind === 'fav'){
+    h += '<button type="button" class="emp-btn emp-btn--pri" data-emp="list">' + esc(ts('empList', '回到词条列表')) + '</button>';
+  }
+  return h + '</div></div>';
+}
+
+/* ---------- ④ 对比框：选择（≤4）+ 底部托盘 + URL 可分享 + 刷新保留 ---------- */
+var CMP_MAX = 4, CMP_KEY = 'kbtpl_cmp_v1';
+var cmpList = [];                 /* [{aid, id}]，按加入顺序，上限 CMP_MAX */
+var cmpIdRe = /^[\w-]+$/;
+var CMP_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6h6M4 12h6M4 18h6"></path><path d="M14 6h6M14 12h6M14 18h6"></path></svg>';
+function cmpKeyOf(aid, id){ return aid + ':' + id; }
+/* 列表卡片只来自当前绑定的图鉴；对比条目因此一律带 atlas 维度（跨部 id 会撞车） */
+function cmpAid(){ return activeAtlas ? activeAtlas.id : requestedAtlasId; }
+function cmpIndexOf(aid, id){
+  for (var i = 0; i < cmpList.length; i++){ if (cmpList[i].aid === aid && cmpList[i].id === id) return i; }
+  return -1;
+}
+function cmpHas(aid, id){ return cmpIndexOf(aid, id) >= 0; }
+function cmpParamOf(raw){
+  var m = String(raw || '').match(/[#&]cmp=([^&]*)/);
+  return m ? m[1] : '';
+}
+function cmpParseParam(raw){
+  var out = [], list = String(raw || '').split(','), i;
+  for (i = 0; i < list.length && out.length < CMP_MAX; i++){
+    var v = list[i], at = v.indexOf(':');
+    if (at < 0) continue;
+    var aid = v.slice(0, at), id = v.slice(at + 1);
+    if (!cmpIdRe.test(aid) || !cmpIdRe.test(id)) continue;
+    var dup = false;
+    for (var j = 0; j < out.length; j++){ if (out[j].aid === aid && out[j].id === id){ dup = true; break; } }
+    if (!dup) out.push({ aid: aid, id: id });
+  }
+  return out;
+}
+function cmpHashPart(){
+  if (!cmpList.length) return '';
+  var parts = [];
+  for (var i = 0; i < cmpList.length; i++) parts.push(cmpList[i].aid + ':' + cmpList[i].id);
+  return 'cmp=' + parts.join(',');
+}
+/* 把已选挂到任意视图 hash 末尾：**先摘掉旧 cmp=**，再挂新的（空则只摘不挂 —— 清空后地址栏必须干净） */
+function hashWithCmp(hash){
+  var raw = String(hash || '');
+  var parts = raw.replace(/^#/, '').split('&'), out = [], i;
+  for (i = 0; i < parts.length; i++){ if (parts[i] && !/^cmp=/.test(parts[i])) out.push(parts[i]); }
+  var part = cmpHashPart();
+  if (part) out.push(part);
+  if (!out.length) return raw === '' ? '' : '#';
+  return '#' + out.join('&');
+}
+function cmpExists(entry){
+  var a = atlasById(entry.aid);
+  if (!a) return false;
+  var list = kbTermsOf(a, 'zh'), i;
+  for (i = 0; i < list.length; i++){ if (list[i] && list[i].id === entry.id) return true; }
+  return false;
+}
+function cmpNameOf(entry){
+  var a = atlasById(entry.aid);
+  if (!a) return entry.id;
+  var list = kbTermsOf(a, 'zh'), i;
+  for (i = 0; i < list.length; i++){ if (list[i] && list[i].id === entry.id) return list[i].name || entry.id; }
+  return entry.id;
+}
+/* 从参数恢复：图鉴不存在的丢弃；拆包版清单未到的先留着，清单到了再复核（不留死条目） */
+function cmpRestore(raw){
+  var parsed = cmpParseParam(raw), kept = [], pending = [], i;
+  for (i = 0; i < parsed.length; i++){
+    var e = parsed[i], a = atlasById(e.aid);
+    if (!a) continue;
+    if (cmpExists(e)){ kept.push(e); continue; }
+    if (kbIsSplit() && !kbMfLoaded(a)){ kept.push(e); if (pending.indexOf(e.aid) < 0) pending.push(e.aid); }
+  }
+  cmpList = kept;
+  if (pending.length){
+    Promise.all(pending.map(function(id){ return kbLoadManifest(id); })).then(cmpSettle, cmpSettle);
+  }
+}
+function cmpSettle(){
+  var kept = [], i;
+  for (i = 0; i < cmpList.length; i++){ if (cmpExists(cmpList[i])) kept.push(cmpList[i]); }
+  cmpList = kept;
+  cmpRender();
+}
+function cmpBoot(){
+  var raw = cmpParamOf(location.hash || '');
+  if (!raw){
+    try {
+      var saved = JSON.parse(localStorage.getItem(CMP_KEY) || '[]');
+      if (saved instanceof Array){
+        var parts = [], i;
+        for (i = 0; i < saved.length; i++){
+          var e = saved[i] || {};
+          if (cmpIdRe.test(String(e.aid || '')) && cmpIdRe.test(String(e.id || ''))) parts.push(e.aid + ':' + e.id);
+        }
+        raw = parts.join(',');
+      }
+    } catch (err){ raw = ''; }
+  }
+  cmpRestore(raw);
+  cmpRender();
+}
+function cmpSyncUrl(){
+  var target = hashWithCmp(location.hash || '');
+  if (target === (location.hash || '')) return;
+  try { history.replaceState(null, '', target); } catch (e){ return; }
+  routedHash = location.hash;
+}
+function cmpPersist(){
+  try { localStorage.setItem(CMP_KEY, JSON.stringify(cmpList)); } catch (e){}
+  cmpSyncUrl();
+}
+function cmpSyncButtons(){
+  var btns = document.querySelectorAll('[data-cmp-add]'), i, b;
+  for (i = 0; i < btns.length; i++){
+    b = btns[i];
+    var key = b.getAttribute('data-cmp-add') || '', at = key.indexOf(':');
+    if (at < 0) continue;
+    var on = cmpHas(key.slice(0, at), key.slice(at + 1));
+    var name = b.getAttribute('data-cmp-name') || key.slice(at + 1);
+    b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    b.setAttribute('aria-label', esc(on ? ts('cmpRemove', '从对比框移除：' + name, { n: name }) : ts('cmpAdd', '加入对比：' + name, { n: name })));
+    b.setAttribute('title', on ? ts('cmpAdded', '已加入对比') : ts('cmpAddTip', '加入对比（最多 4 张）'));
+  }
+}
+function cmpAddBtn(aid, id, name){
+  var on = cmpHas(aid, id);
+  return '<button type="button" class="cmp-add" data-cmp-add="' + esc(cmpKeyOf(aid, id)) + '" data-cmp-name="' + esc(name) + '"' +
+    ' aria-pressed="' + (on ? 'true' : 'false') + '" aria-label="' +
+    esc(on ? ts('cmpRemove', '从对比框移除：' + name, { n: name }) : ts('cmpAdd', '加入对比：' + name, { n: name })) +
+    '" title="' + esc(on ? ts('cmpAdded', '已加入对比') : ts('cmpAddTip', '加入对比（最多 4 张）')) + '">' + CMP_ICON + '</button>';
+}
+function cmpRender(){
+  var tray = el('cmpTray');
+  if (!tray) return;
+  var focusKey = '';
+  var ae = document.activeElement;
+  if (ae && ae.getAttribute && ae.getAttribute('data-cmp-remove')) focusKey = ae.getAttribute('data-cmp-remove');
+  if (!cmpList.length){
+    tray.hidden = true;
+    tray.innerHTML = '';
+    document.documentElement.style.setProperty('--cmp-tray-h', '0px');
+    cmpSyncButtons();
+    return;
+  }
+  var chips = '', i;
+  for (i = 0; i < cmpList.length; i++){
+    var e = cmpList[i], nm = cmpNameOf(e), rm = ts('cmpRemove', '从对比框移除：' + nm, { n: nm });
+    chips += '<span class="cmp-chip"><span class="cmp-chip-t">' + esc(nm) + '</span>' +
+      '<button type="button" class="cmp-chip-x" data-cmp-remove="' + esc(cmpKeyOf(e.aid, e.id)) + '"' +
+      ' aria-label="' + esc(rm) + '" title="' + esc(rm) + '">✕</button></span>';
+  }
+  tray.innerHTML = '<div class="cmp-tray-in"><span class="cmp-tray-n">' +
+    esc(ts('cmpCount', '对比框 ' + cmpList.length + ' / ' + CMP_MAX, { n: cmpList.length })) + '</span>' +
+    '<div class="cmp-tray-list">' + chips + '</div>' +
+    '<button type="button" class="cmp-tray-btn" data-cmp-clear="1">' + esc(ts('cmpClear', '清空')) + '</button>' +
+    '<button type="button" class="cmp-tray-btn cmp-tray-btn--pri" data-cmp-go="1">' + esc(ts('cmpGo', '去对比')) + '</button></div>';
+  tray.hidden = false;
+  document.documentElement.style.setProperty('--cmp-tray-h', tray.offsetHeight + 'px');
+  cmpSyncButtons();
+  if (focusKey){
+    var back = tray.querySelector('[data-cmp-remove="' + focusKey + '"]');
+    if (back) back.focus({ preventScroll: true });
+  }
+}
+function cmpToggle(key){
+  var at = String(key || '').indexOf(':');
+  if (at < 0) return;
+  var aid = key.slice(0, at), id = key.slice(at + 1), idx = cmpIndexOf(aid, id);
+  if (idx >= 0) cmpList.splice(idx, 1);
+  else {
+    if (cmpList.length >= CMP_MAX){ toast(ts('cmpFull', '对比框最多放 4 张，先移除一张再加')); return; }
+    if (!atlasById(aid)) return;
+    cmpList.push({ aid: aid, id: id });
+  }
+  cmpPersist();
+  cmpRender();
+}
+function cmpRemove(key){
+  var at = String(key || '').indexOf(':');
+  if (at < 0) return;
+  var idx = cmpIndexOf(key.slice(0, at), key.slice(at + 1));
+  if (idx < 0) return;
+  cmpList.splice(idx, 1);
+  cmpPersist();
+  cmpRender();
+}
+function cmpClear(){
+  cmpList = [];
+  cmpPersist();
+  cmpRender();
+}
+function cmpShareUrl(){
+  return String(location.href || '').split('#')[0] + hashWithCmp(hashOf());
+}
+/* 「去对比」：本批只给明确去向与占位说明（矩阵留给 T42），同时把可分享地址摆出来 */
+function cmpGoOpen(){
+  var box = el('cmpGo'), mask = el('cmpGoMask');
+  if (!box || !mask || !cmpList.length) return;
+  var items = '', i;
+  for (i = 0; i < cmpList.length; i++) items += '<li>' + esc(cmpNameOf(cmpList[i])) + '</li>';
+  box.innerHTML = '<h2 class="cmp-go-h" id="cmpGoTitle">' + esc(ts('cmpGoH', '对比矩阵还没上线')) + '</h2>' +
+    '<p class="cmp-go-p">' + esc(ts('cmpGoP', '这一批只做了「加入对比」和底部对比栏：选好的卡片已经写进地址栏，可以直接复制分享；并排对比矩阵在下一批（T42）上线。')) + '</p>' +
+    '<ol class="cmp-go-list">' + items + '</ol>' +
+    '<code class="cmp-go-url">' + esc(cmpShareUrl()) + '</code>' +
+    '<div class="cmp-go-actions">' +
+    '<button type="button" class="cmp-go-btn cmp-go-btn--pri" data-cmp-share="1">' + esc(ts('cmpShare', '复制分享链接')) + '</button>' +
+    '<button type="button" class="cmp-go-btn" data-cmp-clear="1">' + esc(ts('cmpClear', '清空')) + '</button>' +
+    '<button type="button" class="cmp-go-btn" data-cmp-go-close="1">' + esc(ts('cmpGoClose', '继续挑选')) + '</button></div>';
+  box.hidden = false;
+  mask.hidden = false;
+  var first = box.querySelector('[data-cmp-share]');
+  if (first) first.focus({ preventScroll: true });
+}
+function cmpGoIsOpen(){ var box = el('cmpGo'); return !!(box && !box.hidden); }
+function cmpGoClose(){
+  var box = el('cmpGo'), mask = el('cmpGoMask');
+  if (!box || box.hidden) return false;
+  box.hidden = true;
+  box.innerHTML = '';
+  if (mask) mask.hidden = true;
+  var back = document.querySelector('[data-cmp-go]');
+  if (back && back.offsetParent !== null) back.focus({ preventScroll: true });
+  else { var m = el('mainArea'); if (m) m.focus({ preventScroll: true }); }
+  return true;
+}
+
+/* ---------- ⑤ 移动端筛选抽屉（≤1023 生效；桌面保持常驻左栏）+ Esc 清筛选 ---------- */
+var fdDrawer = false;
+function fdDrawerSync(){
+  var f = document.querySelector('#topicView .fd-facets'), mask = document.querySelector('#topicView .fd-mask'),
+      btn = document.querySelector('#topicView .fd-filter-btn');
+  if (!f) return;
+  f.classList.toggle('is-open', !!fdDrawer);
+  if (mask) mask.hidden = !fdDrawer;
+  if (btn) btn.setAttribute('aria-expanded', fdDrawer ? 'true' : 'false');
+}
+function fdDrawerOpen(){
+  fdDrawer = true;
+  fdDrawerSync();
+  var x = document.querySelector('#topicView .fd-drawer-x');
+  if (x) x.focus({ preventScroll: true });
+}
+function fdDrawerClose(backFocus){
+  if (!fdDrawer) return false;
+  fdDrawer = false;
+  fdDrawerSync();
+  if (backFocus){
+    var b = document.querySelector('#topicView .fd-filter-btn');
+    if (b) b.focus({ preventScroll: true });
+  }
+  return true;
+}
+function fdPicked(){
+  var f = state.find;
+  return !!(f && (f.mat.length || f.proc.length || f.scn.length || f.req));
+}
+
 /* 真正的渲染：所有 DOM 写入都在这里，过渡回调只负责挑时机调用它 */
 function paint(){
+  /* T41：首屏骨架在第一次真正落版时收掉——放在最前面，未知图鉴这类早退分支也一并覆盖 */
+  bootSettled();
+  if (!state.find) fdDrawer = false;   /* T41：离开发现视图即收起筛选抽屉 */
   if (atlasError !== null){
     renderSideNav();
     el('termView').hidden = true;
@@ -9766,6 +10263,7 @@ function paint(){
     var message = state.lang === 'en' ? 'Unknown atlas: ' : '图鉴不存在：';
     document.title = withCollection(message + atlasError);
     el('topicView').innerHTML = '<div class="empty-tip" role="alert"><h1>' + esc(message + atlasError) + '</h1></div>';
+    t41AfterPaint();
     lastRenderedHash = location.hash;
     return;
   }
@@ -9948,12 +10446,14 @@ function paint(){
     var keepSec = (!state.term && !state.home && !state.changelog && !state.practice && !state.compare &&
       !state.favOnly && !state.q) ? secParamOf(location.hash) : '';
     if (keepSec) lastRenderedHash = hashWithSec(lastRenderedHash, keepSec);
+    lastRenderedHash = hashWithCmp(lastRenderedHash);   /* T41：对比框已选随地址栏一起归一（可分享、刷新不丢） */
     try { history.replaceState(null, '', lastRenderedHash); } catch (e){}
     routedHash = location.hash;
   }
   el('navBrand').setAttribute('href', atlasBrandHref());
   scopeAtlasLinks(document);
   notifyAtlasChange();
+  t41AfterPaint();
 }
 
 /* v4.1：带视图过渡的渲染入口。三个场景与 CSS 的 data-dir 关键帧一一对应：
@@ -10071,6 +10571,15 @@ function renderApp(){
 /* ---------- 事件绑定（全局委托） ---------- */
 function bindEvents(){
   if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+  /* T41：图片加载成功 / 失败（捕获阶段——load / error 不冒泡）；失败时补一个带「刷新重试」的占位 */
+  document.addEventListener('load', function(ev){
+    var t = ev.target;
+    if (t && t.tagName === 'IMG') kbImgMark(t, 'loaded');
+  }, true);
+  document.addEventListener('error', function(ev){
+    var t = ev.target;
+    if (t && t.tagName === 'IMG') kbImgFail(t);
+  }, true);
   document.addEventListener('change', function(ev){
     if (ev.target.id !== 'readerSelect') return;
     var index = parseInt(ev.target.value, 10);
@@ -10330,6 +10839,72 @@ function bindEvents(){
         if (fdInp) fdInp.focus();
         return;
       }
+      /* ---------- T41：对比框 / 空态入口 / 筛选抽屉 / 图片重试 / 自检失败入口 ---------- */
+      if (ds.cmpAdd){                     /* 卡片「加入对比」（≤4；已选则移除） */
+        ev.stopPropagation();
+        cmpToggle(ds.cmpAdd);
+        return;
+      }
+      if (ds.cmpRemove){                  /* 托盘里的移除钮 */
+        ev.stopPropagation();
+        cmpRemove(ds.cmpRemove);
+        return;
+      }
+      if (ds.cmpClear){                   /* 托盘 / 占位面板里的「清空」 */
+        ev.stopPropagation();
+        cmpClear();
+        if (cmpGoIsOpen()) cmpGoClose();
+        return;
+      }
+      if (ds.cmpGo){                      /* 托盘「去对比」→ 明确去向与占位说明（矩阵留给 T42） */
+        ev.stopPropagation();
+        cmpGoOpen();
+        return;
+      }
+      if (ds.cmpGoClose){
+        ev.stopPropagation();
+        cmpGoClose();
+        return;
+      }
+      if (ds.cmpShare){
+        ev.stopPropagation();
+        copyText(cmpShareUrl(), ts('copied', '已复制'));
+        return;
+      }
+      if (ds.emp){                        /* 空态下一步入口：改用关键词 / 清除搜索 / 回到列表 / 刷新重试 */
+        ev.stopPropagation();
+        if (ds.emp === 'search'){ var empInp = el('searchInput'); if (empInp) empInp.focus(); }
+        else if (ds.emp === 'clear'){ el('searchClear').click(); }
+        else if (ds.emp === 'list'){ goTopic(firstUiTopicId()); }
+        else if (ds.emp === 'retry'){ location.reload(); }
+        return;
+      }
+      if (ds.fdDrawer){                   /* 筛选抽屉：开 / 关（窄屏生效） */
+        ev.stopPropagation();
+        if (ds.fdDrawer === 'open') fdDrawerOpen(); else fdDrawerClose(true);
+        return;
+      }
+      if (ds.fdMask){                     /* 点遮罩收抽屉 */
+        ev.stopPropagation();
+        fdDrawerClose(true);
+        return;
+      }
+      if (ds.kbImgRetry){                 /* 图片加载失败：刷新重试 */
+        ev.stopPropagation();
+        kbImgRetry(node);
+        return;
+      }
+      if (ds.dbgRetry){                   /* 数据自检失败：刷新重试 */
+        ev.stopPropagation();
+        location.reload();
+        return;
+      }
+      if (ds.dbgList){                    /* 数据自检失败：回到词条列表 */
+        ev.stopPropagation();
+        state.debug = false;
+        updateHash();
+        return;
+      }
       if (ds.back){                      /* 返回列表 —— v5（续 16）：回到记下来的来源视图，见 backFromTerm() */
         ev.stopPropagation();
         backFromTerm();
@@ -10441,7 +11016,7 @@ function bindEvents(){
       state.find = null;            /* T40：搜索是全局动作——离开发现视图（发现视图不参与 q= 过滤） */
       /* v4：搜索词同步进 URL。用 replaceState 不进历史，避免逐击键污染返回键；
          file:// 下个别浏览器不支持时静默降级，页面行为不受影响 */
-      try { history.replaceState(null, '', hashOf()); } catch (e){}
+      try { history.replaceState(null, '', hashWithCmp(hashOf())); } catch (e){}   /* T41：对比框已选一并留在地址栏 */
       var pendingHash = location.hash, targetQ = state.q;
       syncSearchUi();
       /* T33：split 版全文搜索要先备齐全部块；cb 只在 hash/q/输入框仍与本次一致时才渲染，
@@ -10460,7 +11035,7 @@ function bindEvents(){
     clearTimeout(searchDeb);
     el('searchInput').value = '';
     state.q = '';
-    try { history.replaceState(null, '', hashOf()); } catch (e){}
+    try { history.replaceState(null, '', hashWithCmp(hashOf())); } catch (e){}   /* T41：对比框已选一并留在地址栏 */
     syncSearchUi();
     renderApp();
   });
@@ -10589,12 +11164,19 @@ function bindEvents(){
          v5（2026-09-27 体验批次）：zoom 链最前（任务书拍板）；自测 / 对比视图 Esc 退回列表 */
       if (zoomIsOpen()){ closeZoom(); return; }
       if (kbdOpen()){ closeKbdHelp(true); return; }
+      if (cmpGoIsOpen()){ cmpGoClose(); return; }          /* T41：去对比占位面板先收起，焦点归还托盘按钮 */
       if (atlasPanelOpen()){ closeAtlasPanel(true); return; }   /* 2026-11-07：图鉴面板，焦点交回叠卡 */
       if (colorMenuOpen()){ closeColorMenu(true); return; }
       if (langMenuOpen()){ closeLangMenu(true); return; }
       if (el('sideNav').classList.contains('open')){ closeDrawer(); return; }
+      if (fdDrawerClose(true)) return;                      /* T41：筛选抽屉先关 */
       if (closeAllDds()) return;         /* 开着的下拉先收起，不离开页面 */
       if (unlockAnatomy()) return;     /* 解除部件定位，但不离开页面 */
+      if (state.find && fdPicked()){    /* T41：发现视图里 Esc 清筛选（条件清空、URL 同步） */
+        fdClear('all');
+        toast(ts('fdCleared', '已清除筛选条件'));
+        return;
+      }
       if (state.practice){ state.practice = false; updateHash(); return; }
       if (state.compare){ state.compare = null; updateHash(); return; }
       if (state.term){
@@ -11287,7 +11869,11 @@ function renderDebug(){
   } else {
     box.className = 'debug-card' + (errs ? ' err' : '');
     box.innerHTML = '<h2>' + (errs ? '✕ 自检发现 ' + errs + ' 个错误' : '⚠ 自检通过，另有 ' + warns + ' 个警告') +
-      '</h2><span>共 ' + KB_TERMS.length + ' 条词条 · 明细见下方与浏览器控制台</span>';
+      '</h2><span>共 ' + KB_TERMS.length + ' 条词条 · 明细见下方与浏览器控制台</span>' +
+      /* T41：自检失败要有下一步入口（刷新重试 / 回到词条列表），不能只摆一份明细 */
+      (errs ? '<div class="dbg-actions">' +
+        '<button type="button" class="dbg-btn" data-dbg-retry="1">刷新重试</button>' +
+        '<button type="button" class="dbg-btn" data-dbg-list="1">回到词条列表</button></div>' : '');
     var h = '';
     for (var j = 0; j < issues.length; j++){
       h += '<div class="debug-item"><span class="lv ' + issues[j].lv + '">' +
@@ -11460,6 +12046,7 @@ function kbBoot(){
   bindEvents();
   applyTheme();
   syncSearchInput();   /* v4：深链 #topic=xx&q=yy 打开时把搜索词回填到输入框 */
+  cmpBoot();           /* T41：对比框已选——地址栏优先，其次本机记忆（刷新不丢、可分享） */
   renderApp();
 }
 if (kbIsSplit() && location.protocol === 'file:') kbFileHint();

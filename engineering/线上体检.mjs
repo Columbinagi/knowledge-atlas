@@ -587,7 +587,7 @@ async function a9(browser) {
   const got = await p.waitSoft('window.__copied.length>0', 4000);
   const copied = await p.evalRaw('window.__copied');
   const hashAfter = await p.evalRaw('location.hash');
-  need(btnAria === '复制本节链接', '按钮 aria-label', btnAria);
+  need(btnAria === '复制链接', '按钮 aria-label', btnAria);
   need(got && /[#&]topic=/.test(copied) && /[#&]atlas=nev/.test(copied) && /[#&]lang=zh/.test(copied)
     && /[#&]sec=/.test(copied), '复制出的地址带路由与 sec=', copied || '（没捕获到）');
   need(hashAfter === hashBefore, '点按钮不跳页', hashAfter);

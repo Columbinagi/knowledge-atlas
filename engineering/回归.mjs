@@ -51,7 +51,7 @@ const optValue = name => {
   const hit = argv.find(a => a.startsWith('--' + name + '='));
   return hit ? hit.slice(name.length + 3) : '';
 };
-const GROUPS = ['A', 'B', 'C', 'D', 'E', 'F', 'H', 'I', 'T', 'U', 'V', 'W'];
+const GROUPS = ['A', 'B', 'C', 'D', 'E', 'F', 'H', 'I', 'T', 'U', 'V', 'W', 'X'];
 const ONLY = new Set((optValue('only') || '').toUpperCase().split(',').map(s => s.trim()).filter(Boolean));
 const badGroup = [...ONLY].find(g => !GROUPS.includes(g));
 if (badGroup) {
@@ -2391,7 +2391,7 @@ async function groupV(browser, sites) {
   let copied = '';
   try {
     await pageB.waitFor('!!document.querySelector("' + BTN + '")', 6000, '复制按钮出现');
-    eq('V', '复制按钮：aria-label（中文）', await pageB.evalRaw('document.querySelector("' + BTN + '").getAttribute("aria-label")'), '复制本节链接');
+    eq('V', '复制按钮：aria-label 与可见文案一致（中文）', await pageB.evalRaw('document.querySelector("' + BTN + '").getAttribute("aria-label")'), '复制链接');
     eq('V', '复制按钮：原生 button（键盘可聚焦）', await pageB.evalRaw('document.querySelector("' + BTN + '").tagName'), 'BUTTON');
     /* 触控热区必须是真实元素盒（线上体检 B8 量控件自身矩形，伪元素外扩不算数）；胶囊与标题行不得被撑高 */
     const hit = await pageB.evalJson('(function(){var b=document.querySelector("' + BTN + '"),r=b.getBoundingClientRect(),'
@@ -2642,6 +2642,286 @@ async function groupW(browser) {
   }
 }
 
+/* ==================== 4.x X: T41 体验补齐（2026-12-31） ====================
+   站点同 U / W 组：只读正式 content/，在自有临时目录重建一份真实站点，用后即清。
+   覆盖：首屏骨架（静态占位 + 落地即收）、搜索空态入口、对比框（加入 / 上限 4 / 移除 / URL 分享 /
+   刷新保留 / 去对比占位 / Esc / 键盘）、统一复制文案、移动端（筛选抽屉 / 44px 热区 / 不横滚 /
+   底部对比栏不遮内容）、Esc 清筛选。
+   图片占位与失败重试单独开一页：那里故意注入一张坏图，页面必然出现一条资源加载错误，
+   所以那一页只断言「错误都指向那张坏图」，不与其它页的「控制台 0 错误」混算。 */
+const EX_TRAY = `(function(){
+  var t = document.getElementById('cmpTray');
+  var chips = t ? t.querySelectorAll('.cmp-chip') : [];
+  return {
+    hidden: !!(t && t.hidden),
+    n: chips.length,
+    names: Array.prototype.map.call(chips, function(c){ return (c.querySelector('.cmp-chip-t') || {}).textContent || ''; }),
+    count: t ? ((t.querySelector('.cmp-tray-n') || {}).textContent || '') : '',
+    go: !!document.querySelector('#cmpTray [data-cmp-go]'),
+    hash: location.hash
+  };
+})()`;
+const EX_GO = `(function(){
+  var b = document.getElementById('cmpGo');
+  if (!b) return null;
+  return {
+    h: (b.querySelector('.cmp-go-h') || {}).textContent || '',
+    p: (b.querySelector('.cmp-go-p') || {}).textContent || '',
+    items: b.querySelectorAll('.cmp-go-list li').length,
+    url: (b.querySelector('.cmp-go-url') || {}).textContent || '',
+    role: b.getAttribute('role'),
+    modal: b.getAttribute('aria-modal'),
+    hidden: b.hidden
+  };
+})()`;
+const EX_T41_TOUCH = `(function(){
+  var S = '.cmp-add,.cmp-tray-btn,.cmp-chip-x,.emp-btn,.fd-filter-btn,.fd-drawer-x';
+  var all = document.querySelectorAll(S), bad = [], n = 0;
+  for (var i = 0; i < all.length; i++){
+    var e = all[i], r = e.getBoundingClientRect();
+    if (r.width === 0 || r.height === 0) continue;
+    n++;
+    if (Math.min(r.width, r.height) < 44) bad.push(String(e.className).split(/\\s+/)[0] + ' ' + Math.round(r.width) + 'x' + Math.round(r.height));
+  }
+  return { n: n, bad: bad, coarse: matchMedia('(any-pointer: coarse)').matches };
+})()`;
+const EX_T41_COVER = `(function(){
+  var de = document.documentElement;
+  de.scrollTop = de.scrollHeight;
+  var tray = document.getElementById('cmpTray'), tr = tray ? tray.getBoundingClientRect() : null;
+  var cards = document.querySelectorAll('#topicView .card[data-card]'), last = cards[cards.length - 1];
+  var r = last ? last.getBoundingClientRect() : null;
+  return { trayTop: tr ? Math.round(tr.top) : null, lastBottom: r ? Math.round(r.bottom) : null,
+    spacer: getComputedStyle(document.getElementById('cmpSpacer')).height, scrollY: Math.round(window.scrollY) };
+})()`;
+const INJECT_IMG = `(function(){
+  var d = document.createElement('div');
+  d.id = 't41img';
+  d.innerHTML = '<img id="t41bad" alt="故意注入的坏图" src="missing-t41.png">'
+    + '<img id="t41good" alt="正常图" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">';
+  document.body.insertBefore(d, document.body.firstChild);
+  return 1;
+})()`;
+
+async function groupX(browser) {
+  if (!wantGroup('X')) return;
+  console.log('\n[X] T41 体验补齐：骨架 / 空态 / 对比框 / 移动端 / 键盘 / 统一复制文案');
+  let tmp = null, page = null;
+  try {
+    tmp = makeTempDir('atlas-t41-');
+    const file = path.join(tmp, 'site.html');
+    const built = buildSite({ contentDir: path.join(ROOT, 'content'), outPath: file, templatePath: TEMPLATE });
+    console.log('  · T41 临时真实站：' + file + '（' + built.bytes + ' 字节，仅临时区）');
+    const base = pathToFileURL(file).href;
+
+    /* ---------- A · 首屏不白屏 ---------- */
+    const html = fs.readFileSync(file, 'utf8');
+    check(nextId('X'), '首屏不白屏：产物 HTML 自带骨架占位与 aria-busy（脚本没跑也有内容可看）',
+      html.indexOf('id="bootSkel"') > 0 && html.indexOf('aria-busy="true"') > 0,
+      'bootSkel=' + (html.indexOf('id="bootSkel"') > 0) + ' aria-busy=' + (html.indexOf('aria-busy="true"') > 0));
+
+    page = await browser.newPage(base + '#topic=t3&atlas=mat&lang=zh', 'X');
+    await page.viewport(1440, 900, false);
+    await page.waitFor('!!document.querySelector("#topicView .card[data-card]")', WAIT_MS, 'mat t3 列表');
+    eq('X', '落版后骨架已移除、aria-busy 已摘掉',
+      await page.evalJson('({skel: !!document.getElementById("bootSkel"), busy: document.getElementById("mainArea").hasAttribute("aria-busy")})'),
+      { skel: false, busy: false });
+
+    /* ---------- B · 搜索无结果 ---------- */
+    await page.evalRaw(typeSearch('zzzznotfound'));
+    await page.waitFor('!!document.querySelector("#topicView .emp") && document.querySelectorAll("#topicView .card[data-card]").length === 0', 8000, '搜索空态');
+    const emp = await page.evalJson('(function(){var e=document.querySelector("#topicView .emp");'
+      + 'return {h:(e.querySelector(".emp-h")||{}).textContent||"", p:(e.querySelector(".emp-p")||{}).textContent||"",'
+      + 'btns:Array.prototype.map.call(e.querySelectorAll(".emp-btn"),function(b){return (b.textContent||"").replace(/\\s+/g," ").trim()}),'
+      + 'role:e.getAttribute("role")};})()');
+    check(nextId('X'), '搜索无结果：明确提示 + 三个下一步入口（改用关键词 / 清除搜索 / 刷新重试）',
+      /没有匹配/.test(emp.h) && emp.btns.length === 3 && emp.role === 'status', emp.h + '｜' + emp.btns.join(' / '));
+    await page.click('#topicView .emp-btn[data-emp="clear"]');
+    const backToList = await page.waitSoft('document.querySelectorAll("#topicView .card[data-card]").length > 0 && !document.querySelector("#topicView .emp")', 8000);
+    check(nextId('X'), '搜索空态：点「清除搜索」回到列表', backToList, await page.evalRaw('location.hash'));
+
+    /* ---------- C · 对比框 ---------- */
+    await page.waitFor('document.querySelectorAll("#topicView .card[data-card]").length >= 5', WAIT_MS, '至少 5 张卡');
+    const ids = await page.evalJson('Array.prototype.map.call(document.querySelectorAll("#topicView .card[data-card]"),function(c){return c.getAttribute("data-card")})');
+    const addSel = id => '#topicView .card[data-card="' + id + '"] .cmp-add';
+    const firstBtn = await page.evalJson('(function(){var b=document.querySelector(' + JSON.stringify(addSel(ids[0])) + ');'
+      + 'return b?{tag:b.tagName,pressed:b.getAttribute("aria-pressed"),aria:b.getAttribute("aria-label")}:null;})()');
+    check(nextId('X'), '卡片「加入对比」：原生 button + aria-pressed=false + aria-label',
+      !!firstBtn && firstBtn.tag === 'BUTTON' && firstBtn.pressed === 'false' && /加入对比/.test(firstBtn.aria), JSON.stringify(firstBtn));
+    await page.click(addSel(ids[0]));
+    await page.waitFor('!!document.querySelector("#cmpTray .cmp-chip")', 5000, '托盘出现');
+    const t1 = await page.evalJson(EX_TRAY);
+    check(nextId('X'), '加入第一张：托盘出现、计数 1 / 4、地址栏带 cmp=',
+      !t1.hidden && t1.n === 1 && /[#&]cmp=/.test(t1.hash) && t1.go, t1.count + '｜' + t1.hash);
+    for (let i = 1; i < 4; i++) await page.click(addSel(ids[i]));
+    await page.waitFor('document.querySelectorAll("#cmpTray .cmp-chip").length === 4', 5000, '加满 4 张');
+    eq('X', '加满：计数 4 / 4', (await page.evalJson(EX_TRAY)).n, 4);
+    await page.click(addSel(ids[4]));
+    await sleep(250);
+    const t5 = await page.evalJson(EX_TRAY);
+    const toastTxt = await page.evalRaw('(document.getElementById("toast")||{}).textContent || ""');
+    check(nextId('X'), '第 5 张被拒：仍是 4 张并给出提示', t5.n === 4 && /最多/.test(toastTxt), t5.count + '｜toast=' + toastTxt);
+    await page.click('#cmpTray .cmp-chip-x');
+    await page.waitFor('document.querySelectorAll("#cmpTray .cmp-chip").length === 3', 5000, '移除一张');
+    const t3 = await page.evalJson(EX_TRAY);
+    const pressedAfter = await page.evalRaw('document.querySelector(' + JSON.stringify(addSel(ids[0])) + ').getAttribute("aria-pressed")');
+    check(nextId('X'), '移除一张：计数 3 / 4、被移除那张的按钮回到未选',
+      t3.n === 3 && pressedAfter === 'false', t3.count + '｜pressed=' + pressedAfter);
+    /* URL 可分享 + 刷新保留：把地址栏原样冷开 */
+    await page.reloadWithHash(t3.hash, 'X/分享');
+    await page.waitFor('document.querySelectorAll("#cmpTray .cmp-chip").length === 3', WAIT_MS, '深链恢复对比框');
+    const t3b = await page.evalJson(EX_TRAY);
+    eq('X', 'URL 可分享 + 刷新保留：冷开恢复同样 3 张', t3b.names.slice().sort().join('|'), t3.names.slice().sort().join('|'));
+    /* 「去对比」：明确去向与占位说明（矩阵留给 T42） */
+    await page.click('#cmpTray [data-cmp-go]');
+    await page.waitFor('!!document.querySelector("#cmpGo [data-cmp-share]")', 5000, '占位面板');
+    const go = await page.evalJson(EX_GO);
+    check(nextId('X'), '「去对比」给明确去向：说明 + 已选清单 + 可分享地址',
+      /还没上线/.test(go.h) && /T42/.test(go.p) && go.items === 3 && /[#&]cmp=/.test(go.url) && go.role === 'dialog' && go.modal === 'true',
+      go.h + '｜' + go.items + ' 项｜' + go.url.slice(-60));
+    await page.key('Escape', 27, 'Escape');
+    const goClosed = await page.waitSoft('document.getElementById("cmpGo").hidden === true', 4000);
+    check(nextId('X'), 'Esc 关占位面板', goClosed, '');
+    await page.click('#cmpTray [data-cmp-clear]');
+    await page.waitFor('document.getElementById("cmpTray").hidden === true', 5000, '清空');
+    const t0 = await page.evalJson(EX_TRAY);
+    check(nextId('X'), '清空：托盘隐藏、地址栏不再带 cmp=', t0.hidden && t0.n === 0 && !/[#&]cmp=/.test(t0.hash), t0.hash);
+    /* 键盘可达：焦点落在「加入对比」上按 Enter 即切换 */
+    await page.evalRaw('(function(){document.querySelector(' + JSON.stringify(addSel(ids[0])) + ').focus();return 1})()');
+    await page.key('Enter', 13, 'Enter', '\r');
+    const kbOn = await page.waitSoft('document.querySelectorAll("#cmpTray .cmp-chip").length === 1', 4000);
+    check(nextId('X'), '键盘可达：聚焦「加入对比」按 Enter 即加入', kbOn, '');
+    await page.click('#cmpTray [data-cmp-clear]');
+    await page.waitFor('document.getElementById("cmpTray").hidden === true', 5000, '清空');
+
+    /* ---------- D · 统一复制文案 ---------- */
+    const secAria = await page.evalJson('(function(){var b=document.querySelector("#topicView .cat-section .sec-copy");'
+      + 'return b?{aria:b.getAttribute("aria-label"),txt:(b.querySelector(".sec-copy-txt")||{}).textContent||""}:null;})()');
+    check(nextId('X'), '标题锚点：可见文案与 aria-label 一致（复制链接）',
+      !!secAria && secAria.aria === '复制链接' && secAria.txt === '复制链接', JSON.stringify(secAria));
+    await page.reloadWithHash('#term=ht250&atlas=mat&lang=zh', 'X/技术要求');
+    await page.waitFor('!!document.querySelector("#termView [data-tech-copy]")', WAIT_MS, '技术要求卡');
+    const tech = await page.evalJson('(function(){var b=document.querySelector("#termView [data-tech-copy]");'
+      + 'return b?{aria:b.getAttribute("aria-label"),txt:(b.textContent||"").replace(/\\s+/g," ").trim()}:null;})()');
+    check(nextId('X'), '技术要求卡：可见文案与 aria-label 一致（复制当前要求）',
+      !!tech && tech.aria === '复制当前要求' && /复制当前要求/.test(tech.txt), JSON.stringify(tech));
+
+    /* ---------- E · 移动端：筛选抽屉 + Esc 清筛选 ---------- */
+    await page.viewport(390, 820, true);
+    /* 触屏档（any-pointer:coarse）要单独开：只设 mobile 视口不会让粗指针媒体查询生效 */
+    await page.send('Emulation.setTouchEmulationEnabled', { enabled: true, maxTouchPoints: 5 }).catch(() => {});
+    await page.reloadWithHash('#find&lang=zh', 'X/窄屏发现');
+    await page.waitFor('!!document.querySelector("#topicView .fd-row")', WAIT_MS, '窄屏发现视图');
+    const fdBtn = await page.evalRaw('(function(){var b=document.querySelector("#topicView .fd-filter-btn");return b?getComputedStyle(b).display:"无";})()');
+    check(nextId('X'), '窄屏：筛选收进抽屉（触发钮可见）', fdBtn !== 'none' && fdBtn !== '无', fdBtn);
+    await page.click('#topicView .fd-filter-btn');
+    const drawerOpen = await page.waitSoft('!!document.querySelector("#topicView .fd-facets.is-open")', 5000);
+    const drawerDiag = await page.evalJson('(function(){var f=document.querySelector("#topicView .fd-facets");'
+      + 'var s=document.querySelector(\'#topicView .fd-group[data-fd-group="mat"] > summary\');'
+      + 'var cs=f?getComputedStyle(f):null,r=f?f.getBoundingClientRect():null,sr=s?s.getBoundingClientRect():null;'
+      + 'var h=sr?document.elementFromPoint(sr.left+sr.width/2,sr.top+sr.height/2):null;'
+      + 'return {open:!!(f&&f.classList.contains("is-open")),pos:cs?cs.position:"无",vis:cs?cs.visibility:"无",tf:cs?cs.transform:"无",'
+      + 'z:cs?cs.zIndex:"无",rect:r?{w:Math.round(r.width),h:Math.round(r.height),top:Math.round(r.top),left:Math.round(r.left)}:null,'
+      + 'sum:sr?{w:Math.round(sr.width),h:Math.round(sr.height),top:Math.round(sr.top),left:Math.round(sr.left)}:null,'
+      + 'hit:h?(h.tagName+"."+String(h.className)):"无",vw:window.innerWidth,vh:window.innerHeight};})()');
+    check(nextId('X'), '窄屏：点触发钮打开筛选抽屉', drawerOpen, JSON.stringify(drawerDiag));
+    /* 抽屉里的分面组默认收起：先展开「材料」，再点第一个芯片（与桌面左栏同一套操作） */
+    await page.click('#topicView .fd-group[data-fd-group="mat"] > summary');
+    const matOpen = await page.waitSoft('!!document.querySelector(\'#topicView .fd-group[data-fd-group="mat"][open]\')', 5000);
+    check(nextId('X'), '抽屉里可展开分面组', matOpen, matOpen ? '' : JSON.stringify(drawerDiag));
+    const matVal = await page.evalRaw('(function(){var c=document.querySelector(\'#topicView .fd-chip[data-fd-dim="mat"]\');return c?c.getAttribute("data-fd-val"):""})()');
+    const matSel = '#topicView .fd-chip[data-fd-dim="mat"][data-fd-val="' + matVal + '"]';
+    await page.click(matSel);
+    const picked = await page.waitSoft('!!document.querySelector(\'' + matSel + '[aria-pressed="true"]\')', 8000);
+    const stillOpen = await page.evalRaw('!!document.querySelector("#topicView .fd-facets.is-open")');
+    const hashMat = await page.evalRaw('location.hash');
+    const diag = picked ? '' : await page.evalJson('(function(){var c=document.querySelector(' + JSON.stringify(matSel) + ');'
+      + 'var r=c?c.getBoundingClientRect():null;var h=r?document.elementFromPoint(r.left+r.width/2,r.top+r.height/2):null;'
+      + 'return {rect:r?{w:Math.round(r.width),h:Math.round(r.height),top:Math.round(r.top),left:Math.round(r.left)}:null,'
+      + 'hit:h?(h.tagName+"."+String(h.className)):"无",pressed:document.querySelectorAll(\'#topicView .fd-chip[aria-pressed="true"]\').length,'
+      + 'hash:location.hash,open:!!document.querySelector("#topicView .fd-facets.is-open"),matVal:' + JSON.stringify(matVal) + '};})()');
+    check(nextId('X'), '抽屉里选条件：抽屉保持打开、地址栏带 mat=', picked && stillOpen && /[#&]mat=/.test(hashMat),
+      hashMat + (diag ? '｜诊断 ' + JSON.stringify(diag) : ''));
+    await page.key('Escape', 27, 'Escape');
+    const drawerClosed = await page.waitSoft('!document.querySelector("#topicView .fd-facets.is-open")', 4000);
+    const hashStill = await page.evalRaw('location.hash');
+    check(nextId('X'), 'Esc 先关抽屉（条件不清）', drawerClosed && /[#&]mat=/.test(hashStill), hashStill);
+    await page.key('Escape', 27, 'Escape');
+    const cleared = await page.waitSoft('!document.querySelector(\'#topicView .fd-chip[aria-pressed="true"]\')', 5000);
+    const hashCleared = await page.evalRaw('location.hash');
+    check(nextId('X'), '再按 Esc：清空筛选（地址栏不再带 mat=）', cleared && !/[#&]mat=/.test(hashCleared), hashCleared);
+
+    /* ---------- F · 移动端：对比栏不遮内容 / 不横滚 / 触控热区 ---------- */
+    await page.reloadWithHash('#topic=t3&atlas=mat&lang=zh', 'X/窄屏列表');
+    await page.waitFor('document.querySelectorAll("#topicView .card[data-card]").length >= 2', WAIT_MS, '窄屏列表');
+    const ids2 = await page.evalJson('Array.prototype.map.call(document.querySelectorAll("#topicView .card[data-card]"),function(c){return c.getAttribute("data-card")})');
+    await page.click('#topicView .card[data-card="' + ids2[0] + '"] .cmp-add');
+    await page.waitFor('!!document.querySelector("#cmpTray .cmp-chip")', 5000, '窄屏托盘');
+    const ov390 = await page.evalJson(EX_OVERFLOW);
+    check(nextId('X'), '窄屏 390：带对比栏无横向溢出', ov390.scroll <= ov390.client, JSON.stringify(ov390));
+    const touch = await page.evalJson(EX_T41_TOUCH);
+    check(nextId('X'), '窄屏 390（触屏档）：新增可点控件 ≥44px', touch.coarse && touch.n > 0 && touch.bad.length === 0,
+      'coarse=' + touch.coarse + '｜量了 ' + touch.n + ' 个' + (touch.bad.length ? '｜' + touch.bad.join(',') : ''));
+    const cover = await page.evalJson(EX_T41_COVER);
+    check(nextId('X'), '底部对比栏不遮内容：滚到底时最后一张卡在托盘之上',
+      cover.lastBottom !== null && cover.trayTop !== null && cover.lastBottom <= cover.trayTop + 1, JSON.stringify(cover));
+    await page.viewport(320, VIEW_H, true);
+    await sleep(300);
+    const ov320 = await page.evalJson(EX_OVERFLOW);
+    check(nextId('X'), '窄屏 320：带对比栏无横向溢出', ov320.scroll <= ov320.client, JSON.stringify(ov320));
+    await page.send('Emulation.setTouchEmulationEnabled', { enabled: false, maxTouchPoints: 1 }).catch(() => {});
+    await page.clearViewport();
+    const errs = browser.clientErrors.filter(e => String(e.scope || '').indexOf('X') === 0 && String(e.scope || '').indexOf('X/图片') !== 0);
+    eq('X', '本组（不含图片页）控制台 0 错误', errs.length, 0);
+    const ext = browser.external.filter(e => String(e.scope || '').indexOf('X') === 0);
+    eq('X', '本组外部请求 0', ext.length, 0);
+  } finally {
+    if (page) await page.send('Target.closeTarget', { targetId: page.targetId }).catch(() => {});
+    if (tmp) {
+      if (KEEP) console.log('  · T41 临时站保留：' + tmp);
+      else { try { fs.rmSync(tmp, { recursive: true, force: true, maxRetries: 8, retryDelay: 120 }); } catch (e) { console.log('  · T41 临时站未能删除：' + tmp); } }
+    }
+  }
+
+  /* ---------- G · 图片占位与失败重试（单独开页） ---------- */
+  let tmpImg = null, pageImg = null;
+  try {
+    tmpImg = makeTempDir('atlas-t41img-');
+    const file = path.join(tmpImg, 'site.html');
+    buildSite({ contentDir: path.join(ROOT, 'content'), outPath: file, templatePath: TEMPLATE });
+    pageImg = await browser.newPage(pathToFileURL(file).href + '#topic=t3&atlas=mat&lang=zh', 'X/图片');
+    await pageImg.viewport(1440, 900, false);
+    await pageImg.waitFor('!!document.querySelector("#topicView .card[data-card]")', WAIT_MS, '列表');
+    await pageImg.evalRaw(INJECT_IMG);
+    await pageImg.waitFor('!!document.querySelector(".kb-img-fail")', 6000, '坏图占位');
+    /* 触发一次重渲，让引擎的「每次落版扫一遍图片」也过到这两张图上 */
+    await pageImg.evalRaw('document.getElementById("searchClear").click()');
+    await pageImg.waitFor('document.getElementById("t41bad").getAttribute("loading") === "lazy"', 6000, '懒加载标记');
+    const imgState = await pageImg.evalJson('(function(){var f=document.querySelector(".kb-img-fail"),img=document.getElementById("t41bad");'
+      + 'return {aria:f.getAttribute("aria-label"),retry:!!f.querySelector("[data-kb-img-retry]"),'
+      + 'txt:(f.querySelector("span")||{}).textContent||"",loading:img.getAttribute("loading"),decoding:img.getAttribute("decoding"),'
+      + 'state:img.getAttribute("data-kb-img"),hidden:getComputedStyle(img).display==="none"};})()');
+    check(nextId('X'), '图片加载失败：明确提示 + 「刷新重试」入口 + 懒加载标记 + 坏图不再占位',
+      /图片加载失败/.test(imgState.aria) && imgState.retry && imgState.loading === 'lazy' && imgState.decoding === 'async'
+      && imgState.state === 'error' && imgState.hidden, JSON.stringify(imgState));
+    await pageImg.click('.kb-img-fail [data-kb-img-retry]');
+    const again = await pageImg.waitSoft('!!document.querySelector(".kb-img-fail")', 6000);
+    check(nextId('X'), '点「刷新重试」：仍失败时提示不消失', again, '');
+    const good = await pageImg.waitSoft('document.getElementById("t41good").getAttribute("data-kb-img") === "loaded"', 6000);
+    check(nextId('X'), '正常图片：加载完成后标记 loaded', good,
+      await pageImg.evalRaw('document.getElementById("t41good").getAttribute("data-kb-img")'));
+    const imgErrs = browser.clientErrors.filter(e => String(e.scope || '').indexOf('X/图片') === 0);
+    const unrelated = imgErrs.filter(e => !/t41|missing|ERR_FILE_NOT_FOUND|Failed to load resource/i.test(String(e.text || '')));
+    eq('X', '图片页：控制台错误只来自那张故意注入的坏图（' + imgErrs.length + ' 条，另有 ' + unrelated.length + ' 条无关）', unrelated.length, 0);
+  } finally {
+    if (pageImg) await pageImg.send('Target.closeTarget', { targetId: pageImg.targetId }).catch(() => {});
+    if (tmpImg) {
+      if (KEEP) console.log('  · T41 图片临时站保留：' + tmpImg);
+      else { try { fs.rmSync(tmpImg, { recursive: true, force: true, maxRetries: 8, retryDelay: 120 }); } catch (e) { console.log('  · T41 图片临时站未能删除：' + tmpImg); } }
+    }
+  }
+}
+
 /* ==================== 5. 主流程 ==================== */
 async function main() {
   const started = Date.now();
@@ -2684,6 +2964,7 @@ async function main() {
     await runGroup('U', () => groupU(browser));
     await runGroup('V', () => groupV(browser, fixture.sites));
     await runGroup('W', () => groupW(browser));
+    await runGroup('X', () => groupX(browser));
   } catch (error) {
     if (!fatal) { fatal = error; fatalKind = 'unknown'; }
   } finally {
