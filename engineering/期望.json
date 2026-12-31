@@ -1,20 +1,20 @@
 {
   "_说明": "产物与内容快照期望的唯一来源（2026-12-19 整顿批）。可机算项跑 node engineering/期望.mjs --update 重算；matSearch.hits 是浏览器搜索词「未注公差」的命中数，机算不了，人工维护。",
   "dist": {
-    "bytes": 28533598,
-    "sha256": "DA2FE0130B12316C90CFCA96C4282EE09536A61891369B6C5CAFA32B90642ACE"
+    "bytes": 28569546,
+    "sha256": "51D4A9917DD2B63623D87A9A15B318D3AEE6E0971BF3EC47029EA0053D5B27A1"
   },
   "online": {
     "files": 31,
-    "bytes": 45750122,
-    "indexBytes": 754168,
-    "indexSha256": "52811B00C027700F27D4CDCAC0699C984089A104249D9E75002046CE073EE326"
+    "bytes": 45786070,
+    "indexBytes": 787950,
+    "indexSha256": "A7D67195578AD350327A4D13741E7C59CC07E2C015C8309B063026DD15256429"
   },
   "template": {
-    "bytes": 778975,
-    "sha256": "418BC651FD7BAC19F2701ECAD6430E062A3E8FEA1C668E927B0314D293F28F78"
+    "bytes": 812757,
+    "sha256": "86E609BBC18CFCA8DB379C5B105AA8441FC80AA6F9B685174B36903CD6D2E47D"
   },
-  "changelogEntries": 242,
+  "changelogEntries": 244,
   "matSearch": {
     "hits": 169
   },
