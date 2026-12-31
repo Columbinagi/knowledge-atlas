@@ -773,6 +773,167 @@ async function b8(browser) {
   add('B8', '手机档 320/390/414（mobile:true）：溢出／卡片／触控 44px／详情可读／搜索／主题切换', ok ? 'PASS' : 'FAIL', rows.join(' ｜ '));
 }
 
+/* ---------- B12 · T40 发现视图（桌面：组合筛选／URL 往返／清除／空态／互链／同义词；手机档：触控 44px 与溢出） ---------- */
+const EX_FD_STATE = `(function(){
+  var meta = document.querySelector('#topicView .fd-meta'), txt = meta ? (meta.innerText || '') : '';
+  var m = txt.match(/(\\d+)\\s*张卡片/);
+  var side = document.getElementById('sideNav');
+  return {
+    hash: location.hash,
+    isFind: document.body.classList.contains('is-find'),
+    sideNav: side ? getComputedStyle(side).display : 'none',
+    rows: document.querySelectorAll('#topicView .fd-row').length,
+    total: m ? parseInt(m[1], 10) : -1,
+    meta: txt.replace(/\\s+/g, ' ').trim(),
+    empty: !!document.querySelector('#topicView .fd-empty'),
+    orphan: document.querySelectorAll('#topicView .fd-orphan .fd-chip[aria-pressed="true"]').length,
+    presets: document.querySelectorAll('#topicView .fd-preset').length,
+    chips: document.querySelectorAll('#topicView .fd-chip').length,
+    pressed: Array.prototype.map.call(document.querySelectorAll('#topicView .fd-chip[aria-pressed="true"]'), function(c){ return c.getAttribute('data-fd-dim') + '=' + c.getAttribute('data-fd-val'); }),
+    overflow: document.documentElement.scrollWidth - document.documentElement.clientWidth
+  };
+})()`;
+const EX_FD_TOUCH = `(function(){
+  var SEL = '.fd-entry,.fd-chip,.fd-clear,.fd-more,.fd-btn,.fd-preset,.fd-row,.fd-summary,.fd-req';
+  var all = document.querySelectorAll(SEL), bad = [], n = 0, i, e, r;
+  for (i = 0; i < all.length; i++){
+    e = all[i]; r = e.getBoundingClientRect();
+    if (r.width === 0 || r.height === 0) continue;
+    n++;
+    if (Math.min(r.width, r.height) < 44) bad.push({ sel: String(e.className).split(/\\s+/)[0], w: Math.round(r.width), h: Math.round(r.height), txt: (e.textContent || '').replace(/\\s+/g, ' ').trim().slice(0, 14) });
+  }
+  return { n: n, bad: bad, coarse: matchMedia('(any-pointer: coarse)').matches };
+})()`;
+const EX_REL = `(function(){
+  return {
+    blocks: Array.prototype.map.call(document.querySelectorAll('#termView .rel-sec .rel-h'), function(h){ return (h.textContent || '').trim(); }),
+    chips: document.querySelectorAll('#termView .rel-sec .next-chip').length,
+    links: document.querySelectorAll('#termView .rel-sec a.next-chip[href]').length,
+    termChips: document.querySelectorAll('#termView .rel-sec .next-chip[data-term]').length
+  };
+})()`;
+const EX_SEARCH_HITS = `(function(){
+  var meta = document.querySelector('.search-meta');
+  return { meta: meta ? (meta.innerText || '').replace(/\\s+/g, ' ').trim() : '',
+    n: document.querySelectorAll('#topicView .card[data-card]').length,
+    ht250: !!document.querySelector('#topicView [data-card="ht250"]') };
+})()`;
+const exTypeSearch = (kw) => '(function(){var i=document.getElementById("searchInput");i.value=' + q(kw) + ';i.dispatchEvent(new Event("input",{bubbles:true}));return 1})()';
+/* 搜索结果分批渲染：只等 .search-meta 出现会读到还没渲染完的列表。判据＝meta 已是当前查询且卡片数等于 meta 报的条数。 */
+const EX_SEARCH_READY = (kw) => '(function(){var m=document.querySelector(".search-meta");if(!m)return false;var t=m.innerText||"";'
+  + 'if(t.indexOf(' + q(kw) + ')<0)return false;'
+  + 'var g=t.match(/(\\d+)\\s*条结果/);if(!g)return false;var n=parseInt(g[1],10);'
+  + 'return n>0 && document.querySelectorAll("#topicView .card[data-card]").length===n;})()';
+
+async function b12(browser) {
+  const fails = [];
+  const need = (ok, label, detail) => { if (!ok) fails.push(label + '（' + (detail || '') + '）'); return ok; };
+  const p = await browser.newPage('B12');
+  await p.viewport(DESKTOP);
+  const detail = [];
+  /* ① 冷开：合集级（mat + craft 轻清单），不拉数据块 */
+  await fresh(p, ONLINE_HOME, '#find&lang=zh');
+  await p.waitFor('!!document.querySelector("#topicView .fd-row")', WAIT, '发现视图');
+  const base = await p.evalJson(EX_FD_STATE);
+  const dataHits = (await getHits()).map(h => relName(h.url)).filter(n => /^data\//.test(n));
+  need(base.isFind, 'body.is-find', base.hash);
+  need(base.sideNav === 'none', '发现视图隐藏侧栏', base.sideNav);
+  need(base.total > 0 && base.rows > 0 && base.rows <= base.total, '结果计数与列表一致', base.meta);
+  need(base.chips > 0 && base.pressed.length === 0, '初始无已选条件', 'chips ' + base.chips);
+  need(base.overflow <= 0, '桌面无横向溢出', 'overflow ' + base.overflow);
+  need(dataHits.some(n => /^data\/mat\.manifest\.json$/.test(n)) && dataHits.some(n => /^data\/craft\.manifest\.json$/.test(n)),
+    '只拉 mat + craft 两份清单', dataHits.join(' , ') || '无 data 请求');
+  need(dataHits.every(n => /manifest\.json$/.test(n)), '发现视图不拉数据块', dataHits.filter(n => !/manifest\.json$/.test(n)).join(' , '));
+  detail.push('全量 ' + base.meta + '；data 请求 ' + (dataHits.join(' , ') || '无'));
+  /* ② 组合筛选：材料 + 工艺（工艺取当前计数 > 0 的第一个，保证交集非空） */
+  const matVal = await p.evalRaw('(function(){var c=document.querySelector(\'#topicView .fd-chip[data-fd-dim="mat"]\');return c?c.getAttribute("data-fd-val"):""})()');
+  await p.click('#topicView .fd-chip[data-fd-dim="mat"][data-fd-val="' + matVal + '"]');
+  await p.waitFor('!!document.querySelector(\'#topicView .fd-chip[data-fd-dim="mat"][data-fd-val="' + matVal + '"][aria-pressed="true"]\')', 8000, '选中材料');
+  const afterMat = await p.evalJson(EX_FD_STATE);
+  need(afterMat.total < base.total && afterMat.total > 0, '选材料后计数收窄', afterMat.meta);
+  need(/[#&]mat=/.test(afterMat.hash), 'URL 带 mat=', afterMat.hash);
+  const procVal = await p.evalRaw('(function(){var cs=document.querySelectorAll(\'#topicView .fd-chip[data-fd-dim="proc"]\');for(var i=0;i<cs.length;i++){var n=cs[i].querySelector(".fd-chip-n");if(n&&parseInt(n.textContent,10)>0)return cs[i].getAttribute("data-fd-val");}return ""})()');
+  if (need(!!procVal, '有可用的工艺分面', 'procVal=' + procVal)) {
+    await p.click('#topicView .fd-chip[data-fd-dim="proc"][data-fd-val="' + procVal + '"]');
+    await p.waitFor('!!document.querySelector(\'#topicView .fd-chip[data-fd-dim="proc"][data-fd-val="' + procVal + '"][aria-pressed="true"]\')', 8000, '选中工艺');
+  }
+  const afterBoth = await p.evalJson(EX_FD_STATE);
+  need(afterBoth.total > 0 && afterBoth.total <= afterMat.total, '材料 + 工艺组合后计数不增', afterBoth.meta);
+  need(/[#&]proc=/.test(afterBoth.hash) && afterBoth.pressed.length === 2, 'URL 带 proc= 且已选 2 项', afterBoth.hash);
+  detail.push('组合 ' + afterBoth.meta + '｜' + afterBoth.hash);
+  /* ③ URL 可分享：把地址栏原样贴回去（冷开）应恢复同一筛选与计数 */
+  await fresh(p, ONLINE_HOME, afterBoth.hash);
+  await p.waitFor('!!document.querySelector("#topicView .fd-row")', WAIT, '深链恢复');
+  const restored = await p.evalJson(EX_FD_STATE);
+  need(restored.total === afterBoth.total && restored.pressed.length === 2, '深链恢复同一筛选与计数', restored.meta + '｜' + restored.hash);
+  /* ④ 清除全部 */
+  await p.click('#topicView .fd-clear[data-fd-clear="all"]');
+  await p.waitFor('!!document.querySelector("#topicView .fd-row") && !document.querySelector(\'#topicView .fd-chip[aria-pressed="true"]\')', 8000, '清除全部');
+  const cleared = await p.evalJson(EX_FD_STATE);
+  need(cleared.total === base.total && cleared.pressed.length === 0, '清除后回到全量', cleared.meta);
+  /* ⑤ 空结果：有引导、已选条件仍可取消、推荐组合可点 */
+  await fresh(p, ONLINE_HOME, '#find&lang=zh&scn=' + encodeURIComponent('不存在的场景XYZ'));
+  await p.waitFor('!!document.querySelector("#topicView .fd-empty")', WAIT, '空结果');
+  const empty = await p.evalJson(EX_FD_STATE);
+  need(empty.total === 0 && empty.empty && empty.orphan >= 1 && empty.presets >= 1, '空结果有引导且已选场景可取消', empty.meta + '｜orphan ' + empty.orphan + '｜presets ' + empty.presets);
+  await p.click('#topicView .fd-empty .fd-btn[data-fd-clear="all"]');
+  await p.waitFor('!!document.querySelector("#topicView .fd-row")', 8000, '空态清除');
+  const back = await p.evalJson(EX_FD_STATE);
+  need(back.total === base.total, '空态一键清除回到全量', back.meta);
+  /* ⑥ 卡片互链：四块按需出现，链接与同类芯片都能跳 */
+  await fresh(p, ONLINE_HOME, '#term=ht250&atlas=mat&lang=zh');
+  await p.waitFor('!!document.querySelector("#termView .rel-sec")', WAIT, '互链区');
+  const rel = await p.evalJson(EX_REL);
+  need(rel.blocks.length >= 2 && rel.chips > 0, '详情页互链区有内容', rel.blocks.join('/') + '｜chips ' + rel.chips);
+  detail.push('互链块 ' + rel.blocks.join('/') + '（芯片 ' + rel.chips + '，其中跨部/搜索链接 ' + rel.links + '）');
+  if (rel.links > 0) {
+    const before = await p.evalRaw('location.hash');
+    await p.click('#termView .rel-sec a.next-chip[href]');
+    need(await p.waitSoft('location.hash !== ' + q(before), 8000), '互链链接可跳', await p.evalRaw('location.hash'));
+  }
+  if (rel.termChips > 0) {
+    await fresh(p, ONLINE_HOME, '#term=ht250&atlas=mat&lang=zh');
+    await p.waitFor('!!document.querySelector("#termView .rel-sec .next-chip[data-term]")', WAIT, '同类材料芯片');
+    await p.click('#termView .rel-sec .next-chip[data-term]');
+    need(await p.waitSoft('location.hash.indexOf("term=ht250") < 0 && /[#&]term=/.test(location.hash)', 8000), '同类材料芯片可跳', await p.evalRaw('location.hash'));
+  }
+  /* ⑦ 同义词：库里没有「灰口铸铁」这个说法，靠别名表命中 HT250 */
+  await fresh(p, ONLINE_HOME, '#topic=t3&atlas=mat&lang=zh');
+  await p.waitFor('!!document.querySelector("#topicView .card")', WAIT, 'mat t3 列表');
+  await p.evalRaw(exTypeSearch('灰口铸铁'));
+  await p.waitFor(EX_SEARCH_READY('灰口铸铁'), 8000, '同义词搜索渲染完成');
+  const syn = await p.evalJson(EX_SEARCH_HITS);
+  need(syn.meta.indexOf('灰口铸铁') >= 0 && syn.ht250 && syn.n > 0, '同义词「灰口铸铁」命中 HT250', syn.meta);
+  detail.push('同义词「灰口铸铁」→「' + syn.meta + '」');
+  const errs = p.errors().length + p.exceptions().length;
+  need(errs === 0, '控制台 0 错误', 'errors ' + errs);
+  need(browser.external.filter(e => e.scope === 'B12').length === 0, '外部请求 0', 'external ' + browser.external.filter(e => e.scope === 'B12').length);
+  /* ⑧ 手机档 390 / 320：触控热区 ≥44px、无横向溢出 */
+  for (const w of [390, 320]) {
+    const vm = { width: w, height: 800, deviceScaleFactor: 2, mobile: true, screenWidth: w, screenHeight: 800 };
+    const pm = await browser.newPage('B12/' + w);
+    await pm.viewport(vm); await pm.touch(true);
+    await fresh(pm, ONLINE_HOME, '#find&lang=zh');
+    await pm.waitFor('!!document.querySelector("#topicView .fd-row")', WAIT, '手机发现视图');
+    const st = await pm.evalJson(EX_FD_STATE);
+    const tc = await pm.evalJson(EX_FD_TOUCH);
+    await fresh(pm, ONLINE_HOME, '#home&lang=zh');
+    await pm.waitFor('!!document.querySelector("#homeFind .fd-entry")', WAIT, '手机首页入口');
+    const homeBox = await pm.evalJson(exBox);
+    const homeTc = await pm.evalJson(EX_FD_TOUCH);
+    const e2 = pm.errors().length + pm.exceptions().length;
+    const bad = tc.bad.concat(homeTc.bad);
+    need(st.overflow <= 0 && homeBox.scroll - homeBox.client <= 0, w + 'px 无横向溢出', 'find ' + st.overflow + '／home ' + (homeBox.scroll - homeBox.client));
+    need(tc.coarse, w + 'px 触屏档生效', 'any-pointer:coarse=' + tc.coarse);
+    need(bad.length === 0, w + 'px 触控热区 ≥44px', bad.map(b => b.sel + ' ' + b.w + '×' + b.h + '「' + b.txt + '」').join('；'));
+    need(e2 === 0, w + 'px 控制台 0 错误', 'errors ' + e2);
+    detail.push(w + 'px：热区 ' + tc.n + ' 个（<44px ' + tc.bad.length + '）、首页入口 ' + homeTc.n + ' 个（<44px ' + homeTc.bad.length + '）、溢出 ' + st.overflow + '/' + (homeBox.scroll - homeBox.client));
+  }
+  add('B12', '发现视图：组合筛选／URL 往返／清除／空态／互链／同义词 ＋ 手机档触控 44px', fails.length ? 'FAIL' : 'PASS',
+    (fails.length ? '未过：' + fails.join('；') + '｜' : '') + detail.join('；'));
+  raw.B12 = { base, afterMat, afterBoth, restored, cleared, empty, back, rel, syn, dataHits, fails, detail };
+}
+
 const TIERS = [
   { name: '5 Mbps', bps: 625000 },
   { name: '1.5 Mbps', bps: 187500 },
@@ -1108,6 +1269,7 @@ if (want('B8')) await guard('B8', '手机档', () => withBrowser(b8));
 if (want('B9')) await guard('B9', '限速实测', () => b9(browserFile));
 if (want('B10')) await guard('B10', '回访', () => b10(browserFile));
 if (want('B11')) await guard('B11', '兼容性', () => b11());
+if (want('B12')) await guard('B12', '发现视图', () => withBrowser(b12));
 if (want('C12')) await guard('C12', '容量余量', () => c12());
 if (want('C13')) await guard('C13', '双产物维护成本', () => c13(browserFile));
 if (want('C14')) await guard('C14', '内容一致性', () => withBrowser(c14));
