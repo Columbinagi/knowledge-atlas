@@ -34,6 +34,7 @@ import path from 'node:path';
 import { spawn } from 'node:child_process';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { buildSite } from './拼合.mjs';
+import { loadSynonyms, manifestOf, SYNONYM_FILE } from './lib-atlas.mjs';
 import { entryToMd, parseKnowledgeDir } from './lib-md.mjs';
 import { makeTempDir } from './lib-temp.mjs';
 import { parseTechReqMarkdown, TechReqError, auditTechReq, loadTechReqMap, attachTechReq, isLegacyReqHeading } from './lib-tech-req.mjs';
@@ -50,7 +51,7 @@ const optValue = name => {
   const hit = argv.find(a => a.startsWith('--' + name + '='));
   return hit ? hit.slice(name.length + 3) : '';
 };
-const GROUPS = ['A', 'B', 'C', 'D', 'E', 'F', 'H', 'I', 'T', 'U', 'V'];
+const GROUPS = ['A', 'B', 'C', 'D', 'E', 'F', 'H', 'I', 'T', 'U', 'V', 'W'];
 const ONLY = new Set((optValue('only') || '').toUpperCase().split(',').map(s => s.trim()).filter(Boolean));
 const badGroup = [...ONLY].find(g => !GROUPS.includes(g));
 if (badGroup) {
@@ -2443,6 +2444,204 @@ async function groupV(browser, sites) {
   }
 }
 
+/* ==================== 4.x W: T40 发现层 v1（2026-12-31） ====================
+   与 线上体检 B12 的分工：B12 验拆包版（dist-online）的请求集合与手机档触控热区；
+   本组验数据侧契约（同义词表 / 派生轻字段）＋ 单文件版（file://）的发现视图行为。
+   站点同 U 组：只读正式 content/，在自有临时目录重建，用后即清。 */
+const EX_FD = `(function(){
+  var meta = document.querySelector('#topicView .fd-meta'), txt = meta ? (meta.innerText || '') : '';
+  var m = txt.match(/(\\d+)\\s*张卡片/);
+  var side = document.getElementById('sideNav');
+  return {
+    hash: location.hash,
+    isFind: document.body.classList.contains('is-find'),
+    sideNav: side ? getComputedStyle(side).display : 'none',
+    rows: document.querySelectorAll('#topicView .fd-row').length,
+    total: m ? parseInt(m[1], 10) : -1,
+    meta: txt.replace(/\\s+/g, ' ').trim(),
+    empty: !!document.querySelector('#topicView .fd-empty'),
+    orphan: document.querySelectorAll('#topicView .fd-orphan .fd-chip[aria-pressed="true"]').length,
+    presets: document.querySelectorAll('#topicView .fd-preset').length,
+    pressed: document.querySelectorAll('#topicView .fd-chip[aria-pressed="true"]').length,
+    req: !!document.querySelector('#topicView .fd-req input[data-fd-req]:checked')
+  };
+})()`;
+const EX_SEARCH_W = `(function(){
+  var meta = document.querySelector('.search-meta');
+  var first = document.querySelector('#topicView .card[data-card]');
+  return {
+    meta: meta ? (meta.innerText || '').replace(/\\s+/g, ' ').trim() : '',
+    n: document.querySelectorAll('#topicView .card[data-card]').length,
+    first: first ? first.getAttribute('data-card') : '',
+    ht250: !!document.querySelector('#topicView [data-card="ht250"]')
+  };
+})()`;
+const EX_REL_W = `(function(){
+  return {
+    blocks: Array.prototype.map.call(document.querySelectorAll('#termView .rel-sec .rel-h'), function(h){ return (h.textContent || '').trim(); }),
+    chips: document.querySelectorAll('#termView .rel-sec .next-chip').length,
+    links: document.querySelectorAll('#termView .rel-sec a.next-chip[href]').length,
+    termChips: document.querySelectorAll('#termView .rel-sec .next-chip[data-term]').length
+  };
+})()`;
+const typeSearch = kw => '(function(){var i=document.getElementById("searchInput");i.value=' + JSON.stringify(kw)
+  + ';i.dispatchEvent(new Event("input",{bubbles:true}));return 1})()';
+/* 搜索结果是分批渲染的：只等 .search-meta 出现会读到「上一条查询的计数 / 还没渲染完的列表」。
+   判据＝meta 已换成当前查询，且 #topicView 里的卡片数等于 meta 报的条数（与 线上回归 ⑨ 同口径）。 */
+const exSearchReady = kw => '(function(){var m=document.querySelector(".search-meta");if(!m)return false;var t=m.innerText||"";'
+  + 'if(t.indexOf(' + JSON.stringify(kw) + ')<0)return false;'
+  + 'var g=t.match(/(\\d+)\\s*条结果/);if(!g)return false;var n=parseInt(g[1],10);'
+  + 'return n>0 && document.querySelectorAll("#topicView .card[data-card]").length===n;})()';
+
+async function groupW(browser) {
+  if (!wantGroup('W')) return;
+  console.log('\n[W] T40 发现层：同义词表契约 ＋ 派生轻字段 ＋ 单文件版发现视图');
+  /* ---------- 0. 数据侧契约（不进浏览器） ---------- */
+  const groups = loadSynonyms(path.join(ROOT, 'content'));
+  const flat = groups.reduce((a, g) => a.concat(g), []);
+  const lower = flat.map(w => w.toLowerCase());
+  check(nextId('W'), '同义词表：' + groups.length + ' 组，每组 ≥2 词、跨组无重复',
+    groups.length >= 3 && groups.every(g => g.length >= 2) && new Set(lower).size === lower.length,
+    '组数 ' + groups.length + '／词数 ' + flat.length);
+  const must = [['未注公差', '一般公差'], ['电池', '电芯'], ['HT250', '灰铸铁']];
+  check(nextId('W'), '同义词表：任务书点名的三组各自落在同一组里',
+    must.every(pair => groups.some(g => { const low = g.map(w => w.toLowerCase()); return pair.every(w => low.indexOf(w.toLowerCase()) >= 0); })),
+    flat.slice(0, 14).join(' / '));
+  check(nextId('W'), '同义词表：中英都有（至少一组含英文词）',
+    groups.some(g => g.some(w => /[A-Za-z]{3}/.test(w))), '');
+  const synTmp = makeTempDir('atlas-syn-');
+  try {
+    eq('W', '同义词表：缺文件返回空表（不阻断构建）', loadSynonyms(synTmp), []);
+    const synFile = path.join(synTmp, SYNONYM_FILE);
+    fs.writeFileSync(synFile, '# 注释行\n\n> 说明行\n\n甲 | 乙\n', 'utf8');
+    eq('W', '同义词表：注释 / 说明行不解析，只取数据行', loadSynonyms(synTmp), [['甲', '乙']]);
+    fs.writeFileSync(synFile, '甲\n', 'utf8');
+    let e1 = ''; try { loadSynonyms(synTmp); } catch (e) { e1 = e.message; }
+    check(nextId('W'), '同义词表：数据行没有「|」→ 报错并带行号', /同义词表\.md:1/.test(e1), e1);
+    fs.writeFileSync(synFile, '甲 | 乙\n乙 | 丙\n', 'utf8');
+    let e2 = ''; try { loadSynonyms(synTmp); } catch (e) { e2 = e.message; }
+    check(nextId('W'), '同义词表：跨组重复 → 报错并指出首次出现的行号', /第 1 行/.test(e2), e2);
+  } finally {
+    if (KEEP) console.log('  · 同义词夹具保留：' + synTmp);
+    else { try { fs.rmSync(synTmp, { recursive: true, force: true, maxRetries: 8, retryDelay: 120 }); } catch (e) { console.log('  · 同义词夹具未能删除：' + synTmp); } }
+  }
+  const probe = manifestOf({ id: 'x', name: 'X', techReq: { sections: [{ name: '通用' }, { name: '铸造件' }] }, quiz: { q: '问', options: ['a', 'b', 'c', 'd'] } });
+  eq('W', '派生轻字段：reqScenes 取技术要求各节名、hasQuiz 认选择题', [probe.reqScenes, probe.hasQuiz], [['通用', '铸造件'], true]);
+  const bare = manifestOf({ id: 'y', name: 'Y' });
+  check(nextId('W'), '派生轻字段：没有技术要求 / 题目时不派生（清单不添空字段）',
+    bare.reqScenes === undefined && bare.hasQuiz === undefined, JSON.stringify(bare));
+
+  /* ---------- 1. 单文件版发现视图（真实内容临时站） ---------- */
+  let tmp = null, page = null;
+  try {
+    tmp = makeTempDir('atlas-find-');
+    const file = path.join(tmp, 'site.html');
+    const built = buildSite({ contentDir: path.join(ROOT, 'content'), outPath: file, templatePath: TEMPLATE });
+    console.log('  · T40 临时真实站：' + file + '（' + built.bytes + ' 字节，仅临时区）');
+    const base = pathToFileURL(file).href;
+    page = await browser.newPage(base + '#find&lang=zh', 'W/发现');
+    await page.viewport(1440, 900, false);
+    await page.waitFor('!!document.querySelector("#topicView .fd-row")', WAIT_MS, '发现视图');
+    const s0 = await page.evalJson(EX_FD);
+    eq('W', '发现视图：body.is-find 且侧栏隐藏', [s0.isFind, s0.sideNav], [true, 'none']);
+    check(nextId('W'), '发现视图：结果计数与列表一致（' + s0.meta + '）',
+      s0.total > 0 && s0.rows > 0 && s0.rows <= s0.total, 'rows ' + s0.rows + '／total ' + s0.total);
+    /* 组合筛选：展开材料组 → 选材料；再展开工艺组 → 选工艺（取计数 > 0 的第一个，保证交集非空） */
+    await page.click('#topicView .fd-group[data-fd-group="mat"] > summary');
+    await page.waitFor('!!document.querySelector(\'#topicView .fd-group[data-fd-group="mat"][open]\')', 5000, '展开材料组');
+    const matVal = await page.evalRaw('(function(){var c=document.querySelector(\'#topicView .fd-chip[data-fd-dim="mat"]\');return c?c.getAttribute("data-fd-val"):""})()');
+    await page.click('#topicView .fd-chip[data-fd-dim="mat"][data-fd-val="' + matVal + '"]');
+    await page.waitFor('!!document.querySelector(\'#topicView .fd-chip[data-fd-dim="mat"][data-fd-val="' + matVal + '"][aria-pressed="true"]\')', 8000, '选中材料');
+    const s1 = await page.evalJson(EX_FD);
+    check(nextId('W'), '选材料：计数收窄、URL 带 mat=',
+      s1.total < s0.total && s1.total > 0 && /[#&]mat=/.test(s1.hash), s1.meta + '｜' + s1.hash);
+    await page.click('#topicView .fd-group[data-fd-group="proc"] > summary');
+    await page.waitFor('!!document.querySelector(\'#topicView .fd-group[data-fd-group="proc"][open]\')', 5000, '展开工艺组');
+    const procVal = await page.evalRaw('(function(){var cs=document.querySelectorAll(\'#topicView .fd-chip[data-fd-dim="proc"]\');for(var i=0;i<cs.length;i++){var n=cs[i].querySelector(".fd-chip-n");if(n&&parseInt(n.textContent,10)>0)return cs[i].getAttribute("data-fd-val");}return ""})()');
+    await page.click('#topicView .fd-chip[data-fd-dim="proc"][data-fd-val="' + procVal + '"]');
+    await page.waitFor('!!document.querySelector(\'#topicView .fd-chip[data-fd-dim="proc"][data-fd-val="' + procVal + '"][aria-pressed="true"]\')', 8000, '选中工艺');
+    const s2 = await page.evalJson(EX_FD);
+    check(nextId('W'), '材料 + 工艺：计数不增、已选 2 项、URL 带 proc=',
+      s2.total > 0 && s2.total <= s1.total && s2.pressed === 2 && /[#&]proc=/.test(s2.hash), s2.meta + '｜' + s2.hash);
+    /* URL 可分享：把地址栏原样冷开 */
+    await page.reloadWithHash(s2.hash, 'W/深链');
+    await page.waitFor('!!document.querySelector("#topicView .fd-row")', WAIT_MS, '深链恢复');
+    const s3 = await page.evalJson(EX_FD);
+    eq('W', 'URL 可分享：深链冷开恢复同一筛选与计数', [s3.total, s3.pressed], [s2.total, 2]);
+    /* 只看有技术要求：真实鼠标点复选框（透明 input 铺满整条 label） */
+    await page.click('#topicView .fd-req input[data-fd-req]');
+    const s4 = await page.evalJson(EX_FD);
+    check(nextId('W'), '勾「只看有技术要求」：计数不增、URL 带 req=1',
+      s4.req && s4.total <= s3.total && /[#&]req=1/.test(s4.hash), s4.meta + '｜' + s4.hash);
+    /* 清除全部 */
+    await page.click('#topicView .fd-clear[data-fd-clear="all"]');
+    await page.waitFor('!!document.querySelector("#topicView .fd-row") && !document.querySelector(\'#topicView .fd-chip[aria-pressed="true"]\')', 8000, '清除全部');
+    const s5 = await page.evalJson(EX_FD);
+    eq('W', '清除全部：回到全量', [s5.total, s5.pressed, s5.req], [s0.total, 0, false]);
+    /* 空结果引导 */
+    await page.reloadWithHash('#find&lang=zh&scn=' + encodeURIComponent('不存在的场景XYZ'), 'W/空态');
+    await page.waitFor('!!document.querySelector("#topicView .fd-empty")', WAIT_MS, '空结果');
+    const s6 = await page.evalJson(EX_FD);
+    check(nextId('W'), '空结果：有引导、已选场景仍可取消、给出推荐组合',
+      s6.total === 0 && s6.empty && s6.orphan >= 1 && s6.presets >= 1, s6.meta + '｜orphan ' + s6.orphan + '｜presets ' + s6.presets);
+    await page.click('#topicView .fd-empty .fd-btn[data-fd-clear="all"]');
+    await page.waitFor('!!document.querySelector("#topicView .fd-row")', 8000, '空态清除');
+    eq('W', '空态一键清除：回到全量', (await page.evalJson(EX_FD)).total, s0.total);
+    /* 卡片互链 */
+    await page.reloadWithHash('#term=ht250&atlas=mat&lang=zh', 'W/互链');
+    await page.waitFor('!!document.querySelector("#termView .rel-sec")', WAIT_MS, '互链区');
+    const rel = await page.evalJson(EX_REL_W);
+    check(nextId('W'), '详情页互链：按需出现（' + rel.blocks.join('/') + '）',
+      rel.blocks.length >= 2 && rel.chips > 0, 'chips ' + rel.chips + '／链接 ' + rel.links + '／同类 ' + rel.termChips);
+    if (rel.links > 0) {
+      const before = await page.evalRaw('location.hash');
+      await page.click('#termView .rel-sec a.next-chip[href]');
+      const moved = await page.waitSoft('location.hash !== ' + JSON.stringify(before), 5000);
+      check(nextId('W'), '互链链接可跳（跨部主题 / 标准搜索）', moved, await page.evalRaw('location.hash'));
+    }
+    if (rel.termChips > 0) {
+      await page.reloadWithHash('#term=ht250&atlas=mat&lang=zh', 'W/互链2');
+      await page.waitFor('!!document.querySelector("#termView .rel-sec .next-chip[data-term]")', WAIT_MS, '同类芯片');
+      await page.click('#termView .rel-sec .next-chip[data-term]');
+      const moved2 = await page.waitSoft('location.hash.indexOf("term=ht250") < 0 && /[#&]term=/.test(location.hash)', 5000);
+      check(nextId('W'), '同类材料芯片可跳到另一张卡', moved2, await page.evalRaw('location.hash'));
+    }
+    /* 同义词 / 别名 */
+    await page.reloadWithHash('#topic=t3&atlas=mat&lang=zh', 'W/搜索');
+    await page.waitFor('!!document.querySelector("#topicView .card")', WAIT_MS, 'mat t3 列表');
+    await page.evalRaw(typeSearch('未注公差'));
+    await page.waitFor(exSearchReady('未注公差'), 8000, '「未注公差」渲染完成');
+    const q1 = await page.evalJson(EX_SEARCH_W);
+    eq('W', '原文命中数与期望表一致（「未注公差」' + snapshot.matSearch.hits + ' 条）', q1.n, snapshot.matSearch.hits);
+    await page.evalRaw(typeSearch('灰口铸铁'));
+    await page.waitFor(exSearchReady('灰口铸铁'), 8000, '「灰口铸铁」渲染完成');
+    const q2 = await page.evalJson(EX_SEARCH_W);
+    check(nextId('W'), '别名命中：库里没有「灰口铸铁」，靠同义词表命中 HT250',
+      q2.meta.indexOf('灰口铸铁') >= 0 && q2.ht250 && q2.n > 0, q2.meta);
+    await page.evalRaw(typeSearch('HT250'));
+    await page.waitFor(exSearchReady('HT250'), 8000, '「HT250」渲染完成');
+    const q3 = await page.evalJson(EX_SEARCH_W);
+    eq('W', '相关度不被同义词拉低：原名「HT250」仍排第一', q3.first, 'ht250');
+    /* 窄屏 */
+    await page.viewport(320, VIEW_H, true);
+    await page.reloadWithHash('#find&lang=zh', 'W/窄屏');
+    await page.waitFor('!!document.querySelector("#topicView .fd-row")', WAIT_MS, '窄屏发现视图');
+    const ov = await page.evalJson(EX_OVERFLOW);
+    check(nextId('W'), '窄屏 320：发现视图无横向溢出', ov.scroll <= ov.client, JSON.stringify(ov));
+    await page.clearViewport();
+    const errs = browser.clientErrors.filter(e => String(e.scope || '').indexOf('W') === 0);
+    eq('W', '本组控制台 0 错误', errs.length, 0);
+    const ext = browser.external.filter(e => String(e.scope || '').indexOf('W') === 0);
+    eq('W', '本组外部请求 0', ext.length, 0);
+  } finally {
+    if (page) await page.send('Target.closeTarget', { targetId: page.targetId }).catch(() => {});
+    if (tmp) {
+      if (KEEP) console.log('  · T40 临时站保留：' + tmp);
+      else { try { fs.rmSync(tmp, { recursive: true, force: true, maxRetries: 8, retryDelay: 120 }); } catch (e) { console.log('  · T40 临时站未能删除：' + tmp); } }
+    }
+  }
+}
+
 /* ==================== 5. 主流程 ==================== */
 async function main() {
   const started = Date.now();
@@ -2484,6 +2683,7 @@ async function main() {
     await runGroup('T', () => groupT(browser));
     await runGroup('U', () => groupU(browser));
     await runGroup('V', () => groupV(browser, fixture.sites));
+    await runGroup('W', () => groupW(browser));
   } catch (error) {
     if (!fatal) { fatal = error; fatalKind = 'unknown'; }
   } finally {

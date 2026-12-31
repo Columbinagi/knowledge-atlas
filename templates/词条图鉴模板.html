@@ -2797,6 +2797,101 @@ html[data-theme="dark"] .home-card{--hc-ink:color-mix(in srgb,var(--home-c) 42%,
   .atlas-layer{transform:none!important}
   .atlas-panel{transform:none!important;transition:none!important}
 }
+/* ---------- T40 发现层（2026-12-31）：首页三入口 · 材料/工艺/场景三维筛选 · 卡片互链 ---------- */
+body.is-find .side-nav{display:none}
+body.is-find .nav-drawer-btn{display:none}
+body.is-find .catalog-layout{display:block;padding:22px 32px 96px}
+body.is-find .main{max-width:1080px;margin:0 auto}
+.fd-entries{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.fd-entry{display:flex;flex-direction:column;gap:6px;min-height:104px;padding:18px 20px;border:1px solid var(--border);border-radius:var(--radius-lg);background:var(--surface);box-shadow:var(--shadow-card);color:inherit;text-decoration:none;transition:transform .16s var(--ease),border-color .16s var(--ease)}
+.fd-entry b{font-size:17px;font-weight:700;color:var(--text)}
+.fd-entry span{font-size:13.5px;line-height:1.6;color:var(--text-3)}
+.fd-entry:hover{transform:translateY(-2px);border-color:var(--brand)}
+.fd-entry:focus-visible{outline:2px solid var(--brand);outline-offset:3px}
+.fd-view{max-width:1080px;margin:0 auto}
+.fd-head{padding:8px 0 20px}
+.fd-eyebrow{display:flex;align-items:center;gap:8px;margin:0 0 6px;font-size:12.5px;font-weight:650;letter-spacing:.06em;color:var(--brand)}
+.fd-title{margin:0;font-size:clamp(22px,3vw,30px);font-weight:750;line-height:1.25;color:var(--text)}
+.fd-lead{margin:8px 0 0;font-size:14px;line-height:1.7;color:var(--text-3)}
+.fd-body{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:24px;align-items:start}
+.fd-facets{position:sticky;top:calc(var(--nav-h) + 16px);max-height:calc(100vh - var(--nav-h) - 32px);overflow-y:auto;padding:14px;border:1px solid var(--border);border-radius:var(--radius-lg);background:var(--surface);box-shadow:var(--shadow-card);scrollbar-width:thin}
+.fd-tools{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.fd-picked{font-size:12.5px;color:var(--text-3)}
+.fd-clear{min-height:34px;padding:6px 12px;border:1px solid var(--border);border-radius:999px;background:transparent;color:var(--text-2);font:inherit;font-size:12.5px;cursor:pointer}
+.fd-clear[disabled]{opacity:.45;cursor:default}
+.fd-clear:hover{border-color:var(--brand);color:var(--brand)}
+.fd-clear:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.fd-group{border-top:1px solid var(--border-light);padding:8px 0}
+.fd-summary{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:40px;padding:4px 2px;font-size:14px;font-weight:650;color:var(--text);cursor:pointer;list-style:none}
+.fd-summary::-webkit-details-marker{display:none}
+.fd-summary-n{font-size:12px;font-weight:600;color:var(--brand)}
+.fd-group-body{padding:6px 0 4px}
+.fd-sub{padding:6px 0}
+.fd-chips{display:flex;flex-wrap:wrap;gap:6px}
+.fd-chip{display:inline-flex;align-items:center;gap:6px;min-height:34px;max-width:100%;padding:5px 11px;border:1px solid var(--border);border-radius:999px;background:transparent;color:var(--text-2);font:inherit;font-size:12.5px;line-height:1.35;cursor:pointer;text-align:left}
+.fd-chip-t{overflow-wrap:anywhere}
+.fd-chip-n{flex:none;font-size:11.5px;color:var(--text-3);font-variant-numeric:tabular-nums}
+.fd-chip:hover{border-color:var(--brand);color:var(--brand)}
+.fd-chip:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.fd-chip[aria-pressed="true"]{border-color:var(--brand);background:var(--brand-light);color:var(--brand);font-weight:600}
+.fd-note{margin:8px 0 0;font-size:12px;line-height:1.6;color:var(--text-3)}
+.fd-req{position:relative;display:flex;align-items:center;gap:8px;margin-top:10px;padding-top:10px;min-height:34px;font-size:13px;color:var(--text-2);cursor:pointer}
+/* 复选框铺满整条 label（透明），可见的方框由 .fd-box 画：整条都是触控热区，键盘焦点环落在方框上 */
+.fd-req input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.fd-box{flex:none;display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;border:1.5px solid var(--border);border-radius:5px;background:var(--surface)}
+.fd-req input:checked+.fd-box{background:var(--brand);border-color:var(--brand)}
+.fd-req input:checked+.fd-box::after{content:"";width:9px;height:5px;border-left:2px solid #fff;border-bottom:2px solid #fff;transform:translateY(-1px) rotate(-45deg)}
+.fd-req input:focus-visible+.fd-box{outline:2px solid var(--brand);outline-offset:2px}
+.fd-results{min-width:0}
+.fd-meta{margin:0 0 12px;font-size:14px;font-weight:650;color:var(--text)}
+.fd-meta-sub{font-weight:400;color:var(--text-3)}
+.fd-meta:focus-visible{outline:2px solid var(--brand);outline-offset:4px;border-radius:6px}
+.fd-list{display:flex;flex-direction:column;gap:10px}
+.fd-row{display:flex;flex-direction:column;gap:6px;padding:14px 16px;border:1px solid var(--border);border-radius:var(--radius-lg);background:var(--surface);box-shadow:var(--shadow-card);color:inherit;text-decoration:none;transition:transform .16s var(--ease),border-color .16s var(--ease)}
+.fd-row:hover{transform:translateY(-1px);border-color:var(--brand)}
+.fd-row:focus-visible{outline:2px solid var(--brand);outline-offset:3px}
+.fd-row-top{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:12px;color:var(--text-3)}
+.fd-badge{flex:none;padding:1px 8px;border-radius:999px;background:var(--brand-light);color:var(--brand);font-weight:650}
+.fd-row-where{min-width:0;overflow-wrap:anywhere}
+.fd-row-req{margin-left:auto;color:var(--text-3)}
+.fd-row-name{font-size:16px;font-weight:650;color:var(--text);overflow-wrap:anywhere}
+.fd-row-def{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;font-size:13.5px;line-height:1.65;color:var(--text-2)}
+.fd-row-scenes{display:flex;flex-wrap:wrap;gap:6px}
+.fd-scene{padding:1px 8px;border-radius:999px;background:var(--bg-soft);color:var(--text-3);font-size:11.5px;overflow-wrap:anywhere}
+.fd-more,.fd-btn{display:inline-flex;align-items:center;justify-content:center;min-height:38px;margin-top:12px;padding:8px 16px;border:1px solid var(--border);border-radius:999px;background:transparent;color:var(--text-2);font:inherit;font-size:13px;cursor:pointer}
+.fd-btn{margin-top:0}
+.fd-btn--pri{border-color:var(--brand);background:var(--brand);color:var(--on-brand)}
+.fd-more:hover,.fd-btn:hover{border-color:var(--brand);color:var(--brand)}
+.fd-btn--pri:hover{background:var(--brand-hover);color:var(--on-brand)}
+.fd-more:focus-visible,.fd-btn:focus-visible,.fd-preset:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.fd-empty{padding:34px 22px;border:1px dashed var(--border);border-radius:var(--radius-lg);text-align:center}
+.fd-empty-h{margin:0;font-size:17px;font-weight:650;color:var(--text)}
+.fd-empty-p{margin:8px 0 16px;font-size:13.5px;line-height:1.7;color:var(--text-3)}
+.fd-empty-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.fd-presets{margin-top:18px}
+.fd-preset{display:inline-flex;align-items:center;min-height:34px;padding:5px 12px;border:1px solid var(--border);border-radius:999px;background:transparent;color:var(--text-2);font:inherit;font-size:12.5px;cursor:pointer}
+.fd-preset:hover{border-color:var(--brand);color:var(--brand)}
+.rel-block{padding:10px 0 4px}
+.rel-h{margin:0 0 6px;font-size:14px;font-weight:650;color:var(--text)}
+.rel-cap{margin:0 0 8px;font-size:12px;line-height:1.6;color:var(--text-3)}
+.fd-xlink{text-decoration:none;color:inherit}
+.fd-std{font-family:var(--mono);font-size:12.5px}
+@media (max-width:1023px){
+  .fd-entries{grid-template-columns:minmax(0,1fr)}
+  .fd-body{grid-template-columns:minmax(0,1fr)}
+  .fd-facets{position:static;max-height:none}
+}
+@media (max-width:560px){
+  .fd-entry{min-height:0;padding:14px 16px}
+  .fd-row{padding:12px 14px}
+  .fd-row-req{margin-left:0}
+}
+/* 触屏档热区：与全站口径一致（320/390/414 三档 <44px 的可点控件数为 0） */
+@media (any-pointer:coarse){
+  .fd-chip,.fd-clear,.fd-more,.fd-btn,.fd-preset,.fd-summary{min-height:44px;min-width:44px}
+  .fd-row,.fd-req{min-height:44px}
+}
+@media print{.fd-facets,.fd-entries,.fd-more{display:none}}
 </style>
 </head>
 <body>
@@ -3687,7 +3782,10 @@ var state = { topic: DEFAULT_TOPIC, term: null, q: '', favOnly: false, home: fal
   clCollection: false,
   /* T33（2026-12-17）：工程图技术要求场景切换。techScene = 当前选的场景名（数据里的节名）；
      techSceneTerm = 选择所属的「词条 id|界面语言」键——换词条或切语言后 syncTechScene 会回到第一个非通用场景。 */
-  techScene: null, techSceneTerm: null };
+  techScene: null, techSceneTerm: null,
+  /* T40（2026-12-31）发现层：find = null（不在发现视图）或 { mat:[], proc:[], scn:[], req:false, focus:'' }
+     —— 三维筛选条件全挂在这一个对象里，hashOf() / parseHash() 只跟它打交道。 */
+  find: null };
 
 /* ---------- v4.1：界面语言（zh / en）----------
    范围：导航 / 分节标题 / 按钮 / 空状态等**界面骨架**翻英文；
@@ -4288,6 +4386,7 @@ function kbNeedOfHash(raw, forcedLang){
   }
   var body = rest.join('&');
   var need = { id: atlas ? atlas.id : null, atlas: atlas, lang: lang, kind: 'none', ids: [], topic: '', all: false, search: false, changelog: false };
+  need.extra = [];   /* T40：需要额外备清单的其它部（发现视图用） */
   if (!atlas) return need;
   var m = body.match(/^term=([\w-]+)/);
   if (m){ need.kind = 'term'; need.ids = [m[1]]; }
@@ -4304,16 +4403,18 @@ function kbNeedOfHash(raw, forcedLang){
     }
   }
   else if ((m = body.match(/^home$/))){ need.kind = 'home'; }
+  /* T40：发现视图——列表壳、分面与计数全在轻清单里 ⇒ 一块数据都不拉，只备材料/工艺两部清单。 */
+  else if (/^find(?:&|$)/.test(body)){ need.kind = 'find'; need.extra = findAtlasIds(); }
   else if (!body){
     if (!route.explicit && !debug && ATLAS_LIBRARY.atlases.length > 1) need.kind = 'home';
     else { need.kind = debug ? 'debug' : 'topic'; need.topic = atlas.DEFAULT_TOPIC; }
   }
   /* #debug 逐卡自检：一次性备齐该部中英全部块；自检含 CHANGELOG 校验，须先加载中文日志再 renderDebug */
-  if (debug && need.kind !== 'home' && need.kind !== 'changelog' && need.kind !== 'fav') need.all = true;
+  if (debug && need.kind !== 'home' && need.kind !== 'changelog' && need.kind !== 'fav' && need.kind !== 'find') need.all = true;
   if (debug) need.changelog = true;
   /* T33 搜索：跨全部主题的完整卡正文参与检索。线上 split 版只补当前语言的块
      （与语言按需口径一致；不把另一语言的数据拖进首屏）；#debug 仍按上一行的 need.all 走。 */
-  if (need.kind !== 'home' && need.kind !== 'none' && /[#&]q=/.test(String(raw || ''))) need.search = true;
+  if (need.kind !== 'home' && need.kind !== 'none' && need.kind !== 'find' && /[#&]q=/.test(String(raw || ''))) need.search = true;
   return need;
 }
 function kbChunksForNeed(need){
@@ -4342,8 +4443,11 @@ function kbEnsure(need){
   if (!need || !need.atlas) return Promise.resolve();
   /* 首页只用注册表与条数，连清单都不下 */
   if (need.kind === 'home') return Promise.resolve();
-  return kbLoadManifest(need.id).then(function(atlas){
-    need.atlas = atlas || need.atlas;
+  /* T40：发现视图只下材料/工艺两部清单（列表壳与分面全在轻清单里，一块数据都不拉），
+     不顺手下当前部的清单——那会凭空多一次请求；其它视图仍按 need.id 下本部清单。 */
+  var ids = need.kind === 'find' ? (need.extra || []).slice() : [need.id].concat(need.extra || []);
+  return Promise.all(ids.map(function(id){ return kbLoadManifest(id); })).then(function(list){
+    need.atlas = list[0] || need.atlas;
     var jobs = [];
     if (need.changelog) jobs.push(kbLoadLogs());
     var chunks = kbChunksForNeed(need);
@@ -5494,6 +5598,54 @@ function searchSetRun(key, found){
   searchRun = { key: key, list: list, map: map, scoreById: scores };
   return list;
 }
+/* ---------- T40：搜索同义词/别名（查询侧扩展，2026-12-31） ----------
+   数据来自构建期注入的 ATLAS_LIBRARY.synonyms（源：content/同义词表.md）。
+   口径（任务书）：同义词命中与原文命中**都出结果**，且**原文命中的相关度不被同义词拉低**——
+   所以只在「原文零命中」时才去看同义词变体，并对变体命中整体打折（×0.75），
+   保证同档位下原文命中永远排在同义词命中之前；原文命中的分数一个字节都不改。 */
+var SYN_GROUPS = (ATLAS_LIBRARY && Array.isArray(ATLAS_LIBRARY.synonyms)) ? ATLAS_LIBRARY.synonyms : [];
+var synIndex = null;
+function synGroupsOf(key){
+  if (!SYN_GROUPS.length || !key) return null;
+  if (!synIndex){
+    synIndex = {};
+    for (var g = 0; g < SYN_GROUPS.length; g++){
+      var grp = SYN_GROUPS[g];
+      if (!grp || !grp.length) continue;
+      for (var i = 0; i < grp.length; i++){
+        var k = searchFoldText(grp[i]);
+        if (!k) continue;
+        (synIndex[k] = synIndex[k] || []).push(grp);
+      }
+    }
+  }
+  return synIndex[key] || null;
+}
+/* 查询变体：整串命中同义词组 → 组内其它词；单个 token 命中 → 只替换那一个 token（不做组合，防爆炸）。
+   变体总数封顶 8，保证最坏情况的扫描量可控。 */
+function searchQueryVariants(q, tokens){
+  var out = [q], seen = {}, i, j, g;
+  seen[q] = 1;
+  function add(v){ if (v && !seen[v] && out.length < 8){ seen[v] = 1; out.push(v); } }
+  var whole = synGroupsOf(q);
+  if (whole){
+    for (i = 0; i < whole.length; i++){
+      for (j = 0; j < whole[i].length; j++) add(searchFoldText(whole[i][j]));
+    }
+  }
+  for (i = 0; i < tokens.length && out.length < 8; i++){
+    var gs = synGroupsOf(tokens[i]);
+    if (!gs) continue;
+    for (g = 0; g < gs.length; g++){
+      for (j = 0; j < gs[g].length; j++){
+        var m = searchFoldText(gs[g][j]);
+        if (!m || m === tokens[i]) continue;
+        add(tokens.slice(0, i).concat([m], tokens.slice(i + 1)).join(' '));
+      }
+    }
+  }
+  return out;
+}
 function searchFind(){
   var q = searchNormQuery(state.q);
   if (!q) return searchSetRun('', []);
@@ -5508,8 +5660,17 @@ function searchFind(){
   var key = searchCache.key + '|' + q;
   if (searchRun.key === key) return searchRun.list;
   var tokens = searchTokensOf(q), found = [], i, e, sc;
+  var variants = searchQueryVariants(q, tokens);
   for (i = 0; i < entries.length; i++){
     e = entries[i]; sc = searchLiteralScore(e, tokens, q);
+    /* T40：原文零命中才看同义词变体；变体命中打折（×0.75）后与原文分数取大者。
+       原文命中（sc > 0）时这里直接跳过 ⇒ 既有排序与分数完全不变。 */
+    if (sc <= 0 && variants.length > 1){
+      for (var v = 1; v < variants.length; v++){
+        var vv = variants[v], sv = searchLiteralScore(e, searchTokensOf(vv), vv);
+        if (sv > 0){ sv = Math.round(sv * 0.75); if (sv > sc) sc = sv; }
+      }
+    }
     if (sc > 0) found.push({ t: e.t, idx: e.idx, score: sc });
   }
   /* 第二层：仅字面零命中、且整串是全拉丁字母/数字查询时，才按姓名/别名的拼音首字母前缀兜底。
@@ -7527,7 +7688,7 @@ function renderTermView(){
   h += '<div class="detail-body" id="readingBody">' +
     heroHtml(t) + demoHtml(t) + techHtml + notesHtml + flowHtml(t) + sectionsHtml(t) + confusionsHtml(t) + quizHtml(t) +
     aiPromptHtml(t) + usageHtml(t) + anatomyHtml(t) + variantsHtml(t) + scenesHtml(t) +
-    nextHtml(t) + refsHtml(t) + '</div>';
+    nextHtml(t) + relHtml(t) + refsHtml(t) + '</div>';
 
   el('termView').innerHTML = h;
   el('termView').hidden = false;
@@ -7560,6 +7721,7 @@ function goTopic(topicId, keepQ){
   state.practice = false;
   state.compare = null;
   state.clCollection = false;   /* T15：离开日志视图即退出合集级作用域 */
+  state.find = null;            /* T40：主题导航离开发现视图 */
   if (!keepQ){ state.q = ''; el('searchInput').value = ''; syncSearchUi(); }
   updateHash();
 }
@@ -7580,6 +7742,7 @@ function goTerm(termId){
   state.practice = false;
   state.compare = null;
   state.clCollection = false;   /* T15：离开日志视图即退出合集级作用域 */
+  state.find = null;            /* T40：打开词条离开发现视图 */
   updateHash();
 }
 function goHome(){
@@ -7591,6 +7754,7 @@ function goHome(){
   state.practice = false;
   state.compare = null;
   state.clCollection = false;   /* T15 */
+  state.find = null;            /* T40：回首页离开发现视图 */
   state.q = '';
   el('searchInput').value = '';
   syncSearchUi();
@@ -7599,7 +7763,9 @@ function goHome(){
 /* 图鉴作用域始终写入真实 href；章节锚点不属于视图路由。 */
 function isAtlasViewHash(raw){
   var route = splitAtlasHash(raw);
-  return route.explicit || /(^|&)(home(?:&|$)|topic=|term=|compare=|practice(?:&|$)|changelog(?:&|$)|debug(?:&|$))/.test(route.body);
+  /* T40：find 是合集级视图（材料 + 工艺两部一起筛），与 home / changelog 同列；漏了它
+     hashchange 会早退、链接不被改写、URL 会被归一化回 #topic= —— 表现为「点了没反应」。 */
+  return route.explicit || /(^|&)(home(?:&|$)|topic=|term=|compare=|practice(?:&|$)|changelog(?:&|$)|find(?:&|$)|debug(?:&|$))/.test(route.body);
 }
 function atlasHref(id, viewHash, language){
   var atlas = atlasById(id);
@@ -7626,6 +7792,59 @@ function isBareChangelogHash(raw){
   var route = splitAtlasHash(raw);
   return !route.explicit && /^changelog(?:&|$)/.test(route.body);
 }
+/* T40：发现视图是**合集级**——材料部与工艺部一起筛，所以它不写 atlas、不换部。 */
+function isFindViewHash(raw){
+  return /^find(?:&|$)/.test(splitAtlasHash(raw).body);
+}
+/* T40：发现视图的筛选条件 ⇄ hash。参数顺序固定（find → mat → proc → scn → req → focus），
+   「同条件同 URL」才能分享、刷新不丢；场景名是自由文本，逐个 encodeURIComponent 后用逗号连，
+   这样场景名里的逗号会被编码成 %2C，不会与分隔符混淆。id 类参数（mat / proc）只收 [\w-]+，
+   非法值直接丢弃——它们只用于与分面值比对，但白名单化能免掉一切属性注入的想象空间。 */
+var FD_ID_RE = /^[\w-]+$/;
+function findHashOf(f){
+  var parts = ['find'], i;
+  if (f.mat && f.mat.length) parts.push('mat=' + f.mat.join(','));
+  if (f.proc && f.proc.length) parts.push('proc=' + f.proc.join(','));
+  if (f.scn && f.scn.length){
+    var enc = [];
+    for (i = 0; i < f.scn.length; i++) enc.push(encodeURIComponent(f.scn[i]));
+    parts.push('scn=' + enc.join(','));
+  }
+  if (f.req) parts.push('req=1');
+  if (f.focus) parts.push('focus=' + f.focus);
+  return '#' + parts.join('&');
+}
+function findStateOf(body){
+  var parts = String(body || '').split('&'), f = { mat: [], proc: [], scn: [], req: false, focus: '' }, i;
+  function ids(raw){
+    var out = [], list = String(raw || '').split(',');
+    for (var k = 0; k < list.length; k++){
+      var v = list[k].trim();
+      if (v && FD_ID_RE.test(v) && out.indexOf(v) < 0) out.push(v);
+    }
+    return out;
+  }
+  function texts(raw){
+    var out = [], list = String(raw || '').split(',');
+    for (var k = 0; k < list.length; k++){
+      var v = list[k].trim();
+      if (!v) continue;
+      try { v = decodeURIComponent(v); } catch (e){}
+      v = v.replace(/^\s+|\s+$/g, '');
+      if (v && out.indexOf(v) < 0) out.push(v);
+    }
+    return out;
+  }
+  for (i = 0; i < parts.length; i++){
+    var p = parts[i];
+    if (/^mat=/.test(p)) f.mat = ids(p.slice(4));
+    else if (/^proc=/.test(p)) f.proc = ids(p.slice(5));
+    else if (/^scn=/.test(p)) f.scn = texts(p.slice(4));
+    else if (p === 'req=1') f.req = true;
+    else if (/^focus=/.test(p)){ var fc = p.slice(6); if (fc === 'mat' || fc === 'proc' || fc === 'scn') f.focus = fc; }
+  }
+  return f;
+}
 /* T15 重开（2026-12-05）：合集作用域里的 #changelog **带不带 atlas 都**按合集级处理。
    来历（真实 Edge 复现）：部视图里 scopeAtlasLinks 会把顶栏「更新」改写成 #changelog&atlas=<部>
    （部内点「更新」仍带本部，正确）；回到首页后 routeHref 原来只认「裸 #changelog」，
@@ -7635,7 +7854,7 @@ function isChangelogViewHash(raw){
   return /^changelog(?:&|$)/.test(splitAtlasHash(raw).body);
 }
 /* 合集级作用域 = 首页，或合集级更新日志。品牌 / aria / 面板「当前部」都按它取合集身份。 */
-function isCollectionScope(){ return !!state.home || !!state.clCollection; }
+function isCollectionScope(){ return !!state.home || !!state.clCollection || !!state.find; }
 /* 合集级视图的 href：只保留视图体与语言，**不写 atlas**（写上就会在下次解析时落进某一部）。 */
 function collectionHref(viewHash){
   var route = splitAtlasHash(viewHash || '#changelog');
@@ -7653,6 +7872,8 @@ function routeHref(raw){
   /* T15：合集作用域（首页 / 合集级日志）里的 #changelog 一律保持合集级 ——
      裸链不补 atlas；**已带 atlas 的脏 href 也要洗掉**，否则首页点「更新」会落进某一部 */
   if (isMultiAtlas() && isCollectionScope() && isChangelogViewHash(raw)) return collectionHref(raw);
+  /* T40：发现视图恒为合集级 —— 写上 atlas 会在下次解析时把用户带进某一部 */
+  if (isFindViewHash(raw)) return collectionHref(raw);
   return atlasHref(route.explicit ? route.id : requestedAtlasId, raw) || raw;
 }
 function scopeAtlasLinks(root){
@@ -7696,7 +7917,7 @@ function resetAtlasRuntime(){
   el('resumeBar').hidden = true;
   window.scrollTo(0, 0);
   state = { topic: '', term: null, q: '', favOnly: false, home: false, changelog: false,
-    practice: false, compare: null, debug: false, clFilter: 'all', clCollection: false, lang: state.lang };
+    practice: false, compare: null, debug: false, clFilter: 'all', clCollection: false, find: null, lang: state.lang };
 }
 function activateAtlas(id){
   /* P2·B2：首屏「预绑定」时清单还没下（KB_TERMS 为 undefined）；清单到达后必须重新绑定一次，
@@ -8117,6 +8338,9 @@ function introAtlasStack(n){
 }
 
 function hashOf(){
+  /* T40：发现视图是合集级，且不叠加 q / debug —— 它的筛选条件全在 findHashOf() 里，
+     早返回是为了不让下面的 &q= / &atlas= 把它污染成「带搜索词的某一部视图」。 */
+  if (state.find) return collectionHref(findHashOf(state.find));
   /* v5（2026-09-27 体验批次）：自测 / 对比是页面级视图，优先于 term/topic 产出 hash
      v5（2026-09-29 修复）：补上更新日志——此前遗漏，在更新日志页切换语言时（setLang + updateHash）
      hashOf 产出 #topic=… 导致「跳回词条页」。 */
@@ -8150,7 +8374,7 @@ function firstUiTopicId(){
   return (list[0] && list[0].id) || DEFAULT_TOPIC;
 }
 function plainTopicBase(){
-  return !state.home && !state.term && !state.changelog && !state.practice && !state.compare && !state.favOnly &&
+  return !state.home && !state.term && !state.changelog && !state.practice && !state.compare && !state.favOnly && !state.find &&
     !!state.topic && !!topicById(state.topic) && !isOverviewTopic(state.topic);
 }
 /* 2026-11-24：「词条」= 看这个词条列表，未经过滤 —— 搜索中不算「停在列表」。
@@ -8188,7 +8412,10 @@ function parseHash(){
      合集级日志**不换部**：沿用当前已绑定的图鉴（首屏无绑定时仍取默认），
      否则从首页进来会静默触发一次切库（抽牌动画 + 身份色跳变），观感上仍像「掉进了某一部」。 */
   var collectionChangelog = isMultiAtlas() && isBareChangelogHash(routedHash);
-  activateAtlas(collectionChangelog && requestedAtlasId && atlasById(requestedAtlasId) ? requestedAtlasId : route.id);
+  /* T40：发现视图是合集级 —— 裸 #find 不换部（否则从材料部进来会静默切到默认部、抽牌动画 + 身份色跳变）；
+     带显式 atlas 的深链仍按 URL 走，与其它视图一致。 */
+  var findKeep = isFindViewHash(routedHash) && !route.explicit && requestedAtlasId && atlasById(requestedAtlasId);
+  activateAtlas((collectionChangelog || findKeep) && requestedAtlasId && atlasById(requestedAtlasId) ? requestedAtlasId : route.id);
   var parts = route.body.split('&'), rest = [], lang = state.lang;
   state.debug = false;
   state.q = '';
@@ -8226,6 +8453,7 @@ function parseHash(){
     state.changelog = false;
     state.practice = false;
     state.compare = null;
+    state.find = null;                 /* T40：从发现视图点进词条即脱离发现态（否则 hashOf 会把 URL 打回 #find） */
     /* v5（2026-10-08 续 16 修复·F3-lite）：记下来源视图，供「← 返回」用（见 backFromTerm）。
        只在来源**不是另一个词条**时记 —— 从词条点互链跳到词条时「返回」仍按原口径回列表，
        不把互链走成一串「返回上一个词条」（那件事交给浏览器后退键）。 */
@@ -8241,6 +8469,7 @@ function parseHash(){
   state.changelog = false;
   state.practice = false;
   state.compare = null;
+  state.find = null;                   /* T40：发现态与其它页面级态一样，每次解析先重置 */
   m = body.match(/^home$/);
   if (m){
     state.home = true;
@@ -8268,6 +8497,14 @@ function parseHash(){
   if (m){
     var cmpA = termById(m[1]), cmpB = termById(m[2]);
     if (cmpA && cmpB && cmpA.id !== cmpB.id){ state.compare = [cmpA.id, cmpB.id]; state.favOnly = false; return; }
+  }
+  /* T40（2026-12-31）：#find 材料·工艺·场景三维筛选（合集级）。筛选条件整体存进 state.find，
+     由 findHashOf() 按固定顺序写回 URL —— 同条件同 URL，才能分享、刷新不丢。q= 在本视图不参与（清空）。 */
+  if (isFindViewHash(routedHash)){
+    state.find = findStateOf(body);
+    state.q = '';
+    state.favOnly = false;
+    return;
   }
   m = body.match(/^topic=([\w-]+)/);
   if (m){
@@ -8977,6 +9214,16 @@ function renderHomeView(){
       ts('homeAtlasesP', '每一部自成体系，点开就能从第一张读起。'), false) +
     '<div class="home-grid home-rv" data-count="' + nA + '" role="group" aria-label="' + esc(ts('homeCardsAria', '图鉴列表')) + '">' +
     cards + '</div></div></section>' +
+    /* T40：首页场景入口——三张卡直接进发现视图（合集级链接，不带 atlas；class 刻意避开 .home-card / .card，
+       免得打破回归里「首页图鉴卡数 = 部数」「首页 .card 数为 0」这两条既有断言）。 */
+    '<section class="home-sec" id="homeFind" aria-labelledby="homeFindTitle"><div class="home-wrap">' +
+    homeSecHead(ts('homeKickFind', '从想找什么开始'), 'homeFindTitle', ts('homeFindH', '不用先知道材料名'),
+      ts('homeFindP', '按材料、按工艺，或者直接查技术要求——选好条件就出卡片。'), false) +
+    '<div class="fd-entries home-rv" role="group" aria-label="' + esc(ts('homeFindAria', '发现入口')) + '">' +
+    '<a class="fd-entry" href="#find&amp;focus=mat"><b>' + esc(ts('homeFind1', '按材料找')) + '</b><span>' + esc(ts('homeFind1D', '金属、塑料、橡胶、陶瓷、复合材料……先定材料类别。')) + '</span></a>' +
+    '<a class="fd-entry" href="#find&amp;focus=proc"><b>' + esc(ts('homeFind2', '按工艺找')) + '</b><span>' + esc(ts('homeFind2D', '铸造、成形、机加工、连接、热处理……看这种工艺能用哪些材料。')) + '</span></a>' +
+    '<a class="fd-entry" href="#find&amp;focus=scn&amp;req=1"><b>' + esc(ts('homeFind3', '查技术要求')) + '</b><span>' + esc(ts('homeFind3D', '选好场景，复制出来就能贴进工程图样。')) + '</span></a>' +
+    '</div></div></section>' +
     '<section class="home-sec" id="homeFeatures" aria-labelledby="homeFeaturesTitle"><div class="home-wrap">' +
     homeSecHead(ts('homeKickB', '怎么用'), 'homeFeaturesTitle', ts('homeFeaturesH', '顺着学，随时查，考一考'),
       ts('homeFeaturesP', '卡片之外，这些细节让它真的用得上。'), true) +
@@ -8995,6 +9242,517 @@ function renderHomeView(){
   document.title = withCollection(title + ' · ' + ts('homeMetaTitle', '选一部开始'));
 }
 
+/* ==================== T40 发现层：材料·工艺·场景三维浏览（2026-12-31） ====================
+   数据边界（重要）：
+   · 池子 = 材料部（mat）与工艺部（craft）两部的中文轻清单 —— 列表壳、计数、分面全在轻清单里，
+     **不 materialize 任何一张完整卡**：线上拆包版因此一块数据都不拉，详情页深链的请求集合也不变。
+   · 材料分面 = mat 的主题与分类；工艺分面 = craft 的主题；
+     场景分面 = 当前结果集里真实存在的技术要求场景名（reqScenes 派生字段，动态）。
+   · 材料卡的「适用工艺」按其技术要求场景名做关键词推断（FD_PROC_RULES）——是**派生**而非内容标签：
+     库里没有受控场景词表（1988 个场景节有 1866 个不同名字），只能推断，UI 上照实写明。
+   · 跨部 id 会撞车（12 个 slug 在两部重复），每条结果都带 atlas 维度，跳转一律走 atlasHref。 */
+var FIND_ATLASES = ['mat', 'craft'];
+/* 工艺关键词表：键是工艺部的主题名（按名解析成主题 id；派生项目缺该部时自动退化为空表） */
+var FD_PROC_RULES = [
+  { name: '液态成形', kw: ['铸造', '铸件', '铸铁', '铸钢', '压铸', '砂型', '金属型', '离心铸', '浇注', '熔炼', '凝固', '液态成形'] },
+  { name: '固态成形', kw: ['锻造', '锻件', '冲压', '钣金', '轧制', '轧', '挤压', '拉拔', '深冲', '旋压', '固态成形'] },
+  { name: '材料去除', kw: ['机加工', '机械加工', '车削', '铣削', '磨削', '钻孔', '镗', '刨', '切削', '精加工', '粗加工', '磨齿', '刃磨', '攻丝', '材料去除'] },
+  { name: '连接工艺', kw: ['焊接', '焊', '钎焊', '粘接', '胶接', '铆接', '螺纹连接', '环焊', '点焊', '缝焊', '连接工艺'] },
+  { name: '塑料与复合材料成形', kw: ['注塑', '模压', '挤出', '吹塑', '热成型', '硫化', '铺层', '灌注', '合模', '流延', '浸渍', '注射'] },
+  { name: '增材制造', kw: ['增材', '3D打印', '激光选区', '熔融沉积', 'SLM', 'FDM', 'SLA', '选区激光'] },
+  { name: '热处理与改性', kw: ['热处理', '淬火', '回火', '正火', '调质', '退火', '时效', '固溶', '渗碳', '渗氮'] },
+  { name: '后处理与检测', kw: ['表面处理', '电镀', '涂装', '喷涂', '钝化', '酸洗', '抛光', '检验', '检测', '无损', '探伤', '验收', '清洗'] }
+];
+var FD_PAGE = 60, fdLimit = FD_PAGE, fdShowAllScenes = false;
+var fdProcRules = null, fdProcCache = {};
+
+function findAtlasIds(){
+  var out = [], i;
+  for (i = 0; i < FIND_ATLASES.length; i++){ if (atlasById(FIND_ATLASES[i])) out.push(FIND_ATLASES[i]); }
+  return out;
+}
+function fdRules(){
+  if (fdProcRules) return fdProcRules;
+  var craft = atlasById('craft'), tps = (craft && craft.TOPICS) || [], out = [], i, j;
+  for (i = 0; i < FD_PROC_RULES.length; i++){
+    var id = '';
+    for (j = 0; j < tps.length; j++){ if (tps[j] && tps[j].name === FD_PROC_RULES[i].name){ id = tps[j].id; break; } }
+    if (id) out.push({ id: id, name: FD_PROC_RULES[i].name, kw: FD_PROC_RULES[i].kw });
+  }
+  fdProcRules = out;
+  return out;
+}
+/* 一张卡适用的工艺主题 id 集合：工艺卡按自己的主题；材料卡按技术要求场景名推断（派生，可缓存） */
+function fdProcIdsOf(aid, atlas, term){
+  if (aid === 'craft'){ var o = {}; o[kbTopicOf(atlas, term)] = 1; return o; }
+  var key = aid + '|' + term.id;
+  if (fdProcCache[key] !== undefined) return fdProcCache[key];
+  var rules = fdRules(), names = term.reqScenes || [], out = {}, hit = false, i, j, k;
+  for (i = 0; i < names.length; i++){
+    var nm = String(names[i]);
+    for (j = 0; j < rules.length; j++){
+      var kw = rules[j].kw;
+      for (k = 0; k < kw.length; k++){ if (nm.indexOf(kw[k]) >= 0){ out[rules[j].id] = 1; hit = true; break; } }
+    }
+  }
+  fdProcCache[key] = hit ? out : null;
+  return fdProcCache[key];
+}
+/* 池子：两部的中文轻清单项（不 materialize 完整卡） */
+function findPool(){
+  var ids = findAtlasIds(), out = [], k, i;
+  for (k = 0; k < ids.length; k++){
+    var a = atlasById(ids[k]);
+    if (!a) continue;
+    if (kbIsSplit() && !kbMfLoaded(a)) continue;      /* 清单未到：交给 kbGate，本轮先不画 */
+    var list = a.KB_TERMS || [];
+    for (i = 0; i < list.length; i++){
+      var t = list[i];
+      if (t && t.id) out.push({ atlas: a, aid: a.id, t: t });
+    }
+  }
+  return out;
+}
+function fdHas(list, v){ for (var i = 0; i < list.length; i++){ if (list[i] === v) return true; } return false; }
+/* 三个维度的匹配：组内多选是「或」，维度之间是「且」 */
+function fdMatchMat(it, sel){
+  if (!sel.length) return true;
+  if (it.aid !== 'mat') return false;
+  return fdHas(sel, it.t.cat) || fdHas(sel, kbTopicOf(it.atlas, it.t));
+}
+function fdMatchProc(it, sel){
+  if (!sel.length) return true;
+  var p = fdProcIdsOf(it.aid, it.atlas, it.t);
+  if (!p) return false;
+  for (var i = 0; i < sel.length; i++){ if (p[sel[i]]) return true; }
+  return false;
+}
+function fdMatchScn(it, sel){
+  if (!sel.length) return true;
+  var names = it.t.reqScenes || [];
+  for (var i = 0; i < sel.length; i++){ if (names.indexOf(sel[i]) >= 0) return true; }
+  return false;
+}
+function fdFilter(pool, f, skip){
+  var out = [], i;
+  for (i = 0; i < pool.length; i++){
+    var it = pool[i];
+    if (skip !== 'mat' && !fdMatchMat(it, f.mat)) continue;
+    if (skip !== 'proc' && !fdMatchProc(it, f.proc)) continue;
+    if (skip !== 'scn' && !fdMatchScn(it, f.scn)) continue;
+    if (f.req && !(it.t.reqScenes && it.t.reqScenes.length)) continue;
+    out.push(it);
+  }
+  return out;
+}
+/* 分面计数：按「其它维度已生效」的结果集统计 —— 芯片上的数字就是点下去会剩多少张 */
+function fdCounts(pool, f, dim){
+  var base = fdFilter(pool, f, dim), map = {}, i, j, k;
+  for (i = 0; i < base.length; i++){
+    var it = base[i];
+    if (dim === 'mat'){
+      if (it.aid !== 'mat') continue;
+      var topic = kbTopicOf(it.atlas, it.t);
+      if (it.t.cat) map[it.t.cat] = (map[it.t.cat] || 0) + 1;
+      map[topic] = (map[topic] || 0) + 1;             /* 主题值 = 该主题下全部卡 */
+    } else if (dim === 'proc'){
+      var p = fdProcIdsOf(it.aid, it.atlas, it.t);
+      if (!p) continue;
+      for (k in p){ if (Object.prototype.hasOwnProperty.call(p, k)) map[k] = (map[k] || 0) + 1; }
+    } else {
+      var names = it.t.reqScenes || [];
+      for (j = 0; j < names.length; j++){
+        if (names[j] === '通用') continue;            /* 通用节人人都有，当筛选值没有信息量 */
+        map[names[j]] = (map[names[j]] || 0) + 1;
+      }
+    }
+  }
+  return map;
+}
+function fdSceneList(map){
+  var arr = [], k;
+  for (k in map){ if (Object.prototype.hasOwnProperty.call(map, k)) arr.push({ name: k, n: map[k] }); }
+  arr.sort(function(a, b){ return b.n !== a.n ? b.n - a.n : (a.name < b.name ? -1 : a.name > b.name ? 1 : 0); });
+  return arr;
+}
+/* 材料分面：主题（可点，等于该主题全部）＋ 其下的分类 */
+function fdMatGroups(){
+  var a = atlasById('mat'), tps = (a && a.TOPICS) || [], cats = (a && a.CATEGORIES) || [], out = [], i, j;
+  for (i = 0; i < tps.length; i++){
+    var tp = tps[i];
+    if (!tp || tp.id === 't0') continue;
+    var kids = [];
+    for (j = 0; j < cats.length; j++){ if (cats[j] && cats[j].topic === tp.id) kids.push({ id: cats[j].id, name: cats[j].name }); }
+    out.push({ id: tp.id, name: tp.name, kids: kids });
+  }
+  return out;
+}
+function fdChipHtml(dim, val, label, n, on){
+  return '<button type="button" class="fd-chip" data-fd-dim="' + esc(dim) + '" data-fd-val="' + esc(val) + '" aria-pressed="' + (on ? 'true' : 'false') + '">' +
+    '<span class="fd-chip-t">' + esc(label) + '</span>' + (n ? '<span class="fd-chip-n">' + n + '</span>' : '') + '</button>';
+}
+function fdGroupOpen(f, dim){
+  var n = dim === 'mat' ? f.mat.length : dim === 'proc' ? f.proc.length : f.scn.length;
+  return (f.focus === dim || n) ? ' open' : '';
+}
+/* 三个分面组。details/summary 是原生折叠：键盘可达、无 JS 也能开合，触屏档给 44px 热区。 */
+function fdFacetsHtml(f, cntMat, cntProc, cntScn, scenes){
+  var h = '<aside class="fd-facets" aria-label="筛选条件">', i, k, g;
+  var picked = f.mat.length + f.proc.length + f.scn.length + (f.req ? 1 : 0);
+  h += '<div class="fd-tools"><span class="fd-picked">' + esc(picked ? '已选 ' + picked + ' 项' : '还没选条件') + '</span>' +
+    '<button type="button" class="fd-clear" data-fd-clear="all"' + (picked ? '' : ' disabled') + '>清除全部</button></div>';
+  var groups = fdMatGroups();
+  h += '<details class="fd-group" data-fd-group="mat"' + fdGroupOpen(f, 'mat') + '><summary class="fd-summary"><span class="fd-summary-t">材料</span>' +
+    '<span class="fd-summary-n">' + (f.mat.length ? f.mat.length : '') + '</span></summary><div class="fd-group-body">';
+  for (g = 0; g < groups.length; g++){
+    var grp = groups[g];
+    h += '<div class="fd-sub"><div class="fd-chips">' + fdChipHtml('mat', grp.id, grp.name, cntMat[grp.id] || 0, fdHas(f.mat, grp.id)) + '</div>';
+    if (grp.kids.length){
+      h += '<div class="fd-chips">';
+      for (k = 0; k < grp.kids.length; k++) h += fdChipHtml('mat', grp.kids[k].id, grp.kids[k].name, cntMat[grp.kids[k].id] || 0, fdHas(f.mat, grp.kids[k].id));
+      h += '</div>';
+    }
+    h += '</div>';
+  }
+  h += '</div></details>';
+  var rules = fdRules();
+  h += '<details class="fd-group" data-fd-group="proc"' + fdGroupOpen(f, 'proc') + '><summary class="fd-summary"><span class="fd-summary-t">工艺</span>' +
+    '<span class="fd-summary-n">' + (f.proc.length ? f.proc.length : '') + '</span></summary><div class="fd-group-body"><div class="fd-chips">';
+  for (i = 0; i < rules.length; i++) h += fdChipHtml('proc', rules[i].id, rules[i].name, cntProc[rules[i].id] || 0, fdHas(f.proc, rules[i].id));
+  h += '</div><p class="fd-note">材料卡的适用工艺按它的技术要求场景名推断，不是库里现成的分类。</p></div></details>';
+  var showN = fdShowAllScenes ? scenes.length : Math.min(scenes.length, 12);
+  h += '<details class="fd-group" data-fd-group="scn"' + fdGroupOpen(f, 'scn') + '><summary class="fd-summary"><span class="fd-summary-t">场景</span>' +
+    '<span class="fd-summary-n">' + (f.scn.length ? f.scn.length : '') + '</span></summary><div class="fd-group-body">';
+  if (!scenes.length) h += '<p class="fd-note">当前条件下没有带技术要求场景的卡片。</p>';
+  else {
+    h += '<div class="fd-chips">';
+    for (i = 0; i < showN; i++) h += fdChipHtml('scn', scenes[i].name, scenes[i].name, scenes[i].n, fdHas(f.scn, scenes[i].name));
+    h += '</div>';
+    if (scenes.length > showN) h += '<button type="button" class="fd-btn" data-fd-scenes="all">显示全部 ' + scenes.length + ' 个场景</button>';
+    else if (fdShowAllScenes && scenes.length > 12) h += '<button type="button" class="fd-btn" data-fd-scenes="less">只看前 12 个</button>';
+  }
+  /* 已选但当前结果集里已经没有的场景：必须留着，否则用户取消不掉 */
+  var orphan = '';
+  for (i = 0; i < f.scn.length; i++){ if (!cntScn[f.scn[i]]) orphan += fdChipHtml('scn', f.scn[i], f.scn[i], 0, true); }
+  if (orphan) h += '<div class="fd-orphan"><p class="fd-note">已选（当前条件下 0 张）：</p><div class="fd-chips">' + orphan + '</div></div>';
+  h += '</div></details>';
+  h += '<label class="fd-req"><input type="checkbox" data-fd-req="1"' + (f.req ? ' checked' : '') + '><span class="fd-box" aria-hidden="true"></span><span>只看有技术要求的卡片</span></label>';
+  return h + '</aside>';
+}
+function renderFindView(keepScroll){
+  if (!state.find) return;
+  var view = el('topicView'), pool = findPool();
+  if (!pool.length && kbIsSplit()){
+    view.innerHTML = '<div class="fd-view"><div class="empty-tip" role="status">正在载入清单…</div></div>';
+    view.hidden = false; el('termView').hidden = true;
+    return;
+  }
+  var f = state.find, results = fdFilter(pool, f, ''), matN = 0, craftN = 0, i;
+  for (i = 0; i < results.length; i++){ if (results[i].aid === 'mat') matN++; else craftN++; }
+  var cntMat = fdCounts(pool, f, 'mat'), cntProc = fdCounts(pool, f, 'proc'), cntScn = fdCounts(pool, f, 'scn');
+  var scenes = fdSceneList(cntScn);
+  var h = '<div class="fd-view"><header class="fd-head"><p class="fd-eyebrow">发现' + cnOnlyBadge() + '</p>' +
+    '<h1 class="fd-title">从想找什么，直接找到卡片</h1>' +
+    '<p class="fd-lead">按材料、工艺、场景组合筛选；条件会写进地址栏，可以直接复制分享。</p></header>' +
+    '<div class="fd-body">' + fdFacetsHtml(f, cntMat, cntProc, cntScn, scenes) + fdResultsHtml(results, f, matN, craftN) + '</div></div>';
+  var y = window.scrollY || window.pageYOffset || 0;
+  view.innerHTML = h;
+  view.hidden = false;
+  el('termView').hidden = true;
+  scopeAtlasLinks(view);
+  if (keepScroll) window.scrollTo(0, y);
+  document.title = withCollection('发现');
+}
+function fdRowHtml(it){
+  var a = it.atlas, t = it.t, isMat = it.aid === 'mat', i;
+  var topic = kbTopicOf(a, t), tname = '', catName = '';
+  var tps = a.TOPICS || [], cats = a.CATEGORIES || [];
+  for (i = 0; i < tps.length; i++){ if (tps[i] && tps[i].id === topic){ tname = tps[i].name; break; } }
+  for (i = 0; i < cats.length; i++){ if (cats[i] && cats[i].id === t.cat){ catName = cats[i].name; break; } }
+  var where = tname + (catName ? ' · ' + catName : '');
+  var scenes = t.reqScenes || [], sh = '';
+  for (i = 0; i < scenes.length && i < 3; i++) sh += '<span class="fd-scene">' + esc(scenes[i]) + '</span>';
+  if (scenes.length > 3) sh += '<span class="fd-scene fd-scene--more">+' + (scenes.length - 3) + '</span>';
+  return '<a class="fd-row" href="' + esc(atlasHref(it.aid, '#term=' + t.id, state.lang)) + '">' +
+    '<span class="fd-row-top"><span class="fd-badge fd-badge--' + (isMat ? 'mat' : 'craft') + '">' + esc(isMat ? '材料' : '工艺') + '</span>' +
+    '<span class="fd-row-where">' + esc(where) + '</span>' +
+    (scenes.length ? '<span class="fd-row-req">有技术要求</span>' : '') + '</span>' +
+    '<span class="fd-row-name">' + esc(t.name) + '</span>' +
+    (t.definition ? '<span class="fd-row-def">' + esc(t.definition) + '</span>' : '') +
+    (sh ? '<span class="fd-row-scenes">' + sh + '</span>' : '') + '</a>';
+}
+/* 空结果引导里的推荐组合：按名字解析成 id，名字对不上就整条不出现（派生项目不会点出死按钮） */
+function fdPresets(){
+  return [
+    { mat: '金属材料', proc: '材料去除' },
+    { mat: '不锈钢', proc: '连接工艺' },
+    { proc: '热处理与改性', req: true }
+  ];
+}
+function fdPresetState(p){
+  var out = { mat: [], proc: [], scn: [], req: !!p.req, focus: '' }, groups = fdMatGroups(), rules = fdRules(), i, j;
+  if (p.mat){
+    for (i = 0; i < groups.length && !out.mat.length; i++){
+      if (groups[i].name === p.mat){ out.mat.push(groups[i].id); break; }
+      for (j = 0; j < groups[i].kids.length; j++){ if (groups[i].kids[j].name === p.mat){ out.mat.push(groups[i].kids[j].id); break; } }
+    }
+  }
+  if (p.proc){ for (i = 0; i < rules.length; i++){ if (rules[i].name === p.proc){ out.proc.push(rules[i].id); break; } } }
+  return out;
+}
+function fdEmptyHtml(f){
+  var h = '<div class="fd-empty" role="status"><h2 class="fd-empty-h">没有卡片同时满足这些条件</h2>' +
+    '<p class="fd-empty-p">条件之间是「且」的关系，去掉最窄的那一条通常就有结果了。</p><div class="fd-empty-actions">';
+  if (f.scn.length) h += '<button type="button" class="fd-btn" data-fd-clear="scn">去掉「场景」条件</button>';
+  if (f.proc.length) h += '<button type="button" class="fd-btn" data-fd-clear="proc">去掉「工艺」条件</button>';
+  if (f.mat.length) h += '<button type="button" class="fd-btn" data-fd-clear="mat">去掉「材料」条件</button>';
+  if (f.req) h += '<button type="button" class="fd-btn" data-fd-clear="req">取消「只看有技术要求」</button>';
+  h += '<button type="button" class="fd-btn fd-btn--pri" data-fd-clear="all">清除全部条件</button>' +
+    '<button type="button" class="fd-btn" data-fd-search="1">改用关键词搜索</button></div>';
+  var ps = fdPresets(), ph = '', i;
+  for (i = 0; i < ps.length; i++){
+    var label = [];
+    if (ps[i].mat) label.push(ps[i].mat);
+    if (ps[i].proc) label.push(ps[i].proc);
+    if (ps[i].req) label.push('有技术要求');
+    ph += '<button type="button" class="fd-preset" data-fd-preset="' + i + '">' + esc(label.join(' + ')) + '</button>';
+  }
+  return h + '<div class="fd-presets"><p class="fd-note">或者直接试试这些组合：</p><div class="fd-chips">' + ph + '</div></div></div>';
+}
+function fdResultsHtml(results, f, matN, craftN){
+  var h = '<section class="fd-results" aria-label="筛选结果">' +
+    '<p class="fd-meta" role="status" aria-live="polite" tabindex="-1">' + esc(results.length + ' 张卡片') +
+    '<span class="fd-meta-sub">' + esc('（材料 ' + matN + ' · 工艺 ' + craftN + '）') + '</span></p>';
+  if (!results.length) return h + fdEmptyHtml(f) + '</section>';
+  var limit = Math.min(results.length, fdLimit), i;
+  h += '<div class="fd-list">';
+  for (i = 0; i < limit; i++) h += fdRowHtml(results[i]);
+  h += '</div>';
+  if (results.length > limit) h += '<button type="button" class="fd-more" data-fd-more="1">显示更多（还有 ' + (results.length - limit) + ' 张）</button>';
+  return h + '</section>';
+}
+/* 条件变更 → 写回 URL（replaceState：不污染返回键）→ 就地重渲（保留滚动位置与键盘焦点） */
+function fdApply(focusKey){
+  if (!state.find) return;
+  var target = collectionHref(findHashOf(state.find));
+  try { history.replaceState(null, '', target); } catch (e){ location.hash = target; }
+  routedHash = location.hash;
+  lastRenderedHash = location.hash;
+  renderFindView(true);
+  fdRestoreFocus(focusKey);
+}
+function fdRestoreFocus(key){
+  if (!key) return;
+  var nodes = el('topicView').querySelectorAll('.fd-chip,.fd-clear,.fd-more,.fd-btn,.fd-preset'), i, n;
+  for (i = 0; i < nodes.length; i++){
+    n = nodes[i];
+    if (key.dim && n.getAttribute('data-fd-dim') === key.dim && n.getAttribute('data-fd-val') === key.val){ n.focus({ preventScroll: true }); return; }
+    if (key.clear && n.getAttribute('data-fd-clear') === key.clear && !n.disabled){ n.focus({ preventScroll: true }); return; }
+    if (key.more && n.hasAttribute('data-fd-more')){ n.focus({ preventScroll: true }); return; }
+    if (key.scenes && n.getAttribute('data-fd-scenes') === key.scenes){ n.focus({ preventScroll: true }); return; }
+    if (key.preset !== undefined && n.getAttribute('data-fd-preset') === String(key.preset)){ n.focus({ preventScroll: true }); return; }
+  }
+  var meta = el('topicView').querySelector('.fd-meta');
+  if (meta) meta.focus({ preventScroll: true });   /* 原按钮没了（如「清除全部」变禁用）：焦点落到结果计数上，不丢焦点 */
+}
+function fdToggle(dim, val){
+  var f = state.find, list;
+  if (!f || !val) return;
+  list = dim === 'mat' ? f.mat : dim === 'proc' ? f.proc : dim === 'scn' ? f.scn : null;
+  if (!list) return;
+  var at = list.indexOf(val);
+  if (at >= 0) list.splice(at, 1); else list.push(val);
+  fdApply({ dim: dim, val: val });
+}
+function fdClear(what){
+  var f = state.find;
+  if (!f) return;
+  if (what === 'all'){ f.mat = []; f.proc = []; f.scn = []; f.req = false; }
+  else if (what === 'mat') f.mat = [];
+  else if (what === 'proc') f.proc = [];
+  else if (what === 'scn') f.scn = [];
+  else if (what === 'req') f.req = false;
+  fdApply({ clear: what });
+}
+function fdApplyPreset(i){
+  var ps = fdPresets();
+  if (!state.find || !ps[i]) return;
+  state.find = fdPresetState(ps[i]);
+  fdLimit = FD_PAGE;
+  fdApply({ preset: i });
+}
+/* ---------- T40：卡片页「相关材料 / 相关工艺 / 相关标准 / 相关题目」互链（2026-12-31） ----------
+   全部从**现有元数据**派生：不新增任何内容标签、不改卡片。
+   数据边界：只用「本卡完整数据 + 本部轻清单 + 各部 TOPICS/CATEGORIES 元数据」——**不发任何新请求**
+   （线上拆包版深链的请求集合因此一条不变）。跨部跳转一律走 atlasHref（跨部 id 会撞车）。 */
+var relTextCache = {};
+function relTextOf(t){
+  var key = (activeAtlas ? activeAtlas.id : '') + '|' + t.id + '|' + state.lang;
+  if (relTextCache[key]) return relTextCache[key];
+  var out = [], i, j;
+  function push(v){ if (v) out.push(String(v)); }
+  push(t.name); push(t.nameEn); push(t.definition); push(t.scenario); push(t.defNote);
+  if (t.aliases) for (i = 0; i < t.aliases.length; i++) push(t.aliases[i]);
+  if (t.sections) for (i = 0; i < t.sections.length; i++){
+    push(t.sections[i].h);
+    var ps = t.sections[i].paras || [];
+    for (j = 0; j < ps.length; j++) push(ps[j]);
+  }
+  if (t.usage){
+    var sides = [t.usage.do || [], t.usage.dont || []];
+    for (var s = 0; s < sides.length; s++) for (i = 0; i < sides[s].length; i++) push(sides[s][i].text);
+  }
+  if (t.confusions) for (i = 0; i < t.confusions.length; i++){ push(t.confusions[i].name); push(t.confusions[i].say); }
+  if (t.quiz){
+    push(t.quiz.q);
+    if (t.quiz.options) for (i = 0; i < t.quiz.options.length; i++) push(t.quiz.options[i]);
+    push(t.quiz.explain);
+  }
+  if (t.refs) for (i = 0; i < t.refs.length; i++) push(t.refs[i].name);
+  if (t.techReq && t.techReq.sections) for (i = 0; i < t.techReq.sections.length; i++){
+    var sec = t.techReq.sections[i];
+    push(sec.name);
+    var items = sec.items || [];
+    for (j = 0; j < items.length; j++){ push(items[j].label); push(items[j].text); }
+  }
+  relTextCache[key] = out.join(' ');
+  return relTextCache[key];
+}
+/* 相关标准：从本卡自身文本抽标准号（GB/T 1804、ISO 26262、ASTM A36…），去重后给站内搜索入口。
+   前缀后必须跟数字（可带一个字母段，如 ASTM A36 / SAE J404），免得把普通英文单词当标准号。 */
+var REL_STD_RE = /(^|[^A-Za-z0-9])((?:GB\/T|GB\/Z|GB|JB\/T|YB\/T|QB\/T|HG\/T|YS\/T|SJ\/T|TB\/T|JC\/T|NB\/T|ISO|IEC|ASTM|ASME|SAE|DIN|JIS|BS|EN|UL)\s?(?:[A-Z]\s?)?\d[0-9A-Za-z.\-]{0,15}(?:-\d{4})?)/g;
+function relStandards(t){
+  var text = relTextOf(t), seen = {}, out = [], m;
+  REL_STD_RE.lastIndex = 0;
+  while ((m = REL_STD_RE.exec(text)) && out.length < 8){
+    var raw = m[2].replace(/\s+/g, ' ').replace(/^\s+|\s+$/g, '');
+    var key = raw.toUpperCase().replace(/\s+/g, '');
+    if (seen[key]) continue;
+    seen[key] = 1;
+    out.push(raw);
+  }
+  return out;
+}
+/* 正文里提到的某部主题 / 分类名（跨部入口；名字至少 2 个字，避免单字误命中） */
+function relMentioned(text, atlasId){
+  var a = atlasById(atlasId), out = [], i;
+  if (!a) return out;
+  var tps = a.TOPICS || [], cats = a.CATEGORIES || [];
+  for (i = 0; i < cats.length; i++){
+    if (cats[i] && cats[i].name && cats[i].name.length >= 2 && text.indexOf(cats[i].name) >= 0){
+      out.push({ id: cats[i].id, topic: cats[i].topic, name: cats[i].name, kind: 'cat' });
+    }
+  }
+  for (i = 0; i < tps.length; i++){
+    if (tps[i] && tps[i].id !== 't0' && tps[i].name && text.indexOf(tps[i].name) >= 0){
+      out.push({ id: tps[i].id, topic: tps[i].id, name: tps[i].name, kind: 'topic' });
+    }
+  }
+  return out;
+}
+/* 本部同类卡片（同分类优先，其次同主题）；needQuiz = 只要带自测题的；topicOnly = 只取同主题（不取同分类） */
+function relPeers(t, limit, needQuiz, topicOnly){
+  var all = termsView(), cat = t.cat, topic = topicOfTerm(t), a = [], b = [], i;
+  for (i = 0; i < all.length; i++){
+    var x = all[i];
+    if (!x || x.id === t.id) continue;
+    if (needQuiz && !x.hasQuiz) continue;
+    if (!topicOnly && cat && x.cat === cat) a.push(x);
+    else if (topicOfTerm(x) === topic) b.push(x);
+  }
+  return a.concat(b).slice(0, limit);
+}
+/* 技术要求场景名：轻清单项带 reqScenes；详情页拿到的是**完整卡**，只有 techReq.sections —— 两边都要认 */
+function relSceneNames(t){
+  if (t.reqScenes && t.reqScenes.length) return t.reqScenes;
+  var out = [], ss = (t.techReq && t.techReq.sections) || [], i;
+  for (i = 0; i < ss.length; i++){ if (ss[i] && ss[i].name) out.push(ss[i].name); }
+  return out;
+}
+/* 本卡题目里点到的其它词条（按全名匹配，名字太短的不算，避免误命中） */
+function relQuizTerms(t){
+  var out = [], seen = {}, i;
+  if (!t.quiz) return out;
+  var qt = [t.quiz.q || ''].concat(t.quiz.options || []).concat([t.quiz.explain || '']).join(' ');
+  var all = termsView();
+  for (i = 0; i < all.length && out.length < 6; i++){
+    var x = all[i];
+    if (!x || x.id === t.id || !x.name) continue;
+    var nm = String(x.name);
+    if (nm.length < 2 || seen[x.id]) continue;
+    if (qt.indexOf(nm) >= 0){ seen[x.id] = 1; out.push(x); }
+  }
+  return out;
+}
+function relChipTerm(x){
+  return '<span class="next-chip" tabindex="0" role="link" data-term="' + esc(x.id) + '">' + esc(x.name) + '</span>';
+}
+function relChipLink(href, label, cls){
+  if (!href) return '';
+  return '<a class="next-chip fd-xlink' + (cls ? ' ' + cls : '') + '" href="' + esc(href) + '">' + esc(label) + '</a>';
+}
+function relBlockHtml(title, cap, chips){
+  return '<div class="rel-block"><h3 class="rel-h">' + esc(title) + '</h3>' +
+    (cap ? '<p class="rel-cap">' + esc(cap) + '</p>' : '') + '<div class="next-row">' + chips + '</div></div>';
+}
+/* 详情页互链区：四个子块各自「有内容才出现」，全空则整块不渲染（不给卡片加空壳） */
+function relHtml(t){
+  var a = activeAtlas, aid = a ? a.id : '', blocks = [], text = null, i, j, k;
+  if (!t || !aid) return '';
+  /* 相关材料：材料卡给同类材料；其它部的卡给「正文提到的材料类别」→ 跳材料部对应主题 */
+  var matHtml = '';
+  if (aid === 'mat'){
+    var peers = relPeers(t, 6, false);
+    for (i = 0; i < peers.length; i++) matHtml += relChipTerm(peers[i]);
+  } else {
+    text = relTextOf(t);
+    var mm = relMentioned(text, 'mat');
+    for (i = 0; i < mm.length && i < 6; i++) matHtml += relChipLink(atlasHref('mat', '#topic=' + mm[i].topic, state.lang), mm[i].name);
+  }
+  if (matHtml) blocks.push(relBlockHtml('相关材料', aid === 'mat' ? '同类材料' : '正文提到的材料类别', matHtml));
+  /* 相关工艺：工艺卡给同主题工艺；其它部的卡给「正文提到的工艺」＋材料卡由场景名推断的工艺 */
+  var craftHtml = '', seenC = {};
+  if (aid === 'craft'){
+    var cp = relPeers(t, 6, false);
+    for (i = 0; i < cp.length; i++) craftHtml += relChipTerm(cp[i]);
+  } else {
+    if (text === null) text = relTextOf(t);
+    var cm = relMentioned(text, 'craft');
+    for (i = 0; i < cm.length; i++){
+      if (seenC[cm[i].topic]) continue;
+      seenC[cm[i].topic] = 1;
+      craftHtml += relChipLink(atlasHref('craft', '#topic=' + cm[i].topic, state.lang), cm[i].name);
+    }
+    var rules = fdRules(), names = relSceneNames(t);
+    for (i = 0; i < rules.length; i++){
+      if (seenC[rules[i].id]) continue;
+      for (j = 0; j < names.length; j++){
+        var kw = rules[i].kw, hit = false;
+        for (k = 0; k < kw.length; k++){ if (String(names[j]).indexOf(kw[k]) >= 0){ hit = true; break; } }
+        if (hit){
+          seenC[rules[i].id] = 1;
+          craftHtml += relChipLink(atlasHref('craft', '#topic=' + rules[i].id, state.lang), rules[i].name);
+          break;
+        }
+      }
+    }
+  }
+  if (craftHtml) blocks.push(relBlockHtml('相关工艺', aid === 'craft' ? '同主题工艺' : '正文提到的工艺 / 由技术要求场景推断', craftHtml));
+  /* 相关标准：本卡提到的标准号 → 站内搜索该标准号 */
+  var stds = relStandards(t), stdHtml = '';
+  for (i = 0; i < stds.length; i++){
+    stdHtml += relChipLink(atlasHref(aid, '#topic=' + firstUiTopicId() + '&q=' + encodeURIComponent(stds[i]), state.lang), stds[i], 'fd-std');
+  }
+  if (stdHtml) blocks.push(relBlockHtml('相关标准', '本卡提到的标准号（点进去看站内哪些卡也提到它）', stdHtml));
+  /* 相关题目：本卡题目里点到的词条 ＋ 同主题（不同分类）里带自测题的卡 —— 后者刻意不与「相关材料」重复 */
+  var qt = relQuizTerms(t), qp = relPeers(t, 6, true, true), q1 = '', q2 = '';
+  for (i = 0; i < qt.length; i++) q1 += relChipTerm(qt[i]);
+  for (i = 0; i < qp.length; i++){ if (qt.indexOf(qp[i]) >= 0) continue; q2 += relChipTerm(qp[i]); }
+  if (q1) blocks.push(relBlockHtml('相关题目', '本卡题目里提到的词条', q1));
+  if (q2) blocks.push(relBlockHtml('相关题目', '同主题里带自测题的卡片', q2));
+  if (!blocks.length) return '';
+  return '<section class="detail-section rel-sec" data-rel="1"><div class="sec-title">相关卡片' + cnOnlyBadge() + '</div>' + blocks.join('') + '</section>';
+}
 /* 真正的渲染：所有 DOM 写入都在这里，过渡回调只负责挑时机调用它 */
 function paint(){
   if (atlasError !== null){
@@ -9003,6 +9761,7 @@ function paint(){
     el('topicView').hidden = false;
     el('debugReport').hidden = true; el('debugList').hidden = true;
     document.body.classList.remove('is-term', 'is-changelog', 'is-home', 'is-overview', 'is-collection');
+    document.body.classList.remove('is-find');
     wasOverviewPage = false;
     var message = state.lang === 'en' ? 'Unknown atlas: ' : '图鉴不存在：';
     document.title = withCollection(message + atlasError);
@@ -9017,7 +9776,8 @@ function paint(){
   }
   syncResumeBar();           /* v5（2026-09-27）：B1 继续上次——横幅只看最新 state，与内容渲染解耦 */
   /* 首页无当前主题，跳过侧栏及其 topicCount/termsView 计算；返回词条列表时仍按原路径重建。 */
-  if (!state.home) renderSideNav();
+  /* T40：发现视图是合集级页面级视图，侧栏（当前部的主题目录）与它无关，同样跳过。 */
+  if (!state.home && !state.find) renderSideNav();
   syncNavCurrent();         /* v5（任务书①）：顶栏 current 跟随视图 */
   syncTermsNav();           /* 2026-11-24：顶栏「词条」的 href / data-topic 跟随当前视图（切库过渡里会先烘一版旧值） */
   /* 批次3（2026-12-28）：打开更新日志即写入已读日期；红点状态真的翻转时才重渲导航 */
@@ -9029,12 +9789,14 @@ function paint(){
   /* T15：合集级更新日志的 chrome 标记（页脚收起等）；与 is-home 互不替代 */
   document.body.classList.toggle('is-collection', !!state.clCollection);
   document.body.classList.toggle('is-changelog', !!(state.changelog || state.practice || state.compare));
+  /* T40：发现视图——隐藏侧栏、主区居中（与 is-changelog 同形态，但独立一个类，便于各自调样式） */
+  document.body.classList.toggle('is-find', !!state.find);
   /* v2：详情页也是页面级视图 —— 去侧栏、正文居中（浮标遮挡的结构性修复） */
   document.body.classList.toggle('is-term', !!state.term);
   /* 2026-11-29 任务书 §3.1：总览独立页 = 非搜索 / 非收藏 / 当前主题是该部 t0 的列表态。
      搜索与收藏必须继续走 renderTopicView 的结果/收藏分支，故判定里排除 state.q / state.favOnly。 */
   var ovPage = !state.home && !state.term && !state.changelog && !state.practice && !state.compare &&
-    !state.q && !state.favOnly && isOverviewTopic(state.topic);
+    !state.find && !state.q && !state.favOnly && isOverviewTopic(state.topic);
   document.body.classList.toggle('is-overview', ovPage);
   /* 首页与当前图鉴可能相同（不会触发 atlaschange）；每次落版都同步一次合集/单部品牌。
      真正切库时仍交给 atlaschange 延后换字，避免「字先变、卡还在飞」。 */
@@ -9091,6 +9853,16 @@ function paint(){
     lastViewWasTerm = false;
     savedCardId = null;
     savedScrollY = 0;
+  } else if (state.find){
+    /* T40：发现视图（材料·工艺·场景三维筛选）。筛选变更走 fdApply() 就地重渲，
+       这里只在「从别的视图进来」时落到页顶。 */
+    renderFindView(false);
+    window.scrollTo(0, 0);
+    lastViewWasTerm = false;
+    savedCardId = null;
+    savedScrollY = 0;
+    savedPreview = null;
+    returnFocusId = null;
   } else {
     var restorePreview = lastViewWasTerm && savedPreview && catalogMode === 'scan' && location.hash.replace(/&lang=(en|zh)(?=&|$)/g, '') === savedPreview.hash.replace(/&lang=(en|zh)(?=&|$)/g, '');
     if (restorePreview) previewId = savedPreview.id;
@@ -9513,7 +10285,49 @@ function bindEvents(){
         state.practice = false;
         state.compare = null;
         state.clCollection = false;   /* T15 */
+        state.find = null;            /* T40：收藏视图离开发现视图 */
         updateHash();
+        return;
+      }
+      /* ---------- T40：发现视图的筛选控件（芯片多选 / 清除 / 更多 / 场景展开 / 推荐组合 / 只看有技术要求） ---------- */
+      if (ds.fdDim){                     /* 分面芯片：组内多选是「或」，维度之间是「且」；变更后 URL 同步可分享 */
+        ev.stopPropagation();
+        fdToggle(ds.fdDim, ds.fdVal);
+        return;
+      }
+      if (ds.fdClear){
+        ev.stopPropagation();
+        fdClear(ds.fdClear);
+        return;
+      }
+      if (ds.fdMore){
+        ev.stopPropagation();
+        fdLimit += FD_PAGE;
+        renderFindView(true);
+        fdRestoreFocus({ more: true });
+        return;
+      }
+      if (ds.fdScenes){
+        ev.stopPropagation();
+        fdShowAllScenes = ds.fdScenes === 'all';
+        renderFindView(true);
+        fdRestoreFocus({ scenes: ds.fdScenes });
+        return;
+      }
+      if (ds.fdPreset !== undefined){
+        ev.stopPropagation();
+        fdApplyPreset(parseInt(ds.fdPreset, 10));
+        return;
+      }
+      if (ds.fdReq){
+        ev.stopPropagation();
+        if (state.find){ state.find.req = !!node.checked; fdApply(null); }
+        return;
+      }
+      if (ds.fdSearch){                  /* 空结果里的「改用关键词搜索」：把焦点交给顶栏搜索框 */
+        ev.stopPropagation();
+        var fdInp = el('searchInput');
+        if (fdInp) fdInp.focus();
         return;
       }
       if (ds.back){                      /* 返回列表 —— v5（续 16）：回到记下来的来源视图，见 backFromTerm() */
@@ -9624,6 +10438,7 @@ function bindEvents(){
       state.practice = false;
       state.compare = null;
       state.clCollection = false;   /* T15 */
+      state.find = null;            /* T40：搜索是全局动作——离开发现视图（发现视图不参与 q= 过滤） */
       /* v4：搜索词同步进 URL。用 replaceState 不进历史，避免逐击键污染返回键；
          file:// 下个别浏览器不支持时静默降级，页面行为不受影响 */
       try { history.replaceState(null, '', hashOf()); } catch (e){}
@@ -10529,7 +11344,8 @@ function syncNavCurrent(){
     var view = splitAtlasHash(href).body.split('&')[0];
     var isCl = view === 'changelog';
     var isPr = view === 'practice';
-    var cur = state.home ? false : state.practice ? isPr : state.changelog ? isCl : as[i].hasAttribute('data-cur');
+    /* T40：发现视图是合集级页面级视图——顶栏不该有任何一项亮成 current */
+    var cur = (state.home || state.find) ? false : state.practice ? isPr : state.changelog ? isCl : as[i].hasAttribute('data-cur');
     as[i].classList.toggle('current', cur);
   }
 }

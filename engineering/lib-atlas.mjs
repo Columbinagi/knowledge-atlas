@@ -134,9 +134,43 @@ export function readAtlasConfig(contentDir, entry) {
   return JSON.parse(JSON.stringify(config));
 }
 
+/* ---------- T40 发现层：搜索同义词/别名表（查询侧扩展，不改卡片） ----------
+   源文件 content/同义词表.md（可缺：缺文件 = 空表，派生项目与回归夹具不受影响）。
+   格式契约（见该文件头部）：一行一组、组内用「|」分隔；# 开头是标题/注释、> 开头是说明，都不解析；
+   每组至少 2 个词；同一个词（按「小写 + 去首尾空白」归一）只能出现在一组里——重复即抛错，
+   宁可停机也不猜该合并哪两组（合并会让一组无声膨胀，误召回范围失控）。 */
+export const SYNONYM_FILE = '同义词表.md';
+export function loadSynonyms(contentDir) {
+  const file = path.join(contentDir, SYNONYM_FILE);
+  if (!fs.existsSync(file)) return [];
+  let text = fs.readFileSync(file, 'utf8');
+  if (text.charCodeAt(0) === 0xFEFF) text = text.slice(1);
+  const groups = [], owner = new Map(), lines = text.replace(/\r\n/g, '\n').split('\n');
+  const bad = (ln, msg) => { throw new Error(SYNONYM_FILE + ':' + ln + '：' + msg); };
+  for (let i = 0; i < lines.length; i++) {
+    const line = lines[i].trim(), ln = i + 1;
+    if (!line || line.startsWith('#') || line.startsWith('>')) continue;
+    if (line.indexOf('|') < 0) bad(ln, '数据行必须用「|」分隔词条：' + line.slice(0, 40));
+    const items = line.split('|').map(s => s.trim()).filter(Boolean);
+    if (items.length < 2) bad(ln, '每组至少 2 个词条（当前 ' + items.length + ' 个）');
+    const seen = new Set();
+    for (const item of items) {
+      if (item.length > 40) bad(ln, '词条过长（>40 字符）：' + item.slice(0, 40));
+      const key = item.toLowerCase();
+      if (seen.has(key)) bad(ln, '组内重复词条：' + item);
+      if (owner.has(key)) bad(ln, '词条「' + item + '」已在第 ' + owner.get(key) + ' 行出现，跨组重复');
+      seen.add(key); owner.set(key, ln);
+    }
+    groups.push(items);
+  }
+  return groups;
+}
+
 export function loadAtlasLibrary(contentDir, { templatePath } = {}) {
   const registry = readAtlasRegistry(contentDir);
   const mergeRules = loadMergeRules(templatePath);
+  /* T40：同义词表是合集级（一次读入，五部共用），与图鉴注册表同源目录。 */
+  const synonyms = loadSynonyms(contentDir);
   const atlases = registry.atlases.map(entry => {
     const dir = atlasContentDir(contentDir, entry);
     const config = readAtlasConfig(contentDir, entry);
@@ -178,6 +212,8 @@ export function loadAtlasLibrary(contentDir, { templatePath } = {}) {
     schemaVersion: registry.schemaVersion, collectionId: registry.collectionId,
     defaultAtlas: registry.defaultAtlas, maxAtlases: registry.maxAtlases,
     maxBytes: registry.maxBytes,
+    /* T40：搜索同义词/别名表（查询侧扩展；缺文件时为空数组）。 */
+    synonyms,
     /* 2026-11-14：合集层信息（标题 / 产物名）。多部共用一个文件时，产物名与分享卡属于合集，不属于默认图鉴。 */
     title: registry.title || '', outFile: registry.outFile || '',
     atlases
@@ -208,6 +244,15 @@ export function manifestOf(term){
   for (const key of MANIFEST_KEYS) if (term[key] !== undefined) out[key] = term[key];
   if (term.sections) out.secH = term.sections.map(section => section.h);
   if (term.confusions) out.confNames = term.confusions.map(item => item.name);
+  /* T40 发现层（2026-12-31）：两个**派生**轻字段，只从现有字段算，不改卡片、不新增内容标签——
+     · reqScenes = 技术要求各节名（含「通用」）：发现视图的「场景」分面与材料卡的工艺推断都读它；
+     · hasQuiz   = 该卡有没有选择题：详情页「相关题目」用它挑同类中带题目的卡（题目正文在数据岛，不进清单）。
+     校验.mjs 用同一个 manifestOf() 投影比对（:424-426），两边同源 ⇒ 不会因为多这两个字段而红。 */
+  if (term.techReq && Array.isArray(term.techReq.sections)) {
+    const names = term.techReq.sections.map(section => section && section.name).filter(Boolean);
+    if (names.length) out.reqScenes = names;
+  }
+  if (term.quiz && Array.isArray(term.quiz.options) && term.quiz.options.length) out.hasQuiz = true;
   return out;
 }
 /* 把一组完整卡片拆成「轻清单 ＋ 索引」，卡片 JSON 原文追加到 island（{ parts, length }）。 */
@@ -246,6 +291,8 @@ export function compactAtlasLibrary(library){
     library: {
       schemaVersion: 2, collectionId: library.collectionId, defaultAtlas: library.defaultAtlas,
       maxAtlases: library.maxAtlases, maxBytes: library.maxBytes, title: library.title || '', outFile: library.outFile || '',
+      /* T40：同义词表随合集走（线上拆包版也留在壳里，不进清单/数据块）。 */
+      synonyms: library.synonyms || [],
       ...(sameLog ? { CHANGELOG: first.CHANGELOG, CHANGELOG_EN: first.CHANGELOG_EN } : {}),
       atlases
     }

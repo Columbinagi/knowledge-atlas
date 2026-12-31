@@ -14,6 +14,7 @@
 | id | 机器键：小写 ASCII（如 `pmsm`），一经分配不改 |
 | 草稿 | `content/图鉴/<atlas-id>/草稿/<id>.md`，不被拼合读取（不污染站点）；审阅通过后由 `engineering/收录草稿.mjs` 入库 |
 | 选题 | 同根的 `content/图鉴/<atlas-id>/词条清单.md` 是该图鉴的唯一选题依据；卡号、id 与卡片 ID 以清单为准，校验有清单闸门 |
+| 同义词表 | `content/同义词表.md`（T40，2026-12-31）：**合集级唯一同义词/别名数据源**，由 `engineering/lib-atlas.mjs` 的 `loadSynonyms()` 读入并注入 `ATLAS_LIBRARY.synonyms`（五部共用）。格式：一行一组、`|` 分隔、词条首尾去空格；`#` 开头与 `>` 开头的行不解析；每组 ≥2 个词、组内与跨组都不得重复（重复即构建报错并带行号）、单词 ≤40 字符；**只放同义词/别名，不写正文**。缺文件时返回空表，不阻断构建 |
 
 ## 二、卡片内容契约（往返无损）
 
@@ -71,6 +72,8 @@
 | `id` `name` `nameEn` `aliases` `cat` `topic` `scenario` `definition` `defNote` | 同名原字段，原样复制（有则必有、无则不出现） | 搜索命中语料 / 扫描预览 / 卡片壳 / 互链与词卡取名 |
 | `secH` | `sections[].h`（各节标题数组） | 英文态并入中文语料时要覆盖到中文小节名；无 `sections` 则无此键 |
 | `confNames` | `confusions[].name`（各混淆项名数组） | 同上（混淆项名）；无 `confusions` 则无此键 |
+| `reqScenes` | **派生**（T40）：`techReq.sections[].name`（各节名，含「通用」） | 发现视图的「场景」分面与材料卡的工艺推断；无 `techReq` 或无节名则无此键 |
+| `hasQuiz` | **派生**（T40）：`quiz.options` 非空即为 `true` | 详情页「相关题目」挑同类中带自测题的卡（题目正文在数据岛，不进清单）；无题目则无此键 |
 
 - **v2 数据岛**：主 `<script>` 之前的 `<script type="text/plain" id="atlasSrc">…</script>`（id 固定 `atlasSrc`，引擎按 id 取文本）。内容＝每张卡片的 **JSON 原文**（单层 `JSON.stringify`）按「部 → 该部中文卡（声明序）→ 该部英文卡（声明序）」逐张拼接，卡与卡之间**无分隔符**；转义与 `var ATLAS_LIBRARY` 声明同一套（`lib-atlas.mjs` 的 `escapeJson`：`<` → `\u003c`，故岛内**不可能出现 `</script`**；U+2028 / U+2029 同样转义）。**双语收缩（2026-12-20）起**中文卡为完整原文，英文卡为 `contractEnTerm()` 白名单裁剪后的短字段卡（英文长文/图解/技术要求不再进入数据岛）。开标签后紧贴内容、不留空白，保证浏览器读到的 `textContent` 与拼合时的字符串逐字相同、偏移有效。浏览器只把它当文本节点，**不构造 JS 对象**。
 - **v2 偏移索引 `KB_INDEX` / `KB_INDEX_EN`**：每部各一个数组 `[{id, off, len}]`，与各自清单**同序同长**；`off` / `len` 是该卡 JSON 原文在岛文本中的起始下标与长度（**JS 字符串下标，即 UTF-16 码元**），引擎 `slice` 后 `JSON.parse`。无英文分册时 `KB_INDEX_EN` 为 `null`。
@@ -82,6 +85,7 @@
 - 收藏/上次读到以 `kbatlas:<collectionId>:<atlasId>:<kind>:v1` 分键；旧数据仅幂等迁移到默认图鉴并保留旧键。切图鉴清空本轮自测、对比、预览与旧异步回调，语言/明暗/浏览方式继续共享，主题色按图鉴独立。
 - 读工具可默认默认图鉴，写工具多图鉴时必须明确 `--atlas=<id>`（包括dry）；未知id直接报错。生产装配只读登记的图鉴，不扫描草稿或演示数据。
 - 2026-11-07分工调整：底层先实施，不再等前端小样验收；图鉴选择器视觉与翻卡动效由后续前端任务接入，当前不修改这部分外观。
+- **两个派生轻字段（T40，2026-12-31）**：`reqScenes` / `hasQuiz` 由 `lib-atlas.mjs` 的 `manifestOf()` 从现有字段算出，**不改完整卡、不新增内容标签、不升 `schemaVersion`**；`校验.mjs` 用同一个 `manifestOf()` 投影比对，产物与源同源，不会因为多这两个字段而红。
 
 ### 线上目录产物（split 模式，2026-12-11 新增）
 
@@ -119,6 +123,7 @@
 - **2026-12-28（v1.12.0 批次 3 · 未读红点＋锚点复制）**（母版 +198 −6）：① 红点：`clLatestDate()` 先读拆包版注入的 `ATLAS_LIBRARY.__changelog.latest`（`线上构建.mjs` 删 `lib.CHANGELOG` 前取全量日期最大值，唯一改动），单文件版回退现算；已读存 `localStorage['kbtpl_cl_read_v1']`，首访以最新条目为基线不显示，`latest > read` 才显示，打开 `#changelog` 即写已读；未读时才输出 7px 绝对定位红点（`role=img`＋`aria-label`／`title`），不改导航高度间距、日志视图内不显示；存储不可用静默降级。② 锚点复制：`sectionHtml()` 给带锚点分节标题末尾加 `.sec-copy`（不改编排；按钮本体 44px 透明热区、上下 −11px 外边距抵消行高，胶囊在 `.sec-copy-txt`；`aria-label`）；复制完整 URL，锚点用**复合 hash** `#<视图体>&atlas=&lang=&sec=<id>`；`sec=` 在 `parseHash`／`kbNeedOfHash`／`kbViewSig` 剥掉；`paint()` 消费 `pendingSec`，`scrollToSecAnchor()` 等分帧补节并补两刀、`scroll-margin-top` 防遮挡；仅普通列表视图把 `sec=` 留在地址栏；成功显示「已复制」1.5 秒，失败静默。字段契约未动。测试：回归 V 组 26 条、线上体检 A9。产物 28,349,071 B／`BCC4C80F…`，拆包 31 文件／45,668,027 B。
 - **2026-12-29（R1 规矩对齐 · 工程脚本）**：新增 `engineering/体检日志.mjs`（更新日志完整性门禁三查，缺条目即红）与 `engineering/闸门.mjs --release` 发布前步骤（三档划分不变）；`engineering/期望.json` 随 v1.12.0 日志回填重算。**影响面**：只加检查与发布前步骤，不改产物逻辑；母版、字段契约与五部内容零改动。
 - **窄屏闸门**：改样式 / 布局后跑 `node engineering/体检.mjs`（16 档宽度 × 4 视图；`--quick` 快扫、`--lang=en` 扫英文界面），报问题即退出码 1。
+- **2026-12-31（T40 发现层 v1）**：① **首页三入口**「按材料找／按工艺找／查技术要求」（`.fd-entry`，指向 `#find&focus=mat|proc|scn&req=1`；刻意不用 `.home-card`/`.card`，不参与首页卡片栅格）。② **发现视图 `#find`**：合集级（`FIND_ATLASES = ['mat','craft']`），只用两部**轻清单**（`findPool()` 不 materialize 卡片、不发数据块请求）；三个分面＝材料（mat 主题/分类）、工艺（craft 主题；材料卡的适用工艺按其技术要求**场景名关键词**推断 `FD_PROC_RULES`，不是库里现成的分类）、场景（按当前结果集**动态**列场景名，「通用」不计）；语义＝**组内多选是「或」、维度之间是「且」**，另加「只看有技术要求的卡片」复选；结果计数＋列表分页（`FD_PAGE = 60`）；条件写回地址栏 `#find&mat=&proc=&scn=&req=1&focus=`（`history.replaceState`，不污染返回键）⇒ **URL 可分享**；空结果给引导（逐条去掉最窄条件／清除全部／改用关键词搜索／三条推荐组合），已选但当前 0 张的场景仍保留为可取消芯片。③ **同义词/别名**：`content/同义词表.md` → `ATLAS_LIBRARY.synonyms`；母版 `synGroupsOf()` 建索引、`searchQueryVariants()` 生成「整串＋单 token」变体（封顶 8）；**只有原文字面零命中时**才评估变体并按 `Math.round(score × 0.75)` 打折 ⇒ 原文命中的分数与排序不变。④ **卡片互链**：详情页「相关材料／相关工艺／相关标准／相关题目」四块，`relHtml(t)` 只用**本卡完整数据 ＋ 本部轻清单 ＋ 各部 TOPICS/CATEGORIES** 推导（不发新请求）；同类卡 `relPeers()`（同分类优先、其次同主题）；标准号走站内搜索链接；「相关题目」取本卡题目点到的词条 ＋ 同主题带题卡（刻意不与「相关材料」重复）；四块各自「有内容才出现」，全空则整块不渲染。⑤ **移动端**：`body.is-find` 隐藏侧栏、≤1023/≤560 断点、`any-pointer:coarse` 档 `.fd-chip/.fd-clear/.fd-more/.fd-btn/.fd-preset/.fd-summary/.fd-row/.fd-req` ≥44px（「只看有技术要求」的 input 透明铺满整条 label，可见方框由 `.fd-box` 画）；打印隐藏分面与入口。**字段契约**：完整卡与卡片正文零改动；轻清单新增两个**派生**字段 `reqScenes`/`hasQuiz`（见 §三），`schemaVersion` 不变。
 
 ## 五、产物契约
 
@@ -132,6 +137,7 @@
 
 | 日期 | 变更 | 原因 |
 |---|---|---|
+| 2026-12-31 | **T40 发现层 v1（母版 ＋ 引擎 ＋ 新数据文件）**：新增 `content/同义词表.md`（合集级同义词/别名表，10 组）；`engineering/lib-atlas.mjs` 增 `SYNONYM_FILE`/`loadSynonyms()`、`loadAtlasLibrary` 注入 `synonyms`、`manifestOf()` 增两个派生轻字段 `reqScenes`/`hasQuiz`；母版增发现视图 `#find`、首页三入口、搜索同义词变体、详情页四块互链与配套 CSS；`engineering/回归.mjs` 增 W 组、`engineering/线上体检.mjs` 增 B12；`engineering/期望.json` 随新产物重算（`matSearch.hits` 167→169 为人工复核项）。完整卡与卡片正文零改动，`schemaVersion` 不变 | 使用者要「从想找什么直接找到卡片」：不必先知道材料名，按材料/工艺/场景组合筛选；同义词与别名能命中；卡片之间能互跳 |
 | 2026-12-29 | **R1 规矩对齐（工程脚本＋契约）**：新增 `engineering/体检日志.mjs`（更新日志完整性门禁三查，缺条目即红）与 `engineering/闸门.mjs --release` 发布前步骤（三档划分不变）；§五 写入检查命令、触发时机、缺条目即红与「发布只走 Trae、外派只做开发/构建」；§四 旧批次叙述按「与 §六 重复」压缩为索引指针（变更记录一字未删）。字段契约零改动 | v1.12.0 上线时产品日志缺 `### v1.12.0` 条目、母版与卡片改动无门禁拦着补日志；回填三处源日志后总日志 240 条 |
 | 2026-12-20 | **双语收缩（契约变更）**：§二 `techReq` 改为只由中文 `技术要求` 合入、英文目录仅留档不进入视图；§三 新增双语口径（完整／部分／仅中文）与截止日期 2026-12-20；`KB_TERMS_EN` 改为白名单裁剪字段，英文长文/图解/技术要求不再进入英文视图与产物；英文更新日志停用（split `__changelog` 仅 `zh`，不再生成 `changelog.en.json`）；`mergeTerm` 改为按 `contractEnTerm` 白名单合并并用 `nameZh` 保留中文标题检索；闸门与期望同步（英文检查只覆盖保留板块，允许仅中文回退） | 使用者 2026-12-20 决定执行双语收缩：英文只留界面/导航/按钮与标题/简介/标签/题干选项，其余仅中文并在英文态显示中文＋「该板块仅中文」标注，页顶标注截止日期；不再逐张改 1559 张英文卡，改在构建/模板层过滤 |
 | 2026-12-19 | **整顿批③（工程脚本，非契约变更）**：新增 `engineering/闸门.mjs`（改动分档判闸门：文档档／内容档／引擎档，`--paths`／`--run`）与 `engineering/派工.mjs`（派工现场快照）；`期望.mjs` 导出 `diffFacts`；`AGENTS.md` §8-7／§2.13 改按改动面分档（引擎档仍含四道闸门＋线上回归／线上体检）；`docs/目录结构.md` 登记。字段契约零改动、产物字节零变化、未发布 | 减少重复劳动：改一行文档不再跑全套 800 秒闸门；外派前现场核对一条命令 |
