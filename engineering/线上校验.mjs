@@ -95,10 +95,13 @@ try {
 }
 ok('dist ATLAS_LIBRARY 可解析', !!distLib, distLib ? 'schemaVersion ' + distLib.schemaVersion + '／' + distLib.atlases.length + ' 部' : '缺失/损坏');
 
-const expectSha = sha(distBuf);
+/* T44（2027-01-01）：线上构建改吃 content/ 统一数据模型，不再读单文件；这里拿 dist 的数据岛原文做
+   「双产物同源」核对——两边同源时 SHA 与字节应完全一致，单文件被绕过或内容源落后都会在这里露出来。 */
+const expectSha = sha(Buffer.from(island, 'utf8'));
+const expectBytes = Buffer.byteLength(island, 'utf8');
 ok('壳 build.mode=split', !!lib && !!lib.build && lib.build.mode === 'split', lib && lib.build ? JSON.stringify(lib.build.mode) : '缺 build');
-ok('壳 build.sourceSha=dist 实际 SHA', !!lib && !!lib.build && lib.build.sourceSha === expectSha, lib && lib.build ? lib.build.sourceSha.slice(0, 16) + '…' : '');
-ok('壳 build.sourceBytes=dist 字节', !!lib && !!lib.build && lib.build.sourceBytes === distBuf.length, lib && lib.build ? lib.build.sourceBytes + ' / ' + distBuf.length : '');
+ok('壳 build.sourceSha=数据岛原文 SHA', !!lib && !!lib.build && lib.build.sourceSha === expectSha, lib && lib.build ? lib.build.sourceSha.slice(0, 16) + '…' : '');
+ok('壳 build.sourceBytes=数据岛字节', !!lib && !!lib.build && lib.build.sourceBytes === expectBytes, lib && lib.build ? lib.build.sourceBytes + ' / ' + expectBytes : '');
 
 /* ---------- 1. 每部：__manifest / __chunks 在位，四个重字段已移除 ---------- */
 const atlasIds = lib ? lib.atlases.map(a => a.id) : [];

@@ -1,7 +1,8 @@
 #!/usr/bin/env node
-/* 线上构建（P2 · B1，2026-12-11）
-   作用：把自用单文件 dist/知识图鉴.html 拆成「壳 + 清单 + 数据块 + 日志」的线上目录版 dist-online/。
-   约束：只读 dist，只写 dist-online/ 与临时报告；零依赖（只用 Node 内置模块）；不改任何源文件。
+/* 线上构建（P2 · B1，2026-12-11；T44 2027-01-01 解耦）
+   作用：把内容源（统一数据模型）拆成「壳 + 清单 + 数据块 + 日志」的线上目录版 dist-online/。
+   约束：只读 content/ 与 templates/，只写 dist-online/ 与临时报告；不再把 dist/知识图鉴.html 当输入。
+   零依赖（只用 Node 内置模块）；不改任何源文件。
    用法：node engineering/线上构建.mjs
 */
 import fs from 'node:fs';
@@ -12,21 +13,23 @@ import { isDeepStrictEqual } from 'node:util';
 import { fileURLToPath } from 'node:url';
 import { isAppleDouble } from './lib-fs.mjs';
 import { loadMergeRules, jsonCard } from './lib-merge.mjs';
+import { loadAtlasLibrary, compactAtlasLibrary } from './lib-atlas.mjs';
+import { buildShell } from './拼合.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const SRC = path.join(ROOT, 'dist', '知识图鉴.html');
+/* T44（2027-01-01）：线上构建不再把单文件当输入——直接消费内容源，与拼合共用 compactAtlasLibrary。 */
+const CONTENT = path.join(ROOT, 'content');
 const OUT = path.join(ROOT, 'dist-online');
 const DATA = path.join(OUT, 'data');
 const TMP = process.env.XSFZ_TMP || '';
 const REPORT = TMP ? path.join(TMP, 'report.json') : '';
-const ISLAND_TAG = '<script type="text/plain" id="atlasSrc">';
 
-/* 输入基线：不写死 SHA —— 收尾里 dist 刚被重拼合，只要「构建前后一致」即可 */
+/* 输入基线：不写死 SHA —— 收尾里内容源刚被重拼合，只要「构建前后一致」即可 */
 const LIMIT = { files: 99, bytes: 50 * 1024 * 1024, shell: Math.round(1.2 * 1024 * 1024) };
 
 const report = {
   generatedAt: new Date().toISOString(),
-  source: { path: 'dist/知识图鉴.html', bytes: 0, sha256Before: '', sha256After: '' },
+  source: { path: 'content/（统一数据模型）', bytes: 0, sha256Before: '' },
   shell: { bytes: 0, targetBytes: LIMIT.shell },
   chunks: [], manifests: [], changelogs: [], firstScreen: [],
   totals: { files: 0, bytes: 0, mib: 0 },
@@ -43,28 +46,16 @@ const mb = (n) => (n / 1048576).toFixed(2) + ' MB';
 const check = (name, pass, detail) => { report.checks.push({ name, pass: !!pass, detail }); return !!pass; };
 
 function main() {
-  /* ---------- 1. 读输入并核对基线 ---------- */
-  const rawBuf = fs.readFileSync(SRC);
-  report.source.bytes = rawBuf.length;
-  report.source.sha256Before = sha256(rawBuf);
-  const raw = rawBuf.toString('utf8');
-
-  /* ---------- 2. 定位数据岛与 ATLAS_LIBRARY ---------- */
-  const tagAt = raw.indexOf(ISLAND_TAG);
-  if (tagAt < 0) throw new Error('找不到数据岛标签');
-  const islandStart = tagAt + ISLAND_TAG.length;
-  const islandEnd = raw.indexOf('</script>', islandStart);
-  if (islandEnd < 0) throw new Error('数据岛没有闭合');
-  const island = raw.slice(islandStart, islandEnd);
+  /* ---------- 1. 读输入并核对基线（T44：直接消费统一数据模型，不再读单文件） ---------- */
+  const library = loadAtlasLibrary(CONTENT);
+  const { island, library: lib } = compactAtlasLibrary(library);
+  report.source = {
+    path: 'content/（统一数据模型）',
+    bytes: Buffer.byteLength(island, 'utf8'),
+    sha256Before: sha256(Buffer.from(island, 'utf8'))
+  };
   /* 双语收缩（2026-12-20）：英文分册只保留短字段，数据岛从 ~31M 降到 ~13M 字符；下限改为防损坏的 10M */
   if (island.length < 10000000) throw new Error('数据岛长度异常：' + island.length);
-
-  const libVar = raw.indexOf('var ATLAS_LIBRARY = ');
-  if (libVar < 0) throw new Error('找不到 ATLAS_LIBRARY');
-  const libStart = raw.indexOf('{', libVar);
-  const libEnd = matchBrace(raw, libStart);
-  if (libStart < islandEnd) throw new Error('数据岛与库定义位置异常');
-  const lib = JSON.parse(raw.slice(libStart, libEnd + 1));
   if (lib.schemaVersion !== 2) throw new Error('schemaVersion 不是 2：' + lib.schemaVersion);
   const atlasIds = lib.atlases.map(a => a.id);
   check('图鉴注册表读取', atlasIds.length === 5 && atlasIds.join(',') === 'nev,elec,motor,mat,craft', atlasIds.join(','));
@@ -181,10 +172,10 @@ function main() {
   delete lib.CHANGELOG;
   delete lib.CHANGELOG_EN;
   lib.__changelog = { zh: 'data/changelog.zh.json', latest: logLatest };
-  lib.build = { mode: 'split', sourceSha: report.source.sha256Before, sourceBytes: rawBuf.length };
+  lib.build = { mode: 'split', sourceSha: report.source.sha256Before, sourceBytes: report.source.bytes };
 
-  const libText = escapeInlineJson(JSON.stringify(lib));
-  const shell = raw.slice(0, islandStart) + raw.slice(islandEnd, libStart) + libText + raw.slice(libEnd + 1);
+  /* T44：壳直接由母版生成（与拼合共用 renderTemplate），数据岛留空，卡片正文走 data/ 分块 */
+  const shell = buildShell({ library, libText: escapeInlineJson(JSON.stringify(lib)) });
   if (!shell.includes('function kbIsland')) throw new Error('壳损坏：引擎取岛函数缺失');
   if (shell.indexOf('"KB_INDEX"') >= 0 || shell.indexOf('"KB_TERMS"') >= 0) throw new Error('壳里仍残留卡片清单字段');
   if (!shell.includes('<script type="text/plain" id="atlasSrc"></script>')) throw new Error('数据岛未清空');
@@ -194,11 +185,8 @@ function main() {
   /* ---------- 7. 自检 ---------- */
   verifySizes(atlasIds);
 
-  /* dist 前后一致 */
-  const afterBuf = fs.readFileSync(SRC);
-  report.source.sha256After = sha256(afterBuf);
-  check('dist 输入未改动（SHA 前后一致）', report.source.sha256After === report.source.sha256Before && afterBuf.length === rawBuf.length,
-    `${report.source.sha256Before} → ${report.source.sha256After}`);
+  /* T44：输入改为 content/（只读不改），原「dist 前后 SHA 一致」自检随单文件依赖一起退役；
+     双产物同源核对改由 engineering/线上校验.mjs 做（它本来就取 dist 的数据岛原文）。 */
 
   check('壳 ≤1.2 MB', report.shell.bytes <= LIMIT.shell, mb(report.shell.bytes) + ' / ' + mb(LIMIT.shell));
   check('文件数 ≤99', report.totals.files <= LIMIT.files, report.totals.files + ' 个');
@@ -428,24 +416,6 @@ function verifySizes(atlasIds) {
 /* JSON 内联到 <script> 前转义，避免提前闭合与行分隔符问题 */
 function escapeInlineJson(text) {
   return text.replace(/</g, '\\u003c').replace(/\u2028/g, '\\u2028').replace(/\u2029/g, '\\u2029');
-}
-
-/* 从 '{' 起做括号配对（跳过字符串），返回配对 '}' 的下标 */
-function matchBrace(text, start) {
-  let depth = 0, inStr = false, esc = false;
-  for (let i = start; i < text.length; i++) {
-    const c = text[i];
-    if (inStr) {
-      if (esc) esc = false;
-      else if (c === '\\') esc = true;
-      else if (c === '"') inStr = false;
-      continue;
-    }
-    if (c === '"') { inStr = true; continue; }
-    if (c === '{') depth++;
-    else if (c === '}') { depth--; if (depth === 0) return i; }
-  }
-  throw new Error('JSON 括号不配对');
 }
 
 /* ---------- 运行 + 落盘报告 ---------- */

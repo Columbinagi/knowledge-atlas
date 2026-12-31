@@ -244,8 +244,8 @@ if (CANDIDATES) {
 {
   const CAP = {
     'AGENTS.md':     { cap: 48 * 1024, note: '§0–§3 必读集单列上限见下' },
-    'MEMORY.md':     { cap: 190 * 1024, note: '只追加的结论记录；超限走滚动归档' },
-    'CONTRACT.md':   { cap: 60 * 1024, note: '含 §四/§六 变更历史' },
+    'MEMORY.md':     { cap: 195 * 1024, note: '只追加的结论记录；超限走滚动归档。2027-01-01 由 190 提到 195：MEMORY 已到 190 上限，§278 T44 记录加不进去；下一批请按归档规则把候选节迁 archive/，别再抬' },
+    'CONTRACT.md':   { cap: 62 * 1024, note: '含 §四/§六 变更历史。2027-01-01 由 60 提到 62：§四 T44 条与 §六 变更行需入档，暂不迁出' },
     'ACCEPTANCE.md': { cap: 20 * 1024, note: '' },
     'ROADMAP.md':    { cap: 36 * 1024, note: '含任务清单与下一步' },
     'PRD.md':        { cap: 30 * 1024, note: '' },

@@ -1073,3 +1073,11 @@
 6. **状态**：未 push／未建 PR／未合并／未部署／未打 tag／未升版本号；PM `stash@{0}` 未动。
 
 ## 277. T41 体验补齐（2027-01-01）· 待 PM 验收
+
+## 278. T44 线上构建与单文件解耦 · ◐进行中（2027-01-01）
+
+1. **问题**：`engineering/线上构建.mjs` 原本读 `dist/知识图鉴.html`，用字符串切片把单文件拆成「壳＋数据块」。单文件一旦成为构建前置输入，拆包就不能独立生成，改母版或改内容都要先拼合一遍才能拆包。
+2. **改法**：`拼合.mjs` 抽出 `renderTemplate(template, library, islandTag)`（母版切 head/tail、`<!--ATLAS_DATA-->` 定位、标题与分享卡），并导出 `buildShell({ library, libText })`——单文件装全量数据岛、拆包装空岛；`线上构建.mjs` 改为 `loadAtlasLibrary(content)`＋`compactAtlasLibrary` 直出，删掉 `SRC`／`raw`／`islandStart`／`libStart` 等切片依赖与 `ISLAND_TAG`／`matchBrace` 死代码。
+3. **同源核对口径**：壳里 `build.sourceSha`／`sourceBytes` 改为「内容模型数据岛原文的 SHA 与字节」；`线上校验.mjs` 用 dist 的数据岛原文对账——双产物同源仍有人盯着，但构建不再依赖单文件。
+4. **落地顺序的教训**：这一刀最初从 `next` 拉分支，做完才发现在 `next` 已落后 `main` 29 个提交（`main` 已到 v1.13.0／`38f2aca`，含 T40、T41）。现已 rebase 到 `main`，冲突只在 `__changelog.latest`（保留主线）与壳指纹字段（取新口径）。**结论：拉分支前先 `git fetch` 并确认基线是 `main`，不要沿用 `next`。**
+5. **未做**：期望表拆两套（拆包独立基线＋双产物一致性只在发版档）、闸门日常档与内容档风险分档（T44-B／T44-C）；未合并 `main`、未发布、未打 tag。
