@@ -4449,9 +4449,10 @@ function kbLoadChunk(c){
   if (kbChunkJobs[c.url]) return kbChunkJobs[c.url];
   var job = fetch(c.url, { credentials: 'omit' }).then(function(res){
     if (!res.ok) throw new Error('分块加载失败 ' + c.url + ' HTTP ' + res.status);
-    return kbReadBody(res, c.bytes, 'ck:' + c.url);
+    return kbReadBody(res, c.gzBytes, 'ck:' + c.url);
   }).then(function(buf){
-    return new TextDecoder('utf-8').decode(buf);
+    /* T46（PM 裁决）：数据块只落 .gz，取回后用浏览器自带 DecompressionStream 解压（与清单同一口径） */
+    return new Response(new Blob([buf]).stream().pipeThrough(new DecompressionStream('gzip'))).text();
   }).then(function(text){
     /* 只校验字符数（构建期已做逐字符拼回与 SHA 校验，线上不再跑重校验） */
     if (text.length !== c.chars) throw new Error('分块长度不符 ' + c.url + '：期望 ' + c.chars + ' 实得 ' + text.length);
@@ -4724,6 +4725,15 @@ function kbPrefetchLanding(id){
   if (!c) return;
   try { kbLoadChunk(c).catch(function(){ /* 预取失败静默：闸门会重试并提示 */ }); } catch (e){ /* 同上 */ }
 }
+/* ==================== T46 V4（PM 裁决）：能力检测 ====================
+   清单与数据块都是 gzip 落盘，浏览器没有 DecompressionStream 就解不开。
+   页面启动即检测：不支持就显示明确提示并停止加载——不挂死、不回退 .txt。
+   闸门、选部、分块闸门三处入口都过这道检测，清单读取与分块读取因此都被覆盖。 */
+var kbDsOk = (typeof DecompressionStream === 'function');
+function kbDsUnsupported(){
+  kbHint(true, '当前浏览器版本过旧，无法解压本站数据，请升级浏览器后再访问。');
+  if (kbHintEl){ kbHintEl.style.pointerEvents = 'none'; kbHintEl.style.cursor = 'default'; kbHintEl.onclick = null; }
+}
 /* 顶部提示：完成即移除；失败可点重试 */
 function kbHint(show, msg, onRetry){
   if (!show){
@@ -4783,6 +4793,7 @@ function kbCancelPendingPaint(){
 }
 function kbGateChunks(chunks, fn){
   if (!kbIsSplit() || !chunks.length || kbChunksReady(chunks)){ fn(); return; }
+  if (!kbDsOk){ kbDsUnsupported(); return; }
   var token = ++kbGateToken, jobs = [];
   kbLoading(true);
   for (var i = 0; i < chunks.length; i++) jobs.push(kbLoadChunk(chunks[i]));
@@ -4800,6 +4811,7 @@ function kbGateChunks(chunks, fn){
 function kbGate(fn, opts){
   if (!kbIsSplit()){ fn(); return; }
   if (location.protocol === 'file:'){ kbFileHint(); return; }
+  if (!kbDsOk){ kbDsUnsupported(); return; }
   var need = kbNeedOfHash(location.hash || '', opts && opts.lang);
   var token = ++kbGateToken;
   var lane = opts && opts.lane, seq = opts && opts.seq;
@@ -8269,6 +8281,8 @@ window.KBAtlas = {
     /* 首页仍绑定着默认/上次图鉴；选这一部也必须离开 home，不能被「同部」早退拦住。
        T15：合集级更新日志同理 —— 选部即离开合集作用域。 */
     if (activeAtlas && activeAtlas.id === id && !isCollectionScope()) return true;
+    /* T46 V4（PM 裁决）：能力检测——不支持 DecompressionStream 就提示并停止，不发任何请求 */
+    if (kbIsSplit() && !kbDsOk){ kbDsUnsupported(); return true; }
     /* P2·B2：landing 主题要靠该部清单判断（atlasLandingTopic 读 KB_TERMS），
        所以 split 模式下先下清单，再定 hash，再走闸门备块。 */
     if (kbIsSplit() && !kbMfLoaded(atlas)){

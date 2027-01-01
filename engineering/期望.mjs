@@ -319,8 +319,13 @@ export function checkConsistency({ distPath, onlineDir = path.join(ROOT, 'dist-o
       zhPrev = c.base + c.chars;
       const file = path.join(onlineDir, c.url);
       let txt = null;
-      try { txt = fs.readFileSync(file, 'utf8'); } catch (e) { zhOk = false; fail(onAtlas.id + '.zh 缺块：' + c.url); break; }
-      if (txt.length !== c.chars || fs.statSync(file).size !== c.bytes) { zhOk = false; fail(onAtlas.id + '.zh 块元数据不符：' + c.url); }
+      try {
+        /* T46（PM 裁决）：数据块只落 .gz —— 解压后按原始 SHA256 核，落盘字节核 gzBytes */
+        const onDisk = fs.readFileSync(file);
+        const raw = zlib.gunzipSync(onDisk);
+        txt = raw.toString('utf8');
+        if (txt.length !== c.chars || raw.length !== c.bytes || onDisk.length !== c.gzBytes || sha256(raw) !== c.sha256) { zhOk = false; fail(onAtlas.id + '.zh 块元数据不符：' + c.url); }
+      } catch (e) { zhOk = false; fail(onAtlas.id + '.zh 缺块：' + c.url); break; }
       zhParts.push(txt);
     }
     if (zhOk && zhChunks.length) {
@@ -344,8 +349,12 @@ export function checkConsistency({ distPath, onlineDir = path.join(ROOT, 'dist-o
       enNext = c.cards[1] + 1;
       const file = path.join(onlineDir, c.url);
       let txt = null;
-      try { txt = fs.readFileSync(file, 'utf8'); } catch (e) { enOk = false; fail(onAtlas.id + '.en 缺块：' + c.url); break; }
-      if (txt.length !== c.chars || fs.statSync(file).size !== c.bytes) { enOk = false; fail(onAtlas.id + '.en 块元数据不符：' + c.url); }
+      try {
+        const onDisk = fs.readFileSync(file);
+        const raw = zlib.gunzipSync(onDisk);
+        txt = raw.toString('utf8');
+        if (txt.length !== c.chars || raw.length !== c.bytes || onDisk.length !== c.gzBytes || sha256(raw) !== c.sha256) { enOk = false; fail(onAtlas.id + '.en 块元数据不符：' + c.url); }
+      } catch (e) { enOk = false; fail(onAtlas.id + '.en 缺块：' + c.url); break; }
       for (let i = c.cards[0]; i <= c.cards[1]; i++) {
         const e = enIdx[i], oe = offEnIdx[i];
         const zp = e ? zhPos[e.id] : undefined;
