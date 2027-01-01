@@ -2912,6 +2912,17 @@ body.is-find .main{max-width:1080px;margin:0 auto}
 @media (max-width:700px){.boot-skel{padding:16px 16px 64px}.boot-skel-grid{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){.boot-skel i::after{animation:none}}
 
+/* ---------- ①-b T46 载入占位（2027-01-01）：有进度、插在主区内容之前，不遮挡已有内容 ----------
+   替代原先固定在顶部的「正在载入…」浮层：加载期间已有内容照常可读，这里只占一条进度条的位置。
+   动效只动 transform / opacity（§8-6）；无点击控件，不进触屏 44px 口径。 */
+.kb-load{margin:0 0 12px;padding:12px 0 0}
+.kb-load-bar{position:relative;height:4px;overflow:hidden;border-radius:999px;background:var(--bg-soft)}
+.kb-load-bar i{position:absolute;inset:0;transform-origin:left center;transform:scaleX(0);background:var(--brand);transition:transform .18s linear}
+.kb-load-txt{margin-top:8px;font-size:12.5px;line-height:1.6;color:var(--text-3)}
+.kb-load.is-ind .kb-load-bar i{inset:0 auto 0 0;width:38%;transform:translateX(-100%);transition:none;animation:kbLoadSlide 1.1s linear infinite}
+@keyframes kbLoadSlide{to{transform:translateX(263%)}}
+@media (prefers-reduced-motion:reduce){.kb-load-bar i{transition:none}.kb-load.is-ind .kb-load-bar i{animation:none;transform:none}}
+
 /* ---------- ② 图片懒加载占位与加载失败（内容里出现 <img> 时生效；本站图解以 inline SVG 为主） ---------- */
 img[data-kb-img="loading"]{background:var(--bg-soft);min-height:120px}
 img[data-kb-img="error"]{display:none}
@@ -4384,7 +4395,7 @@ function kbLoadManifest(id){
   var url = kbMfUrl(atlas);
   var job = fetch(url, { credentials: 'omit' }).then(function(res){
     if (!res.ok) throw new Error('清单加载失败 ' + url + ' HTTP ' + res.status);
-    return res.arrayBuffer();
+    return kbReadBody(res, 0, 'mf:' + id);
   }).then(function(buf){
     /* T33 首屏修正（2026-12-18）：清单可能是 gzip 落盘（魔数 1f 8b）。按字节判断后解压，
        未压缩 JSON（旧产物 / 测试夹具）原样走原路径；URL 与清单字段不变。 */
@@ -4399,6 +4410,7 @@ function kbLoadManifest(id){
     atlas.KB_INDEX_EN = data.KB_INDEX_EN || null;
     atlas.__mfLoaded = true;
     delete kbMfJobs[id];
+    kbProgDrop('mf:' + id);
     __allTermIdsCache = null;
     clearTermsView();
     clearMaterializedCache();
@@ -4406,6 +4418,7 @@ function kbLoadManifest(id){
   }).catch(function(err){
     /* 失败必须清缓存：否则「点此重试」命中 kbMfJobs[id] 直接复用这个已拒绝的 Promise，永不发新请求 */
     delete kbMfJobs[id];
+    kbProgDrop('mf:' + id);
     throw err;
   });
   kbMfJobs[id] = job;
@@ -4436,16 +4449,21 @@ function kbLoadChunk(c){
   if (kbChunkJobs[c.url]) return kbChunkJobs[c.url];
   var job = fetch(c.url, { credentials: 'omit' }).then(function(res){
     if (!res.ok) throw new Error('分块加载失败 ' + c.url + ' HTTP ' + res.status);
-    return res.text();
+    return kbReadBody(res, c.gzBytes, 'ck:' + c.url);
+  }).then(function(buf){
+    /* T46（PM 裁决）：数据块只落 .gz，取回后用浏览器自带 DecompressionStream 解压（与清单同一口径） */
+    return new Response(new Blob([buf]).stream().pipeThrough(new DecompressionStream('gzip'))).text();
   }).then(function(text){
     /* 只校验字符数（构建期已做逐字符拼回与 SHA 校验，线上不再跑重校验） */
     if (text.length !== c.chars) throw new Error('分块长度不符 ' + c.url + '：期望 ' + c.chars + ' 实得 ' + text.length);
     kbChunkText[c.url] = text;
     delete kbChunkJobs[c.url];
+    kbProgDrop('ck:' + c.url);
     return text;
   }).catch(function(err){
     /* 同 kbLoadManifest：失败分支清缓存，重试才真的重新发请求 */
     delete kbChunkJobs[c.url];
+    kbProgDrop('ck:' + c.url);
     throw err;
   });
   kbChunkJobs[c.url] = job;
@@ -4601,6 +4619,121 @@ function kbEnsure(need){
     return Promise.all(jobs);
   });
 }
+/* ==================== T46（2027-01-01）：按字节读响应体 + 有进度的载入占位 ====================
+   A4：原「正在载入…」是固定在顶部的浮层提示，会盖住内容；改为插在主区内容之前的占位条——
+       不遮挡已有内容、不抢焦点，随在途请求的字节进度推进，完成或失败即移除。
+       失败仍走 kbHint（要能点重试）；file:// 提示也仍走 kbHint。
+   A3：点进某部时，壳里已带该部落点块 URL（构建期注入 __prefetch），不等清单就与清单并行预取。 */
+var kbProgJobs = {}, kbProgEl = null, kbProgBar = null, kbProgTxt = null, kbProgLast = 0, kbProgClearSeq = 0;
+function kbProgTrack(key, total, loaded){
+  kbProgJobs[key] = { total: total || 0, loaded: loaded || 0, done: false };
+  kbProgPaint(false);
+}
+/* 完成的任务不删掉、只标 done：并进总量里，进度条才只涨不跌（否则每完成一项百分比会回落）。
+   整个会话的账在 kbLoading(false) 时清空。 */
+function kbProgDrop(key){
+  var j = kbProgJobs[key];
+  if (!j) return;
+  j.done = true;
+  kbProgPaint(true);
+}
+function kbProgSum(){
+  var total = 0, loaded = 0, n = 0, unknown = 0;
+  for (var k in kbProgJobs){
+    if (!Object.prototype.hasOwnProperty.call(kbProgJobs, k)) continue;
+    var j = kbProgJobs[k];
+    n++; loaded += j.loaded;
+    if (j.total > 0) total += j.total;
+    else if (j.done) total += j.loaded;
+    else unknown++;
+  }
+  return { n: n, total: total, loaded: loaded, unknown: unknown };
+}
+/* force=false 时节流（进度条不必每块读流都重绘）；收尾（drop）必须立即重绘 */
+function kbProgPaint(force){
+  if (!kbProgEl) return;
+  var now = (typeof performance !== 'undefined' && performance.now) ? performance.now() : Date.now();
+  if (!force && now - kbProgLast < 60) return;
+  kbProgLast = now;
+  var s = kbProgSum(), ind = s.unknown > 0 || s.total <= 0;
+  var pct = ind ? 0 : Math.min(100, Math.round(s.loaded * 100 / s.total));
+  kbProgEl.className = ind ? 'kb-load is-ind' : 'kb-load';
+  if (kbProgBar && !ind) kbProgBar.style.transform = 'scaleX(' + (pct / 100) + ')';
+  if (kbProgTxt) kbProgTxt.textContent = ind ? '正在载入…' : '正在载入… ' + pct + '%';
+}
+/* 载入占位：show=true 时插到 #topicView 之前（主区内容保持可见）；false 时移除 */
+function kbLoading(show){
+  if (!show){
+    if (kbProgEl && kbProgEl.parentNode) kbProgEl.parentNode.removeChild(kbProgEl);
+    kbProgEl = null; kbProgBar = null; kbProgTxt = null;
+    /* 选部是「清单 → 闸门」两段：同一任务里马上又有新的载入（交接），进度账要留着、百分比才不回落；
+       真的收场了（没有新占位）才在微任务里清账。 */
+    var stamp = ++kbProgClearSeq;
+    Promise.resolve().then(function(){ if (stamp === kbProgClearSeq && !kbProgEl) kbProgJobs = {}; });
+    return;
+  }
+  if (kbProgEl) return;
+  var host = document.getElementById('mainArea');
+  if (!host) return;
+  kbProgEl = document.createElement('div');
+  kbProgEl.id = 'kbLoadProg';
+  kbProgEl.className = 'kb-load';
+  kbProgEl.setAttribute('role', 'status');
+  kbProgEl.innerHTML = '<div class="kb-load-bar"><i></i></div><div class="kb-load-txt">正在载入…</div>';
+  kbProgBar = kbProgEl.querySelector('.kb-load-bar i');
+  kbProgTxt = kbProgEl.querySelector('.kb-load-txt');
+  var anchor = document.getElementById('topicView');
+  if (anchor && anchor.parentNode === host) host.insertBefore(kbProgEl, anchor);
+  else host.appendChild(kbProgEl);
+  kbProgLast = 0;
+  kbProgPaint(true);
+}
+/* 读响应体并按字节回报进度。
+   没有占位在屏（首页 / 收藏 / 无进度条的场景）时直接整包读，不为进度付流式开销；
+   没有 body 读流时同样退回整包。 */
+function kbReadBody(res, expectBytes, key){
+  if (!kbProgEl || !res.body || typeof res.body.getReader !== 'function') return res.arrayBuffer();
+  var head = Number(res.headers && res.headers.get ? res.headers.get('content-length') : 0) || 0;
+  var total = expectBytes || head || 0;
+  var reader = res.body.getReader(), parts = [], got = 0;
+  kbProgTrack(key, total, 0);
+  function pump(){
+    return reader.read().then(function(r){
+      if (r.done){
+        var out = new Uint8Array(got), at = 0;
+        for (var i = 0; i < parts.length; i++){ out.set(parts[i], at); at += parts[i].byteLength; }
+        kbProgTrack(key, total || got, got);
+        return out.buffer;
+      }
+      parts.push(r.value); got += r.value.byteLength;
+      kbProgTrack(key, total, got);
+      return pump();
+    });
+  }
+  return pump();
+}
+/* T46 A3：点进某部时并行预取落点块。预取失败不打扰——真正的加载与报错由闸门负责 */
+function kbPrefetchLanding(id){
+  if (!kbIsSplit()) return;
+  var atlas = atlasById(id);
+  if (!atlas || !atlas.__prefetch) return;
+  var lang = (state.lang === 'en') ? 'en' : 'zh';
+  var url = atlas.__prefetch[lang] || atlas.__prefetch.zh;
+  if (!url) return;
+  var list = kbChunksOf(id, lang), c = null;
+  for (var i = 0; i < list.length; i++){ if (list[i].url === url){ c = list[i]; break; } }
+  if (!c) return;
+  try { kbLoadChunk(c).catch(function(){ /* 预取失败静默：闸门会重试并提示 */ }); } catch (e){ /* 同上 */ }
+}
+/* ==================== T46 V4（PM 裁决）：能力检测 ====================
+   清单与数据块都是 gzip 落盘，浏览器没有 DecompressionStream 就解不开。
+   页面启动即检测：不支持就显示明确提示并停止加载——不挂死、不回退 .txt。
+   闸门、选部、分块闸门三处入口都过这道检测，清单读取与分块读取因此都被覆盖。 */
+var kbDsOk = (typeof DecompressionStream === 'function');
+function kbDsUnsupported(){
+  kbHint(true, '当前浏览器版本过旧，无法解压本站数据，请升级浏览器后再访问。');
+  if (kbHintEl){ kbHintEl.style.pointerEvents = 'none'; kbHintEl.style.cursor = 'default'; kbHintEl.onclick = null; }
+}
 /* 顶部提示：完成即移除；失败可点重试 */
 function kbHint(show, msg, onRetry){
   if (!show){
@@ -4660,36 +4793,40 @@ function kbCancelPendingPaint(){
 }
 function kbGateChunks(chunks, fn){
   if (!kbIsSplit() || !chunks.length || kbChunksReady(chunks)){ fn(); return; }
+  if (!kbDsOk){ kbDsUnsupported(); return; }
   var token = ++kbGateToken, jobs = [];
-  kbHint(true, '正在载入…');
+  kbLoading(true);
   for (var i = 0; i < chunks.length; i++) jobs.push(kbLoadChunk(chunks[i]));
   Promise.all(jobs).then(function(){
     if (token !== kbGateToken) return;
-    kbHint(false);
+    kbHint(false); kbLoading(false);
     fn();
   }).catch(function(err){
     if (token !== kbGateToken) return;
     if (window.console && console.error) console.error(err);
+    kbLoading(false);
     kbHint(true, '载入失败：' + (err && err.message ? err.message : '未知错误') + '（点此重试）', function(){ kbGateChunks(chunks, fn); });
   });
 }
 function kbGate(fn, opts){
   if (!kbIsSplit()){ fn(); return; }
   if (location.protocol === 'file:'){ kbFileHint(); return; }
+  if (!kbDsOk){ kbDsUnsupported(); return; }
   var need = kbNeedOfHash(location.hash || '', opts && opts.lang);
   var token = ++kbGateToken;
   var lane = opts && opts.lane, seq = opts && opts.seq;
   /* T30：带 lane 的是「用户意图闸门」，过期只看本道序号（别的导航改哈希不算）；
      不带 lane 的仍按 kbGateToken，行为与从前逐字一致。 */
   function alive(){ return lane ? kbLaneSeq[lane] === seq : token === kbGateToken; }
-  if (need.kind !== 'none' && need.kind !== 'home' && need.kind !== 'fav') kbHint(true, '正在载入…');
+  if (need.kind !== 'none' && need.kind !== 'home' && need.kind !== 'fav') kbLoading(true);
   kbEnsure(need).then(function(){
     if (!alive()) return;
-    kbHint(false);
+    kbHint(false); kbLoading(false);
     fn();
   }).catch(function(err){
     if (!alive()) return;
     if (window.console && console.error) console.error(err);
+    kbLoading(false);
     kbHint(true, '载入失败：' + (err && err.message ? err.message : '未知错误') + '（点此重试）', function(){ kbGate(fn, opts); });
   });
 }
@@ -8144,6 +8281,8 @@ window.KBAtlas = {
     /* 首页仍绑定着默认/上次图鉴；选这一部也必须离开 home，不能被「同部」早退拦住。
        T15：合集级更新日志同理 —— 选部即离开合集作用域。 */
     if (activeAtlas && activeAtlas.id === id && !isCollectionScope()) return true;
+    /* T46 V4（PM 裁决）：能力检测——不支持 DecompressionStream 就提示并停止，不发任何请求 */
+    if (kbIsSplit() && !kbDsOk){ kbDsUnsupported(); return true; }
     /* P2·B2：landing 主题要靠该部清单判断（atlasLandingTopic 读 KB_TERMS），
        所以 split 模式下先下清单，再定 hash，再走闸门备块。 */
     if (kbIsSplit() && !kbMfLoaded(atlas)){
@@ -8152,14 +8291,16 @@ window.KBAtlas = {
          静默丢弃（那正是首页切 English 后立刻点卡片偶发停在首页的原因）。
          只有「更新的选部点击」或「真正的视图导航（kbViewChanged）」才作废在途选部。 */
       var mfSeq = ++kbLaneSeq.atlas, mfSig = kbViewSig(location.hash);
-      kbHint(true, '正在载入…');
+      kbLoading(true);
+      kbPrefetchLanding(id);   /* T46 A3：落点块与清单并行预取 */
       kbLoadManifest(id).then(function(){
         if (mfSeq !== kbLaneSeq.atlas || kbViewChanged(mfSig)) return;
-        kbHint(false);
+        kbHint(false); kbLoading(false);
         window.KBAtlas.select(id, focusMain);
       }).catch(function(err){
         if (mfSeq !== kbLaneSeq.atlas || kbViewChanged(mfSig)) return;
         if (window.console && console.error) console.error(err);
+        kbLoading(false);
         kbHint(true, '载入失败：' + (err && err.message ? err.message : '未知错误') + '（点此重试）', function(){
           window.KBAtlas.select(id, focusMain);
         });

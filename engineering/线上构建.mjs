@@ -114,6 +114,7 @@ function main() {
   }
 
   /* ---------- 5. 清单、日志（在移除字段前写，保持原样） ---------- */
+  const prefetchByAtlas = {};
   for (const atlas of lib.atlases) {
     const manifest = {
       KB_TERMS: atlas.KB_TERMS,
@@ -137,6 +138,8 @@ function main() {
       const hit = pos >= 0 ? chunksByAtlas[atlas.id].zh.find(c => c.cards[0] <= pos && pos <= c.cards[1]) : null;
       if (hit) defaultChunkUrl[atlas.id] = hit.url;
     }
+    /* T46 A3：落点块（点进该部时第一屏要的那一块）——壳里注入，页面据此与清单并行预取 */
+    prefetchByAtlas[atlas.id] = landingChunks(atlas, chunksByAtlas[atlas.id]);
   }
   /* 双语收缩（2026-12-20）：更新日志只中文，不再输出英文日志文件 */
   const logUrl = 'data/changelog.zh.json';
@@ -165,6 +168,7 @@ function main() {
     delete atlas.KB_INDEX_EN;
     atlas.__manifest = 'data/' + atlas.id + '.manifest.json';
     atlas.__chunks = chunksByAtlas[atlas.id];
+    atlas.__prefetch = prefetchByAtlas[atlas.id] || { topic: '', zh: '', en: '' };
   }
   delete lib.CHANGELOG;
   delete lib.CHANGELOG_EN;
@@ -189,21 +193,61 @@ function main() {
   check('文件数 ≤99', report.totals.files <= LIMIT.files, report.totals.files + ' 个');
   check('总量 ≤50 MiB', report.totals.bytes <= LIMIT.bytes, mb(report.totals.bytes) + ' / 50 MiB');
   check('mat 按主题拆块', report.matSplit.mode === 'topic', report.matSplit.mode + '：' + report.matSplit.reason);
+  /* T46（PM 裁决）：数据块只落 .gz —— 逐块解压回原文，按原始 SHA256 核；并核落盘字节与登记一致 */
+  {
+    let ok = 0; const bad = [];
+    for (const c of report.chunks) {
+      const file = path.join(OUT, c.url);
+      let good = false;
+      try {
+        const onDisk = fs.readFileSync(file);
+        const raw = zlib.gunzipSync(onDisk);
+        good = onDisk.length === c.gzBytes && raw.length === c.bytes && sha256(raw) === c.sha256;
+      } catch (e) { good = false; }
+      if (good) ok++; else bad.push(c.url);
+    }
+    check('数据块 .gz 解压后与登记的原始 SHA256 一致', bad.length === 0,
+      `${ok}/${report.chunks.length} 块` + (bad.length ? '；异常 ' + bad.slice(0, 3).join(',') : ''));
+  }
+  /* T46 V1（PM 裁决）：dist-online 总量 ≤25 MB（平台 50 MiB 硬上限仍另核） */
+  check('总量 ≤25 MB（T46 V1）', report.totals.bytes <= 25 * 1000 * 1000, mb(report.totals.bytes) + ' / 25 MB');
+  /* T46 A3：预取入口必须指向真实存在的块，且每部至少有一条（否则页面预取是空转） */
+  const pfIds = Object.keys(prefetchByAtlas);
+  const pfOk = pfIds.length === atlasIds.length && pfIds.every(id => {
+    const p = prefetchByAtlas[id] || {};
+    const zhOk = !p.zh || chunksByAtlas[id].zh.some(c => c.url === p.zh);
+    const enOk = !p.en || chunksByAtlas[id].en.some(c => c.url === p.en);
+    return zhOk && enOk && !!(p.zh || p.en);
+  });
+  report.prefetch = prefetchByAtlas;
+  check('落点块预取入口指向真实块', pfOk, pfIds.map(id => id + '→' + prefetchByAtlas[id].topic + '：' + (prefetchByAtlas[id].zh || '无')).join(' | '));
 
   const allPass = report.checks.every(c => c.pass);
   report.status = allPass ? 'PASS' : 'FAIL';
   return allPass ? 0 : 2;
 }
 
-/* 单块写盘并登记 */
+/* 单块写盘并登记。
+   T46（PM 裁决 2027-01-01）：数据块只落 .gz（扩展名 .txt → .gz，不留双份）；manifest／壳的 __chunks 记
+   原始（未压缩 UTF-8）SHA256 与压缩后字节，校验走原始 SHA。chars / bytes 仍是未压缩口径，gzBytes 是落盘字节。 */
 function writeChunk(stem, text, base, from, to) {
-  const name = stem + '.txt';
+  const name = stem + '.gz';
   const file = path.join(DATA, name);
-  fs.writeFileSync(file, text, 'utf8');
-  const bytes = fs.statSync(file).size;
-  const item = { atlas: stem.split('.')[0], lang: stem.split('.')[1], url: 'data/' + name, base, chars: text.length, bytes, cards: [from, to] };
+  const raw = Buffer.from(text, 'utf8');
+  const gzBuf = zlib.gzipSync(raw, { level: 9, memLevel: 9 });
+  fs.writeFileSync(file, gzBuf);
+  const item = {
+    atlas: stem.split('.')[0], lang: stem.split('.')[1], url: 'data/' + name,
+    base, chars: text.length, bytes: raw.length, cards: [from, to],
+    gzBytes: gzBuf.length, sha256: sha256(raw)
+  };
   report.chunks.push(item);
-  return { url: item.url, base, chars: item.chars, bytes, cards: [from, to] };
+  return { url: item.url, base, chars: item.chars, bytes: item.bytes, cards: [from, to], gzBytes: item.gzBytes, sha256: item.sha256 };
+}
+
+/* 读回数据块：落盘是 .gz，一律解压；解压失败即抛（损坏由调用方记失败） */
+function readChunkText(url) {
+  return zlib.gunzipSync(fs.readFileSync(path.join(OUT, url))).toString('utf8');
 }
 
 /* 方案A（2026-12-15）：英文完整卡构建期预合并。
@@ -274,6 +318,33 @@ function termTopic(atlas, t) {
   return t.topic || atlas.DEFAULT_TOPIC;
 }
 
+/* T46 A3（2027-01-01）：落点块预取入口。点进某部时第一屏要的那一块。
+   口径与引擎 atlasLandingTopic 同源（有 t0 主题且 t0 下有词条 → t0；否则 DEFAULT_TOPIC）；
+   zh / en 各按各自清单取该主题首卡所在块。壳里带上 URL，页面点进某部时不必等清单就能与清单并行预取。 */
+function landingTopic(atlas) {
+  const topics = atlas.TOPICS || [], terms = atlas.KB_TERMS || [];
+  if (!topics.some(t => t && t.id === 't0')) return atlas.DEFAULT_TOPIC;
+  for (const t of terms) if (termTopic(atlas, t) === 't0') return 't0';
+  return atlas.DEFAULT_TOPIC;
+}
+function firstChunkOfTopic(atlas, terms, list, topic) {
+  if (!terms || !list || !list.length) return '';
+  for (let i = 0; i < terms.length; i++) {
+    if (termTopic(atlas, terms[i]) !== topic) continue;
+    const hit = list.find(c => c.cards[0] <= i && i <= c.cards[1]);
+    return hit ? hit.url : '';
+  }
+  return '';
+}
+function landingChunks(atlas, chunks) {
+  const topic = landingTopic(atlas);
+  return {
+    topic,
+    zh: firstChunkOfTopic(atlas, atlas.KB_TERMS, chunks.zh, topic),
+    en: firstChunkOfTopic(atlas, atlas.KB_TERMS_EN, chunks.en, topic)
+  };
+}
+
 /* mat：按 topicOfTerm 口径分组，要求每组连续且只出现一次 */
 function matTopicGroups(atlas, terms, idx) {
   const groups = [];
@@ -309,7 +380,7 @@ function verifyReassemble(lib, island, chunksByAtlas, enIndexByAtlas, rules) {
     {
       const list = chunksByAtlas[id].zh;
       if (list.length) {
-        const text = list.map(c => fs.readFileSync(path.join(OUT, c.url), 'utf8')).join('');
+        const text = list.map(c => readChunkText(c.url)).join('');
         const base = list[0].base;
         const end = list[list.length - 1].base + list[list.length - 1].chars;
         const same = text === island.slice(base, end);
@@ -334,7 +405,7 @@ function verifyReassemble(lib, island, chunksByAtlas, enIndexByAtlas, rules) {
       prevEnd = c.base + c.chars;
       if (c.cards[0] !== nextPos) coverage = false;
       nextPos = c.cards[1] + 1;
-      const text = fs.readFileSync(path.join(OUT, c.url), 'utf8');
+      const text = readChunkText(c.url);
       if (text.length !== c.chars) coverage = false;
       for (let i = c.cards[0]; i <= c.cards[1]; i++) {
         n++;
@@ -370,7 +441,7 @@ function verifySamples(lib, island, chunksByAtlas, enIndexByAtlas) {
     for (const lang of ['zh', 'en']) {
       const idx = lang === 'zh' ? atlas.KB_INDEX : enIndexByAtlas[atlas.id];
       for (const c of (chunksByAtlas[atlas.id][lang] || [])) {
-        const text = lang === 'zh' ? island : fs.readFileSync(path.join(OUT, c.url), 'utf8');
+        const text = lang === 'zh' ? island : readChunkText(c.url);
         for (const pos of c.cards) {
           total++;
           const e = idx[pos];
@@ -399,14 +470,15 @@ function verifySizes(atlasIds) {
   report.totals.files = files.length;
   report.totals.bytes = files.reduce((s, f) => s + fs.statSync(f).size, 0);
   report.totals.mib = Number((report.totals.bytes / 1048576).toFixed(3));
-  report.chunkTable = report.chunks.map(c => `${c.url} ${mb(c.bytes)}`);
+  report.chunkTable = report.chunks.map(c => `${c.url} ${mb(c.bytes)}→${mb(c.gzBytes)}`);
   for (const id of atlasIds) {
     const url = defaultChunkUrl[id] || (report.chunks.find(c => c.atlas === id && c.lang === 'zh') || {}).url;
     const first = report.chunks.find(c => c.url === url);
     const manifest = report.manifests.find(m => m.atlas === id);
     if (!first || !manifest) continue;
-    const bytes = report.shell.bytes + manifest.bytes + first.bytes;
-    report.firstScreen.push({ atlas: id, shell: report.shell.bytes, manifest: manifest.bytes, chunk: first.bytes, chunkUrl: first.url, total: bytes, mib: Number((bytes / 1048576).toFixed(2)) });
+    /* T46：块现在是 .gz，首屏估算按实际传输字节（落盘字节）算 */
+    const bytes = report.shell.bytes + manifest.bytes + first.gzBytes;
+    report.firstScreen.push({ atlas: id, shell: report.shell.bytes, manifest: manifest.bytes, chunk: first.gzBytes, chunkUrl: first.url, total: bytes, mib: Number((bytes / 1048576).toFixed(2)) });
   }
 }
 

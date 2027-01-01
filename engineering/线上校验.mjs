@@ -10,6 +10,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
+import zlib from 'node:zlib';
 import { isDeepStrictEqual } from 'node:util';
 import { fileURLToPath } from 'node:url';
 import { isAppleDouble } from './lib-fs.mjs';
@@ -140,12 +141,17 @@ for (const atlas of (lib ? lib.atlases : [])) {
       prevEnd = c.base + c.chars;
       const file = path.join(ONLINE, c.url);
       let text = null;
-      try { text = fs.readFileSync(file, 'utf8'); } catch (e) { metaOk = false; break; }
-      if (text.length !== c.chars || fs.statSync(file).size !== c.bytes) metaOk = false;
+      try {
+        /* T46（PM 裁决）：数据块只落 .gz —— 解压后按原始 SHA256 核，落盘字节核 gzBytes */
+        const onDisk = fs.readFileSync(file);
+        const raw = zlib.gunzipSync(onDisk);
+        text = raw.toString('utf8');
+        if (text.length !== c.chars || raw.length !== c.bytes || onDisk.length !== c.gzBytes || sha(raw) !== c.sha256) metaOk = false;
+      } catch (e) { metaOk = false; break; }
       parts.push(text);
     }
-    if (!metaOk) { ok('块 chars/bytes ' + atlas.id + '.' + lang, false, '有块缺失或长度不符'); continue; }
-    ok('块 chars/bytes ' + atlas.id + '.' + lang, true, ordered.length + ' 块');
+    if (!metaOk) { ok('块 chars/bytes/SHA256 ' + atlas.id + '.' + lang, false, '有块缺失、解压失败或与登记不符'); continue; }
+    ok('块 chars/bytes/SHA256 ' + atlas.id + '.' + lang, true, ordered.length + ' 块');
     const joined = parts.join('');
     const start = ordered[0].base, end = ordered[ordered.length - 1].base + ordered[ordered.length - 1].chars;
     if (lang === 'zh') {
