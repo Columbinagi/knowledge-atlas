@@ -13,6 +13,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { isAppleDouble } from './lib-fs.mjs';
+import { parseChangelogMd } from './lib-md.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CONTENT = path.join(ROOT, 'content');
@@ -35,49 +36,66 @@ const HEADER = `# 更新日志 · 知识图鉴
 `;
 
 /* 把一段 md 切成「按 ## 日期 分块」；每块保留原文，附 date/title 供排序去重 */
-export function parseBlocks(text) {
-  const lines = text.split('\n');
+export function parseBlocks(text, source = '') {
+  /* 仅拆包指定 source 时检查原始条目，汇总命令与历史日志读取仍沿用宽松模式。 */
+  const lines = (source ? text.replace(/<!--[\s\S]*?-->/g, '') : text).split('\n');
   const blocks = [];
   let date = null;
   let cur = null;
+  const bad = detail => { throw new Error('源日志异常 ' + source + '：' + detail); };
   for (const line of lines) {
+    if (source && /[\u0000\uFFFD]/.test(line)) bad('无法解码的字符');
     const md = line.match(/^## (\d{4}-\d{2}-\d{2})\s*$/);
     if (md) {
+      if (source) {
+        const time = Date.parse(md[1]);
+        if (!Number.isFinite(time) || new Date(time).toISOString().slice(0, 10) !== md[1]) bad('无效日期 ' + md[1]);
+        if (date && !cur) bad(date + ' 缺标题');
+      }
       if (cur) blocks.push(cur);
       cur = null;
       date = md[1];
       continue;
     }
-    if (!date) continue;
+    if (source && /^##(?!#)/.test(line)) bad('日期格式错误 ' + line);
     /* 2026-11-23 修：同一日期下可能有多个 ### 小节（如「第一批 / 第二批」）。
        原实现只取当天第一个标题，后面的小节被当成正文吞掉、拿不到【图鉴名】前缀。
        改为每个 ### 起一个新块，正文从该行开始；日期与首个 ### 之间的注释行丢弃。 */
     const mt = line.match(/^###\s+(.+?)\s*$/);
+    if (source && line.startsWith('###') && (!date || !mt || !mt[1].trim())) bad('标题或所属日期无效 ' + line);
+    if (!date) continue;
     if (mt) {
       if (cur) blocks.push(cur);
       cur = { date, lines: ['## ' + date, line], title: mt[1] };
       continue;
     }
+    if (source && line.trim() && (!cur || !/^(?:- |收录[:：])\s*\S/.test(line.trim()))) {
+      bad(date + ' 明细格式错误 ' + line);
+    }
     if (!cur) continue;
     cur.lines.push(line);
   }
+  if (source && !cur) bad(date ? date + ' 缺标题' : '无有效条目');
   if (cur) blocks.push(cur);
   return blocks.filter(b => b.title);
 }
 
 /* 采集三处源；同日顺序 = 产品 → 工程 → 图鉴（按 code） */
-export function collectSources() {
+export function collectSources({ root = ROOT, required = false } = {}) {
   const out = [];
+  const content = path.join(root, 'content');
   const add = (file, label, rank) => {
-    if (!fs.existsSync(file)) return;
-    for (const b of parseBlocks(fs.readFileSync(file, 'utf8'))) {
+    if (!required && !fs.existsSync(file)) return;
+    const text = fs.readFileSync(file, 'utf8');
+    const blocks = parseBlocks(text, required ? path.relative(root, file) : '');
+    for (const b of blocks) {
       out.push({ ...b, source: label, rank });
     }
   };
-  add(path.join(CONTENT, '产品更新日志.md'), '产品', 0);
-  add(path.join(ROOT, 'engineering', '更新日志.md'), '工程', 1);
+  add(path.join(content, '产品更新日志.md'), '产品', 0);
+  add(path.join(root, 'engineering', '更新日志.md'), '工程', 1);
 
-  const dir = path.join(CONTENT, '图鉴');
+  const dir = path.join(content, '图鉴');
   if (fs.existsSync(dir)) {
     const rows = [];
     for (const id of fs.readdirSync(dir)) {
@@ -97,6 +115,16 @@ export function collectSources() {
     }
   }
   return out;
+}
+
+/* 拆包直接消费三处源。与汇总后拼合共用排序、去重、图鉴名前缀和 Markdown 解析。 */
+export function buildChangelog(root = ROOT) {
+  const entries = mergeEntries(collectSources({ root, required: true }));
+  const log = parseChangelogMd(render(entries));
+  if (log.length !== entries.length) throw new Error('源日志汇总后条数不符');
+  const empty = log.find(e => !e.items.length);
+  if (empty) throw new Error('源日志缺少明细：' + empty.date + ' ' + empty.title);
+  return log;
 }
 
 /* 合并：日期倒序；同日按 rank；同 (date,title) 去重（前者优先） */

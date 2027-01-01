@@ -3,7 +3,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';
 import { entryToMd } from './lib-md.mjs';
-import { readAtlasRegistry, selectAtlas, loadAtlasLibrary, serializeAtlasLibrary } from './lib-atlas.mjs';
+import { readAtlasRegistry, selectAtlas, loadAtlasLibrary, compactAtlasLibrary, serializeAtlasLibrary } from './lib-atlas.mjs';
+import { buildChangelog } from './汇总日志.mjs';
 import { buildSite } from './拼合.mjs';
 import { makeTempDir } from './lib-temp.mjs';
 
@@ -94,6 +95,29 @@ try {
     const first=fs.readFileSync(outPath);
     mutated(r=>r.defaultAtlas='missing',()=>assert.throws(()=>buildSite({contentDir:content,templatePath,outPath})));
     assert.deepEqual(fs.readFileSync(outPath),first);
+  });
+  test('拆包从源日志读取正文，不依赖或覆盖总日志', () => {
+    const product = path.join(content, '产品更新日志.md');
+    const aggregate = path.join(content, '更新日志.md');
+    const original = '## 2026-11-08\n### 产品\n- 旧正文\n';
+    const read = () => compactAtlasLibrary(loadAtlasLibrary(content, { changelog: buildChangelog(temp) })).library.CHANGELOG;
+    write(product, original);
+    assert.throws(read, /ENOENT/);
+    write(path.join(temp, 'engineering', '更新日志.md'), '## 2026-11-08\n### 工程\n- 引擎更新\n');
+    assert.equal(read().length, 7);
+    assert.equal(fs.existsSync(aggregate), false);
+    write(aggregate, original);
+    write(product, original.replace('旧正文', '新正文'));
+    assert.deepEqual(read()[0].items, ['新正文']);
+    assert.equal(fs.readFileSync(aggregate, 'utf8'), original);
+    write(product, original.replace('11-08', '11-31'));
+    assert.throws(read, /无效日期/);
+    write(product, original + '<!-- 注释 -->\n\n收录：shared\n');
+    assert.deepEqual(read()[0].terms, ['shared']);
+    write(product, original + '损坏的第二行明细\n');
+    assert.throws(read, /明细格式错误/);
+    write(product, '## 2026-11-08\n### 产品\n');
+    assert.throws(read, /缺少明细/);
   });
   console.log('多图鉴数据测试：' + passed + ' 项通过');
 } finally {

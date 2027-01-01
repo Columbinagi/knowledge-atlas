@@ -12,8 +12,13 @@ const BEGIN = '/* @@KB-MERGE-BEGIN@@';
 const END = '/* @@KB-MERGE-END@@ */';
 const cache = new Map();
 
+export function resolveTemplatePath(templatePath){
+  const file = templatePath || process.env.JC_TEMPLATE;
+  return file ? path.resolve(file) : TEMPLATE;
+}
+
 export function loadMergeRules(templatePath){
-  const file = templatePath ? path.resolve(templatePath) : TEMPLATE;
+  const file = resolveTemplatePath(templatePath);
   if (cache.has(file)) return cache.get(file);
   let text = fs.readFileSync(file, 'utf8');
   let a = text.indexOf(BEGIN), b = text.indexOf(END, a);

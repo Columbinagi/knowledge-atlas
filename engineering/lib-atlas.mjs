@@ -166,7 +166,7 @@ export function loadSynonyms(contentDir) {
   return groups;
 }
 
-export function loadAtlasLibrary(contentDir, { templatePath } = {}) {
+export function loadAtlasLibrary(contentDir, { templatePath, changelog } = {}) {
   const registry = readAtlasRegistry(contentDir);
   const mergeRules = loadMergeRules(templatePath);
   /* T40：同义词表是合集级（一次读入，五部共用），与图鉴注册表同源目录。 */
@@ -203,7 +203,7 @@ export function loadAtlasLibrary(contentDir, { templatePath } = {}) {
       ...config,
       KB_TERMS: zhTerms,
       KB_TERMS_EN: englishKept.length ? englishKept : null,
-      CHANGELOG: log('更新日志.md'),
+      CHANGELOG: changelog ?? log('更新日志.md'),
       /* 双语收缩（2026-12-20）：更新日志只中文，不再加载英文镜像 */
       CHANGELOG_EN: null
     };

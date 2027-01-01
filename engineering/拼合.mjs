@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { resolveTemplatePath } from './lib-merge.mjs';
 import { loadAtlasLibrary, serializeAtlasLibrary, outputFileName, atlasIslandTag, ATLAS_DATA_MARKER, ATLAS_ISLAND_ID } from './lib-atlas.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -13,7 +14,7 @@ function escMeta(value) {
 
 export function buildSite({
   contentDir = path.join(ROOT, 'content'),
-  templatePath = process.env.JC_TEMPLATE ? path.resolve(process.env.JC_TEMPLATE) : path.join(ROOT, 'templates', '词条图鉴模板.html'),
+  templatePath = resolveTemplatePath(),
   outPath
 } = {}) {
   const library = loadAtlasLibrary(contentDir, { templatePath });
@@ -79,7 +80,7 @@ function renderTemplate(template, library, islandTag) {
 /* 线上拆包壳（T44）：数据岛留空，卡片正文走 data/ 分块按需加载；其余与单文件同一条模板链路。
    libText 由调用方传入（线上构建要先把 KB_TERMS/KB_INDEX 换成 __manifest/__chunks），这里只负责套模板。 */
 export function buildShell({ library, libText, templatePath }) {
-  const file = templatePath || (process.env.JC_TEMPLATE ? path.resolve(process.env.JC_TEMPLATE) : path.join(ROOT, 'templates', '词条图鉴模板.html'));
+  const file = resolveTemplatePath(templatePath);
   const template = fs.readFileSync(file, 'utf8');
   const emptyIsland = '<script type="text/plain" id="' + ATLAS_ISLAND_ID + '"></script>';
   const { head, tail } = renderTemplate(template, library, emptyIsland);

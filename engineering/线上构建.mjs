@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /* 线上构建（P2 · B1，2026-12-11；T44 2027-01-01 解耦）
    作用：把内容源（统一数据模型）拆成「壳 + 清单 + 数据块 + 日志」的线上目录版 dist-online/。
-   约束：只读 content/ 与 templates/，只写 dist-online/ 与临时报告；不再把 dist/知识图鉴.html 当输入。
+   约束：只读内容、母版与三处源日志，只写 dist-online/ 与临时报告；不依赖单文件和总日志。
    零依赖（只用 Node 内置模块）；不改任何源文件。
    用法：node engineering/线上构建.mjs
 */
@@ -15,6 +15,7 @@ import { isAppleDouble } from './lib-fs.mjs';
 import { loadMergeRules, jsonCard } from './lib-merge.mjs';
 import { loadAtlasLibrary, compactAtlasLibrary } from './lib-atlas.mjs';
 import { buildShell } from './拼合.mjs';
+import { buildChangelog } from './汇总日志.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 /* T44（2027-01-01）：线上构建不再把单文件当输入——直接消费内容源，与拼合共用 compactAtlasLibrary。 */
@@ -47,8 +48,9 @@ const check = (name, pass, detail) => { report.checks.push({ name, pass: !!pass,
 
 function main() {
   /* ---------- 1. 读输入并核对基线（T44：直接消费统一数据模型，不再读单文件） ---------- */
-  const library = loadAtlasLibrary(CONTENT);
+  const library = loadAtlasLibrary(CONTENT, { changelog: buildChangelog() });
   const { island, library: lib } = compactAtlasLibrary(library);
+  if (!Array.isArray(lib.CHANGELOG) || !lib.CHANGELOG.length) throw new Error('缺少合集更新日志');
   report.source = {
     path: 'content/（统一数据模型）',
     bytes: Buffer.byteLength(island, 'utf8'),
@@ -137,19 +139,14 @@ function main() {
     }
   }
   /* 双语收缩（2026-12-20）：更新日志只中文，不再输出英文日志文件 */
-  const logs = [
-    { url: 'data/changelog.zh.json', arr: lib.CHANGELOG }
-  ];
-  for (const l of logs) {
-    const arr = Array.isArray(l.arr) ? l.arr : [];
-    const file = path.join(DATA, path.basename(l.url));
-    fs.writeFileSync(file, JSON.stringify(arr), 'utf8');
-    report.changelogs.push({ url: l.url, items: arr.length, bytes: fs.statSync(file).size });
-  }
+  const logUrl = 'data/changelog.zh.json';
+  const logFile = path.join(OUT, logUrl);
+  fs.writeFileSync(logFile, JSON.stringify(lib.CHANGELOG), 'utf8');
+  report.changelogs.push({ url: logUrl, items: lib.CHANGELOG.length, bytes: fs.statSync(logFile).size });
   /* 批次3（2026-12-28）：构建期注入「最新条目日期」——首页 / 词条页的未读红点据此判断，
      不必为了红点把整份日志拖进首屏（母版优先读 __changelog.latest，缺失才回退现算 CHANGELOG）。
      口径与母版一致：只认 YYYY-MM-DD，取全量条目里的最大值（不猜顺序）。 */
-  const logLatest = (Array.isArray(lib.CHANGELOG) ? lib.CHANGELOG : [])
+  const logLatest = lib.CHANGELOG
     .map(c => String((c || {}).date || ''))
     .filter(d => /^\d{4}-\d{2}-\d{2}$/.test(d))
     .sort()
@@ -171,7 +168,7 @@ function main() {
   }
   delete lib.CHANGELOG;
   delete lib.CHANGELOG_EN;
-  lib.__changelog = { zh: 'data/changelog.zh.json', latest: logLatest };
+  lib.__changelog = { zh: logUrl, latest: logLatest };
   lib.build = { mode: 'split', sourceSha: report.source.sha256Before, sourceBytes: report.source.bytes };
 
   /* T44：壳直接由母版生成（与拼合共用 renderTemplate），数据岛留空，卡片正文走 data/ 分块 */
