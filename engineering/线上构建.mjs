@@ -114,6 +114,7 @@ function main() {
   }
 
   /* ---------- 5. 清单、日志（在移除字段前写，保持原样） ---------- */
+  const prefetchByAtlas = {};
   for (const atlas of lib.atlases) {
     const manifest = {
       KB_TERMS: atlas.KB_TERMS,
@@ -137,6 +138,8 @@ function main() {
       const hit = pos >= 0 ? chunksByAtlas[atlas.id].zh.find(c => c.cards[0] <= pos && pos <= c.cards[1]) : null;
       if (hit) defaultChunkUrl[atlas.id] = hit.url;
     }
+    /* T46 A3：落点块（点进该部时第一屏要的那一块）——壳里注入，页面据此与清单并行预取 */
+    prefetchByAtlas[atlas.id] = landingChunks(atlas, chunksByAtlas[atlas.id]);
   }
   /* 双语收缩（2026-12-20）：更新日志只中文，不再输出英文日志文件 */
   const logUrl = 'data/changelog.zh.json';
@@ -165,6 +168,7 @@ function main() {
     delete atlas.KB_INDEX_EN;
     atlas.__manifest = 'data/' + atlas.id + '.manifest.json';
     atlas.__chunks = chunksByAtlas[atlas.id];
+    atlas.__prefetch = prefetchByAtlas[atlas.id] || { topic: '', zh: '', en: '' };
   }
   delete lib.CHANGELOG;
   delete lib.CHANGELOG_EN;
@@ -189,6 +193,16 @@ function main() {
   check('文件数 ≤99', report.totals.files <= LIMIT.files, report.totals.files + ' 个');
   check('总量 ≤50 MiB', report.totals.bytes <= LIMIT.bytes, mb(report.totals.bytes) + ' / 50 MiB');
   check('mat 按主题拆块', report.matSplit.mode === 'topic', report.matSplit.mode + '：' + report.matSplit.reason);
+  /* T46 A3：预取入口必须指向真实存在的块，且每部至少有一条（否则页面预取是空转） */
+  const pfIds = Object.keys(prefetchByAtlas);
+  const pfOk = pfIds.length === atlasIds.length && pfIds.every(id => {
+    const p = prefetchByAtlas[id] || {};
+    const zhOk = !p.zh || chunksByAtlas[id].zh.some(c => c.url === p.zh);
+    const enOk = !p.en || chunksByAtlas[id].en.some(c => c.url === p.en);
+    return zhOk && enOk && !!(p.zh || p.en);
+  });
+  report.prefetch = prefetchByAtlas;
+  check('落点块预取入口指向真实块', pfOk, pfIds.map(id => id + '→' + prefetchByAtlas[id].topic + '：' + (prefetchByAtlas[id].zh || '无')).join(' | '));
 
   const allPass = report.checks.every(c => c.pass);
   report.status = allPass ? 'PASS' : 'FAIL';
@@ -272,6 +286,33 @@ function termTopic(atlas, t) {
     if (c) return c.topic;
   }
   return t.topic || atlas.DEFAULT_TOPIC;
+}
+
+/* T46 A3（2027-01-01）：落点块预取入口。点进某部时第一屏要的那一块。
+   口径与引擎 atlasLandingTopic 同源（有 t0 主题且 t0 下有词条 → t0；否则 DEFAULT_TOPIC）；
+   zh / en 各按各自清单取该主题首卡所在块。壳里带上 URL，页面点进某部时不必等清单就能与清单并行预取。 */
+function landingTopic(atlas) {
+  const topics = atlas.TOPICS || [], terms = atlas.KB_TERMS || [];
+  if (!topics.some(t => t && t.id === 't0')) return atlas.DEFAULT_TOPIC;
+  for (const t of terms) if (termTopic(atlas, t) === 't0') return 't0';
+  return atlas.DEFAULT_TOPIC;
+}
+function firstChunkOfTopic(atlas, terms, list, topic) {
+  if (!terms || !list || !list.length) return '';
+  for (let i = 0; i < terms.length; i++) {
+    if (termTopic(atlas, terms[i]) !== topic) continue;
+    const hit = list.find(c => c.cards[0] <= i && i <= c.cards[1]);
+    return hit ? hit.url : '';
+  }
+  return '';
+}
+function landingChunks(atlas, chunks) {
+  const topic = landingTopic(atlas);
+  return {
+    topic,
+    zh: firstChunkOfTopic(atlas, atlas.KB_TERMS, chunks.zh, topic),
+    en: firstChunkOfTopic(atlas, atlas.KB_TERMS_EN, chunks.en, topic)
+  };
 }
 
 /* mat：按 topicOfTerm 口径分组，要求每组连续且只出现一次 */
