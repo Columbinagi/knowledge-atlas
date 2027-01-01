@@ -19,9 +19,9 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const ONLINE = path.join(ROOT, 'dist-online');
 const SINGLE = path.join(ROOT, 'dist', '知识图鉴.html');
 const WAIT = 30000;
-/* 内容快照期望读 engineering/期望.json（2026-12-19 整顿批），不在本脚本硬编码数字 */
-const MAT_HITS = snapshot.matSearch.hits;
-const LOG_ENTRIES = snapshot.changelogEntries;
+/* 内容快照期望读 engineering/期望.json（2026-12-19 整顿批；2027-01-01 T44-B 拆 shared），不在本脚本硬编码数字 */
+const MAT_HITS = snapshot.shared.matSearch.hits;
+const LOG_ENTRIES = snapshot.shared.changelogEntries;
 const argOf = (k) => { const h = process.argv.slice(2).find(a => a.startsWith('--' + k + '=')); return h ? h.slice(k.length + 3) : ''; };
 const CHROME = argOf('chrome') || process.env.JC_CHROME || '';
 const sleep = (ms) => new Promise(r => setTimeout(r, ms));
@@ -177,7 +177,8 @@ class Page {
 
 /* ---------- 3. 断言与工具 ---------- */
 const results = [];
-const add = (name, pass, detail) => { results.push({ name, pass: !!pass, detail: detail || '' }); console.log((pass ? 'PASS ' : 'FAIL ') + name + (detail ? ' — ' + detail : '')); };
+const add = (name, pass, detail) => { results.push({ name, status: pass ? 'PASS' : 'FAIL', pass: !!pass, detail: detail || '' }); console.log((pass ? 'PASS ' : 'FAIL ') + name + (detail ? ' — ' + detail : '')); };
+const skip = (name, detail) => { results.push({ name, status: 'SKIP', pass: true, detail: detail || '' }); console.log('SKIP ' + name + (detail ? ' — ' + detail : '')); };
 const fmt = (n) => (n / 1048576).toFixed(2) + ' MB';
 async function fresh(p, target, hash) {
   /* 先到同源空页清 localStorage，避免「上次阅读 / 语言」影响裸链首屏 */
@@ -189,9 +190,10 @@ async function fresh(p, target, hash) {
 
 const browserFile = findBrowser();
 if (!browserFile) { console.log('未验：找不到无头浏览器。设置 JC_CHROME 或传 --chrome=<路径> 后重跑。'); process.exit(1); }
-if (!fs.existsSync(path.join(ONLINE, 'index.html')) || !fs.existsSync(SINGLE)) {
-  console.log('缺少产物：先跑 node engineering/线上构建.mjs 与 node engineering/拼合.mjs'); process.exit(1);
+if (!fs.existsSync(path.join(ONLINE, 'index.html'))) {
+  console.log('缺少线上产物：先跑 node engineering/线上构建.mjs'); process.exit(1);
 }
+const HAS_SINGLE = fs.existsSync(SINGLE);
 
 const browser = await Browser.launch(browserFile);
 const ONLINE_URL = BASE + '/dist-online/';
@@ -323,12 +325,14 @@ try {
     const msg = (await p.text('#kbSplitHint')).trim();
     add('⑫ file:// 线上版出现提示且不崩', /请用链接访问/.test(msg) && p.errors().length === 0, msg + '；errors ' + p.errors().length);
   }
-  /* ⑬ file:// 单文件：正常首页、0 错误 */
-  {
+  /* ⑬ file:// 单文件：有产物时实测；无 dist/ 时跳过（不阻塞线上回归） */
+  if (HAS_SINGLE) {
     const p = await browser.newPage('file-single');
     await p.navigate(pathToFileURL(SINGLE).href);
     await p.waitFor('!!document.querySelector(".home-card")', WAIT, '单文件首页');
     add('⑬ 单文件 file:// 首页正常且 0 错误', p.errors().length === 0, 'errors ' + p.errors().length);
+  } else {
+    skip('⑬ 单文件 file:// 首页正常且 0 错误', 'dist/ 不存在，离线侧跳过');
   }
   /* ⑭ 第三方请求 0 */
   {
@@ -341,7 +345,8 @@ try {
   server.close();
 }
 
-const failed = results.filter(r => !r.pass);
-console.log('\n汇总：' + results.length + ' 条，PASS ' + (results.length - failed.length) + '，FAIL ' + failed.length);
+const failed = results.filter(r => r.status === 'FAIL');
+const skipped = results.filter(r => r.status === 'SKIP');
+console.log('\n汇总：' + results.length + ' 条，PASS ' + (results.length - failed.length - skipped.length) + '，FAIL ' + failed.length + (skipped.length ? '，SKIP ' + skipped.length : ''));
 if (failed.length) { console.log('线上回归失败。'); process.exit(1); }
 console.log('✓ 线上回归全绿。');

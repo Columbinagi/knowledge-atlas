@@ -1,6 +1,59 @@
 {
-  "_说明": "产物与内容快照期望的唯一来源（2026-12-19 整顿批）。可机算项跑 node engineering/期望.mjs --update 重算；matSearch.hits 是浏览器搜索词「未注公差」的命中数，机算不了，人工维护。",
-  "dist": {
+  "_说明": "产物与内容快照期望的唯一来源（2026-12-19 整顿批；2027-01-01 T44-B 拆为 shared/offline/online 三段）。可机算项跑 node engineering/期望.mjs --update [--target=offline|online] 重算；shared.matSearch.hits 是浏览器搜索词「未注公差」的命中数，机算不了，人工维护。",
+  "shared": {
+    "template": {
+      "bytes": 812757,
+      "sha256": "86E609BBC18CFCA8DB379C5B105AA8441FC80AA6F9B685174B36903CD6D2E47D"
+    },
+    "atlases": [
+      "nev",
+      "elec",
+      "motor",
+      "mat",
+      "craft"
+    ],
+    "cardCounts": {
+      "nev": {
+        "zh": 110,
+        "en": 110
+      },
+      "elec": {
+        "zh": 160,
+        "en": 160
+      },
+      "motor": {
+        "zh": 199,
+        "en": 199
+      },
+      "mat": {
+        "zh": 924,
+        "en": 924
+      },
+      "craft": {
+        "zh": 166,
+        "en": 166
+      }
+    },
+    "changelogEntries": 244,
+    "changelogLatest": "2027-01-01",
+    "techReq": {
+      "zhTerms": 924,
+      "ids": 923,
+      "sections": 2911,
+      "items": 12991,
+      "scene1": 64,
+      "scene2": 653,
+      "scene3": 206,
+      "items3": 474,
+      "items4": 947,
+      "items5": 1159,
+      "items6": 331
+    },
+    "matSearch": {
+      "hits": 169
+    }
+  },
+  "offline": {
     "bytes": 28570222,
     "sha256": "9320F03372170A856147B2EE7556EDD10A961D85902FC97EC034EB815F2CB5D6"
   },
@@ -8,27 +61,7 @@
     "files": 31,
     "bytes": 45786746,
     "indexBytes": 787950,
-    "indexSha256": "01512E98C9C128A86C7B95833A6D157ECFF4764A2EBAE36C1C8B59B0639DC7B9"
-  },
-  "template": {
-    "bytes": 812757,
-    "sha256": "86E609BBC18CFCA8DB379C5B105AA8441FC80AA6F9B685174B36903CD6D2E47D"
-  },
-  "changelogEntries": 244,
-  "matSearch": {
-    "hits": 169
-  },
-  "techReq": {
-    "zhTerms": 924,
-    "ids": 923,
-    "sections": 2911,
-    "items": 12991,
-    "scene1": 64,
-    "scene2": 653,
-    "scene3": 206,
-    "items3": 474,
-    "items4": 947,
-    "items5": 1159,
-    "items6": 331
+    "indexSha256": "01512E98C9C128A86C7B95833A6D157ECFF4764A2EBAE36C1C8B59B0639DC7B9",
+    "dataSha256": "CE00295C4AD4B0C3B790E3C5B06267B4FCB88A2F1957E374E4B1AC5CFD3FCFC4"
   }
 }

@@ -30,9 +30,9 @@ const fmt = (n) => Number(n).toLocaleString('en-US');
 console.log('【派工现场快照】（' + new Date().toISOString().slice(0, 10) + '，只读生成，贴进任务书/提示词）');
 console.log('- git：分支 ' + branch + '／HEAD ' + head + '／未提交改动 ' + dirty + ' 项' + (dirty ? '（未 add/commit/push）' : '（工作树干净）'));
 if (facts) {
-  console.log('- 产物：dist/知识图鉴.html ' + fmt(facts.dist.bytes) + ' B／SHA256 ' + facts.dist.sha256);
+  console.log('- 产物：dist/知识图鉴.html ' + fmt(facts.offline.bytes) + ' B／SHA256 ' + facts.offline.sha256);
   console.log('- 线上版：dist-online/ ' + facts.online.files + ' 文件／' + fmt(facts.online.bytes) + ' B；入口 ' + fmt(facts.online.indexBytes) + ' B／' + facts.online.indexSha256.slice(0, 16) + '…');
-  console.log('- 模板：' + fmt(facts.template.bytes) + ' B／' + facts.template.sha256.slice(0, 16) + '…；更新日志 ' + facts.changelogEntries + ' 条；材料技术要求 ' + facts.techReq.ids + ' id／' + facts.techReq.sections + ' 节／' + facts.techReq.items + ' 条');
+  console.log('- 模板：' + fmt(facts.shared.template.bytes) + ' B／' + facts.shared.template.sha256.slice(0, 16) + '…；更新日志 ' + facts.shared.changelogEntries + ' 条；材料技术要求 ' + facts.shared.techReq.ids + ' id／' + facts.shared.techReq.sections + ' 节／' + facts.shared.techReq.items + ' 条');
 }
 console.log('- 期望表：' + (diffs.length ? '不一致（' + diffs.length + ' 项），先跑 node engineering/期望.mjs --update：\n  ' + diffs.join('\n  ') : '与当前产物一致'));
 console.log('- 固定九条：照抄 skills/外派派工/SKILL.md（派工前核现场／无人值守／白名单＋禁区／归口／防断／提交纪律／环境／临时区／交付单格式／不得自宣完成）；与本快照冲突以现场为准。');

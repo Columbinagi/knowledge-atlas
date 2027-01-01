@@ -18,7 +18,7 @@ import zlib from 'node:zlib';
 import { spawn, spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { isAppleDouble } from './lib-fs.mjs';
-import { snapshot } from './期望.mjs';
+import { snapshot, onlineFacts, offlineFacts } from './期望.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const ONLINE = path.join(ROOT, 'dist-online');
@@ -963,9 +963,9 @@ async function b9(browserFile) {
   const detail = [];
   for (const tier of TIERS) {
     const row = { tier: tier.name, online: null, single: null };
-    for (const version of ['online', 'single']) {
+    for (const version of (HAS_SINGLE ? ['online', 'single'] : ['online'])) {
       const url = version === 'online' ? ONLINE_HOME : SINGLE_HOME;
-  const budget = version === 'single' ? Math.ceil(53725458 / tier.bps * 1000) + 120000 : WAIT * 4;
+      const budget = version === 'single' ? Math.ceil(53725458 / tier.bps * 1000) + 120000 : WAIT * 4;
       const browser = await Browser.launch(browserFile);
       try {
         const p = await browser.newPage('B9/' + version + '/' + tier.name);
@@ -1004,19 +1004,21 @@ async function b9(browserFile) {
         detail.push(tier.name + '／' + (version === 'online' ? '线上目录版' : '单文件版') + '：未完成 — ' + e.message);
       } finally { await browser.close(); }
     }
+    if (!HAS_SINGLE) row.single = { skipped: true };
     table.push(row);
   }
-  raw.B9 = { table, detail, viewport: '1440×900 桌面', latency: 0 };
+  raw.B9 = { table, detail, viewport: '1440×900 桌面', latency: 0, singlePresent: HAS_SINGLE };
   /* 判据：5 Mbps 档首页 ≤5 s、进某部 ≤15 s（否决项口径）；其余档只报数 */
   const o5 = table[0].online, s5 = table[0].single;
   const ok5 = o5 && !o5.error && o5.home <= 5000 && o5.topic <= 15000;
   const ratio = (a, b) => (typeof a === 'number' && typeof b === 'number' && a > 0) ? (b / a).toFixed(2) + '×' : '—';
   const lines = table.map(r => r.tier + '：线上 首页 ' + (r.online.home ?? '未完成') + '／进部 ' + (r.online.topic ?? '未完成') + '／切 t3 ' + (r.online.t3 ?? '未完成')
-    + ' ms；单文件 首页 ' + (r.single.home ?? '未完成') + '／进部 ' + (r.single.topic ?? '未完成') + '／切 t3 ' + (r.single.t3 ?? '未完成')
-    + ' ms；首页倍数（单文件÷线上）' + ratio(r.online.home, r.single.home));
+    + ' ms' + (r.single && !r.single.skipped
+      ? '；单文件 首页 ' + (r.single.home ?? '未完成') + '／进部 ' + (r.single.topic ?? '未完成') + '／切 t3 ' + (r.single.t3 ?? '未完成') + ' ms；首页倍数（单文件÷线上）' + ratio(r.online.home, r.single.home)
+      : '；单文件 跳过（dist/ 不存在）'));
   add('B9', '限速实测三档 × 三个时间点（同条件新旧对照）', ok5 ? 'PASS' : 'FAIL',
     '5 Mbps 档线上：首页 ' + (o5 && o5.home) + ' ms（≤5000）、进部 ' + (o5 && o5.topic) + ' ms（≤15000）'
-    + (s5 && s5.home ? '；单文件同档首页 ' + s5.home + ' ms' : '') + '。对照表：' + lines.join(' ｜ ')
+    + (s5 && s5.home ? '；单文件同档首页 ' + s5.home + ' ms' : (HAS_SINGLE ? '' : '；dist/ 不存在，单文件对照跳过')) + '。对照表：' + lines.join(' ｜ ')
     + '。口径：1440×900 桌面视口、latency=0、Cache-Control:no-store；单文件版经同一 http 服务加载（/dist/知识图鉴.html）以保证限速同条件'
     + '；进部／切 t3 单文件快于线上，因其数据全内联、无需再拉清单与块');
 }
@@ -1135,25 +1137,35 @@ function c13(browserFile) {
   steps['收尾.mjs 全量'] = run('收尾.mjs', []);
   const distCopy = path.join(work, 'dist', '知识图鉴.html');
   const shaCopy = fs.existsSync(distCopy) ? sha256(fs.readFileSync(distCopy)) : '';
-  const shaReal = sha256(fs.readFileSync(SINGLE));
+  const shaReal = HAS_SINGLE ? sha256(fs.readFileSync(SINGLE)).toUpperCase() : '';
   let onlineFiles = 0, onlineBytes = 0;
   const od = path.join(work, 'dist-online');
   if (fs.existsSync(od)) {
     const walk = (dir) => { for (const e of fs.readdirSync(dir, { withFileTypes: true })) { if (isAppleDouble(e.name)) continue; const f = path.join(dir, e.name); if (e.isDirectory()) walk(f); else { onlineFiles++; onlineBytes += fs.statSync(f).size; } } };
     walk(od);
   }
+  const singleMatch = HAS_SINGLE ? (shaCopy.toUpperCase() === shaReal) : (shaCopy.toUpperCase() === EXPECT.distShaFull);
   /* 双语收缩（2026-12-20）：去掉 changelog.en.json，线上目录版文件数 32 → 31 */
-  const ok = Object.values(steps).every(s => s.code === 0) && shaCopy === shaReal && onlineFiles === 31;
+  const ok = Object.values(steps).every(s => s.code === 0) && singleMatch && onlineFiles === EXPECT.onlineFiles;
   const added = steps['线上构建.mjs'].ms + steps['线上校验.mjs'].ms;
   add('C13', '双产物维护成本：收尾全量／--quick 实测耗时', ok ? 'PASS' : 'FAIL',
     '隔离副本实测（' + work + '）：' + Object.entries(steps).map(([k, v]) => k + ' ' + (v.ms / 1000).toFixed(1) + ' s（退出码 ' + v.code + '）').join('；')
     + '；T23 之前收尾＝汇总日志＋拼合×2＋校验 --strict，本版多出「线上构建＋线上校验」＝' + (added / 1000).toFixed(1) + ' s'
-    + '；副本重拼产物与现役 dist 逐字节一致＝' + (shaCopy === shaReal) + '（' + shaCopy.slice(0, 8) + '）；副本 dist-online＝' + onlineFiles + ' 文件／' + onlineBytes + ' B');
+    + (HAS_SINGLE
+      ? '；副本重拼产物与现役 dist 逐字节一致＝' + singleMatch + '（' + shaCopy.slice(0, 8).toUpperCase() + '）'
+      : '；现役 dist/ 不存在，改与期望 offline SHA 比对一致＝' + singleMatch + '（' + shaCopy.slice(0, 8).toUpperCase() + '）')
+    + '；副本 dist-online＝' + onlineFiles + ' 文件／' + onlineBytes + ' B');
   raw.C13 = { steps, shaCopy, shaReal, onlineFiles, onlineBytes, work };
   fs.rmSync(work, { recursive: true, force: true });
 }
 
 async function c14(browser) {
+  if (!HAS_SINGLE) {
+    add('C14', '内容一致性：同一批抽样在两版渲染一致（附指纹）', '不可验',
+      'dist/ 不存在，离线对照跳过；双产物齐备后可跑 node engineering/期望.mjs --check=consistency 或全量线上体检');
+    raw.C14 = { skipped: true, reason: 'dist/ 不存在' };
+    return;
+  }
   const samples = [];
   const nev = manifest('nev'), mat = manifest('mat'), motor = manifest('motor');
   samples.push({ atlas: 'nev', lang: 'zh', card: nev.KB_TERMS[8] });
@@ -1214,33 +1226,37 @@ function c15() {
 }
 
 /* ---------- 4. 主流程 ---------- */
-function measureProducts() {
-  const files = [];
-  const walk = (dir) => { for (const e of fs.readdirSync(dir, { withFileTypes: true })) { if (isAppleDouble(e.name)) continue; const f = path.join(dir, e.name); if (e.isDirectory()) walk(f); else files.push(f); } };
-  walk(ONLINE);
-  return {
-    distBytes: fs.statSync(SINGLE).size,
-    distSha: sha256(fs.readFileSync(SINGLE)).slice(0, 8).toUpperCase(),
-    onlineFiles: files.length,
-    onlineBytes: files.reduce((s, f) => s + fs.statSync(f).size, 0)
-  };
-}
-/* 产物快照期望的唯一来源是 engineering/期望.json（2026-12-19 整顿批）：
-   产物一变跑 `node engineering/期望.mjs --update` 一次重算，不再在每个脚本里改
-   「第 N 轮返工后终稿」的手写基线注释。判据不变：仍是产物与期望逐字节一致。 */
+/* 产物快照期望的唯一来源是 engineering/期望.json（2026-12-19 整顿批；2027-01-01 T44-B 拆 offline/online）。 */
 const EXPECT = {
-  distBytes: snapshot.dist.bytes,
-  distSha: snapshot.dist.sha256.slice(0, 8),
+  distBytes: snapshot.offline.bytes,
+  distSha: snapshot.offline.sha256.slice(0, 8),
+  distShaFull: snapshot.offline.sha256,
   onlineFiles: snapshot.online.files,
-  onlineBytes: snapshot.online.bytes
+  onlineBytes: snapshot.online.bytes,
+  indexBytes: snapshot.online.indexBytes,
+  indexSha: snapshot.online.indexSha256.slice(0, 8),
+  dataSha: snapshot.online.dataSha256.slice(0, 8)
 };
 function checkProducts(tag) {
-  const m = measureProducts();
-  const ok = m.distBytes === EXPECT.distBytes && m.distSha === EXPECT.distSha && m.onlineFiles === EXPECT.onlineFiles && m.onlineBytes === EXPECT.onlineBytes;
-  add('P0', '产物字节零变化（' + tag + '）', ok ? 'PASS' : 'FAIL',
-    'dist/知识图鉴.html = ' + m.distBytes + ' B／SHA8 ' + m.distSha + '（期望 ' + EXPECT.distBytes + ' B／' + EXPECT.distSha + '）；'
-    + 'dist-online/ = ' + m.onlineFiles + ' 文件／' + m.onlineBytes + ' B（期望 ' + EXPECT.onlineFiles + ' 文件／' + EXPECT.onlineBytes + ' B）');
-  return m;
+  const on = onlineFacts(ONLINE);
+  const onIdxSha = on.indexSha256.slice(0, 8);
+  const onDataSha = on.dataSha256.slice(0, 8);
+  const onOk = on.files === EXPECT.onlineFiles && on.bytes === EXPECT.onlineBytes
+    && on.indexBytes === EXPECT.indexBytes && on.indexSha256 === snapshot.online.indexSha256
+    && on.dataSha256 === snapshot.online.dataSha256;
+  add('P0', '线上产物字节零变化（' + tag + '）', onOk ? 'PASS' : 'FAIL',
+    'dist-online/ = ' + on.files + ' 文件／' + on.bytes + ' B，入口 ' + on.indexBytes + ' B／SHA8 ' + onIdxSha + '，data SHA8 ' + onDataSha
+    + '（期望 ' + EXPECT.onlineFiles + ' 文件／' + EXPECT.onlineBytes + ' B，入口 ' + EXPECT.indexBytes + ' B／' + EXPECT.indexSha + '，data ' + EXPECT.dataSha + '）');
+  if (!fs.existsSync(SINGLE)) {
+    add('P0', '离线产物字节零变化（' + tag + '）', '不可验', 'dist/ 不存在，离线侧跳过');
+    return { online: on, offline: null };
+  }
+  const off = offlineFacts();
+  const offSha8 = off.sha256.slice(0, 8);
+  const offOk = off.bytes === EXPECT.distBytes && off.sha256 === EXPECT.distShaFull;
+  add('P0', '离线产物字节零变化（' + tag + '）', offOk ? 'PASS' : 'FAIL',
+    'dist/知识图鉴.html = ' + off.bytes + ' B／SHA8 ' + offSha8 + '（期望 ' + EXPECT.distBytes + ' B／' + EXPECT.distSha + '）');
+  return { online: on, offline: off };
 }
 async function guard(id, name, fn) {
   try { await fn(); } catch (e) { add(id, name, 'FAIL', '执行中断：' + e.message); }
@@ -1248,9 +1264,10 @@ async function guard(id, name, fn) {
 
 const browserFile = findBrowser();
 if (!browserFile) { console.log('未验：找不到无头浏览器。设置 JC_CHROME 或传 --chrome=<路径> 后重跑。'); process.exit(2); }
-if (!fs.existsSync(path.join(ONLINE, 'index.html')) || !fs.existsSync(SINGLE)) {
-  console.log('缺少产物：先跑 node engineering/线上构建.mjs 与 node engineering/拼合.mjs'); process.exit(2);
+if (!fs.existsSync(path.join(ONLINE, 'index.html'))) {
+  console.log('缺少线上产物：先跑 node engineering/线上构建.mjs'); process.exit(2);
 }
+const HAS_SINGLE = fs.existsSync(SINGLE);
 fs.mkdirSync(TMP, { recursive: true });
 console.log('=== 线上体检（T24）===');
 console.log('浏览器：' + browserFile + '｜临时区：' + TMP + '｜范围：' + (ONLY.size ? [...ONLY].join(',') : GROUP));

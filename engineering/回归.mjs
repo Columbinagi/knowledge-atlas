@@ -2285,7 +2285,7 @@ async function groupT(browser) {
   if (!wantGroup('T')) return;
   console.log('\n[T] T33：材料技术要求全量源数据契约（双语收缩 2026-12-20：技术要求仅中文进入视图，闸门只审中文源）');
   var atlasDir = path.join(ROOT, 'content', '图鉴', 'mat');
-  var S = snapshot.techReq;
+  var S = snapshot.shared.techReq;
   var zhTerms = parseKnowledgeDir(path.join(atlasDir, '知识库'));
   eq('T', '全量词条数：zh ' + S.zhTerms + '（含 overview）', zhTerms.length, S.zhTerms);
   var expected = zhTerms.filter(function(t){ return t.id !== 'overview'; }).map(function(t){ return t.id; }).sort();
@@ -2612,7 +2612,7 @@ async function groupW(browser) {
     await page.evalRaw(typeSearch('未注公差'));
     await page.waitFor(exSearchReady('未注公差'), 8000, '「未注公差」渲染完成');
     const q1 = await page.evalJson(EX_SEARCH_W);
-    eq('W', '原文命中数与期望表一致（「未注公差」' + snapshot.matSearch.hits + ' 条）', q1.n, snapshot.matSearch.hits);
+    eq('W', '原文命中数与期望表一致（「未注公差」' + snapshot.shared.matSearch.hits + ' 条）', q1.n, snapshot.shared.matSearch.hits);
     await page.evalRaw(typeSearch('灰口铸铁'));
     await page.waitFor(exSearchReady('灰口铸铁'), 8000, '「灰口铸铁」渲染完成');
     const q2 = await page.evalJson(EX_SEARCH_W);
