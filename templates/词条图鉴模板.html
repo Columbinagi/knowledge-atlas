@@ -2915,7 +2915,7 @@ body.is-find .main{max-width:1080px;margin:0 auto}
 /* ---------- ①-b T46 载入占位（2027-01-01）：有进度、插在主区内容之前，不遮挡已有内容 ----------
    替代原先固定在顶部的「正在载入…」浮层：加载期间已有内容照常可读，这里只占一条进度条的位置。
    动效只动 transform / opacity（§8-6）；无点击控件，不进触屏 44px 口径。 */
-.kb-load{margin:0 0 12px;padding:12px 0 0}
+.kb-load{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:9600;min-width:190px;padding:14px 18px;border-radius:12px;background:#fff;box-shadow:0 10px 30px rgba(15,23,42,.18);text-align:center}
 .kb-load-bar{position:relative;height:4px;overflow:hidden;border-radius:999px;background:var(--bg-soft)}
 .kb-load-bar i{position:absolute;inset:0;transform-origin:left center;transform:scaleX(0);background:var(--brand);transition:transform .18s linear}
 .kb-load-txt{margin-top:8px;font-size:12.5px;line-height:1.6;color:var(--text-3)}
