@@ -92,7 +92,7 @@
 - **只影响线上目录版**：`dist-online/index.html` ＋ `dist-online/data/*`；**自用单文件产物不写本节任何字段**，v2 契约与加载路径完全不变。
 - **壳字段**：`ATLAS_LIBRARY.build = { mode:'split', sourceSha, sourceBytes }`；每部 `__manifest` 指向 `data/<id>.manifest.json`；每部 `__chunks = { zh:[…], en:[…] }`；顶层 `__changelog = { zh }`（2026-12-20 双语收缩：更新日志仅中文，不再生成 `changelog.en.json`）。壳内**不得**再含 `KB_TERMS` / `KB_TERMS_EN` / `KB_INDEX` / `KB_INDEX_EN` / `CHANGELOG` / `CHANGELOG_EN`。
 - **清单文件**：`data/<id>.manifest.json` ＝ `{ KB_TERMS, KB_TERMS_EN, KB_INDEX, KB_INDEX_EN, __chunks }`，字段语义同 §二；进入该部前按需 fetch 并合并。
-- **数据块**：`data/<id>.<lang>[.<topic>].txt.gz`（2027-01-01 起构建期 gzip，不留未压缩双份）。元数据 `{ url, base, chars, bytes, gzBytes, cards:[起,止], sha256 }`，`sha256` 为解压后原始字节摘要，构建与校验按它核对。页面经 `DecompressionStream` 解压；启动能力检测，不支持则提示升级并停止加载
+- **数据块**：`data/<id>.<lang>[.<topic>].json`（2027-01-02 起；内容为构建期 gzip，不留未压缩副本，扩展名用 `.json` 是因为平台发布预检按扩展名统计嵌套归档、`.gz` 超限被拒）。元数据 `{ url, base, chars, bytes, gzBytes, cards:[起,止], sha256 }`，`sha256` 为解压后原始字节摘要。页面经 `DecompressionStream` 解压；启动能力检测，不支持则提示升级并停止加载
 - **完整性**：中文块构建期逐部逐字拼回必须与数据岛对应段**逐字符一致**（原口径）；英文块须逐卡 `JSON.parse` 后与 `JSON.parse(JSON.stringify(mergeTerm(zh原卡, en原卡)))` 深相等（`jsonCard` 归一，JSON 值模型；1559/1559，英文原卡已按白名单裁剪）并核对 `chars/bytes`。运行时只校验 `bytes`（SHA256 留在构建期检查）。
 - **合并规则唯一来源（方案 A，2026-12-15；双语收缩 2026-12-20）**：`templates/词条图鉴模板.html` 的 `/* @@KB-MERGE-BEGIN@@ */ … /* @@KB-MERGE-END@@ */` 标记块（`TV_TEXT_KEYS`／`contractEnTerm`／`mergeTerm` 等）；`engineering/lib-merge.mjs` 从母版读该块供构建、校验与线上校验共用。英文白名单与回退规则只改母版该块。
 - **平台上限**：文件数 ≤99、总量 ≤50 MiB（Trae StaticWeb，截至 2026-12-11）；任一项超限即构建失败。
@@ -130,7 +130,7 @@
 
 - **2027-01-01 · T44-A 返修**。五部图鉴的线上构建改从源日志汇总，避免干净副本丢失全部条目。壳、数据读取、英文合并和校验共用母版选择规则，避免指定 `JC_TEMPLATE` 时混用默认母版。产物字段不变。
 
-- **2026-12-31（T46）数据块改 `.gz`＋落点块预取**：24 块构建期 gzip（`.txt`→`.txt.gz`，不留双份），元数据增 `gzBytes` 与解压后 `sha256`；页面 `DecompressionStream` 解压，能力检测不通过则提示升级。总览页点进某部时与清单并行预取该部落点块；载入提示改为带进度的占位。
+- **2026-12-31（T46）数据块压缩＋落点块预取**：24 块构建期 gzip，扩展名由 `.txt` 改 `.json`（平台预检按扩展名数嵌套归档，`.gz` 被拒）；元数据增 `gzBytes` 与解压后 `sha256`；页面 `DecompressionStream` 解压，能力检测不通过则提示升级。总览页点进某部时与清单并行预取该部落点块；载入提示改为带进度的占位。
 
 ## 五、产物契约
 

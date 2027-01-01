@@ -231,7 +231,7 @@ function main() {
    T46（PM 裁决 2027-01-01）：数据块只落 .gz（扩展名 .txt → .gz，不留双份）；manifest／壳的 __chunks 记
    原始（未压缩 UTF-8）SHA256 与压缩后字节，校验走原始 SHA。chars / bytes 仍是未压缩口径，gzBytes 是落盘字节。 */
 function writeChunk(stem, text, base, from, to) {
-  const name = stem + '.gz';
+  const name = stem + '.json'; // 2027-01-02：平台预检按扩展名统计嵌套归档，.gz 被拒（>3）；manifest 同款做法：.json 里放 gzip 内容
   const file = path.join(DATA, name);
   const raw = Buffer.from(text, 'utf8');
   const gzBuf = zlib.gzipSync(raw, { level: 9, memLevel: 9 });

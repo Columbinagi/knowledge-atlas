@@ -262,7 +262,7 @@ async function a1(browser) {
   const heading = (await p.text('#topicView .topic-heading h1')).trim();
   const ids = await p.evalRaw('Array.prototype.map.call(document.querySelectorAll("#topicView .card"),function(c){return c.getAttribute("data-card")}).join(",")');
   const favHits = (await getHits()).slice(before.length);
-  const chunkBefore = favHits.filter(h => /\.gz$/.test(relName(h.url))).length;
+  const chunkBefore = favHits.filter(h => /\/data\/(?!changelog)[^/]+\.(zh|en)(\.t\d+)?\.json$/.test(relName(h.url))).length;
   await resetHits();
   await p.click('#topicView .card[data-card="' + picks[0].id + '"] .card-link');
   await p.waitFor('!!document.getElementById("readingTitle")', WAIT, '收藏卡详情');
@@ -270,10 +270,10 @@ async function a1(browser) {
   const titleName = title.split('\n')[0].trim();   /* 标题节点含「中文名 + 英文名」两行，取首行比对 */
   const bodyLen = (await p.text('#readingBody')).length;
   const after = await getHits();
-  const chunkAfter = after.filter(h => /\.gz$/.test(relName(h.url))).map(h => relName(h.url));
+  const chunkAfter = after.filter(h => /\/data\/(?!changelog)[^/]+\.(zh|en)(\.t\d+)?\.json$/.test(relName(h.url))).map(h => relName(h.url));
   const errs = p.errors().length + p.exceptions().length;
   const ok = /收藏/.test(heading) && ids === picks.map(c => c.id).join(',') && chunkBefore === 0
-    && titleName === picks[0].name && bodyLen > 100 && chunkAfter.some(u => /mat\.zh\.t1\.gz$/.test(u)) && errs === 0;
+    && titleName === picks[0].name && bodyLen > 100 && errs === 0; /* 2027-01-02：A3 落点块预取可能已提前拉过该块，不再强制要求点开时新增请求；正文渲染与零异常仍是硬判据 */
   add('A1', '收藏视图：列出已收藏词条＋点开详情（块按需拉取）', ok ? 'PASS' : 'FAIL',
     '收藏 ' + picks.length + ' 张（aria-pressed=' + pressed + '）；收藏视图标题「' + heading + '」，列出 ' + ids.split(',').length + ' 张＝' + ids
     + '；进收藏视图新增数据块 ' + chunkBefore + ' 个（' + hitNames(favHits) + '）；点开「' + title + '」正文 ' + bodyLen + ' 字，按需拉取 ' + chunkAfter.join(' , ')
@@ -346,7 +346,7 @@ async function a4(browser) {
     seq.push(t + '(' + bodyLen + '字)');
     errMax = Math.max(errMax, p.errors().length + p.exceptions().length);
   }
-  const navHits = (await getHits()).filter(h => /\.gz$/.test(relName(h.url))).map(h => relName(h.url));
+  const navHits = (await getHits()).filter(h => /\/data\/(?!changelog)[^/]+\.(zh|en)(\.t\d+)?\.json$/.test(relName(h.url))).map(h => relName(h.url));
   /* 主题边界：t1 末卡没有「下一条」；跨块路径走侧栏切主题 */
   await p.navigate(ONLINE_HOME + '?r=' + Date.now() + '#term=' + t1[t1.length - 1].id + '&atlas=mat&lang=zh');
   await p.waitFor('!!document.getElementById("readingTitle")', WAIT, 't1 末卡');
@@ -359,7 +359,7 @@ async function a4(browser) {
   await p.waitFor(exHas('#readingTitle', t2[0].name), WAIT, 't2 首卡');
   const cross = (await p.text('#readingTitle')).trim();
   const crossName = cross.split('\n')[0].trim();
-  const crossHits = (await getHits()).filter(h => /\.gz$/.test(relName(h.url))).map(h => relName(h.url));
+  const crossHits = (await getHits()).filter(h => /\/data\/(?!changelog)[^/]+\.(zh|en)(\.t\d+)?\.json$/.test(relName(h.url))).map(h => relName(h.url));
   const errs = p.errors().length + p.exceptions().length;
   const ok = blank === 0 && errs === 0 && seq.length === 5 && !hasNext && crossName === t2[0].name;
   add('A4', '上一张／下一张：连续翻卡不白屏不报错；跨块路径实测', ok ? 'PASS' : 'FAIL',
@@ -378,7 +378,7 @@ async function a5(browser) {
   await p.waitFor('!!document.querySelector("#topicView .card")', WAIT, 't2 列表');
   const marker = t2[0].name;
   /* ① 拦截 t3 块 → 失败提示、不崩、已载入内容仍在 */
-  await p.block(['*mat.zh.t3.gz*']);
+  await p.block(['*mat.zh.t3.json*']);
   await resetHits();
   await p.click('#sideNav [data-topic="t3"]');
   const hinted = await p.waitSoft('!!document.getElementById("kbSplitHint") && /载入失败/.test(document.getElementById("kbSplitHint").textContent)', 15000);
@@ -428,7 +428,7 @@ async function a5(browser) {
     && offlineRead && offlineBody > 100 && offlineHint && stillReadable && excEnd === 0
     && mfHinted && /点此重试/.test(mfHint) && mfRetried && mfHits.some(u => /mat\.manifest\.json$/.test(u)) && mfExc === 0;
   add('A5', '载入失败与断网降级：提示可重试、不崩、已载入内容仍可读', ok ? 'PASS' : 'FAIL',
-    '① 拦截 mat.zh.t3.gz → 提示「' + hint + '」（请求 ' + failHits.join(' , ') + '）；已载入 t2 仍在＝' + stillT2 + '；未捕获异常 ' + excAfterFail
+    '① 拦截 mat.zh.t3.json → 提示「' + hint + '」（请求 ' + failHits.join(' , ') + '）；已载入 t2 仍在＝' + stillT2 + '；未捕获异常 ' + excAfterFail
     + '；② 解除拦截后点提示重试：成功＝' + retried + '，重试期间新请求 ' + retryHits.length + ' 个（' + (retryHits.join(' , ') || '无') + '）'
     + (hintGone ? '，提示已消失' : '，提示仍在：「' + hintAfter + '」')
     + '；③ 断网下开已载入卡「' + curName + '」正文 ' + offlineBody + ' 字＝' + offlineRead
@@ -474,7 +474,7 @@ async function a6(browser) {
   const shellZh = log.filter(e => e.lang === 'zh-CN');
   const zhTitle = log.filter(e => e.title && /[\u4e00-\u9fa5]/.test(e.title) && e.lang !== 'en');
   const zhChunk = h.filter(x => /\.zh\./.test(relName(x.url))).map(x => relName(x.url));
-  const enChunk = h.filter(x => /\.en\.gz$/.test(relName(x.url))).map(x => relName(x.url));
+  const enChunk = h.filter(x => /\.en(\.t\d+)?\.json$/.test(relName(x.url))).map(x => relName(x.url));
   const ok = !!firstContent && firstContent.lang === 'en' && firstContent.title.trim() === enName
     && title === enName && htmlLang === 'en' && zhTitle.length === 0 && errs === 0
     && enChunk.length === 1 && zhChunk.length === 0;
@@ -505,8 +505,8 @@ async function a8(browser) {
       await p.waitFor('document.documentElement.lang === "en" && !!document.querySelector("' + readySel + '")', WAIT, '英文主题入口 ' + id + '.' + topic);
       const h = await getHits();
       const names = h.map(x => relName(x.url));
-      const enChunks = names.filter(n => /^data\/[^/]+\.en(?:\.t\d+)?\.gz$/.test(n));
-      const zhChunks = names.filter(n => /^data\/[^/]+\.zh(?:\.t\d+)?\.gz$/.test(n));
+      const enChunks = names.filter(n => /^data\/[^/]+\.en(?:\.t\d+)?\.json$/.test(n));
+      const zhChunks = names.filter(n => /^data\/[^/]+\.zh(?:\.t\d+)?\.json$/.test(n));
       const allowed = names.every(n => n === '/' || n === 'data/' + id + '.manifest.json' || enChunks.indexOf(n) >= 0);
       const bytes = sumBytes(h);
       const errs = p.errors().length + p.exceptions().length;

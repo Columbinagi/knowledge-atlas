@@ -217,7 +217,7 @@ try {
     const title = (await p.text('#readingTitle')).trim();
     const h = await getHits();
     const names = h.map(x => relName(x.url)).sort();
-    const want = ['/', 'data/motor.manifest.json', 'data/motor.zh.gz'].sort();
+    const want = ['/', 'data/motor.manifest.json', 'data/motor.zh.json'].sort();
     add('④ motor 深链只拉壳＋清单＋目标块', JSON.stringify(names) === JSON.stringify(want), names.join(' , ') + '；' + sumBytes(h) + ' B');
     add('⑤ motor 深链内容正确', title.indexOf('电机知识图鉴总览') === 0 && p.errors().length === 0, title + '；errors ' + p.errors().length);
   }
@@ -229,7 +229,7 @@ try {
     const title = (await p.text('#readingTitle')).trim();
     const h = await getHits();
     const names = h.map(x => relName(x.url)).sort();
-    const want = ['/', 'data/mat.manifest.json', 'data/mat.zh.t7.gz'].sort();
+    const want = ['/', 'data/mat.manifest.json', 'data/mat.zh.t7.json'].sort();
     add('⑥ mat 深链只拉目标主题块', JSON.stringify(names) === JSON.stringify(want), names.join(' , ') + '；' + sumBytes(h) + ' B');
     add('⑦ mat 深链内容正确', title.indexOf('阳极箔') >= 0 && p.errors().length === 0, title + '；errors ' + p.errors().length);
   }
@@ -243,7 +243,7 @@ try {
     await p.waitFor('location.hash.indexOf("topic=t3") >= 0', WAIT, '切到 t3');
     await p.waitFor('(function(){var v=document.getElementById("topicView");return v && /橡胶/.test(v.innerText)})()', WAIT, 't3 内容');
     const after = (await getHits()).slice(before);
-    add('⑧ mat 切主题只新增对应块', after.length === 1 && /mat\.zh\.t3\.gz$/.test(urlPath(after[0].url)), after.map(x => urlPath(x.url)).join(' , ') + '；' + sumBytes(after) + ' B');
+    add('⑧ mat 切主题只新增对应块', after.length === 1 && /mat\.zh\.t3\.json$/.test(urlPath(after[0].url)), after.map(x => urlPath(x.url)).join(' , ') + '；' + sumBytes(after) + ' B');
   }
   /* ⑨ 中文搜索（T33）：选多块的 mat 才能验证「跨主题补块」；中文态只补剩余 zh 块，不捎带 en。
      nev 的 zh 本来就只有一个整块，旧用例在 nev 上搜「电池」测不出补块（曾长期只有 0 请求）。 */
@@ -257,7 +257,7 @@ try {
     const meta = (await p.text('.search-meta')).replace(/\s+/g, ' ').trim();
     const newData = dataHits((await getHits()).slice(before.length));
     const newNames = newData.map(x => relName(x.url));
-    const onlyZh = newNames.length > 0 && newNames.every(n => /^data\/mat\.zh\.t\d+\.gz$/.test(n));
+    const onlyZh = newNames.length > 0 && newNames.every(n => /^data\/mat\.zh\.t\d+\.json$/.test(n));
     add('⑨ 中文搜索命中正文（' + MAT_HITS + ' 条；名称 HT250 与正文命中 20CrMnTi 均在）且只补 zh 块', meta.indexOf(MAT_HITS + ' 条结果') >= 0 && onlyZh && newNames.length === 7,
       meta + '；新增数据请求 ' + newData.length + '（' + newNames.join(', ') + '，' + sumBytes(newData) + ' B）');
   }
@@ -273,7 +273,7 @@ try {
     const meta = (await p.text('.search-meta')).replace(/\s+/g, ' ').trim();
     const newData = dataHits((await getHits()).slice(before.length));
     const newNames = newData.map(x => relName(x.url));
-    const onlyEn = newNames.length > 0 && newNames.every(n => /^data\/mat\.en\.t\d+\.gz$/.test(n));
+    const onlyEn = newNames.length > 0 && newNames.every(n => /^data\/mat\.en\.t\d+\.json$/.test(n));
     add('⑨-b 英文界面搜索命中中文正文（' + MAT_HITS + ' 条含 ht250）且只补 en 块',
       meta.indexOf(MAT_HITS + ' results') >= 0 && onlyEn && newNames.length === 7,
       meta + '；新增数据请求 ' + newData.length + '（' + newNames.join(', ') + '，' + sumBytes(newData) + ' B）');
@@ -289,7 +289,7 @@ try {
     await p.click('[data-langset="en"]');
     await p.waitFor('document.documentElement.lang === "en"', WAIT, '切英文');
     const after = (await getHits()).slice(before);
-    add('⑩ 英文按需只新增 en 块', after.length === 1 && /nev\.en\.gz$/.test(urlPath(after[0].url)) && p.errors().length === 0,
+    add('⑩ 英文按需只新增 en 块', after.length === 1 && /nev\.en\.json$/.test(urlPath(after[0].url)) && p.errors().length === 0,
       after.map(x => urlPath(x.url)).join(' , ') + '；' + sumBytes(after) + ' B');
   }
   /* ⑩-b 方案A（2026-12-15）：英文冷开只请求 1 个英文数据块，不请求 zh 块 */
@@ -299,9 +299,9 @@ try {
     await p.waitFor('document.documentElement.lang === "en" && !!document.querySelector("#topicView .card")', WAIT, '英文冷开列表');
     const h = await getHits();
     const names = h.map(x => relName(x.url)).sort();
-    const want = ['/', 'data/nev.manifest.json', 'data/nev.en.gz'].sort();
+    const want = ['/', 'data/nev.manifest.json', 'data/nev.en.json'].sort();
     const zh = h.filter(x => /\.zh\./.test(urlPath(x.url))).length;
-    const en = h.filter(x => /\.en\.gz$/.test(urlPath(x.url))).length;
+    const en = h.filter(x => /\.en(\.t\d+)?\.json$/.test(urlPath(x.url))).length;
     add('⑩-b 英文冷开只请求 1 个英文数据块（0 个 zh 块）', JSON.stringify(names) === JSON.stringify(want) && en === 1 && zh === 0 && p.errors().length === 0,
       names.join(' , ') + '；英文块 ' + en + '；zh 块 ' + zh + '；' + sumBytes(h) + ' B（冷开首屏）');
   }
@@ -313,7 +313,7 @@ try {
     const entries = await p.count('.cl-entry');
     const h = await getHits();
     const logs = h.filter(x => /changelog\.zh\.json$/.test(urlPath(x.url)));
-    const chunks = h.filter(x => /\.gz$/.test(urlPath(x.url)));
+    const chunks = h.filter(x => /\/data\/(?!changelog)[^/]+\.(zh|en)(\.t\d+)?\.json$/.test(urlPath(x.url)));
     add('⑪ 更新日志 ' + LOG_ENTRIES + ' 条且只拉中文日志文件', entries === LOG_ENTRIES && logs.length === 1 && chunks.length === 0,
       entries + ' 条；日志 ' + logs.length + '；块 ' + chunks.length + '；' + sumBytes(h) + ' B');
   }
