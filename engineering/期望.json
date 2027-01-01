@@ -34,7 +34,7 @@
         "en": 166
       }
     },
-    "changelogEntries": 244,
+    "changelogEntries": 245,
     "changelogLatest": "2027-01-01",
     "techReq": {
       "zhTerms": 924,
@@ -54,14 +54,14 @@
     }
   },
   "offline": {
-    "bytes": 28570222,
-    "sha256": "9320F03372170A856147B2EE7556EDD10A961D85902FC97EC034EB815F2CB5D6"
+    "bytes": 28570429,
+    "sha256": "11B7DE163E08FCCC6E52D3B36D83515E227B4178615DD0D4CD9D9A72366CB1AE"
   },
   "online": {
     "files": 31,
-    "bytes": 45786746,
+    "bytes": 45786953,
     "indexBytes": 787950,
     "indexSha256": "01512E98C9C128A86C7B95833A6D157ECFF4764A2EBAE36C1C8B59B0639DC7B9",
-    "dataSha256": "CE00295C4AD4B0C3B790E3C5B06267B4FCB88A2F1957E374E4B1AC5CFD3FCFC4"
+    "dataSha256": "9ACEA583FD83E7C5BEFC8FF96FE55CAB44F9810606DB7C5369F5CFBF10F57EB3"
   }
 }
