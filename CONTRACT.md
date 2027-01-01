@@ -92,7 +92,7 @@
 - **只影响线上目录版**：`dist-online/index.html` ＋ `dist-online/data/*`；**自用单文件产物不写本节任何字段**，v2 契约与加载路径完全不变。
 - **壳字段**：`ATLAS_LIBRARY.build = { mode:'split', sourceSha, sourceBytes }`；每部 `__manifest` 指向 `data/<id>.manifest.json`；每部 `__chunks = { zh:[…], en:[…] }`；顶层 `__changelog = { zh }`（2026-12-20 双语收缩：更新日志仅中文，不再生成 `changelog.en.json`）。壳内**不得**再含 `KB_TERMS` / `KB_TERMS_EN` / `KB_INDEX` / `KB_INDEX_EN` / `CHANGELOG` / `CHANGELOG_EN`。
 - **清单文件**：`data/<id>.manifest.json` ＝ `{ KB_TERMS, KB_TERMS_EN, KB_INDEX, KB_INDEX_EN, __chunks }`，字段语义同 §二；进入该部前按需 fetch 并合并。
-- **数据块**：`data/<id>.<lang>[.<topic>].txt`。每块元数据 `{ url, base, chars, bytes, cards:[起,止] }`，`cards` 为覆盖的清单下标闭区间（mat 按主题多块，其余部单块），引擎按 `local = off - base` 切片。**中文块**（口径不变）：内容为 v2 数据岛对应段落的**原样子串**（UTF-8 写出，不做任何重排）；`KB_INDEX.off` 为岛内全局偏移，`base` 为该段在岛内的全局起始偏移（JS 字符串下标）。**拆包版英文块（方案 A，2026-12-15；2026-12-20 双语收缩）**：内容为构建期对（中文底卡 + 裁剪后的英文短字段）调用 `mergeTerm(zh原卡, en原卡)` 的 JSON 可序列化结果（逐张 `JSON.stringify` 后首尾相接），长文/技术要求取中文底卡且带 `nameZh`；`KB_INDEX_EN` 与 `__chunks.en[].base` 是该部英文独立从 0 起算的合并后字符流（mat 按主题连续），`off` 为流内偏移、`len` 为字符数。中英两套索引相互独立。**单文件版仍中英原卡、英文态运行时 `mergeTerm` 合并**（英文数据岛已裁剪）；`#debug` 的 `need.all` 仍按需读中英全量。
+- **数据块**：`data/<id>.<lang>[.<topic>].txt.gz`（2027-01-01 起构建期 gzip，不留未压缩双份）。元数据 `{ url, base, chars, bytes, gzBytes, cards:[起,止], sha256 }`，`sha256` 为解压后原始字节摘要，构建与校验按它核对。页面经 `DecompressionStream` 解压；启动能力检测，不支持则提示升级并停止加载
 - **完整性**：中文块构建期逐部逐字拼回必须与数据岛对应段**逐字符一致**（原口径）；英文块须逐卡 `JSON.parse` 后与 `JSON.parse(JSON.stringify(mergeTerm(zh原卡, en原卡)))` 深相等（`jsonCard` 归一，JSON 值模型；1559/1559，英文原卡已按白名单裁剪）并核对 `chars/bytes`。运行时只校验 `bytes`（SHA256 留在构建期检查）。
 - **合并规则唯一来源（方案 A，2026-12-15；双语收缩 2026-12-20）**：`templates/词条图鉴模板.html` 的 `/* @@KB-MERGE-BEGIN@@ */ … /* @@KB-MERGE-END@@ */` 标记块（`TV_TEXT_KEYS`／`contractEnTerm`／`mergeTerm` 等）；`engineering/lib-merge.mjs` 从母版读该块供构建、校验与线上校验共用。英文白名单与回退规则只改母版该块。
 - **平台上限**：文件数 ≤99、总量 ≤50 MiB（Trae StaticWeb，截至 2026-12-11）；任一项超限即构建失败。
@@ -129,6 +129,8 @@
 - **2027-01-01（T41 体验补齐）**：首屏骨架、图片占位与失败重试、空态与自检失败入口、对比框（≤4、URL 可分享、刷新保留）、窄屏筛选抽屉与 ≥44px 热区、Esc 清筛选、复制文案与 aria-label 统一；回归新增 X 组 32 条；**字段契约与卡片正文零改动**。
 
 - **2027-01-01 · T44-A 返修**。五部图鉴的线上构建改从源日志汇总，避免干净副本丢失全部条目。壳、数据读取、英文合并和校验共用母版选择规则，避免指定 `JC_TEMPLATE` 时混用默认母版。产物字段不变。
+
+- **2026-12-31（T46）数据块改 `.gz`＋落点块预取**：24 块构建期 gzip（`.txt`→`.txt.gz`，不留双份），元数据增 `gzBytes` 与解压后 `sha256`；页面 `DecompressionStream` 解压，能力检测不通过则提示升级。总览页点进某部时与清单并行预取该部落点块；载入提示改为带进度的占位。
 
 ## 五、产物契约
 
