@@ -113,13 +113,13 @@ function dailySteps(tier, atlases) {
   }
   if (tier === 'content') {
     const list = [['engineering/收尾.mjs', '--quick']];
-    const targets = atlases.length ? [...atlases] : ['nev']; // 全局内容改动（清单/日志）：用默认图鉴 nev 做排版冒烟
-    if (!atlases.length) list.push(['engineering/期望.mjs', '--check']);
+    /* 单卡/单部改动只查所属图鉴；全局内容改动（清单、日志）没有单一所属部，用默认图鉴 nev 做排版冒烟 */
+    const targets = atlases.length ? [...atlases] : ['nev'];
     for (const id of targets) {
       list.push(['engineering/体检.mjs', '--quick', '--atlas=' + id]);
       list.push(['engineering/体检.mjs', '--quick', '--atlas=' + id, '--lang=en']);
     }
-    if (atlases.length) list.push(['engineering/期望.mjs', '--check']);
+    list.push(['engineering/期望.mjs', '--check']);
     return list;
   }
   /* 引擎档：本次改动涉及的产物与规则（收尾 --quick 含拼合×2＋线上构建＋线上校验；
