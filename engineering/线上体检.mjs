@@ -3,6 +3,8 @@
    用法：
      node engineering/线上体检.mjs                  # A+B+C 全跑
      node engineering/线上体检.mjs --group=A        # 只跑某一组（A / B / C）
+     node engineering/线上体检.mjs --profile=daily  # 日常档：不含 B9 慢网与 C13 全量计时（T44-C）
+     node engineering/线上体检.mjs --profile=release # 发版档（缺省）：含 B9 / C13
      node engineering/线上体检.mjs --only=A5,B9     # 只跑指定条目
      node engineering/线上体检.mjs --out=<json>     # 结果落盘（默认只打印）
      node engineering/线上体检.mjs --tmp=<目录>     # 临时区（默认 项目内 tmp/）
@@ -18,7 +20,9 @@ import zlib from 'node:zlib';
 import { spawn, spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { isAppleDouble } from './lib-fs.mjs';
-import { snapshot, onlineFacts, offlineFacts } from './期望.mjs';
+import { snapshot, onlineFacts, offlineFacts, parseAtlasLibraryVar } from './期望.mjs';
+import { loadAtlasLibrary, compactAtlasLibrary } from './lib-atlas.mjs';
+import { buildChangelog } from './汇总日志.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const ONLINE = path.join(ROOT, 'dist-online');
@@ -27,14 +31,29 @@ const args = process.argv.slice(2);
 const argOf = (k) => { const h = args.find(a => a.startsWith('--' + k + '=')); return h ? h.slice(k.length + 3) : ''; };
 const GROUP = (argOf('group') || 'all').toUpperCase();
 const ONLY = new Set(argOf('only') ? argOf('only').split(',').map(s => s.trim().toUpperCase()).filter(Boolean) : []);
+/* T44-C：慢网对照（B9）与收尾全量计时（C13）只在发版档；日常档默认跳过这两条 */
+const PROFILE = (argOf('profile') || 'release').toLowerCase();
+if (PROFILE !== 'daily' && PROFILE !== 'release') {
+  console.log('✗ 无效 --profile：' + PROFILE + '（只接受 daily 或 release）');
+  process.exit(1);
+}
+const RELEASE_ONLY = new Set(['B9', 'C13']);
+if (PROFILE === 'daily' && [...ONLY].some(id => RELEASE_ONLY.has(id))) {
+  console.log('✗ --profile=daily 不含 ' + [...ONLY].filter(id => RELEASE_ONLY.has(id)).join('/') + '（慢网与全量计时只留发版档）：去掉 --profile=daily 重跑。');
+  process.exit(1);
+}
 const OUT = argOf('out') || '';
 const TMP = argOf('tmp') || path.join(ROOT, 'tmp');
 const CHROME = argOf('chrome') || process.env.JC_CHROME || '';
 const WAIT = 30000;
 const DESKTOP = { width: 1440, height: 900, deviceScaleFactor: 1, mobile: false, screenWidth: 1440, screenHeight: 900 };
 const sleep = (ms) => new Promise(r => setTimeout(r, ms));
-const want = (id) => (ONLY.size ? ONLY.has(id) : (GROUP === 'ALL' || GROUP === id[0]));
+const want = (id) => {
+  if (PROFILE === 'daily' && RELEASE_ONLY.has(id)) return false;
+  return ONLY.size ? ONLY.has(id) : (GROUP === 'ALL' || GROUP === id[0]);
+};
 const sha256 = (buf) => crypto.createHash('sha256').update(buf).digest('hex');
+const fmtNum = (n) => Number(n).toLocaleString('en-US');
 
 /* ---------- 1. 静态服务（记录每个请求的 URL 与字节） ---------- */
 let hits = [];
@@ -1111,7 +1130,35 @@ function copyDir(src, dst) {
     if (e.isDirectory()) copyDir(s, d); else fs.copyFileSync(s, d);
   }
 }
+/* T44-C 去重：C13 的内置全量收尾改为复用 ——
+   先算当前内容模型的数据岛摘要；与产物壳 build.sourceSha 一致、且线上产物指纹仍与期望一致时，
+   只校指纹、不重建（秒级）；不一致才落到隔离副本重建实测（原逻辑，发版档兜底）。 */
 function c13(browserFile) {
+  let srcSha = '', srcBytes = 0, digestErr = '';
+  try {
+    const srcLibrary = loadAtlasLibrary(path.join(ROOT, 'content'), { changelog: buildChangelog() });
+    const { island } = compactAtlasLibrary(srcLibrary);
+    srcBytes = Buffer.byteLength(island, 'utf8');
+    srcSha = sha256(Buffer.from(island, 'utf8')).toUpperCase();
+  } catch (e) { digestErr = e.message; }
+  let shellBuild = null, shellErr = '';
+  try {
+    shellBuild = parseAtlasLibraryVar(fs.readFileSync(path.join(ONLINE, 'index.html'), 'utf8')).build || null;
+  } catch (e) { shellErr = e.message; }
+  const onNow = onlineFacts(ONLINE);
+  const fpOk = onNow.files === EXPECT.onlineFiles && onNow.bytes === EXPECT.onlineBytes
+    && onNow.indexSha256 === snapshot.online.indexSha256 && onNow.dataSha256 === snapshot.online.dataSha256;
+  const sameDigest = !!srcSha && !!shellBuild && shellBuild.sourceSha === srcSha && shellBuild.sourceBytes === srcBytes;
+  if (sameDigest && fpOk) {
+    add('C13', '双产物维护成本：收尾全量／--quick 实测耗时', 'PASS',
+      '复用（不重建）：内容数据岛摘要 ' + srcSha.slice(0, 16) + '…（' + fmtNum(srcBytes) + ' B）＝壳 build.sourceSha，'
+      + '只校指纹；线上产物 ' + onNow.files + ' 文件／' + fmtNum(onNow.bytes) + ' B／入口 SHA8 ' + onNow.indexSha256.slice(0, 8)
+      + '／data SHA8 ' + onNow.dataSha256.slice(0, 8) + ' 与期望一致；未复制副本、未重跑 收尾 全量/--quick。'
+      + '口径：T44-C 复用判据=数据岛摘要与 build.sourceSha 一致 → 只校指纹不重建；不一致才重建');
+    raw.C13 = { mode: 'reuse', sourceSha: srcSha, sourceBytes: srcBytes, build: shellBuild, online: onNow };
+    return;
+  }
+  console.log('C13 复用未命中（' + (digestErr ? '源摘要失败：' + digestErr : shellErr ? '壳解析失败：' + shellErr : !sameDigest ? '数据岛摘要与 build.sourceSha 不一致' : '线上指纹与期望不一致') + '），落到隔离副本重建实测');
   const work = path.join(TMP, '收尾计时');
   fs.rmSync(work, { recursive: true, force: true });
   fs.mkdirSync(work, { recursive: true });
@@ -1149,13 +1196,13 @@ function c13(browserFile) {
   const ok = Object.values(steps).every(s => s.code === 0) && singleMatch && onlineFiles === EXPECT.onlineFiles;
   const added = steps['线上构建.mjs'].ms + steps['线上校验.mjs'].ms;
   add('C13', '双产物维护成本：收尾全量／--quick 实测耗时', ok ? 'PASS' : 'FAIL',
-    '隔离副本实测（' + work + '）：' + Object.entries(steps).map(([k, v]) => k + ' ' + (v.ms / 1000).toFixed(1) + ' s（退出码 ' + v.code + '）').join('；')
+    '重建模式（数据岛摘要与 build.sourceSha 不一致）隔离副本实测（' + work + '）：' + Object.entries(steps).map(([k, v]) => k + ' ' + (v.ms / 1000).toFixed(1) + ' s（退出码 ' + v.code + '）').join('；')
     + '；T23 之前收尾＝汇总日志＋拼合×2＋校验 --strict，本版多出「线上构建＋线上校验」＝' + (added / 1000).toFixed(1) + ' s'
     + (HAS_SINGLE
       ? '；副本重拼产物与现役 dist 逐字节一致＝' + singleMatch + '（' + shaCopy.slice(0, 8).toUpperCase() + '）'
       : '；现役 dist/ 不存在，改与期望 offline SHA 比对一致＝' + singleMatch + '（' + shaCopy.slice(0, 8).toUpperCase() + '）')
     + '；副本 dist-online＝' + onlineFiles + ' 文件／' + onlineBytes + ' B');
-  raw.C13 = { steps, shaCopy, shaReal, onlineFiles, onlineBytes, work };
+  raw.C13 = { mode: 'rebuild', steps, shaCopy, shaReal, onlineFiles, onlineBytes, work };
   fs.rmSync(work, { recursive: true, force: true });
 }
 
@@ -1270,7 +1317,7 @@ if (!fs.existsSync(path.join(ONLINE, 'index.html'))) {
 const HAS_SINGLE = fs.existsSync(SINGLE);
 fs.mkdirSync(TMP, { recursive: true });
 console.log('=== 线上体检（T24）===');
-console.log('浏览器：' + browserFile + '｜临时区：' + TMP + '｜范围：' + (ONLY.size ? [...ONLY].join(',') : GROUP));
+console.log('浏览器：' + browserFile + '｜临时区：' + TMP + '｜范围：' + (ONLY.size ? [...ONLY].join(',') : GROUP) + '｜档位：' + PROFILE);
 
 raw.productsBefore = checkProducts('进场');
 if (want('A1')) await guard('A1', '收藏视图', () => withBrowser(a1));
