@@ -4661,32 +4661,12 @@ function kbProgPaint(force){
   if (kbProgBar && !ind) kbProgBar.style.transform = 'scaleX(' + (pct / 100) + ')';
   if (kbProgTxt) kbProgTxt.textContent = ind ? '正在载入…' : '正在载入… ' + pct + '%';
 }
-/* 载入占位：show=true 时插到 #topicView 之前（主区内容保持可见）；false 时移除 */
+/* 2027-01-02：载入提示恢复为 v1.13.1 的原始形态——顶部居中的黑色胶囊（kbHint 渲染），不再自绘弹窗 */
 function kbLoading(show){
-  if (!show){
-    if (kbProgEl && kbProgEl.parentNode) kbProgEl.parentNode.removeChild(kbProgEl);
-    kbProgEl = null; kbProgBar = null; kbProgTxt = null;
-    /* 选部是「清单 → 闸门」两段：同一任务里马上又有新的载入（交接），进度账要留着、百分比才不回落；
-       真的收场了（没有新占位）才在微任务里清账。 */
-    var stamp = ++kbProgClearSeq;
-    Promise.resolve().then(function(){ if (stamp === kbProgClearSeq && !kbProgEl) kbProgJobs = {}; });
-    return;
-  }
-  if (kbProgEl) return;
-  var host = document.getElementById('mainArea');
-  if (!host) return;
-  kbProgEl = document.createElement('div');
-  kbProgEl.id = 'kbLoadProg';
-  kbProgEl.className = 'kb-load';
-  kbProgEl.setAttribute('role', 'status');
-  kbProgEl.innerHTML = '<div class="kb-load-bar"><i></i></div><div class="kb-load-txt">正在载入…</div>';
-  kbProgBar = kbProgEl.querySelector('.kb-load-bar i');
-  kbProgTxt = kbProgEl.querySelector('.kb-load-txt');
-  var anchor = document.getElementById('topicView');
-  if (anchor && anchor.parentNode === host) host.insertBefore(kbProgEl, anchor);
-  else host.appendChild(kbProgEl);
-  kbProgLast = 0;
-  kbProgPaint(true);
+  if (show){ kbHint(true, '正在载入…'); return; }
+  kbHint(false);
+  if (kbProgEl && kbProgEl.parentNode) kbProgEl.parentNode.removeChild(kbProgEl);
+  kbProgEl = null; kbProgBar = null; kbProgTxt = null; kbProgJobs = {};
 }
 /* 读响应体并按字节回报进度。
    没有占位在屏（首页 / 收藏 / 无进度条的场景）时直接整包读，不为进度付流式开销；
