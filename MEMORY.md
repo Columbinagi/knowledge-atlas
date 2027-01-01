@@ -1066,4 +1066,4 @@ T44 三段合入 main 后打附注 tag v1.13.1（提交 5b039c9），补一条�
 
 ## 288. v1.13.3 上线（2027-01-02）
 
-部署 dep_6b37d1b460dc29069cdd004a，站点 37p36q6gadr3oarrr5i 未变；入口 798,536 B／SHA8 D84AE809 与本地逐字节一致，随机块 data/craft.en.json 884,660 B 一致；线上 v1.13.3，回滚点 v1.13.1（dep_6b379aa93168a30370fa66de）。v1.13.2 因平台预检拒 .gz（嵌套归档 >3）未上线，tag 保留未移动；数据块改为  承载 gzip 后通过。publish/README.md 仍停在 v1.11.0，未动。
+部署 dep_6b37d1b460dc29069cdd004a，站点 37p36q6gadr3oarrr5i 未变；入口 798,536 B／SHA8 D84AE809 与本地逐字节一致，随机块 data/craft.en.json 884,660 B 一致；线上 v1.13.3，回滚点 v1.13.1（dep_6b379aa93168a30370fa66de）。v1.13.2 因平台预检拒 .gz（嵌套归档 >3）未上线，tag 保留未移动；数据块改为 .json 承载 gzip 后通过。publish/README.md 仍停在 v1.11.0，未动。
