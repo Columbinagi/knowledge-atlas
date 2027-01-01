@@ -455,7 +455,14 @@ function main() {
   if (!checkArg && !isUpdate) { printFacts(); return; }
 
   if (checkArg) {
-    const facts = currentFacts({ target });
+    let facts;
+    try {
+      facts = currentFacts({ target });
+    } catch (e) {
+      /* T44-C：缺产物时给可读的红字与退出码 1，不抛栈（反例测试要的是「报红」而不是崩溃） */
+      console.log('✗ 期望表核对中止：' + e.message);
+      process.exit(1);
+    }
     const d = diffFacts(facts, target);
     const scope = target ? '（shared＋' + target + '）' : '（shared＋offline＋online）';
     if (!d.length) { console.log('✓ 期望表与当前产物/内容一致' + scope); return; }

@@ -25,6 +25,7 @@
    红线：只读判断；--run 只按序调用既有脚本，不改任何产物逻辑；零依赖。
    ============================================================ */
 import path from 'node:path';
+import fs from 'node:fs';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
@@ -167,6 +168,23 @@ if (!paths.length && !RELEASE) {
   process.exit(0);
 }
 
+/* 发版档前置：双产物齐备（T44-C）——发版检查的是「已放行的那两份产物」，
+   缺一份就无从验收，直接报红退出非零；不靠 收尾 自愈绕过（收尾会重建，等于没查）。 */
+function releaseProductErrors() {
+  const errs = [];
+  const distDir = path.join(ROOT, 'dist');
+  if (!fs.existsSync(distDir)) errs.push('缺少离线产物目录：dist/（先跑 node engineering/拼合.mjs）');
+  else {
+    const htmls = fs.readdirSync(distDir).filter(f => /\.html$/i.test(f) && !f.startsWith('._'));
+    if (htmls.length !== 1) errs.push('dist/ 下应恰有 1 个 .html 产物，实际 ' + htmls.length + ' 个');
+  }
+  const onDir = path.join(ROOT, 'dist-online');
+  if (!fs.existsSync(path.join(onDir, 'index.html')) || !fs.existsSync(path.join(onDir, 'data'))) {
+    errs.push('缺少线上目录版产物：dist-online/（先跑 node engineering/线上构建.mjs）');
+  }
+  return errs;
+}
+
 let tier = '';
 let atlases = [];
 let steps = [];
@@ -199,6 +217,15 @@ if (RELEASE) {
 
 console.log('\n应跑闸门（' + MODE_NAME[MODE] + '，串行' + (steps.length ? ' ' + steps.length + ' 步' : '') + '）：');
 for (const [script, ...args] of steps) console.log('  node ' + [script, ...args].join(' '));
+if (RELEASE) {
+  const pre = releaseProductErrors();
+  if (pre.length) {
+    console.log('\n✗ 发版档前置检查失败（退出码 1）：');
+    for (const e of pre) console.log('  - ' + e);
+    process.exit(1);
+  }
+  console.log('  前置：双产物齐备（dist/ 与 dist-online/ 均在位）');
+}
 if (!RUN) { if (DRY) console.log('\n--dry：只列步骤，未执行。'); process.exit(0); }
 
 console.log('');
