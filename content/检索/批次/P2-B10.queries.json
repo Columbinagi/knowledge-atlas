@@ -1,0 +1,1202 @@
+[
+  {
+    "q": "防弹陶瓷板为什么还要在背面贴一层纤维层",
+    "expect": [
+      "mat-ballistic-plate"
+    ]
+  },
+  {
+    "q": "单兵防护插板选多曲面还是平板更贴合身体",
+    "expect": [
+      "mat-ballistic-plate"
+    ]
+  },
+  {
+    "q": "防弹陶瓷板被步枪弹打中后为什么背面会鼓包",
+    "expect": [
+      "mat-ballistic-plate"
+    ]
+  },
+  {
+    "q": "网格布贴在保温板抹面砂浆里起什么作用",
+    "expect": [
+      "mat-fiberglass-mesh"
+    ]
+  },
+  {
+    "q": "耐碱网格布为什么能抵住水泥砂浆的碱性侵蚀",
+    "expect": [
+      "mat-fiberglass-mesh"
+    ]
+  },
+  {
+    "q": "外墙保温抹面层网格布搭接宽度留多少才不裂",
+    "expect": [
+      "mat-fiberglass-mesh"
+    ]
+  },
+  {
+    "q": "拉挤型材的纤维为什么全都顺着长度方向排",
+    "expect": [
+      "mat-pultrusion"
+    ]
+  },
+  {
+    "q": "拉挤玻璃钢做化工平台护栏要留意哪些缺点",
+    "expect": [
+      "mat-pultrusion"
+    ]
+  },
+  {
+    "q": "pultrusion 工艺牵引太快会让型材出现什么缺陷",
+    "expect": [
+      "mat-pultrusion"
+    ]
+  },
+  {
+    "q": "复材边框装在屋顶光伏板上为什么不用接地",
+    "expect": [
+      "mat-pv-frame"
+    ]
+  },
+  {
+    "q": "玻纤边框在盐雾很重的海上电站为什么更耐用",
+    "expect": [
+      "mat-pv-frame"
+    ]
+  },
+  {
+    "q": "光伏复合材料边框的卡槽截面是怎么拉挤出来的",
+    "expect": [
+      "mat-pv-frame"
+    ]
+  },
+  {
+    "q": "玻纤毡热塑板加热后冲压成汽车底护板的原理",
+    "expect": [
+      "mat-gmt"
+    ]
+  },
+  {
+    "q": "GMT 片材和热固性片材比为什么能回收再成型",
+    "expect": [
+      "mat-gmt"
+    ]
+  },
+  {
+    "q": "玻纤增强 PP 片材做电池壳体护板耐温够不够",
+    "expect": [
+      "mat-gmt"
+    ]
+  },
+  {
+    "q": "长纤维增强热塑材料注塑后纤维保留多长才够用",
+    "expect": [
+      "mat-lft"
+    ]
+  },
+  {
+    "q": "LFT-G 粒料和短纤粒料在汽车结构件上怎么选",
+    "expect": [
+      "mat-lft"
+    ]
+  },
+  {
+    "q": "LFT-D 在线配混为什么省掉半成品运输环节",
+    "expect": [
+      "mat-lft"
+    ]
+  },
+  {
+    "q": "合成绝缘子为什么在重污秽输电区段更受欢迎",
+    "expect": [
+      "mat-composite-insulator"
+    ]
+  },
+  {
+    "q": "硅橡胶绝缘子表面的伞裙下雨天为什么能自洁",
+    "expect": [
+      "mat-composite-insulator"
+    ]
+  },
+  {
+    "q": "芯棒伞裙绝缘子端部密封一旦进水会怎样失效",
+    "expect": [
+      "mat-composite-insulator"
+    ]
+  },
+  {
+    "q": "玻璃钢筋放在海工码头混凝土里为什么不怕氯盐",
+    "expect": [
+      "mat-gfrp-rebar"
+    ]
+  },
+  {
+    "q": "纤维筋的弹性模量比普通钢筋低会影响裂缝吗",
+    "expect": [
+      "mat-gfrp-rebar"
+    ]
+  },
+  {
+    "q": "FRP 筋能不能像钢筋一样现场弯折加工",
+    "expect": [
+      "mat-gfrp-rebar"
+    ]
+  },
+  {
+    "q": "玻璃钢管道内壁为什么能做到比钢管更光滑",
+    "expect": [
+      "mat-frp-pipe"
+    ]
+  },
+  {
+    "q": "缠绕玻璃钢管的内衬层和结构层各起什么作用",
+    "expect": [
+      "mat-frp-pipe"
+    ]
+  },
+  {
+    "q": "GRP 管大口径埋地排污时怎么防止接口渗漏",
+    "expect": [
+      "mat-frp-pipe"
+    ]
+  },
+  {
+    "q": "轻木芯材夹在风电叶片腹板里为什么抗剪",
+    "expect": [
+      "mat-balsa-core"
+    ]
+  },
+  {
+    "q": "巴尔沙木做帆船夹层芯材比泡沫便宜但怕什么",
+    "expect": [
+      "mat-balsa-core"
+    ]
+  },
+  {
+    "q": "端纹轻木芯为什么要沿生长方向切块再拼板",
+    "expect": [
+      "mat-balsa-core"
+    ]
+  },
+  {
+    "q": "SiC 纤维编成布做陶瓷基复材为什么能耐高温",
+    "expect": [
+      "mat-sic-fiber"
+    ]
+  },
+  {
+    "q": "连续碳化硅纤维用在航空发动机燃烧室衬套好在哪里",
+    "expect": [
+      "mat-sic-fiber"
+    ]
+  },
+  {
+    "q": "先驱体转化 SiC 纤维的工艺关键控制哪些参数",
+    "expect": [
+      "mat-sic-fiber"
+    ]
+  },
+  {
+    "q": "混杂复材怎么按位置分配碳纤和玻纤的铺层",
+    "expect": [
+      "mat-hybrid-composite"
+    ]
+  },
+  {
+    "q": "碳玻混杂层板为什么能把热膨胀做到接近零",
+    "expect": [
+      "mat-hybrid-composite"
+    ]
+  },
+  {
+    "q": "interply hybrid 铺层设计主要调哪几个参数",
+    "expect": [
+      "mat-hybrid-composite"
+    ]
+  },
+  {
+    "q": "瓦楞纸箱板靠中间波纹芯纸怎么撑起抗压强度",
+    "expect": [
+      "mat-corrugated-board"
+    ]
+  },
+  {
+    "q": "楞纸板分单瓦双瓦三瓦分别适合多重的货物",
+    "expect": [
+      "mat-corrugated-board"
+    ]
+  },
+  {
+    "q": "瓦通纸受潮后为什么抗压强度掉得特别快",
+    "expect": [
+      "mat-corrugated-board"
+    ]
+  },
+  {
+    "q": "纤维金属层压板为什么能让裂纹在铝层里停住",
+    "expect": [
+      "mat-fml"
+    ]
+  },
+  {
+    "q": "GLARE 层板为什么适合做飞机机身蒙皮",
+    "expect": [
+      "mat-fml"
+    ]
+  },
+  {
+    "q": "超混杂层板把铝箔和纤维交替叠起来有什么好处",
+    "expect": [
+      "mat-fml"
+    ]
+  },
+  {
+    "q": "ARALL 层板适合承受拉伸疲劳还是冲击载荷",
+    "expect": [
+      "mat-fml"
+    ]
+  },
+  {
+    "q": "砂轮片用久了为什么能自己露出新的磨粒刃口",
+    "expect": [
+      "mat-grinding-wheel"
+    ]
+  },
+  {
+    "q": "树脂砂轮磨淬硬钢时发糊粘铁屑是什么原因",
+    "expect": [
+      "mat-grinding-wheel"
+    ]
+  },
+  {
+    "q": "CBN 砂轮磨硬质合金和普通砂轮比谁更耐用",
+    "expect": [
+      "mat-grinding-wheel"
+    ]
+  },
+  {
+    "q": "铝蜂窝复合板的面板和蜂窝芯各自承担什么力",
+    "expect": [
+      "mat-alu-honeycomb-panel"
+    ]
+  },
+  {
+    "q": "蜂窝铝板做轨道交通内装为什么能防火又平整",
+    "expect": [
+      "mat-alu-honeycomb-panel"
+    ]
+  },
+  {
+    "q": "金属蜂窝板用在高楼幕墙大板面上会不会鼓包",
+    "expect": [
+      "mat-alu-honeycomb-panel"
+    ]
+  },
+  {
+    "q": "爆炸焊接复合板两片金属是怎么在瞬间焊合的",
+    "expect": [
+      "mat-clad-plate"
+    ]
+  },
+  {
+    "q": "钛钢复合板用在石化压力容器里薄钛层够耐腐吗",
+    "expect": [
+      "mat-clad-plate"
+    ]
+  },
+  {
+    "q": "双金属复合板的结合界面为什么呈波浪状",
+    "expect": [
+      "mat-clad-plate"
+    ]
+  },
+  {
+    "q": "SFRC 掺多少体积的短钢纤维才不会结团",
+    "expect": [
+      "mat-sfrc"
+    ]
+  },
+  {
+    "q": "纤维混凝土用在隧道喷射衬砌里主要提升哪项性能",
+    "expect": [
+      "mat-sfrc"
+    ]
+  },
+  {
+    "q": "钢纤维增强混凝土抗压提高有限为什么还能抗裂",
+    "expect": [
+      "mat-sfrc"
+    ]
+  },
+  {
+    "q": "玻璃纤维增强水泥能做多薄的幕墙曲面装饰构件",
+    "expect": [
+      "mat-grc"
+    ]
+  },
+  {
+    "q": "GRC 构件在园林里为什么必须用含锆的耐碱纤维",
+    "expect": [
+      "mat-grc"
+    ]
+  },
+  {
+    "q": "耐碱玻纤水泥板做声屏障长期日晒雨淋会粉化吗",
+    "expect": [
+      "mat-grc"
+    ]
+  },
+  {
+    "q": "碳纤维布贴在混凝土梁底为什么能提高抗弯承载力",
+    "expect": [
+      "mat-cfrp-sheet"
+    ]
+  },
+  {
+    "q": "CFRP 加固片材用在老厂房补强时施工要注意什么",
+    "expect": [
+      "mat-cfrp-sheet"
+    ]
+  },
+  {
+    "q": "结构加固碳布包裹柱子能提高抗震延性吗",
+    "expect": [
+      "mat-cfrp-sheet"
+    ]
+  },
+  {
+    "q": "土工加筋格栅铺在软基路堤底部怎么锁住碎石",
+    "expect": [
+      "mat-geogrid"
+    ]
+  },
+  {
+    "q": "玻纤格栅铺在旧路面加铺层里能防反射裂缝吗",
+    "expect": [
+      "mat-geogrid"
+    ]
+  },
+  {
+    "q": "单向塑料格栅在加筋土挡墙里靠什么承担拉力",
+    "expect": [
+      "mat-geogrid"
+    ]
+  },
+  {
+    "q": "双向格栅在软土路基底垫层里怎么铺才有效",
+    "expect": [
+      "mat-geogrid"
+    ]
+  },
+  {
+    "q": "张拉膜材靠预张力撑出曲面屋顶会不会很怕风",
+    "expect": [
+      "mat-membrane-fabric"
+    ]
+  },
+  {
+    "q": "涂层膜材的基布和涂层分别承担拉力还是防水",
+    "expect": [
+      "mat-membrane-fabric"
+    ]
+  },
+  {
+    "q": "PTFE 膜做体育场屋面为什么自洁又难燃",
+    "expect": [
+      "mat-membrane-fabric"
+    ]
+  },
+  {
+    "q": "酚醛层压板做电气绝缘件为什么耐热又不熔",
+    "expect": [
+      "mat-phenolic-laminate"
+    ]
+  },
+  {
+    "q": "胶木板机加工做治具垫板时层间容易崩边吗",
+    "expect": [
+      "mat-phenolic-laminate"
+    ]
+  },
+  {
+    "q": "酚醛层压塑料的面内强度和层间强度差多少",
+    "expect": [
+      "mat-phenolic-laminate"
+    ]
+  },
+  {
+    "q": "PAP 管中间的铝层为什么能让管子弯曲后定形",
+    "expect": [
+      "mat-alu-plastic-pipe"
+    ]
+  },
+  {
+    "q": "对接焊铝塑管做采暖支管能阻住氧气渗入吗",
+    "expect": [
+      "mat-alu-plastic-pipe"
+    ]
+  },
+  {
+    "q": "铝塑复合压力管的五层结构里胶层起什么作用",
+    "expect": [
+      "mat-alu-plastic-pipe"
+    ]
+  },
+  {
+    "q": "陶瓷复合衬板贴在输煤弯头内壁为什么能耐磨",
+    "expect": [
+      "mat-ceramic-lining"
+    ]
+  },
+  {
+    "q": "耐磨陶瓷贴片用胶粘还是焊接固定在钢板上",
+    "expect": [
+      "mat-ceramic-lining"
+    ]
+  },
+  {
+    "q": "刚玉衬板在料仓溜槽里被大块煤砸会碎吗",
+    "expect": [
+      "mat-ceramic-lining"
+    ]
+  },
+  {
+    "q": "玻璃钢格栅在电镀车间走道上为什么不怕酸碱",
+    "expect": [
+      "mat-frp-grating"
+    ]
+  },
+  {
+    "q": "模塑格栅的承重条和防滑砂面是一起成型的吗",
+    "expect": [
+      "mat-frp-grating"
+    ]
+  },
+  {
+    "q": "洗车房格栅板长期泡在洗车液里会变脆吗",
+    "expect": [
+      "mat-frp-grating"
+    ]
+  },
+  {
+    "q": "蜂窝纸芯板中间那层六角纸芯是怎么拉开成形的",
+    "expect": [
+      "mat-paper-honeycomb"
+    ]
+  },
+  {
+    "q": "纸质蜂窝板做家电包装缓冲时能扛几次跌落",
+    "expect": [
+      "mat-paper-honeycomb"
+    ]
+  },
+  {
+    "q": "缓冲蜂窝板做门芯为什么比实心门轻很多",
+    "expect": [
+      "mat-paper-honeycomb"
+    ]
+  },
+  {
+    "q": "树脂混凝土做机床床身为什么减振比铸铁好",
+    "expect": [
+      "mat-polymer-concrete"
+    ]
+  },
+  {
+    "q": "PC 聚合物混凝土在机场路面修补后多久能通车",
+    "expect": [
+      "mat-polymer-concrete"
+    ]
+  },
+  {
+    "q": "人造石混凝土用在酸洗槽基础里耐化学腐蚀吗",
+    "expect": [
+      "mat-polymer-concrete"
+    ]
+  },
+  {
+    "q": "叠层橡胶支座里夹那么多薄钢板到底起什么作用",
+    "expect": [
+      "mat-seismic-bearing"
+    ]
+  },
+  {
+    "q": "铅芯橡胶支座靠什么在地震时消耗振动能量",
+    "expect": [
+      "mat-seismic-bearing"
+    ]
+  },
+  {
+    "q": "高阻尼橡胶支座和普通叠层支座哪个位移更大",
+    "expect": [
+      "mat-seismic-bearing"
+    ]
+  },
+  {
+    "q": "多晶氧化铝纤维为什么在窑炉里高温不析晶粉化",
+    "expect": [
+      "mat-alumina-fiber"
+    ]
+  },
+  {
+    "q": "莫来石纤维做高温过滤滤材能长期耐多少度",
+    "expect": [
+      "mat-alumina-fiber"
+    ]
+  },
+  {
+    "q": "耐高温铝纤维加进摩擦材料里能提升什么性能",
+    "expect": [
+      "mat-alumina-fiber"
+    ]
+  },
+  {
+    "q": "酚醛泡沫复合风管为什么把保温和风道做成一体",
+    "expect": [
+      "mat-phenolic-duct"
+    ]
+  },
+  {
+    "q": "铝箔酚醛风管遇到火时芯材会熔滴吗",
+    "expect": [
+      "mat-phenolic-duct"
+    ]
+  },
+  {
+    "q": "超级风管拼装时法兰接口怎么防止漏风",
+    "expect": [
+      "mat-phenolic-duct"
+    ]
+  },
+  {
+    "q": "PET 泡沫夹在风电叶片腹板里为什么能和环氧共固化",
+    "expect": [
+      "mat-pet-foam-core"
+    ]
+  },
+  {
+    "q": "热塑聚酯芯材做船舶舱壁夹层能回炉重塑吗",
+    "expect": [
+      "mat-pet-foam-core"
+    ]
+  },
+  {
+    "q": "Airex T92 用在运动器材夹层里耐疲劳吗",
+    "expect": [
+      "mat-pet-foam-core"
+    ]
+  },
+  {
+    "q": "PVC 结构泡沫做船舶船体夹层为什么不怕海水泡",
+    "expect": [
+      "mat-pvc-foam-core"
+    ]
+  },
+  {
+    "q": "交联 PVC 泡沫和线型泡沫在耐温上差多少",
+    "expect": [
+      "mat-pvc-foam-core"
+    ]
+  },
+  {
+    "q": "Divinycell 芯材做风电叶片剪切腹板怎么选密度",
+    "expect": [
+      "mat-pvc-foam-core"
+    ]
+  },
+  {
+    "q": "PMI 泡沫芯材为什么能让航空预浸料高温共固化",
+    "expect": [
+      "mat-pmi-foam-core"
+    ]
+  },
+  {
+    "q": "聚甲基丙烯酰亚胺泡沫的耐温极限和蠕变怎么样",
+    "expect": [
+      "mat-pmi-foam-core"
+    ]
+  },
+  {
+    "q": "Rohacell 芯材用在卫星结构板上为什么单价高",
+    "expect": [
+      "mat-pmi-foam-core"
+    ]
+  },
+  {
+    "q": "FRP储罐装强酸时内衬层为什么比结构层更关键",
+    "expect": [
+      "mat-frp-tank"
+    ]
+  },
+  {
+    "q": "玻璃钢罐现场缠绕成型后怎么检查渗漏",
+    "expect": [
+      "mat-frp-tank"
+    ]
+  },
+  {
+    "q": "缠绕储罐的容积做大以后壁厚怎么按载荷算",
+    "expect": [
+      "mat-frp-tank"
+    ]
+  },
+  {
+    "q": "SMC 化粪池埋进村里地下为什么不会渗漏",
+    "expect": [
+      "mat-frp-septic-tank"
+    ]
+  },
+  {
+    "q": "整体化粪池做农村改厕时吊装埋设要注意什么",
+    "expect": [
+      "mat-frp-septic-tank"
+    ]
+  },
+  {
+    "q": "一体化化粪池内部为什么要分仓做厌氧发酵",
+    "expect": [
+      "mat-frp-septic-tank"
+    ]
+  },
+  {
+    "q": "SMC水箱的板块用螺栓拼起来能承受消防水压吗",
+    "expect": [
+      "mat-smc-water-tank"
+    ]
+  },
+  {
+    "q": "玻璃钢水箱用在屋顶生活水箱上会不会长藻",
+    "expect": [
+      "mat-smc-water-tank"
+    ]
+  },
+  {
+    "q": "拼装水箱现场安装时需要做槽钢基础吗",
+    "expect": [
+      "mat-smc-water-tank"
+    ]
+  },
+  {
+    "q": "FRP 烟囱排在湿法脱硫后面为什么不怕酸雾",
+    "expect": [
+      "mat-frp-stack"
+    ]
+  },
+  {
+    "q": "玻璃钢排气筒做高了以后风载荷怎么传给基础",
+    "expect": [
+      "mat-frp-stack"
+    ]
+  },
+  {
+    "q": "脱硫烟囱不用防腐涂层为什么能撑很多年",
+    "expect": [
+      "mat-frp-stack"
+    ]
+  },
+  {
+    "q": "FRP 锚杆打进含硫煤矿巷道为什么不会锈断",
+    "expect": [
+      "mat-frp-bolt"
+    ]
+  },
+  {
+    "q": "玻纤锚杆的抗拉强度比钢锚杆低还能用吗",
+    "expect": [
+      "mat-frp-bolt"
+    ]
+  },
+  {
+    "q": "复合材料锚杆表面为什么要模压出螺纹",
+    "expect": [
+      "mat-frp-bolt"
+    ]
+  },
+  {
+    "q": "玻纤板簧做成单片变截面为什么能比钢板簧轻",
+    "expect": [
+      "mat-frp-leaf-spring"
+    ]
+  },
+  {
+    "q": "复材板簧装到挂车悬架上耐疲劳寿命怎么样",
+    "expect": [
+      "mat-frp-leaf-spring"
+    ]
+  },
+  {
+    "q": "复合材料弹簧板两端的卷耳结构怎么一体成型",
+    "expect": [
+      "mat-frp-leaf-spring"
+    ]
+  },
+  {
+    "q": "SMC 井盖在市政检查井上为什么车压不响",
+    "expect": [
+      "mat-composite-manhole"
+    ]
+  },
+  {
+    "q": "复合材料井盖被偷的风险为什么比铸铁低很多",
+    "expect": [
+      "mat-composite-manhole"
+    ]
+  },
+  {
+    "q": "树脂井盖长期暴晒后会不会变脆老化",
+    "expect": [
+      "mat-composite-manhole"
+    ]
+  },
+  {
+    "q": "ACSR 导线中间钢芯和外圈铝线为什么反向绞合",
+    "expect": [
+      "mat-acsr"
+    ]
+  },
+  {
+    "q": "钢芯铝线跨越河流山谷时靠哪部分承受拉力",
+    "expect": [
+      "mat-acsr"
+    ]
+  },
+  {
+    "q": "架空导线在特高压线路上怎么防止电晕损耗",
+    "expect": [
+      "mat-acsr"
+    ]
+  },
+  {
+    "q": "土工织物铺在路基里怎么做到让水过土不走",
+    "expect": [
+      "mat-geotextile"
+    ]
+  },
+  {
+    "q": "无纺土工布做堤坝反滤层为什么不容易淤堵",
+    "expect": [
+      "mat-geotextile"
+    ]
+  },
+  {
+    "q": "短纤针刺土工布和机织布在隔离用途上怎么选",
+    "expect": [
+      "mat-geotextile"
+    ]
+  },
+  {
+    "q": "排水板铺在车库顶板防水层上面怎么卸掉水压",
+    "expect": [
+      "mat-drainage-board"
+    ]
+  },
+  {
+    "q": "排蓄水板在屋顶花园里能顺便存住水分吗",
+    "expect": [
+      "mat-drainage-board"
+    ]
+  },
+  {
+    "q": "凹凸疏水板的凸壳高度和覆土深度怎么匹配",
+    "expect": [
+      "mat-drainage-board"
+    ]
+  },
+  {
+    "q": "Nomex 蜂窝做飞机地板芯材为什么比铝蜂窝轻",
+    "expect": [
+      "mat-nomex-honeycomb"
+    ]
+  },
+  {
+    "q": "芳纶纸蜂窝浸酚醛树脂后为什么要拉伸定型",
+    "expect": [
+      "mat-nomex-honeycomb"
+    ]
+  },
+  {
+    "q": "诺梅克斯蜂窝在卫星结构板上怎么保证电绝缘",
+    "expect": [
+      "mat-nomex-honeycomb"
+    ]
+  },
+  {
+    "q": "聚丙烯蜂窝板做厢式货车地板为什么能全回收",
+    "expect": [
+      "mat-pp-honeycomb-panel"
+    ]
+  },
+  {
+    "q": "PP 蜂窝复合板做物流托盘比木头轻多少",
+    "expect": [
+      "mat-pp-honeycomb-panel"
+    ]
+  },
+  {
+    "q": "塑料蜂窝板长期泡水后会开胶脱层吗",
+    "expect": [
+      "mat-pp-honeycomb-panel"
+    ]
+  },
+  {
+    "q": "不锈钢蜂窝复合板做电梯轿厢壁为什么平整不反光波浪",
+    "expect": [
+      "mat-stainless-honeycomb-panel"
+    ]
+  },
+  {
+    "q": "电梯蜂窝板过消防验收为什么能达到不燃等级",
+    "expect": [
+      "mat-stainless-honeycomb-panel"
+    ]
+  },
+  {
+    "q": "幕墙蜂窝板用钎焊做的大板幅会不会翘曲",
+    "expect": [
+      "mat-stainless-honeycomb-panel"
+    ]
+  },
+  {
+    "q": "PSP 管中间的钢丝网怎么承受管内水压的环向应力",
+    "expect": [
+      "mat-psp-pipe"
+    ]
+  },
+  {
+    "q": "钢丝网复合管的电熔接头为什么比热熔更常用",
+    "expect": [
+      "mat-psp-pipe"
+    ]
+  },
+  {
+    "q": "钢骨架 PE 管做市政供水主管能用多少年",
+    "expect": [
+      "mat-psp-pipe"
+    ]
+  },
+  {
+    "q": "钢衬塑管里的塑料内衬为什么还要翻边固定",
+    "expect": [
+      "mat-lined-steel-pipe"
+    ]
+  },
+  {
+    "q": "衬 PE 钢管输送循环水时比涂塑管耐磨在哪",
+    "expect": [
+      "mat-lined-steel-pipe"
+    ]
+  },
+  {
+    "q": "内衬复合管的法兰接口怎么做才不会把衬层压坏",
+    "expect": [
+      "mat-lined-steel-pipe"
+    ]
+  },
+  {
+    "q": "PET 铜箔中间的高分子基膜为什么能防内短路",
+    "expect": [
+      "mat-composite-copper-foil"
+    ]
+  },
+  {
+    "q": "复合集流体铜箔的铜层比电解铜箔薄多少",
+    "expect": [
+      "mat-composite-copper-foil"
+    ]
+  },
+  {
+    "q": "PET 铜箔做负极集流体时两侧镀铜怎么保证均匀",
+    "expect": [
+      "mat-composite-copper-foil"
+    ]
+  },
+  {
+    "q": "软罐头袋抽真空封口后为什么要进高压杀菌锅",
+    "expect": [
+      "mat-retort-pouch"
+    ]
+  },
+  {
+    "q": "铝箔蒸煮袋的铝箔层到底挡的是氧气还是光",
+    "expect": [
+      "mat-retort-pouch"
+    ]
+  },
+  {
+    "q": "高温杀菌袋在户外单兵口粮里为什么能常温放一年",
+    "expect": [
+      "mat-retort-pouch"
+    ]
+  },
+  {
+    "q": "CF 预制体做成接近零件形状再注树脂有什么好处",
+    "expect": [
+      "mat-cf-preform"
+    ]
+  },
+  {
+    "q": "干态碳纤维织体铺进模具后怎么让树脂完全浸透",
+    "expect": [
+      "mat-cf-preform"
+    ]
+  },
+  {
+    "q": "RTM 预制体按受力方向排布纤维能省多少边角料",
+    "expect": [
+      "mat-cf-preform"
+    ]
+  },
+  {
+    "q": "碳纤车架同一批碳布改铺层角度为什么性能就变了",
+    "expect": [
+      "mat-cf-bike-frame"
+    ]
+  },
+  {
+    "q": "CF 车架做公路车比铝架轻多少又硬多少",
+    "expect": [
+      "mat-cf-bike-frame"
+    ]
+  },
+  {
+    "q": "carbon bike frame 的车架管形为什么能自由设计",
+    "expect": [
+      "mat-cf-bike-frame"
+    ]
+  },
+  {
+    "q": "玻璃钢船体手糊一次成型为什么比钢船省坞修",
+    "expect": [
+      "mat-frp-boat"
+    ]
+  },
+  {
+    "q": "FRP 船体做大了以后骨架和夹芯怎么选",
+    "expect": [
+      "mat-frp-boat"
+    ]
+  },
+  {
+    "q": "GRP hull 表面胶衣层长期泡海水会不会起泡",
+    "expect": [
+      "mat-frp-boat"
+    ]
+  },
+  {
+    "q": "沥青碳纤为什么模量能到碳纤维里最高一档",
+    "expect": [
+      "mat-pitch-cf"
+    ]
+  },
+  {
+    "q": "pitch CF 做卫星天线高模结构件比普通碳纤强在哪",
+    "expect": [
+      "mat-pitch-cf"
+    ]
+  },
+  {
+    "q": "mesophase pitch fiber 做导热结构件为什么很合适",
+    "expect": [
+      "mat-pitch-cf"
+    ]
+  },
+  {
+    "q": "高纯硅纤维拉成的透波布为什么雷达罩爱用",
+    "expect": [
+      "mat-quartz-fiber"
+    ]
+  },
+  {
+    "q": "quartz fiber 的介电常数低为什么适合做天线窗",
+    "expect": [
+      "mat-quartz-fiber"
+    ]
+  },
+  {
+    "q": "高纯硅纤维在高温下介电性能会不会变差",
+    "expect": [
+      "mat-quartz-fiber"
+    ]
+  },
+  {
+    "q": "碳纤球拍的内压成型碳管是怎么做出闭合拍框的",
+    "expect": [
+      "mat-cf-racket"
+    ]
+  },
+  {
+    "q": "CF racket 拍头轻拍喉稳是怎么靠铺层调出来的",
+    "expect": [
+      "mat-cf-racket"
+    ]
+  },
+  {
+    "q": "carbon racket 和金属拍比抗扭性能强在哪",
+    "expect": [
+      "mat-cf-racket"
+    ]
+  },
+  {
+    "q": "陶瓷装甲系统怎么用约束框和胶层把面板背板固定",
+    "expect": [
+      "mat-composite-armor"
+    ]
+  },
+  {
+    "q": "复合装甲面对穿甲弹时陶瓷面板为什么会碎",
+    "expect": [
+      "mat-composite-armor"
+    ]
+  },
+  {
+    "q": "ceramic armor system 用在装甲车辆上怎么分格减损",
+    "expect": [
+      "mat-composite-armor"
+    ]
+  },
+  {
+    "q": "FRP 冷却塔壳体在湿热含药剂的循环水里为什么耐用",
+    "expect": [
+      "mat-frp-cooling-tower"
+    ]
+  },
+  {
+    "q": "玻璃钢凉水塔的集水盘长期暴晒会不会老化开裂",
+    "expect": [
+      "mat-frp-cooling-tower"
+    ]
+  },
+  {
+    "q": "cooling tower 的壳体用玻璃钢做怎么手糊成型",
+    "expect": [
+      "mat-frp-cooling-tower"
+    ]
+  },
+  {
+    "q": "采光板铺在彩钢屋面预留洞口上怎么防漏水",
+    "expect": [
+      "mat-frp-skylight"
+    ]
+  },
+  {
+    "q": "玻璃钢采光瓦的树脂为什么要选耐黄变的牌号",
+    "expect": [
+      "mat-frp-skylight"
+    ]
+  },
+  {
+    "q": "FRP lighting panel 和玻璃比透光率谁更高",
+    "expect": [
+      "mat-frp-skylight"
+    ]
+  },
+  {
+    "q": "芳纶 UD 布把纤维平行排布为什么防弹比机织布强",
+    "expect": [
+      "mat-aramid-ud"
+    ]
+  },
+  {
+    "q": "单向布铺两层要按零度和九十度交叉吗",
+    "expect": [
+      "mat-aramid-ud"
+    ]
+  },
+  {
+    "q": "UD fabric 做软质防弹衣为什么没有交织点",
+    "expect": [
+      "mat-aramid-ud"
+    ]
+  },
+  {
+    "q": "FRP 桥板夹蜂窝芯或波纹芯是怎么减轻自重的",
+    "expect": [
+      "mat-frp-deck"
+    ]
+  },
+  {
+    "q": "复合材料桥面板换旧桥面时为什么吊装工期短",
+    "expect": [
+      "mat-frp-deck"
+    ]
+  },
+  {
+    "q": "FRP deck 的面密度和混凝土板比差多少",
+    "expect": [
+      "mat-frp-deck"
+    ]
+  },
+  {
+    "q": "合成轨枕用在道岔区为什么能缓住轮轨冲击",
+    "expect": [
+      "mat-composite-sleeper"
+    ]
+  },
+  {
+    "q": "聚氨酯轨枕本体绝缘为什么能省掉轨道电路绝缘件",
+    "expect": [
+      "mat-composite-sleeper"
+    ]
+  },
+  {
+    "q": "塑木轨枕掺木粉和玻纤后模量够不够",
+    "expect": [
+      "mat-composite-sleeper"
+    ]
+  },
+  {
+    "q": "原位固化内衬修旧污水管为什么不用开挖路面",
+    "expect": [
+      "mat-cipp-liner"
+    ]
+  },
+  {
+    "q": "翻转内衬把浸树脂软管翻进旧管里怎么贴紧内壁",
+    "expect": [
+      "mat-cipp-liner"
+    ]
+  },
+  {
+    "q": "紫外光固化软管在管道里照灯多久能固化",
+    "expect": [
+      "mat-cipp-liner"
+    ]
+  },
+  {
+    "q": "GCL 遇水膨胀后为什么能自己糊住破损点",
+    "expect": [
+      "mat-gcl"
+    ]
+  },
+  {
+    "q": "钠基膨润土毯铺在人工湖底怎么搭接才不渗水",
+    "expect": [
+      "mat-gcl"
+    ]
+  },
+  {
+    "q": "膨润土垫用在垃圾填埋场底部能替代薄膜吗",
+    "expect": [
+      "mat-gcl"
+    ]
+  },
+  {
+    "q": "石材蜂窝板把三毫米薄石材贴在铝蜂窝芯上会脆吗",
+    "expect": [
+      "mat-stone-honeycomb-panel"
+    ]
+  },
+  {
+    "q": "超薄石材复合板做高层幕墙怎么靠背栓固定",
+    "expect": [
+      "mat-stone-honeycomb-panel"
+    ]
+  },
+  {
+    "q": "轻质石材板做电梯轿厢饰面能比厚石材轻多少",
+    "expect": [
+      "mat-stone-honeycomb-panel"
+    ]
+  }
+]
