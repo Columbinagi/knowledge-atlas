@@ -2211,7 +2211,7 @@ html[data-theme="dark"] .home-card{--hc-ink:color-mix(in srgb,var(--home-c) 42%,
   font-size:13.5px;line-height:1.5;color:var(--text-2)}
 .home-foot b{margin-right:12px;font-weight:720;color:var(--text)}
 
-/* 动效一：首屏入场。只在首次落到首页时播一次（JS 挂 .is-enter），切语言/切明暗重绘不重播。
+/* 动效一：首页入场。首次落到首页或从其它视图返回首页时播（JS 按 lastViewSig 挂 .is-enter），切语言/切明暗重绘不重播。
    fill 用 backwards：播完交还给常态样式，不压住常态的 transform。
    ⚠️ 牌位（.home-fan-slot）的 transform 就是「选中一张」的姿态本体，入场绝不能动它——
    否则整手牌在入场那 1.2s 里会叠在中心、播完才炸开。所以槽位只淡入，升起与缩放放在内层牌上。 */
@@ -2768,10 +2768,18 @@ html[data-theme="dark"] .home-card{--hc-ink:color-mix(in srgb,var(--home-c) 42%,
   .ov-end .ov-btn--ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.34)}
   .ov-end .ov-btn--ghost:hover{background:rgba(255,255,255,.1)}
   .ov-end .ov-btn:focus-visible{outline-color:#fff}
-  /* 入场动效：只动 transform、不动 opacity——无头体检的虚拟时间可能停帧，内容必须默认可见 */
-  @keyframes ovRise{from{transform:translateY(14px)}to{transform:none}}
-  .ov-hero.is-enter>.ov-wrap,.ov-sec.is-enter,.ov-end.is-enter>.ov-wrap{animation:ovRise .5s var(--ease) both}
-  .ov-sec.is-enter{animation-delay:calc(var(--si,0)*60ms)}
+  /* T51-B 入场动效：与首页 homeRise 同款（opacity 0→1 + translateY(12px)、.55s var(--ease) backwards、60ms 错峰）。
+     终态由 JS 定时器 ovEnterId 兜底摘掉 .is-enter，无头虚拟时间下不会停在 opacity:0。 */
+  @keyframes ovRise{from{opacity:0;transform:translateY(12px)}}
+  .ov-hero.is-enter .ov-crumb,.ov-hero.is-enter .ov-hero-txt>*,.ov-hero.is-enter .ov-visual,
+  .ov-sec.is-enter,.ov-end.is-enter>.ov-wrap{animation:ovRise .55s var(--ease) backwards}
+  .ov-hero.is-enter .ov-hero-txt>:nth-child(1){animation-delay:.06s}
+  .ov-hero.is-enter .ov-hero-txt>:nth-child(2){animation-delay:.12s}
+  .ov-hero.is-enter .ov-hero-txt>:nth-child(3){animation-delay:.18s}
+  .ov-hero.is-enter .ov-hero-txt>:nth-child(4){animation-delay:.24s}
+  .ov-hero.is-enter .ov-visual{animation-delay:.18s}
+  .ov-sec.is-enter{animation-delay:calc(var(--si,0)*60ms + 180ms)}
+  .ov-end.is-enter>.ov-wrap{animation-delay:.36s}
   @media (max-width:1023px){
     .ov-hero{padding-top:clamp(14px,2.4vh,24px)}
     .ov-hero-in{grid-template-columns:minmax(0,1fr);gap:clamp(18px,3vw,28px)}
@@ -6582,8 +6590,10 @@ function ovPickSections(sections){
   return out;
 }
 function renderOverviewView(freshEntry){
+  ovStop();
   var a = activeAtlas || atlasById(requestedAtlasId) || (ATLAS_LIBRARY.atlases && ATLAS_LIBRARY.atlases[0]);
   if (!a) return;
+  var anim = !!freshEntry && !vtReduce();
   var view = el('topicView');
   closeScanSheet();
   /* 身份色只染身份元素（眉标/编号、主题格竖条、hero 渐变、起读序号底），写在视图根上内联，
@@ -6664,24 +6674,25 @@ function renderOverviewView(freshEntry){
     }
     var kicker = key === 'topics' ? ts('ovBrowseTopics', '按主题进入') : (key === 'start' ? ts('ovWhereStart', '从哪开始') : head);
     var sid = 'ovSec' + serial;
-    secs += '<section class="ov-sec' + (freshEntry ? ' is-enter' : '') + '" style="--si:' + (serial - 1) + '" aria-labelledby="' + sid + '">' +
+    secs += '<section class="ov-sec' + (anim ? ' is-enter' : '') + '" style="--si:' + Math.min(serial - 1, 6) + '" aria-labelledby="' + sid + '">' +
       '<header class="ov-sec-hd">' +
       '<p class="ov-sec-kicker"><i aria-hidden="true">' + (serial < 10 ? '0' : '') + serial + '</i>' + esc(kicker) + cnOnlyBadge() + '</p>' +
       '<h2 id="' + sid + '">' + esc(head) + '</h2></header>' +
       '<div class="ov-sec-main">' + body + extra + '</div></section>';
   }
-  var end = '<section class="ov-end' + (freshEntry ? ' is-enter' : '') + '"><div class="ov-wrap"><div class="ov-end-panel">' +
+  var end = '<section class="ov-end' + (anim ? ' is-enter' : '') + '"><div class="ov-wrap"><div class="ov-end-panel">' +
     '<div class="ov-end-txt"><h2>' + esc(ts('ovReadyH', '准备好开始了吗？')) + '</h2>' +
     '<p>' + esc(ts('ovStartHint', '从「' + startName + '」的第一张读起', { t: startName })) + '</p></div>' +
     '<div class="ov-end-actions">' + priBtn +
     '<a class="ov-btn ov-btn--ghost" href="#home">' + esc(ts('ovBackHome', '返回合集首页')) + '</a></div>' +
     '</div></div></section>';
-  var html = '<section class="ov-hero' + (freshEntry ? ' is-enter' : '') + '" aria-labelledby="ovTitle"><div class="ov-wrap">' +
+  var html = '<section class="ov-hero' + (anim ? ' is-enter' : '') + '" aria-labelledby="ovTitle"><div class="ov-wrap">' +
     crumb + '<div class="ov-hero-in"><div class="ov-hero-txt">' + idRow +
     '<h1 id="ovTitle">' + esc(h1) + '</h1>' + lead + actions + '</div>' + demo + '</div>' +
     '</div></section>' + secs + end;
   ++listRenderToken;
   view.innerHTML = html;
+  if (anim) ovArm();
   scopeAtlasLinks(view);
   view.hidden = false;
   el('termView').hidden = true;
@@ -8554,6 +8565,7 @@ function resetAtlasRuntime(){
   vtClearNames();
   document.documentElement.removeAttribute('data-dir');
   vtBusy = false; vtDir = ''; vtSkip = true; vtPrimed = false;
+  ovStop();
   clearTermsView(); kbZhIdx = null; clearMaterializedCache();   /* B5：切部一并清掉原文与合并缓存 */
   fQueue = []; fPool = []; fState = {}; fCur = -1; fFlip = false; fTopicId = '';
   fNeedsStart = true; fDone = false;
@@ -9218,6 +9230,20 @@ var vtSkip = false;    /* 置位则本次不做过渡（例如"在详情页点�
 var preserveScroll = -1;
 /* 2026-11-29：上一屏是否是总览独立页——只有「从别的视图进来」才播入场动效，语言重渲不重播 */
 var wasOverviewPage = false;
+var lastOvAtlasId = '';
+var ovEnterId = 0;
+function ovStop(){
+  if (ovEnterId){ clearTimeout(ovEnterId); ovEnterId = 0; }
+}
+function ovArm(){
+  ovStop();
+  /* 终态兜底：1500ms > 最晚入场收尾（6×60+180+550=1090ms），动画时钟不走时也不停在 opacity:0。 */
+  ovEnterId = setTimeout(function(){
+    ovEnterId = 0;
+    var nodes = document.querySelectorAll('.ov-hero.is-enter,.ov-sec.is-enter,.ov-end.is-enter');
+    for (var i = 0; i < nodes.length; i++) nodes[i].classList.remove('is-enter');
+  }, 1500);
+}
 /* v5（2026-10-09 续 19 修复·F6）：切语言保留的是「内容位置」而不是 scrollY。
    来历：中英分册逐项 1:1 镜像、但字宽不同 ⇒ 同一节在重排后高度会变，只恢复 scrollY 会让
    「你正在读的那一节」在视口里挪位（实测 1280×800 挪 24px；窄屏最多 342px，见普查结论 §4）。
@@ -9302,7 +9328,7 @@ function morphSourceOnScreen(){
   return h.getBoundingClientRect().top >= 0;
 }
 
-var homeEntered = false;   /* 首屏入场与滚动浮现只在首次渲染时启用：切语言 / 切明暗 / 从图鉴返回的重绘都不重播 */
+var lastViewSig = '';      /* 上一次渲染的视图签名（'home' / 'overview:<id>' / 'list' / 'term' 等）：切语言/明暗同视图不重播，从其它视图返场首页必重播 */
 /* 首页自用的小图标：与 uiIcon 同一线性语言（24×24、stroke 1.8），只在首页出现，所以不进公共图标表。 */
 var HOME_IC = {
   check: '<path d="m5 12.5 4.5 4.5L19 7.5"/>',
@@ -9754,7 +9780,7 @@ function homeFanLen(prop, v, fromCenter){
    功能区示意里的几个词条名直接取第一部 KB_TERMS 的前几条 name / nameEn（只读字段，不走视图层）。 */
 function renderHomeView(){
   homeStop();   /* 重绘前先拆干净上一份定时器与监听：切语言 / 切明暗 / 从图鉴返回都会走到这里 */
-  var list = ATLAS_LIBRARY.atlases, en = state.lang === 'en', first = !homeEntered;
+  var list = ATLAS_LIBRARY.atlases, en = state.lang === 'en', first = lastViewSig !== 'home' && !vtReduce();
   var cards = '', dots = '', sky = '', fan = '', fanHits = '', pills = '', totalN = 0, topicTotal = 0, mid = (list.length - 1) / 2;
   var fanAct = Math.floor(mid);
   for (var i = 0; i < list.length; i++){
@@ -9896,7 +9922,7 @@ function renderHomeView(){
     esc(ts('homeFootNote', '按主题编排 · 中英界面 · 持续更新')) + '</span></div></footer></div>';
   if (first) homeArm();
   homeStart(sample);
-  homeEntered = true;
+  lastViewSig = 'home';
   view.hidden = false;
   el('termView').hidden = true;
   document.title = withCollection(title + ' · ' + ts('homeMetaTitle', '选一部开始'));
@@ -10798,6 +10824,9 @@ function paint(){
     document.body.classList.remove('is-term', 'is-changelog', 'is-home', 'is-overview', 'is-collection');
     document.body.classList.remove('is-find');
     wasOverviewPage = false;
+    lastOvAtlasId = '';
+    ovStop();
+    lastViewSig = 'error';
     var message = state.lang === 'en' ? 'Unknown atlas: ' : '图鉴不存在：';
     document.title = withCollection(message + atlasError);
     el('topicView').innerHTML = '<div class="empty-tip" role="alert"><h1>' + esc(message + atlasError) + '</h1></div>';
@@ -10902,9 +10931,10 @@ function paint(){
   } else {
     var restorePreview = lastViewWasTerm && savedPreview && catalogMode === 'scan' && location.hash.replace(/&lang=(en|zh)(?=&|$)/g, '') === savedPreview.hash.replace(/&lang=(en|zh)(?=&|$)/g, '');
     if (restorePreview) previewId = savedPreview.id;
-    /* 2026-11-29：t0 列表态改为页面级总览视图；其余情况（搜索 / 收藏 / 普通主题）原样走列表 */
-    if (ovPage){ renderOverviewView(!wasOverviewPage); }
-    else { renderTopicView(); }
+    /* 2026-11-29：t0 列表态改为页面级总览视图；T51-B 换部同样重播入场动画 */
+    var ovFreshEnter = ovPage && (!wasOverviewPage || lastOvAtlasId !== (activeAtlas ? activeAtlas.id : ''));
+    if (ovPage){ renderOverviewView(ovFreshEnter); }
+    else { ovStop(); renderTopicView(); }
     var placed = false;
     if (restorePreview && el('scanPreview')){
       window.scrollTo(0, Math.max(0, savedPreview.windowY));
@@ -10974,6 +11004,16 @@ function paint(){
   }
   if (!state.term){ savedPreview = null; returnHash = ''; }
   wasOverviewPage = ovPage;
+  lastOvAtlasId = ovPage ? (activeAtlas ? activeAtlas.id : '') : '';
+  if (!ovPage) ovStop();
+  lastViewSig = state.home ? 'home'
+    : state.term ? 'term'
+    : state.changelog ? 'changelog'
+    : state.practice ? 'practice'
+    : state.compare ? 'compare'
+    : state.find ? 'find'
+    : ovPage ? ('overview:' + (activeAtlas ? activeAtlas.id : ''))
+    : 'list';
   syncTocActive();
   vtPrimed = true;      /* 首屏已落地，之后的切换才有必要做过渡 */
   /* v5（2026-10-08 续 16 修复·F3-lite）：记下「这一屏是什么视图」，供下次进词条时当返回目标 */
@@ -11041,7 +11081,13 @@ function renderApp(){
      现行为：照参考站，在开过渡**之前**先把窗口滚回顶部 —— 两张快照垂直对齐，斜向消失、动画保留
      （见下面 `if (across && scrollY > 0) window.scrollTo(0, 0)` 与 paint() 里的兜底 scrollTo(0,0)）。 */
 
-  if (vtSkip || atlasError !== null || !vtPrimed || !vtSupported()){
+  var homeFresh = !!state.home && lastViewSig !== 'home';
+  var curOvId = (!state.home && !state.term && !state.changelog && !state.practice && !state.compare &&
+    !state.find && !state.q && !state.favOnly && isOverviewTopic(state.topic) && activeAtlas) ? activeAtlas.id : '';
+  var ovFresh = !!curOvId && (!wasOverviewPage || lastOvAtlasId !== curOvId);
+  /* 返场首页与进入/换部总览同样绕过 VT（同首屏 vtPrimed 先例）：两者都无 morph 目标，若包进 VT，
+     新快照会拍到 .is-enter 起始帧（opacity:0）并叠加 180ms 淡入，吃掉入场首帧且透出旧页残影。 */
+  if (vtSkip || atlasError !== null || !vtPrimed || homeFresh || ovFresh || !vtSupported()){
     vtSkip = false;
     if (activeTransition && activeTransition.skipTransition) activeTransition.skipTransition();
     activeTransition = null; vtBusy = false;
