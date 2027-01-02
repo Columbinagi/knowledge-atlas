@@ -1,0 +1,1202 @@
+[
+  {
+    "q": "光触媒为什么在室内灯光下效果变差",
+    "expect": [
+      "mat-tio2-photocatalyst"
+    ]
+  },
+  {
+    "q": "汽车玻璃做二氧化钛自洁涂层靠谱吗",
+    "expect": [
+      "mat-tio2-photocatalyst"
+    ]
+  },
+  {
+    "q": "TiO₂涂层为什么只能靠紫外光分解污染物",
+    "expect": [
+      "mat-tio2-photocatalyst"
+    ]
+  },
+  {
+    "q": "活性碳用久了为什么吸附能力下降",
+    "expect": [
+      "mat-activated-carbon"
+    ]
+  },
+  {
+    "q": "超级电容器为什么选多孔碳做电极",
+    "expect": [
+      "mat-activated-carbon"
+    ]
+  },
+  {
+    "q": "净水器里的 AC 滤芯多久换一次",
+    "expect": [
+      "mat-activated-carbon"
+    ]
+  },
+  {
+    "q": "银烧结膏为什么要在加压下才能焊得牢",
+    "expect": [
+      "mat-sintered-silver"
+    ]
+  },
+  {
+    "q": "功率模块用低温烧结银替代焊片好在哪",
+    "expect": [
+      "mat-sintered-silver"
+    ]
+  },
+  {
+    "q": "SLT 工艺做芯片互连为什么怕铜表面氧化",
+    "expect": [
+      "mat-sintered-silver"
+    ]
+  },
+  {
+    "q": "自愈合材料受机械划伤后是怎么自己补上的",
+    "expect": [
+      "mat-self-healing"
+    ]
+  },
+  {
+    "q": "防腐涂层加微胶囊自修复能撑多久",
+    "expect": [
+      "mat-self-healing"
+    ]
+  },
+  {
+    "q": "self-healing 材料能反复修复同一道裂纹吗",
+    "expect": [
+      "mat-self-healing"
+    ]
+  },
+  {
+    "q": "多孔镍做电池集流体为什么能量密度高",
+    "expect": [
+      "mat-nickel-foam"
+    ]
+  },
+  {
+    "q": "镍网在电解水制氢里为什么容易被碱腐蚀",
+    "expect": [
+      "mat-nickel-foam"
+    ]
+  },
+  {
+    "q": "nickel foam 压成薄片后回弹变差是怎么回事",
+    "expect": [
+      "mat-nickel-foam"
+    ]
+  },
+  {
+    "q": "金属有机框架放进潮湿环境为什么会坍塌",
+    "expect": [
+      "mat-mof"
+    ]
+  },
+  {
+    "q": "多孔配位聚合物凭什么把温室气体选择性吸走",
+    "expect": [
+      "mat-mof"
+    ]
+  },
+  {
+    "q": "MOFs 从烟气里捕集二氧化碳后怎么再生",
+    "expect": [
+      "mat-mof"
+    ]
+  },
+  {
+    "q": "MOF 薄膜涂在传感器上为什么响应变慢",
+    "expect": [
+      "mat-mof"
+    ]
+  },
+  {
+    "q": "干燥剂放进中空玻璃里吸饱水后还能晒干吗",
+    "expect": [
+      "mat-activated-alumina"
+    ]
+  },
+  {
+    "q": "γ-Al₂O₃ 比表面积大为什么反而容易吸附水",
+    "expect": [
+      "mat-activated-alumina"
+    ]
+  },
+  {
+    "q": "activated alumina 除氟时为什么对砷也有吸附",
+    "expect": [
+      "mat-activated-alumina"
+    ]
+  },
+  {
+    "q": "两相传热管为什么怕空气进入管内",
+    "expect": [
+      "mat-heat-pipe"
+    ]
+  },
+  {
+    "q": "heat pipe 在低温环境下为什么启动困难",
+    "expect": [
+      "mat-heat-pipe"
+    ]
+  },
+  {
+    "q": "HP 传热管在倾斜时为什么容易失效",
+    "expect": [
+      "mat-heat-pipe"
+    ]
+  },
+  {
+    "q": "VC 均热板为什么比热管更适合薄型手机",
+    "expect": [
+      "mat-vapor-chamber"
+    ]
+  },
+  {
+    "q": "vapor chamber 里的毛细结构烧干后会怎样",
+    "expect": [
+      "mat-vapor-chamber"
+    ]
+  },
+  {
+    "q": "二维热管把热量摊平靠的是哪些结构",
+    "expect": [
+      "mat-vapor-chamber"
+    ]
+  },
+  {
+    "q": "干膜光刻胶贴得过早为什么会起泡脱膜",
+    "expect": [
+      "mat-dry-film"
+    ]
+  },
+  {
+    "q": "PCB 干膜曝光后显影不净是哪一步出了问题",
+    "expect": [
+      "mat-dry-film"
+    ]
+  },
+  {
+    "q": "光致抗蚀干膜怎么辨别贴膜温度够不够",
+    "expect": [
+      "mat-dry-film"
+    ]
+  },
+  {
+    "q": "PMMA 光纤传数据距离为什么比石英纤短",
+    "expect": [
+      "mat-pof"
+    ]
+  },
+  {
+    "q": "塑料光导纤维弯得太厉害会漏光吗",
+    "expect": [
+      "mat-pof"
+    ]
+  },
+  {
+    "q": "plastic optical fiber 做车载线束为什么怕弯折",
+    "expect": [
+      "mat-pof"
+    ]
+  },
+  {
+    "q": "锗窗在红外热像仪里为什么要镀增透膜",
+    "expect": [
+      "mat-ge-window"
+    ]
+  },
+  {
+    "q": "Ge 窗口表面沾了指纹为什么成像发花",
+    "expect": [
+      "mat-ge-window"
+    ]
+  },
+  {
+    "q": "红外锗片对可见光为什么不透明",
+    "expect": [
+      "mat-ge-window"
+    ]
+  },
+  {
+    "q": "OCA 膜贴合屏幕后为什么出现气泡",
+    "expect": [
+      "mat-oca"
+    ]
+  },
+  {
+    "q": "触控贴合胶烘烤后为什么边缘会发黄",
+    "expect": [
+      "mat-oca"
+    ]
+  },
+  {
+    "q": "光学胶贴车机屏为什么夏天容易脱层",
+    "expect": [
+      "mat-oca"
+    ]
+  },
+  {
+    "q": "铝塑复合膜冲坑太深为什么容易破",
+    "expect": [
+      "mat-al-plastic-film"
+    ]
+  },
+  {
+    "q": "软包电池壳膜封边后为什么还会漏液",
+    "expect": [
+      "mat-al-plastic-film"
+    ]
+  },
+  {
+    "q": "软包电池的 AL 膜为什么怕折角",
+    "expect": [
+      "mat-al-plastic-film"
+    ]
+  },
+  {
+    "q": "云母带为什么能在明火下保持绝缘",
+    "expect": [
+      "mat-mica-tape"
+    ]
+  },
+  {
+    "q": "耐火绝缘带缠电缆接头时厚度怎么选",
+    "expect": [
+      "mat-mica-tape"
+    ]
+  },
+  {
+    "q": "金云母带和合成云母带耐温差别有多大",
+    "expect": [
+      "mat-mica-tape"
+    ]
+  },
+  {
+    "q": "REBCO 带材做磁体为什么匝间要留隙",
+    "expect": [
+      "mat-rebco"
+    ]
+  },
+  {
+    "q": "2G 高温超导带材的接头电阻为什么难压",
+    "expect": [
+      "mat-rebco"
+    ]
+  },
+  {
+    "q": "涂层导体在强磁场下临界电流为什么下降",
+    "expect": [
+      "mat-rebco"
+    ]
+  },
+  {
+    "q": "银氧化锡触点分断电弧后为什么会烧蚀",
+    "expect": [
+      "mat-agsn-contact"
+    ]
+  },
+  {
+    "q": "AgSnO₂ 触头加铟后性能变好还是变差",
+    "expect": [
+      "mat-agsn-contact"
+    ]
+  },
+  {
+    "q": "银金属氧化物触头为什么比纯银耐电弧",
+    "expect": [
+      "mat-agsn-contact"
+    ]
+  },
+  {
+    "q": "铝基板做 LED 灯板为什么还要导热绝缘层",
+    "expect": [
+      "mat-mcpcb"
+    ]
+  },
+  {
+    "q": "MCPCB 压合后为什么耐压测试不过",
+    "expect": [
+      "mat-mcpcb"
+    ]
+  },
+  {
+    "q": "金属基覆铜板弯折后铜箔为什么会裂",
+    "expect": [
+      "mat-mcpcb"
+    ]
+  },
+  {
+    "q": "TFT 玻璃为什么要做到几乎不含碱金属",
+    "expect": [
+      "mat-display-substrate-glass"
+    ]
+  },
+  {
+    "q": "无碱玻璃越做越薄为什么反而容易翘曲",
+    "expect": [
+      "mat-display-substrate-glass"
+    ]
+  },
+  {
+    "q": "基板玻璃厚度差几微米为什么会失焦",
+    "expect": [
+      "mat-display-substrate-glass"
+    ]
+  },
+  {
+    "q": "盖板玻璃跌落测试为什么边角最容易裂",
+    "expect": [
+      "mat-cover-glass"
+    ]
+  },
+  {
+    "q": "高铝玻璃化学强化后为什么更抗划伤",
+    "expect": [
+      "mat-cover-glass"
+    ]
+  },
+  {
+    "q": "强化手机玻璃压应力层越深越耐用吗",
+    "expect": [
+      "mat-cover-glass"
+    ]
+  },
+  {
+    "q": "水冷板流道为什么做成扰流形状",
+    "expect": [
+      "mat-liquid-cooling-plate"
+    ]
+  },
+  {
+    "q": "液冷散热器里的冷却液为什么选乙二醇",
+    "expect": [
+      "mat-liquid-cooling-plate"
+    ]
+  },
+  {
+    "q": "冷板焊接面出现气孔对散热影响大吗",
+    "expect": [
+      "mat-liquid-cooling-plate"
+    ]
+  },
+  {
+    "q": "CBN 磨淬硬钢为什么比金刚石更合适",
+    "expect": [
+      "mat-cbn"
+    ]
+  },
+  {
+    "q": "立方晶氮化硼能车削淬火钢为什么怕水解",
+    "expect": [
+      "mat-cbn"
+    ]
+  },
+  {
+    "q": "氮化硼超硬磨料干磨硬钢为什么寿命短",
+    "expect": [
+      "mat-cbn"
+    ]
+  },
+  {
+    "q": "SMT 焊膏开封后为什么必须尽快用完",
+    "expect": [
+      "mat-solder-paste"
+    ]
+  },
+  {
+    "q": "回流焊膏熔化后为什么会在焊点旁立成锡珠",
+    "expect": [
+      "mat-solder-paste"
+    ]
+  },
+  {
+    "q": "solder paste 里锡粉粒径选太粗会怎样",
+    "expect": [
+      "mat-solder-paste"
+    ]
+  },
+  {
+    "q": "封装基板为什么比 PCB 更怕板子翘曲",
+    "expect": [
+      "mat-ic-substrate"
+    ]
+  },
+  {
+    "q": "ABF 载板钻孔后为什么孔壁还要镀铜",
+    "expect": [
+      "mat-ic-substrate"
+    ]
+  },
+  {
+    "q": "BT 载板做存储芯片封装为什么耐热更好",
+    "expect": [
+      "mat-ic-substrate"
+    ]
+  },
+  {
+    "q": "ABF 膜压合后为什么会出现层间空洞",
+    "expect": [
+      "mat-abf-film"
+    ]
+  },
+  {
+    "q": "积层膜一次压多厚才不容易翘曲",
+    "expect": [
+      "mat-abf-film"
+    ]
+  },
+  {
+    "q": "感光介电膜曝光显影后为什么线路边缘粗糙",
+    "expect": [
+      "mat-abf-film"
+    ]
+  },
+  {
+    "q": "球硅做填料为什么比角形粉流动性好",
+    "expect": [
+      "mat-spherical-silica"
+    ]
+  },
+  {
+    "q": "球形二氧化硅表面为什么还要做偶联处理",
+    "expect": [
+      "mat-spherical-silica"
+    ]
+  },
+  {
+    "q": "封装填料掺多了为什么胶体反而变稠",
+    "expect": [
+      "mat-spherical-silica"
+    ]
+  },
+  {
+    "q": "高纯砂里铁杂质超标会让石英坩埚怎样",
+    "expect": [
+      "mat-high-purity-quartz"
+    ]
+  },
+  {
+    "q": "HPQ 矿源为什么比普通石英岩更难提纯",
+    "expect": [
+      "mat-high-purity-quartz"
+    ]
+  },
+  {
+    "q": "电子级石英砂在拉晶时为什么怕析晶",
+    "expect": [
+      "mat-high-purity-quartz"
+    ]
+  },
+  {
+    "q": "吸水粉吸饱水后为什么加压又会渗出来",
+    "expect": [
+      "mat-sap"
+    ]
+  },
+  {
+    "q": "保水剂混进土里为什么能减少浇水次数",
+    "expect": [
+      "mat-sap"
+    ]
+  },
+  {
+    "q": "SAP 吸水树脂为什么遇到盐水就缩回去",
+    "expect": [
+      "mat-sap"
+    ]
+  },
+  {
+    "q": "絮凝剂投过量为什么上清液反而变浑",
+    "expect": [
+      "mat-pam"
+    ]
+  },
+  {
+    "q": "阳离子 PAM 选错离子度为什么污泥压不干",
+    "expect": [
+      "mat-pam"
+    ]
+  },
+  {
+    "q": "PAM 溶解时为什么容易结团堵管道",
+    "expect": [
+      "mat-pam"
+    ]
+  },
+  {
+    "q": "脱乙酰甲壳素做抗菌膜为什么在酸性环境更溶",
+    "expect": [
+      "mat-chitosan"
+    ]
+  },
+  {
+    "q": "聚葡萄糖胺为什么能吸附印染废水里的染料",
+    "expect": [
+      "mat-chitosan"
+    ]
+  },
+  {
+    "q": "chitosan 做可降解包装膜为什么怕受潮",
+    "expect": [
+      "mat-chitosan"
+    ]
+  },
+  {
+    "q": "膨胀石墨压成垫片后为什么能自密封",
+    "expect": [
+      "mat-flexible-graphite"
+    ]
+  },
+  {
+    "q": "柔性石墨密封件在高温法兰上为什么会松弛",
+    "expect": [
+      "mat-flexible-graphite"
+    ]
+  },
+  {
+    "q": "flexible graphite 垫片装错方向为什么必漏",
+    "expect": [
+      "mat-flexible-graphite"
+    ]
+  },
+  {
+    "q": "hBN 膜贴在芯片上为什么不怕短路",
+    "expect": [
+      "mat-bn-film"
+    ]
+  },
+  {
+    "q": "氮化硼散热膜为什么面内比厚度方向更导热",
+    "expect": [
+      "mat-bn-film"
+    ]
+  },
+  {
+    "q": "白色石墨烯膜为什么能贴在电池模组边上散热",
+    "expect": [
+      "mat-bn-film"
+    ]
+  },
+  {
+    "q": "高效滤纸为什么折得太密反而风阻大",
+    "expect": [
+      "mat-hepa"
+    ]
+  },
+  {
+    "q": "玻纤滤材受潮后过滤效率为什么下降",
+    "expect": [
+      "mat-hepa"
+    ]
+  },
+  {
+    "q": "HEPA 滤芯用久了为什么风量变小但效率不降",
+    "expect": [
+      "mat-hepa"
+    ]
+  },
+  {
+    "q": "高折树脂做近视镜片为什么还要分折射率档",
+    "expect": [
+      "mat-high-index-resin"
+    ]
+  },
+  {
+    "q": "高折射率镜片材料做出来的镜片为什么色散更明显",
+    "expect": [
+      "mat-high-index-resin"
+    ]
+  },
+  {
+    "q": "high index optical resin 镜片为什么更容易发黄",
+    "expect": [
+      "mat-high-index-resin"
+    ]
+  },
+  {
+    "q": "碲化镉汞探测器为什么必须用液氮冷却",
+    "expect": [
+      "mat-mct"
+    ]
+  },
+  {
+    "q": "HgCdTe 改变汞镉比例为什么就能调响应波段",
+    "expect": [
+      "mat-mct"
+    ]
+  },
+  {
+    "q": "MCT 红外芯片为什么在高温下噪声很大",
+    "expect": [
+      "mat-mct"
+    ]
+  },
+  {
+    "q": "电子墨水屏翻页后为什么还会留残影",
+    "expect": [
+      "mat-e-paper"
+    ]
+  },
+  {
+    "q": "电泳显示在强光下为什么反而更容易看清",
+    "expect": [
+      "mat-e-paper"
+    ]
+  },
+  {
+    "q": "EPD 电子标签在低温下为什么刷新变慢",
+    "expect": [
+      "mat-e-paper"
+    ]
+  },
+  {
+    "q": "electrophoretic display 为什么在太阳直射下不反光",
+    "expect": [
+      "mat-e-paper"
+    ]
+  },
+  {
+    "q": "人造石墨电极炼钢时为什么接头最容易断",
+    "expect": [
+      "mat-graphite-electrode"
+    ]
+  },
+  {
+    "q": "超高功率电极通电时为什么还要控制电流密度",
+    "expect": [
+      "mat-graphite-electrode"
+    ]
+  },
+  {
+    "q": "graphite electrode 在电弧炉里为什么会氧化消耗",
+    "expect": [
+      "mat-graphite-electrode"
+    ]
+  },
+  {
+    "q": "氧化铈抛玻璃为什么划痕比氧化铝少",
+    "expect": [
+      "mat-cerium-oxide"
+    ]
+  },
+  {
+    "q": "铈抛光粉颜色发黄是不是就不纯了",
+    "expect": [
+      "mat-cerium-oxide"
+    ]
+  },
+  {
+    "q": "CeO₂ 在玻璃抛光里为什么会有化学作用",
+    "expect": [
+      "mat-cerium-oxide"
+    ]
+  },
+  {
+    "q": "金属化膜和箔式电容极板有什么区别",
+    "expect": [
+      "mat-met-pp-film"
+    ]
+  },
+  {
+    "q": "薄膜电容介质为什么适合光伏逆变器滤波",
+    "expect": [
+      "mat-met-pp-film"
+    ]
+  },
+  {
+    "q": "metallized polypropylene film 膜厚不均为何耐压波动",
+    "expect": [
+      "mat-met-pp-film"
+    ]
+  },
+  {
+    "q": "自限温电热带为什么温度越高功率反而越小",
+    "expect": [
+      "mat-heating-trace"
+    ]
+  },
+  {
+    "q": "伴热电缆并排敷设时为什么功率会相互影响",
+    "expect": [
+      "mat-heating-trace"
+    ]
+  },
+  {
+    "q": "电热带在管内走线为什么不能随便交叉缠绕",
+    "expect": [
+      "mat-heating-trace"
+    ]
+  },
+  {
+    "q": "热缩套管加热后为什么能牢牢箍住线束",
+    "expect": [
+      "mat-heat-shrink-tubing"
+    ]
+  },
+  {
+    "q": "热收缩管收缩到一半又裂开是什么原因",
+    "expect": [
+      "mat-heat-shrink-tubing"
+    ]
+  },
+  {
+    "q": "收缩套管选大了壁厚会不会影响绝缘",
+    "expect": [
+      "mat-heat-shrink-tubing"
+    ]
+  },
+  {
+    "q": "PI 膜在高温下为什么还能保持尺寸稳定",
+    "expect": [
+      "mat-pi-film"
+    ]
+  },
+  {
+    "q": "聚酰亚胺膜压合后为什么容易吸潮起泡",
+    "expect": [
+      "mat-pi-film"
+    ]
+  },
+  {
+    "q": "耐高温薄膜贴在锂电池包上起什么作用",
+    "expect": [
+      "mat-pi-film"
+    ]
+  },
+  {
+    "q": "化学机械抛光液里为什么还要加氧化剂",
+    "expect": [
+      "mat-cmp-slurry"
+    ]
+  },
+  {
+    "q": "slurry 抛光铜时为什么容易留下碟形凹陷",
+    "expect": [
+      "mat-cmp-slurry"
+    ]
+  },
+  {
+    "q": "CMP slurry 的 pH 变质后为什么划痕变多",
+    "expect": [
+      "mat-cmp-slurry"
+    ]
+  },
+  {
+    "q": "封装框架冲压后为什么还要去毛刺",
+    "expect": [
+      "mat-leadframe"
+    ]
+  },
+  {
+    "q": "C7025 做芯片骨架为什么弹性和导电难兼顾",
+    "expect": [
+      "mat-leadframe"
+    ]
+  },
+  {
+    "q": "lead frame 引脚镀层脱落是什么原因",
+    "expect": [
+      "mat-leadframe"
+    ]
+  },
+  {
+    "q": "NF 膜去除钙镁离子为什么还会放过钠",
+    "expect": [
+      "mat-nanofiltration"
+    ]
+  },
+  {
+    "q": "nanofiltration 用于中水回用为什么容易结垢",
+    "expect": [
+      "mat-nanofiltration"
+    ]
+  },
+  {
+    "q": "NF 分盐工艺里单价和多价离子怎么分开",
+    "expect": [
+      "mat-nanofiltration"
+    ]
+  },
+  {
+    "q": "膜生物反应器里为什么泡沫多会堵膜",
+    "expect": [
+      "mat-mbr-membrane"
+    ]
+  },
+  {
+    "q": "MBR 膜组件曝气太猛为什么会断丝",
+    "expect": [
+      "mat-mbr-membrane"
+    ]
+  },
+  {
+    "q": "MBR 工艺膜通量下降后为什么要先查污泥",
+    "expect": [
+      "mat-mbr-membrane"
+    ]
+  },
+  {
+    "q": "3D 打印金属粉用久了为什么流动性变差",
+    "expect": [
+      "mat-am-metal-powder"
+    ]
+  },
+  {
+    "q": "增材粉末回收再用为什么氧含量会升高",
+    "expect": [
+      "mat-am-metal-powder"
+    ]
+  },
+  {
+    "q": "AM powder 球形度差为什么铺粉不均",
+    "expect": [
+      "mat-am-metal-powder"
+    ]
+  },
+  {
+    "q": "等静压石墨做单晶炉热场为什么各向同性",
+    "expect": [
+      "mat-high-purity-graphite"
+    ]
+  },
+  {
+    "q": "高纯石墨件灰分偏高会怎样污染硅料",
+    "expect": [
+      "mat-high-purity-graphite"
+    ]
+  },
+  {
+    "q": "isostatic graphite 加工后为什么还要纯化",
+    "expect": [
+      "mat-high-purity-graphite"
+    ]
+  },
+  {
+    "q": "金刚石线切硅片时为什么断线率突然升高",
+    "expect": [
+      "mat-diamond-wire"
+    ]
+  },
+  {
+    "q": "金刚切割线截断硅棒为什么切口崩边",
+    "expect": [
+      "mat-diamond-wire"
+    ]
+  },
+  {
+    "q": "金刚石微粉镀在钢线上为什么容易掉砂",
+    "expect": [
+      "mat-diamond-wire"
+    ]
+  },
+  {
+    "q": "电渗析膜脱盐时为什么会先结垢后失效",
+    "expect": [
+      "mat-ion-exchange-membrane"
+    ]
+  },
+  {
+    "q": "离子膜在液流电池里为什么挡住钒却让氢过",
+    "expect": [
+      "mat-ion-exchange-membrane"
+    ]
+  },
+  {
+    "q": "阳膜在电渗析槽里为什么会吸附有机物",
+    "expect": [
+      "mat-ion-exchange-membrane"
+    ]
+  },
+  {
+    "q": "三元催化器为什么怕烧机油和含铅汽油",
+    "expect": [
+      "mat-three-way-catalyst"
+    ]
+  },
+  {
+    "q": "TWC 起燃温度偏高会让冷启动排放超标吗",
+    "expect": [
+      "mat-three-way-catalyst"
+    ]
+  },
+  {
+    "q": "catalytic converter 受硫中毒后为什么活性上不来",
+    "expect": [
+      "mat-three-way-catalyst"
+    ]
+  },
+  {
+    "q": "纳米晶带材做共模电感为什么高频损耗低",
+    "expect": [
+      "mat-nanocrystalline"
+    ]
+  },
+  {
+    "q": "Finemet 退火温度偏高为什么磁导率下降",
+    "expect": [
+      "mat-nanocrystalline"
+    ]
+  },
+  {
+    "q": "nanocrystalline soft magnetic 为什么怕机械应力",
+    "expect": [
+      "mat-nanocrystalline"
+    ]
+  },
+  {
+    "q": "芳纶 1313 做消防服为什么碰火不熔滴",
+    "expect": [
+      "mat-pmia"
+    ]
+  },
+  {
+    "q": "Nomex 纸做地铁绝缘件为什么怕吸潮",
+    "expect": [
+      "mat-pmia"
+    ]
+  },
+  {
+    "q": "meta-aramid 滤袋在烟气里为什么耐水解差",
+    "expect": [
+      "mat-pmia"
+    ]
+  },
+  {
+    "q": "电磁线在变频电机里为什么容易被电晕击穿",
+    "expect": [
+      "mat-enamelled-wire"
+    ]
+  },
+  {
+    "q": "漆包铜线漆膜太厚为什么反过来散热差",
+    "expect": [
+      "mat-enamelled-wire"
+    ]
+  },
+  {
+    "q": "绕组线浸漆后为什么耐温等级还会下降",
+    "expect": [
+      "mat-enamelled-wire"
+    ]
+  },
+  {
+    "q": "热喷覆隔热涂层用久了为什么会整片剥落",
+    "expect": [
+      "mat-tbc"
+    ]
+  },
+  {
+    "q": "TBC 陶瓷顶层和粘结层为什么会先开裂",
+    "expect": [
+      "mat-tbc"
+    ]
+  },
+  {
+    "q": "thermal barrier coating 的粘结层氧化后为什么失效",
+    "expect": [
+      "mat-tbc"
+    ]
+  },
+  {
+    "q": "碳刷和换向器之间为什么会有电火花",
+    "expect": [
+      "mat-carbon-brush"
+    ]
+  },
+  {
+    "q": "电刷块磨到快见刷握时为什么必须换掉",
+    "expect": [
+      "mat-carbon-brush"
+    ]
+  },
+  {
+    "q": "carbon brush 含铜量高了为什么会打火",
+    "expect": [
+      "mat-carbon-brush"
+    ]
+  },
+  {
+    "q": "负极铜箔越做越薄为什么容易断带",
+    "expect": [
+      "mat-li-cu-foil"
+    ]
+  },
+  {
+    "q": "电池铜箔表面粗糙度为什么会影响析锂",
+    "expect": [
+      "mat-li-cu-foil"
+    ]
+  },
+  {
+    "q": "动力铜箔抗拉和延伸为什么很难同时做高",
+    "expect": [
+      "mat-li-cu-foil"
+    ]
+  },
+  {
+    "q": "涂锡铜带焊在电池片上为什么容易隐裂",
+    "expect": [
+      "mat-pv-ribbon"
+    ]
+  },
+  {
+    "q": "汇流带宽度设计窄了为什么组件功率掉",
+    "expect": [
+      "mat-pv-ribbon"
+    ]
+  },
+  {
+    "q": "焊带反光面朝向不对为什么会损失发电量",
+    "expect": [
+      "mat-pv-ribbon"
+    ]
+  },
+  {
+    "q": "电池粘结剂用量太少为什么极片会掉粉",
+    "expect": [
+      "mat-li-binder"
+    ]
+  },
+  {
+    "q": "PVDF 粘结剂烘干太快为什么极片开裂",
+    "expect": [
+      "mat-li-binder"
+    ]
+  },
+  {
+    "q": "极片粘结剂换水系后为什么更容易掉料",
+    "expect": [
+      "mat-li-binder"
+    ]
+  },
+  {
+    "q": "导电剂加多了为什么反而拖累循环寿命",
+    "expect": [
+      "mat-li-conductive-agent"
+    ]
+  },
+  {
+    "q": "导电炭黑吸油值太高为什么浆料变稠",
+    "expect": [
+      "mat-li-conductive-agent"
+    ]
+  },
+  {
+    "q": "碳纳米管导电浆料分散不好为什么会团聚",
+    "expect": [
+      "mat-li-conductive-agent"
+    ]
+  },
+  {
+    "q": "浸没式液冷工质用久了为什么会有酸味",
+    "expect": [
+      "mat-immersion-coolant"
+    ]
+  },
+  {
+    "q": "介电冷却液接触服务器为什么不会漏电",
+    "expect": [
+      "mat-immersion-coolant"
+    ]
+  },
+  {
+    "q": "氟化液沸点低为什么浸没散热更依赖相变",
+    "expect": [
+      "mat-immersion-coolant"
+    ]
+  },
+  {
+    "q": "低介电玻纤布在高速板里为什么降低信号损耗",
+    "expect": [
+      "mat-low-dk-glass-cloth"
+    ]
+  },
+  {
+    "q": "Low-Dk 玻璃布压合后为什么厚度公差难控",
+    "expect": [
+      "mat-low-dk-glass-cloth"
+    ]
+  },
+  {
+    "q": "高速覆铜板玻璃布对 Dk 波动为什么特别敏感",
+    "expect": [
+      "mat-low-dk-glass-cloth"
+    ]
+  },
+  {
+    "q": "焊料玻璃封接后为什么会有细小气泡",
+    "expect": [
+      "mat-sealing-glass"
+    ]
+  },
+  {
+    "q": "低熔点玻璃膨胀系数没对上为什么会炸裂",
+    "expect": [
+      "mat-sealing-glass"
+    ]
+  },
+  {
+    "q": "封接玻璃粉调浆时为什么不能随便加有机胶",
+    "expect": [
+      "mat-sealing-glass"
+    ]
+  },
+  {
+    "q": "聚氨酯抛光垫孔太多为什么反而磨得慢",
+    "expect": [
+      "mat-cmp-pad"
+    ]
+  },
+  {
+    "q": "CMP 研磨垫沟槽磨平后为什么平坦度变差",
+    "expect": [
+      "mat-cmp-pad"
+    ]
+  },
+  {
+    "q": "抛光垫修整器多久用一次才不会釉化",
+    "expect": [
+      "mat-cmp-pad"
+    ]
+  },
+  {
+    "q": "镀镍电池钢壳内壁为什么要绝缘涂层",
+    "expect": [
+      "mat-battery-shell-steel"
+    ]
+  },
+  {
+    "q": "电池壳钢带深冲时为什么会出现耳裂",
+    "expect": [
+      "mat-battery-shell-steel"
+    ]
+  },
+  {
+    "q": "46系大圆柱为什么外壳要选镀镍钢带",
+    "expect": [
+      "mat-battery-shell-steel"
+    ]
+  },
+  {
+    "q": "腐蚀箔的隧道孔为什么能放大电容量",
+    "expect": [
+      "mat-anode-foil"
+    ]
+  },
+  {
+    "q": "化成箔耐压不够为什么做出来的电容发烫",
+    "expect": [
+      "mat-anode-foil"
+    ]
+  },
+  {
+    "q": "阳极箔在高压下为什么会被慢慢消耗",
+    "expect": [
+      "mat-anode-foil"
+    ]
+  }
+]
