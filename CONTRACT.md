@@ -108,15 +108,12 @@
   - **同步方式（历史）**：整份替换、逐字节对齐——已随权威归一停用。**现行做法**：改完跑四道闸门（拼合两遍逐字节一致 / 严格校验 0 失败 0 未验 / 体检中英各满档 / 回归全绿），并在本节记一条变更。
   - **新变更仍记在本节**（AGENTS.md §8-7）。
 
-- **2026-12-18（T33）搜索修复＋材料技术要求按编号/场景落地**：新增 `engineering/lib-tech-req.mjs`（解析/读取/挂载/同构审计）；`lib-atlas.mjs` 按语言读 `技术要求{,-en}/<id>.md` 挂 `techReq`（独立 JSON 结构，不在正文）；`校验 --strict` 拦缺文件/结构不符/旧节残留；新增 `engineering/迁出技术要求.mjs`（默认 dry-run，`--apply` 才原子迁出旧节）已移除 921×2 旧节。母版 `sectionsHtml` 在 `hasTechReq` 时跳过旧节；`mergeTerm` 增 `techReq`（英文无则删不继承）；新增 `hasTechReq`/`techSectionsOf`/`runTechScene`/`techReqHtml`/`techReqCopyText`，`.tech-box` 固定显示「通用」并按场景按钮切换（44px、`aria-pressed`、print 隐藏），切词/语言回第一非通用场景，复制当前语言标题＋通用＋当前场景（`techReqCopyText`，不留 Markdown 标记）。搜索：`searchEntryOf` 收全卡小节与正文、`searchLiteralScore` 分层打分、`searchFind` 字面 AND 按相关度（名称>摘要>正文）；只有字面零命中才降级拼音首字母（≥2）或名称/摘要编辑距≤1（q≥4），不扫正文容错；split 需要正文时只备当前语言块。**首屏硬线修正（同日 A8）**：`线上构建` 将 5 部清单用 Node 内置 zlib gzip 落盘（URL 与 JSON 字段均不变；`线上体检`/`线上校验` 读取按 gzip 魔数解压），母版 `kbLoadManifest` 按魔数用 `DecompressionStream` 解压且兼容旧明文 JSON；首屏 mat.t1 由 6,125,345 B 降至 4,641,556 B（≤5,767,168 B）。**影响面**：全站搜索；`mat` 中英各 923 张技术要求（`overview` 除外）。`schemaVersion`／轻清单字段未增（`techReq` 只挂在完整卡，字段登记 §二）；回归增 T33 U/F 组，`线上回归` 日志期望 235，`线上体检` EXPECT 随新产物更新。最终构建 `dist/知识图鉴.html` 50,746,235 B／`D66F926C…`、`dist-online/` 32 文件／47,678,775 B（壳 692,461 B）；最终全套闸门结果记 `MEMORY.md` §265。
-
-- **2026-12-18（T34）材料技术要求标题与复制首行带当前语言材料名（可用性返工）**：新增 `techReqHeading(t)`，统一 `.tech-box h3` 与 `techReqCopyText(t)` 首行——中文 `工程图技术要求 — ${t.name}`、英文 `Engineering drawing requirements — ${t.name}`（同一行，em dash 两侧各一个空格）；`t.name` 取**当前语言完整词条**的材料名，不取 id/slug、不沿用另一语言。`I18N_EN` 增 `techReqHeading: 'Engineering drawing requirements — {name}'`，由现有 `ts()` 插值；保留基础 `techReqTitle` 作无名防御回退，中文缺省串沿用 ts 约定在调用处拼好实际材料名。**其余不变**：`techReq` 字段结构与在完整卡/分块中的加载、zh/en 各用本语言数据、通用始终显示、场景按钮（`aria-pressed`／button type=button／触屏 44px）、默认第一非通用场景及切卡/切语言归位、复制只含通用＋当前选中场景且组名原样/每组从 1 起 `N. 标签：正文`/只去 Markdown 标记/走既有 `copyText` toast、旧 `data-copy`/`req-copy` 委托均未改。**影响面**：`mat` 非 `overview` 的 923 张材料卡（中英各 923）仅有数据时的页面 h3 与复制首行文案；`overview` 仍无模块；字段契约、轻清单与 `schemaVersion` 未动。`engineering/回归.mjs` U 组实页断言同步（现 123 条，原断言不减；新增复制首行当前语言材料名与仅通用＋所选场景的独立断言）；`content/内容规范.md` §3.1、`PRD.md` §四/§六同步。目标性 U 组在 Edge headless 真实内容上 123/123；最终全量拼合/校验/回归闸门由主控在内容同事收尾后统一执行。
-- **2026-12-19（T34 可用化内容返工验收）**：内容与测试期望——`content/图鉴/mat/技术要求{,-en}/<id>.md` 全量按 F1–F6 重写（923 个 id、中英 1,846 文件、2,911 节／12,991 条；场景 1/2/3＝64/653/206，每节 3/4/5/6＝474/947/1159/331；同构违规 0、旧参考节 0、`技术要求体检` 0 error 0 warning）；`engineering/回归.mjs` 的 T08/T09/U15 等结构期望、`engineering/线上回归.mjs` 的「未注公差」期望 136→167 同步；`engineering/线上体检.mjs` 的 EXPECT／预算随最终产物更新。母版与字段契约本轮未再改（T34 带名标题见上条）。第五轮独立复检 PASS_WITH_FINDINGS：3,976 个复制组合 0 失败、Edge 76 页／157 场景切换／157 剪贴板；最终 `dist/知识图鉴.html` 53,725,458 B／`93A4D53F…`、`dist-online/` 32 文件／50,658,232 B；未发布。
-
 - **历史批次索引（2026-12-14–2026-12-19；细则、影响面与指纹见 §六 对应日期行与 `MEMORY.md`）**：
   - 2026-12-14（T30）拆包竞态修复：语言意图道、按道序号、`kbCancelPendingPaint`；字段契约未动（`MEMORY.md` §256）。
   - 2026-12-15（T31）英文首屏超限修复（方案 A）：合并规则收敛到母版 `@@KB-MERGE-BEGIN@@…END@@` 与 `engineering/lib-merge.mjs`，拆包英文块改构建期预合并（`MEMORY.md` §257）。
   - 2026-12-17（T32）材料技术要求一键复制 → 使用者退回返工为独立参考框＋序号条文 → 上线前检查补日志；母版可搜 `.doc-sec.req-box`／`reqCopyText`（`MEMORY.md` §262–§264）。
+  - 2026-12-18（T33）搜索收全卡正文与分层打分、材料技术要求独立成 `技术要求{,-en}/<id>.md`（`techReq` 只挂完整卡不进轻清单）、A8 清单 gzip 落盘（mat.t1 降至 4,641,556 B）；细节与闸门见 §六 与 `MEMORY.md` §265。
+  - 2026-12-18–19（T34）标题与复制首行带当前语言材料名（`techReqHeading(t)`），并按 F1–F6 全量重写 923 id×中英 1,846 文件验收通过；细节见 §六 与 `MEMORY.md` §267。
   - 2026-12-19（整顿批）新增 `engineering/期望.mjs`＋`期望.json`（快照期望唯一来源）、`体检文档.mjs` ④ 改一次性上限、`收尾.mjs` 末尾事实块、`闸门.mjs`／`派工.mjs`；字段契约与产物字节零变化。
 
 - **2026-12-28（v1.12.0 批次 2 · 线上 #debug 误报修复）**：`#debug` 自检在 split 模式下先加载中文更新日志再渲染（`kbNeedOfHash` 对 `debug` 设 `need.changelog = true`，由 `kbEnsure` 等 `kbLoadLogs` 完成后再 `renderDebug`），消除「CHANGELOG 未定义」误报；`engineering/线上体检.mjs` A7 增加「报告不得含 CHANGELOG 未定义」断言；`engineering/期望.json` 随新产物重算。**影响面**：线上拆包版 `#debug` 自检与 A7 检查项；字段契约、视觉与内容卡未动。
@@ -133,6 +130,12 @@
 - **2026-12-31（T46）数据块压缩＋落点块预取**：24 块构建期 gzip，扩展名由 `.txt` 改 `.json`（平台预检按扩展名数嵌套归档，`.gz` 被拒）；元数据增 `gzBytes` 与解压后 `sha256`；页面 `DecompressionStream` 解压，能力检测不通过则提示升级。总览页点进某部时与清单并行预取该部落点块；载入提示改为带进度的占位。
 
 - **2027-01-02（T50）**：检索接入构建期紧凑 `aliasIndex`（按图鉴分组的卡号表，跳过别名=标题 307 条，壳首屏≤1MB），模板先本部后他部、别名分低于标题分；新增 `engineering/检索评测.mjs` 两列对照；P2 扩评测集至 7652 条（正 7139、负 513，原 2351 条未改）并扩展 `content/检索/校验.mjs` 校验 P2 批次；字段契约未动。
+
+- **2027-01-02（v1.13.6）**：载入提示恢复为原版顶部黑色提示条（`36ad267`，取代 T46 居中占位）；字段契约未动。
+
+- **2027-01-02（T48，v1.14.1）**：三处卡顿修复——顶栏去毛玻璃、卡片悬停过渡收敛、首屏首节延迟队列（`7b5070f`）；`engineering/校验.mjs` 兼容拼音表延迟数据块（`887a067`）；期望快照更新（`4e201d0`）。字段契约未动。
+
+- **2027-01-02（B10 容差）**：`engineering/线上体检.mjs` B10 增 200ms 抖动容差（`c72ab35`／`462fba6`）；母版与字段契约未动。
 
 ## 五、产物契约
 
