@@ -1,0 +1,1202 @@
+[
+  {
+    "q": "AU 和天然橡胶比耐磨性差在哪",
+    "expect": [
+      "mat-au"
+    ]
+  },
+  {
+    "q": "浇注聚氨酯做耐磨衬板要多少硬度",
+    "expect": [
+      "mat-au"
+    ]
+  },
+  {
+    "q": "聚氨酯橡胶在高温油里能长期用吗",
+    "expect": [
+      "mat-au"
+    ]
+  },
+  {
+    "q": "聚氨酯筛板筛湿黏矿料为什么不易堵孔",
+    "expect": [
+      "mat-pu-screen"
+    ]
+  },
+  {
+    "q": "PU 筛网装在振动筛上该选张紧式吗",
+    "expect": [
+      "mat-pu-screen"
+    ]
+  },
+  {
+    "q": "弹性筛板硬度做到邵氏85是什么考虑",
+    "expect": [
+      "mat-pu-screen"
+    ]
+  },
+  {
+    "q": "氯磺化聚乙烯电缆护套为什么耐臭氧",
+    "expect": [
+      "mat-csm"
+    ]
+  },
+  {
+    "q": "彩耐候橡胶能做彩色冰箱贴吗",
+    "expect": [
+      "mat-csm"
+    ]
+  },
+  {
+    "q": "CSM 和 CR 耐候性能差多少",
+    "expect": [
+      "mat-csm"
+    ]
+  },
+  {
+    "q": "全氟醚橡胶密封件为什么能用在刻蚀机",
+    "expect": [
+      "mat-ffkm"
+    ]
+  },
+  {
+    "q": "FFKM 连续耐温300度是真的吗",
+    "expect": [
+      "mat-ffkm"
+    ]
+  },
+  {
+    "q": "全氟弹性体和普通氟橡胶怎么区分",
+    "expect": [
+      "mat-ffkm"
+    ]
+  },
+  {
+    "q": "氯醚橡胶做燃油密封为什么比丁腈更合适",
+    "expect": [
+      "mat-eco"
+    ]
+  },
+  {
+    "q": "氯醇橡胶密封件低温环境下会不会变硬",
+    "expect": [
+      "mat-eco"
+    ]
+  },
+  {
+    "q": "氯醚胶做燃油密封件比丁腈好在哪",
+    "expect": [
+      "mat-eco"
+    ]
+  },
+  {
+    "q": "氯化聚乙烯橡胶电缆护套阻燃靠什么机理",
+    "expect": [
+      "mat-cm"
+    ]
+  },
+  {
+    "q": "CPE 橡胶防水卷材耐候性怎么样",
+    "expect": [
+      "mat-cm"
+    ]
+  },
+  {
+    "q": "CM 含氯量35%为什么能阻燃",
+    "expect": [
+      "mat-cm"
+    ]
+  },
+  {
+    "q": "XNBR 靠羧基交联为什么更耐磨",
+    "expect": [
+      "mat-xnbr"
+    ]
+  },
+  {
+    "q": "丁腈羧基胶适合做耐切割手套吗",
+    "expect": [
+      "mat-xnbr"
+    ]
+  },
+  {
+    "q": "羧基丁腈耐热为什么反而不如普通丁腈",
+    "expect": [
+      "mat-xnbr"
+    ]
+  },
+  {
+    "q": "液态聚硫胶做中空玻璃密封为什么气密好",
+    "expect": [
+      "mat-polysulfide"
+    ]
+  },
+  {
+    "q": "多硫橡胶能耐航空煤油长期浸泡吗",
+    "expect": [
+      "mat-polysulfide"
+    ]
+  },
+  {
+    "q": "polysulfide rubber 为什么不能做轮胎",
+    "expect": [
+      "mat-polysulfide"
+    ]
+  },
+  {
+    "q": "TPEE 做等速万向节防尘罩为什么耐疲劳",
+    "expect": [
+      "mat-tpee"
+    ]
+  },
+  {
+    "q": "聚酯弹性体做软管护套耐高温吗",
+    "expect": [
+      "mat-tpee"
+    ]
+  },
+  {
+    "q": "热塑聚醚酯弹性体不用硫化是真的吗",
+    "expect": [
+      "mat-tpee"
+    ]
+  },
+  {
+    "q": "卤化丁基胶做轮胎气密层为什么硫化快",
+    "expect": [
+      "mat-halobutyl"
+    ]
+  },
+  {
+    "q": "溴化丁基医用瓶塞和普通丁基塞差别在哪",
+    "expect": [
+      "mat-halobutyl"
+    ]
+  },
+  {
+    "q": "氯化丁基为什么能和其他二烯橡胶共硫化",
+    "expect": [
+      "mat-halobutyl"
+    ]
+  },
+  {
+    "q": "异戊橡胶和杜仲胶分子结构有何不同",
+    "expect": [
+      "mat-ir"
+    ]
+  },
+  {
+    "q": "合成天然胶为什么生胶强度比天然胶低",
+    "expect": [
+      "mat-ir"
+    ]
+  },
+  {
+    "q": "IR 密封件为什么批次一致性比天然胶好",
+    "expect": [
+      "mat-ir"
+    ]
+  },
+  {
+    "q": "再生橡胶是废胶脱硫塑化来的吗",
+    "expect": [
+      "mat-reclaimed-rubber"
+    ]
+  },
+  {
+    "q": "翻胶掺进鞋底配方能降低多少成本",
+    "expect": [
+      "mat-reclaimed-rubber"
+    ]
+  },
+  {
+    "q": "reclaimed rubber 能重新硫化做新制品吗",
+    "expect": [
+      "mat-reclaimed-rubber"
+    ]
+  },
+  {
+    "q": "发泡橡胶密封条做完压缩永久变形大吗",
+    "expect": [
+      "mat-sponge-rubber"
+    ]
+  },
+  {
+    "q": "泡沫橡胶做门窗密封用开孔还是闭孔",
+    "expect": [
+      "mat-sponge-rubber"
+    ]
+  },
+  {
+    "q": "sponge rubber 做缓冲垫隔音效果怎么样",
+    "expect": [
+      "mat-sponge-rubber"
+    ]
+  },
+  {
+    "q": "SBS 做鞋底为什么不用硫化",
+    "expect": [
+      "mat-sbs"
+    ]
+  },
+  {
+    "q": "热塑丁苯改性沥青要加多少合适",
+    "expect": [
+      "mat-sbs"
+    ]
+  },
+  {
+    "q": "嵌段丁苯为什么比普通丁苯更耐热",
+    "expect": [
+      "mat-sbs"
+    ]
+  },
+  {
+    "q": "屏蔽橡胶垫片怎么同时做到电磁屏蔽和密封",
+    "expect": [
+      "mat-conductive-rubber"
+    ]
+  },
+  {
+    "q": "导电弹性体要加多少导电填料才导通",
+    "expect": [
+      "mat-conductive-rubber"
+    ]
+  },
+  {
+    "q": "EMI 橡胶衬垫的接地电阻怎么控制",
+    "expect": [
+      "mat-conductive-rubber"
+    ]
+  },
+  {
+    "q": "浓缩胶乳固含量60%是怎么来的",
+    "expect": [
+      "mat-latex"
+    ]
+  },
+  {
+    "q": "胶浆浸渍的手套为什么会蛋白过敏",
+    "expect": [
+      "mat-latex"
+    ]
+  },
+  {
+    "q": "乳胶能做成医用手套和气球靠什么工艺",
+    "expect": [
+      "mat-latex"
+    ]
+  },
+  {
+    "q": "乳胶浸渍床垫为什么有人会过敏",
+    "expect": [
+      "mat-latex"
+    ]
+  },
+  {
+    "q": "室温硫化硅橡胶适合电子模块灌封吗",
+    "expect": [
+      "mat-rtv"
+    ]
+  },
+  {
+    "q": "室温胶单组分和双组分怎么区分",
+    "expect": [
+      "mat-rtv"
+    ]
+  },
+  {
+    "q": "RTV 翻模复制文物为什么不用高温烘道",
+    "expect": [
+      "mat-rtv"
+    ]
+  },
+  {
+    "q": "液态硅橡胶注塑奶嘴为什么洁净度更高",
+    "expect": [
+      "mat-lsr"
+    ]
+  },
+  {
+    "q": "液体硅橡胶和硅凝胶做灌封怎么选",
+    "expect": [
+      "mat-lsr"
+    ]
+  },
+  {
+    "q": "注射成型硅胶做医疗导管要几秒成型",
+    "expect": [
+      "mat-lsr"
+    ]
+  },
+  {
+    "q": "羧基丁腈胶乳浸渍手套为什么更耐磨",
+    "expect": [
+      "mat-nbr-latex"
+    ]
+  },
+  {
+    "q": "耐油胶乳做的指套能耐矿物油吗",
+    "expect": [
+      "mat-nbr-latex"
+    ]
+  },
+  {
+    "q": "NBR 胶乳做耐油纸表面涂层可行吗",
+    "expect": [
+      "mat-nbr-latex"
+    ]
+  },
+  {
+    "q": "碳黑粒径越小为什么补强越高",
+    "expect": [
+      "mat-carbon-black"
+    ]
+  },
+  {
+    "q": "炉法炭黑胎面用N330还是N660",
+    "expect": [
+      "mat-carbon-black"
+    ]
+  },
+  {
+    "q": "carbon black 加到橡胶里为什么会生热",
+    "expect": [
+      "mat-carbon-black"
+    ]
+  },
+  {
+    "q": "二氧化硅填料加进绿色轮胎为什么省油",
+    "expect": [
+      "mat-white-silica"
+    ]
+  },
+  {
+    "q": "沉淀法白炭黑补强硅橡胶要加偶联剂吗",
+    "expect": [
+      "mat-white-silica"
+    ]
+  },
+  {
+    "q": "气相法白炭黑为什么粒径比沉淀法更细",
+    "expect": [
+      "mat-white-silica"
+    ]
+  },
+  {
+    "q": "silica 补强硅胶为什么要配硅烷偶联剂",
+    "expect": [
+      "mat-white-silica"
+    ]
+  },
+  {
+    "q": "中分子量聚异丁烯做防水胶带为什么耐老化",
+    "expect": [
+      "mat-pib"
+    ]
+  },
+  {
+    "q": "PIB 为什么不能像丁基橡胶那样硫化",
+    "expect": [
+      "mat-pib"
+    ]
+  },
+  {
+    "q": "异丁烯聚合物做口香糖胶基安全吗",
+    "expect": [
+      "mat-pib"
+    ]
+  },
+  {
+    "q": "AEM 自动变速箱密封件为什么耐高温油",
+    "expect": [
+      "mat-aem"
+    ]
+  },
+  {
+    "q": "乙烯丙烯酸酯橡胶低温负40度还能回弹吗",
+    "expect": [
+      "mat-aem"
+    ]
+  },
+  {
+    "q": "乙烯丙烯酸酯共聚橡胶硫化用过氧化物吗",
+    "expect": [
+      "mat-aem"
+    ]
+  },
+  {
+    "q": "SIS 标签热熔压敏胶为什么更软更黏",
+    "expect": [
+      "mat-sis"
+    ]
+  },
+  {
+    "q": "热熔压敏胶基料为什么配出来更软更黏",
+    "expect": [
+      "mat-sis"
+    ]
+  },
+  {
+    "q": "苯乙烯类嵌段共聚物为什么不用硫化就有弹性",
+    "expect": [
+      "mat-sis"
+    ]
+  },
+  {
+    "q": "端羟基聚丁二烯为什么能做固体火箭粘合剂",
+    "expect": [
+      "mat-htpb"
+    ]
+  },
+  {
+    "q": "丁羟胶加固化剂浇注会不会发泡",
+    "expect": [
+      "mat-htpb"
+    ]
+  },
+  {
+    "q": "hydroxyl-terminated polybutadiene 用在哪",
+    "expect": [
+      "mat-htpb"
+    ]
+  },
+  {
+    "q": "环化环氧胶做高气密内衬靠什么机理",
+    "expect": [
+      "mat-enr"
+    ]
+  },
+  {
+    "q": "ENR-50环氧化度越高湿抓地越好吗",
+    "expect": [
+      "mat-enr"
+    ]
+  },
+  {
+    "q": "环氧化 NR 和丁基橡胶气密性谁更好",
+    "expect": [
+      "mat-enr"
+    ]
+  },
+  {
+    "q": "古塔胶为什么以前能做海底电缆绝缘",
+    "expect": [
+      "mat-gutta-percha"
+    ]
+  },
+  {
+    "q": "杜仲橡胶室温发硬加热到多少度才软化",
+    "expect": [
+      "mat-gutta-percha"
+    ]
+  },
+  {
+    "q": "反式聚异戊二烯和天然橡胶是顺反异构吗",
+    "expect": [
+      "mat-gutta-percha"
+    ]
+  },
+  {
+    "q": "氯化石蜡配套成膜体为什么适合船舶防腐漆",
+    "expect": [
+      "mat-chlorinated-rubber"
+    ]
+  },
+  {
+    "q": "氯化 NR 含氯量60%以上有什么作用",
+    "expect": [
+      "mat-chlorinated-rubber"
+    ]
+  },
+  {
+    "q": "chlorinated rubber 为什么不能做弹性密封件",
+    "expect": [
+      "mat-chlorinated-rubber"
+    ]
+  },
+  {
+    "q": "黏结铁氧体磁条做冰箱贴为什么能任意裁切",
+    "expect": [
+      "mat-rubber-magnet"
+    ]
+  },
+  {
+    "q": "磁性橡胶门封磁条的磁力从哪来",
+    "expect": [
+      "mat-rubber-magnet"
+    ]
+  },
+  {
+    "q": "软磁条和烧结铁氧体磁块差别在哪",
+    "expect": [
+      "mat-rubber-magnet"
+    ]
+  },
+  {
+    "q": "废轮胎胶粉做改性沥青能重新硫化吗",
+    "expect": [
+      "mat-crumb-rubber"
+    ]
+  },
+  {
+    "q": "橡胶地垫颗粒为什么要分目数",
+    "expect": [
+      "mat-crumb-rubber"
+    ]
+  },
+  {
+    "q": "crumb rubber 只粉碎不脱硫能用在哪",
+    "expect": [
+      "mat-crumb-rubber"
+    ]
+  },
+  {
+    "q": "羧基丁苯胶乳做地毯背衬为什么粘得牢",
+    "expect": [
+      "mat-sbr-latex"
+    ]
+  },
+  {
+    "q": "SBR 胶乳造纸涂布为什么能省塑炼工序",
+    "expect": [
+      "mat-sbr-latex"
+    ]
+  },
+  {
+    "q": "丁苯橡胶乳液做胶乳改性水泥增韧可行吗",
+    "expect": [
+      "mat-sbr-latex"
+    ]
+  },
+  {
+    "q": "交联粉末丁腈和树脂粉直接干混会结块吗",
+    "expect": [
+      "mat-powder-nbr"
+    ]
+  },
+  {
+    "q": "PNBR 增韧硬PVC为什么比多加油更耐久",
+    "expect": [
+      "mat-powder-nbr"
+    ]
+  },
+  {
+    "q": "powdered NBR 做电缆护套耐油性怎么样",
+    "expect": [
+      "mat-powder-nbr"
+    ]
+  },
+  {
+    "q": "NBR/PVC 耐油胶布为什么还要加PVC",
+    "expect": [
+      "mat-nbr-pvc"
+    ]
+  },
+  {
+    "q": "PVC 改性 NBR 为什么比纯丁腈更耐油",
+    "expect": [
+      "mat-nbr-pvc"
+    ]
+  },
+  {
+    "q": "橡塑并用耐油胶为什么耐臭氧比纯丁腈好",
+    "expect": [
+      "mat-nbr-pvc"
+    ]
+  },
+  {
+    "q": "SEBS 做手机壳软触握把为什么耐候",
+    "expect": [
+      "mat-sebs"
+    ]
+  },
+  {
+    "q": "氢化 SBS 为什么比加氢前更耐紫外老化",
+    "expect": [
+      "mat-sebs"
+    ]
+  },
+  {
+    "q": "氢化苯乙烯类弹性体做医用管路安全吗",
+    "expect": [
+      "mat-sebs"
+    ]
+  },
+  {
+    "q": "双组分喷涂聚脲在潮湿基面几秒凝胶是真的吗",
+    "expect": [
+      "mat-polyurea"
+    ]
+  },
+  {
+    "q": "SPUA 做污水处理池防腐为什么不流挂",
+    "expect": [
+      "mat-polyurea"
+    ]
+  },
+  {
+    "q": "聚脲弹性体和聚氨酯涂层怎么区分",
+    "expect": [
+      "mat-polyurea"
+    ]
+  },
+  {
+    "q": "帘子布为什么要按受力方向排列经线",
+    "expect": [
+      "mat-cord-fabric"
+    ]
+  },
+  {
+    "q": "帘子线用尼龙还是聚酯怎么选",
+    "expect": [
+      "mat-cord-fabric"
+    ]
+  },
+  {
+    "q": "tire cord fabric 在轮胎里负责承重吗",
+    "expect": [
+      "mat-cord-fabric"
+    ]
+  },
+  {
+    "q": "胶乳型氯丁做鞋用接触胶环保吗",
+    "expect": [
+      "mat-cr-latex"
+    ]
+  },
+  {
+    "q": "水基氯丁浸渍薄膜为什么耐候阻燃",
+    "expect": [
+      "mat-cr-latex"
+    ]
+  },
+  {
+    "q": "氯丁二烯胶乳和溶剂型氯丁胶怎么区分",
+    "expect": [
+      "mat-cr-latex"
+    ]
+  },
+  {
+    "q": "自支撑陶瓷化硅橡胶电缆火烧后为什么还能绝缘",
+    "expect": [
+      "mat-ceramifiable-silicone"
+    ]
+  },
+  {
+    "q": "防火硅胶和阻燃硅胶是一回事吗",
+    "expect": [
+      "mat-ceramifiable-silicone"
+    ]
+  },
+  {
+    "q": "耐火陶瓷化硅胶烧完会变成自支撑陶瓷壳吗",
+    "expect": [
+      "mat-ceramifiable-silicone"
+    ]
+  },
+  {
+    "q": "高苯乙烯丁苯树脂加进鞋底为什么能提硬度",
+    "expect": [
+      "mat-high-styrene-resin"
+    ]
+  },
+  {
+    "q": "高苯乙烯母胶和普通丁苯胶怎么共混",
+    "expect": [
+      "mat-high-styrene-resin"
+    ]
+  },
+  {
+    "q": "HSR 和聚苯乙烯在橡胶里相容吗",
+    "expect": [
+      "mat-high-styrene-resin"
+    ]
+  },
+  {
+    "q": "减振垫隔发动机振动靠什么原理",
+    "expect": [
+      "mat-anti-vibration"
+    ]
+  },
+  {
+    "q": "机脚胶换软一点怠速抖动会变小吗",
+    "expect": [
+      "mat-anti-vibration"
+    ]
+  },
+  {
+    "q": "隔振器静刚度和阻尼怎么匹配设备重量",
+    "expect": [
+      "mat-anti-vibration"
+    ]
+  },
+  {
+    "q": "码头防撞设施为什么能吸收靠泊动能",
+    "expect": [
+      "mat-marine-fender"
+    ]
+  },
+  {
+    "q": "靠船护舷反力曲线平台期有什么用",
+    "expect": [
+      "mat-marine-fender"
+    ]
+  },
+  {
+    "q": "护舷选V型还是鼓型怎么判断",
+    "expect": [
+      "mat-marine-fender"
+    ]
+  },
+  {
+    "q": "密封条压缩永久变形大为什么车门漏风",
+    "expect": [
+      "mat-rubber-seal-strip"
+    ]
+  },
+  {
+    "q": "车门窗框条为什么用三元乙丙做主体",
+    "expect": [
+      "mat-rubber-seal-strip"
+    ]
+  },
+  {
+    "q": "rubber sealing strip 为什么要密实海绵共挤",
+    "expect": [
+      "mat-rubber-seal-strip"
+    ]
+  },
+  {
+    "q": "运输带长距离矿山运输为什么必须硫化接头",
+    "expect": [
+      "mat-conveyor-belt"
+    ]
+  },
+  {
+    "q": "胶带输送机带选帆布芯还是钢丝绳芯怎么定",
+    "expect": [
+      "mat-conveyor-belt"
+    ]
+  },
+  {
+    "q": "皮带跑偏是不是跟带芯层数有关",
+    "expect": [
+      "mat-conveyor-belt"
+    ]
+  },
+  {
+    "q": "液压软管三层结构哪一层负责承压",
+    "expect": [
+      "mat-hydraulic-hose"
+    ]
+  },
+  {
+    "q": "高压油管接头压浅了为什么会拔脱",
+    "expect": [
+      "mat-hydraulic-hose"
+    ]
+  },
+  {
+    "q": "钢丝编织管爆管和脉冲疲劳有关吗",
+    "expect": [
+      "mat-hydraulic-hose"
+    ]
+  },
+  {
+    "q": "rubber roller 为什么用钢芯外包橡胶而不是实心钢",
+    "expect": [
+      "mat-rubber-roller"
+    ]
+  },
+  {
+    "q": "印刷胶辊硬度高了会出现墨膜不均吗",
+    "expect": [
+      "mat-rubber-roller"
+    ]
+  },
+  {
+    "q": "包胶辊邵氏硬度跨度大怎么按工位选",
+    "expect": [
+      "mat-rubber-roller"
+    ]
+  },
+  {
+    "q": "药用胶塞为什么必须用卤化丁基做基体",
+    "expect": [
+      "mat-butyl-stopper"
+    ]
+  },
+  {
+    "q": "冻干塞抽提物超标对药效有什么影响",
+    "expect": [
+      "mat-butyl-stopper"
+    ]
+  },
+  {
+    "q": "卤化丁基塞为什么还要再加覆膜",
+    "expect": [
+      "mat-butyl-stopper"
+    ]
+  },
+  {
+    "q": "NBR 手套为什么没有蛋白过敏风险",
+    "expect": [
+      "mat-nbr-glove"
+    ]
+  },
+  {
+    "q": "耐油手套在汽修机油里泡久了会脆吗",
+    "expect": [
+      "mat-nbr-glove"
+    ]
+  },
+  {
+    "q": "检查手套选有粉还是无粉更安全",
+    "expect": [
+      "mat-nbr-glove"
+    ]
+  },
+  {
+    "q": "rubber waterstop 为什么一定要预埋在混凝土变形缝",
+    "expect": [
+      "mat-waterstop"
+    ]
+  },
+  {
+    "q": "防水带中间开孔两侧加肋条有什么用",
+    "expect": [
+      "mat-waterstop"
+    ]
+  },
+  {
+    "q": "止水带中埋式和外贴式怎么选",
+    "expect": [
+      "mat-waterstop"
+    ]
+  },
+  {
+    "q": "丁基减振板贴汽车底板为什么能减振降噪",
+    "expect": [
+      "mat-butyl-damping"
+    ]
+  },
+  {
+    "q": "阻尼胶片自由层和约束层差多少效果",
+    "expect": [
+      "mat-butyl-damping"
+    ]
+  },
+  {
+    "q": "静音贴片真的比沥青板没有异味吗",
+    "expect": [
+      "mat-butyl-damping"
+    ]
+  },
+  {
+    "q": "橡胶接头装水泵进口为什么能补位移",
+    "expect": [
+      "mat-rubber-expansion-joint"
+    ]
+  },
+  {
+    "q": "避震喉双球体比单球体位移补偿大吗",
+    "expect": [
+      "mat-rubber-expansion-joint"
+    ]
+  },
+  {
+    "q": "柔性接头带拉杆限位有什么用",
+    "expect": [
+      "mat-rubber-expansion-joint"
+    ]
+  },
+  {
+    "q": "ebonite 为什么含硫量40%就硬得像塑料",
+    "expect": [
+      "mat-ebonite"
+    ]
+  },
+  {
+    "q": "胶木橡胶做蓄电池槽耐酸吗",
+    "expect": [
+      "mat-ebonite"
+    ]
+  },
+  {
+    "q": "硬橡胶手柄为什么能上车床精加工",
+    "expect": [
+      "mat-ebonite"
+    ]
+  },
+  {
+    "q": "铂金硅胶管为什么能做植入级导管",
+    "expect": [
+      "mat-medical-silicone-tube"
+    ]
+  },
+  {
+    "q": "植入级硅胶管和普通硅胶管差在哪",
+    "expect": [
+      "mat-medical-silicone-tube"
+    ]
+  },
+  {
+    "q": "medical grade silicone tubing 凭什么能耐高温灭菌",
+    "expect": [
+      "mat-medical-silicone-tube"
+    ]
+  },
+  {
+    "q": "空气悬挂囊刚度为什么由气压决定",
+    "expect": [
+      "mat-air-spring"
+    ]
+  },
+  {
+    "q": "空气弹簧过减速带舒服靠什么机制",
+    "expect": [
+      "mat-air-spring"
+    ]
+  },
+  {
+    "q": "气囊式减振器囊式膜式行程差多少",
+    "expect": [
+      "mat-air-spring"
+    ]
+  },
+  {
+    "q": "丁基胶带贴屋面搭接缝为什么不固化",
+    "expect": [
+      "mat-butyl-seal-tape"
+    ]
+  },
+  {
+    "q": "防水密封胶带和固化型密封胶差别在哪",
+    "expect": [
+      "mat-butyl-seal-tape"
+    ]
+  },
+  {
+    "q": "中空玻璃丁基条为什么必须配硅酮胶双道密封",
+    "expect": [
+      "mat-butyl-seal-tape"
+    ]
+  },
+  {
+    "q": "骨架油封的唇口弹簧到底起什么作用",
+    "expect": [
+      "mat-oil-seal"
+    ]
+  },
+  {
+    "q": "TC 油封安装方向反了为什么会漏油",
+    "expect": [
+      "mat-oil-seal"
+    ]
+  },
+  {
+    "q": "旋转轴唇形密封圈带副唇是防什么",
+    "expect": [
+      "mat-oil-seal"
+    ]
+  },
+  {
+    "q": "遇水膨胀止水条吸水后能胀大多少倍",
+    "expect": [
+      "mat-swelling-rubber"
+    ]
+  },
+  {
+    "q": "遇水膨胀止水条适合后装补漏还是预埋",
+    "expect": [
+      "mat-swelling-rubber"
+    ]
+  },
+  {
+    "q": "自膨胀密封条缓膨和速膨怎么选",
+    "expect": [
+      "mat-swelling-rubber"
+    ]
+  },
+  {
+    "q": "幕墙胶剪切强度10MPa以上才算结构级吗",
+    "expect": [
+      "mat-structural-adhesive"
+    ]
+  },
+  {
+    "q": "环氧结构胶粘铝合金车身为什么能替代焊点",
+    "expect": [
+      "mat-structural-adhesive"
+    ]
+  },
+  {
+    "q": "结构粘接胶和密封胶在幕墙上的分工是什么",
+    "expect": [
+      "mat-structural-adhesive"
+    ]
+  },
+  {
+    "q": "封箱胶冷却就粘住为什么不需固化时间",
+    "expect": [
+      "mat-hotmelt"
+    ]
+  },
+  {
+    "q": "EVA 热熔胶封纸箱耐热多少度会失效",
+    "expect": [
+      "mat-hotmelt"
+    ]
+  },
+  {
+    "q": "热熔胶棒能粘金属承重结构吗",
+    "expect": [
+      "mat-hotmelt"
+    ]
+  },
+  {
+    "q": "cyanoacrylate 靠空气湿气几秒固化是什么机理",
+    "expect": [
+      "mat-cyanoacrylate"
+    ]
+  },
+  {
+    "q": "502 胶为什么涂得越厚反而越不牢",
+    "expect": [
+      "mat-cyanoacrylate"
+    ]
+  },
+  {
+    "q": "氰基丙烯酸酯固化后为什么又硬又脆",
+    "expect": [
+      "mat-cyanoacrylate"
+    ]
+  },
+  {
+    "q": "无石棉垫板主要用在哪类法兰密封",
+    "expect": [
+      "mat-asbestos-free-gasket"
+    ]
+  },
+  {
+    "q": "法兰垫料冲切后厚度压缩量怎么留",
+    "expect": [
+      "mat-asbestos-free-gasket"
+    ]
+  },
+  {
+    "q": "NAF 垫板能替代石棉垫吗",
+    "expect": [
+      "mat-asbestos-free-gasket"
+    ]
+  },
+  {
+    "q": "四丙氟橡胶为什么能耐胺类和碱液",
+    "expect": [
+      "mat-fepm"
+    ]
+  },
+  {
+    "q": "FEPM 密封蒸汽阀门150度能用多久",
+    "expect": [
+      "mat-fepm"
+    ]
+  },
+  {
+    "q": "Aflas 类含氟橡胶耐胺不靠什么结构",
+    "expect": [
+      "mat-fepm"
+    ]
+  },
+  {
+    "q": "EVM 电缆护套耐150度靠什么结构",
+    "expect": [
+      "mat-evm"
+    ]
+  },
+  {
+    "q": "乙烯-醋酸乙烯橡胶为什么VA含量40%就是橡胶",
+    "expect": [
+      "mat-evm"
+    ]
+  },
+  {
+    "q": "EVA 橡胶和EVA塑料只差VA含量吗",
+    "expect": [
+      "mat-evm"
+    ]
+  },
+  {
+    "q": "SSBR 做低滚阻新能源胎为什么抓地不降",
+    "expect": [
+      "mat-ssbr"
+    ]
+  },
+  {
+    "q": "溶聚丁苯橡胶和乳聚丁苯有什么本质不同",
+    "expect": [
+      "mat-ssbr"
+    ]
+  },
+  {
+    "q": "官能化丁苯链端为什么能降滚动阻力",
+    "expect": [
+      "mat-ssbr"
+    ]
+  },
+  {
+    "q": "CPU 做筛板为什么能大件无接缝",
+    "expect": [
+      "mat-cpu-elastomer"
+    ]
+  },
+  {
+    "q": "浇注 PU 硬度邵氏A60到D75跨度大吗",
+    "expect": [
+      "mat-cpu-elastomer"
+    ]
+  },
+  {
+    "q": "cast polyurethane 为什么耐热不如其他弹性体",
+    "expect": [
+      "mat-cpu-elastomer"
+    ]
+  },
+  {
+    "q": "地毯胶带为什么用手一撕就能断",
+    "expect": [
+      "mat-cloth-tape"
+    ]
+  },
+  {
+    "q": "duct tape 缠管道线缆为什么只适合临时",
+    "expect": [
+      "mat-cloth-tape"
+    ]
+  },
+  {
+    "q": "cloth duct tape 为什么不能长期户外防水",
+    "expect": [
+      "mat-cloth-tape"
+    ]
+  },
+  {
+    "q": "双面胶粘手机屏幕为什么还要看耐温",
+    "expect": [
+      "mat-double-sided-tape"
+    ]
+  },
+  {
+    "q": "double-sided tape 挂铭牌为什么静态剪切会蠕变",
+    "expect": [
+      "mat-double-sided-tape"
+    ]
+  },
+  {
+    "q": "PSA double-sided 泡棉基和PET基怎么选",
+    "expect": [
+      "mat-double-sided-tape"
+    ]
+  }
+]
