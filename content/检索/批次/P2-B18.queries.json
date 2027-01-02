@@ -1,0 +1,1208 @@
+[
+  {
+    "q": "电机图鉴的导读先看哪一篇",
+    "expect": [
+      "motor-how-to-use-this-atlas"
+    ]
+  },
+  {
+    "q": "电机知识的阅读地图按什么顺序展开",
+    "expect": [
+      "motor-how-to-use-this-atlas"
+    ]
+  },
+  {
+    "q": "零基础学电机该走怎样的学习路线",
+    "expect": [
+      "motor-how-to-use-this-atlas"
+    ]
+  },
+  {
+    "q": "电机族谱按哪两条主线划分",
+    "expect": [
+      "motor-motor-family-overview"
+    ]
+  },
+  {
+    "q": "一张电机分类图看懂交直流和异步同步",
+    "expect": [
+      "motor-motor-family-overview"
+    ]
+  },
+  {
+    "q": "电机类型地图为什么把有刷无刷单独分层",
+    "expect": [
+      "motor-motor-family-overview"
+    ]
+  },
+  {
+    "q": "碳刷电机运行久了为什么会冒火花",
+    "expect": [
+      "motor-brushed-dc-motor"
+    ]
+  },
+  {
+    "q": "整流子电机是怎么实现机械换向的",
+    "expect": [
+      "motor-brushed-dc-motor"
+    ]
+  },
+  {
+    "q": "有刷直流电机为什么常用在起动机上",
+    "expect": [
+      "motor-brushed-dc-motor"
+    ]
+  },
+  {
+    "q": "鼠笼电机的转子笼条断了会有什么征兆",
+    "expect": [
+      "motor-squirrel-cage-induction-motor"
+    ]
+  },
+  {
+    "q": "感应电机为什么起步时电流特别大",
+    "expect": [
+      "motor-squirrel-cage-induction-motor"
+    ]
+  },
+  {
+    "q": "异步电动机转差是怎么产生的",
+    "expect": [
+      "motor-squirrel-cage-induction-motor"
+    ]
+  },
+  {
+    "q": "滑环电机启动时外接电阻箱起什么作用",
+    "expect": [
+      "motor-wound-rotor-induction-motor"
+    ]
+  },
+  {
+    "q": "绕线式电机适合拖动哪类重载设备",
+    "expect": [
+      "motor-wound-rotor-induction-motor"
+    ]
+  },
+  {
+    "q": "绕线转子集电环打火是什么原因",
+    "expect": [
+      "motor-wound-rotor-induction-motor"
+    ]
+  },
+  {
+    "q": "永磁电机为什么比异步机省电",
+    "expect": [
+      "motor-permanent-magnet-synchronous-motor"
+    ]
+  },
+  {
+    "q": "永磁同步电动机的磁钢装在转子哪里",
+    "expect": [
+      "motor-permanent-magnet-synchronous-motor"
+    ]
+  },
+  {
+    "q": "永磁同步机和无刷直流怎么区分",
+    "expect": [
+      "motor-permanent-magnet-synchronous-motor"
+    ]
+  },
+  {
+    "q": "无刷电机为什么必须靠霍尔传感器换向",
+    "expect": [
+      "motor-brushless-dc-motor"
+    ]
+  },
+  {
+    "q": "电子换向直流电机和机械换向比寿命长在哪",
+    "expect": [
+      "motor-brushless-dc-motor"
+    ]
+  },
+  {
+    "q": "方波永磁电机和正弦驱动差别在哪",
+    "expect": [
+      "motor-brushless-dc-motor"
+    ]
+  },
+  {
+    "q": "磁阻同步电机没有磁钢为什么还能转",
+    "expect": [
+      "motor-synchronous-reluctance-motor"
+    ]
+  },
+  {
+    "q": "无永磁同步电机的转矩全靠什么产生",
+    "expect": [
+      "motor-synchronous-reluctance-motor"
+    ]
+  },
+  {
+    "q": "同步磁阻机适合用在泵和风机上吗",
+    "expect": [
+      "motor-synchronous-reluctance-motor"
+    ]
+  },
+  {
+    "q": "开关磁阻机为什么结构简单却振动噪声大",
+    "expect": [
+      "motor-switched-reluctance-motor"
+    ]
+  },
+  {
+    "q": "双凸极磁阻电机的定子转子长什么样",
+    "expect": [
+      "motor-switched-reluctance-motor"
+    ]
+  },
+  {
+    "q": "脉冲磁阻电机断了一相还能转吗",
+    "expect": [
+      "motor-switched-reluctance-motor"
+    ]
+  },
+  {
+    "q": "永磁辅助磁阻机为什么只放少量磁钢",
+    "expect": [
+      "motor-pm-assisted-synchronous-reluctance-motor"
+    ]
+  },
+  {
+    "q": "铁氧体辅助同步磁阻电机适合什么场合",
+    "expect": [
+      "motor-pm-assisted-synchronous-reluctance-motor"
+    ]
+  },
+  {
+    "q": "混合励磁磁阻机比纯磁阻多了什么",
+    "expect": [
+      "motor-pm-assisted-synchronous-reluctance-motor"
+    ]
+  },
+  {
+    "q": "线性电机和旋转电机展开后有什么不同",
+    "expect": [
+      "motor-linear-motor"
+    ]
+  },
+  {
+    "q": "直线马达在机床进给上有什么好处",
+    "expect": [
+      "motor-linear-motor"
+    ]
+  },
+  {
+    "q": "直线感应电机靠什么产生推力",
+    "expect": [
+      "motor-linear-motor"
+    ]
+  },
+  {
+    "q": "伺服马达为什么要配编码器做闭环",
+    "expect": [
+      "motor-servo-motor"
+    ]
+  },
+  {
+    "q": "伺服系统和普通电机调速到底差在哪",
+    "expect": [
+      "motor-servo-motor"
+    ]
+  },
+  {
+    "q": "伺服电动机跟随位置指令为什么会滞后",
+    "expect": [
+      "motor-servo-motor"
+    ]
+  },
+  {
+    "q": "牵引电机为什么峰值功率能比额定高很多",
+    "expect": [
+      "motor-traction-motor"
+    ]
+  },
+  {
+    "q": "车用电机和工业变频电机设计重点差在哪",
+    "expect": [
+      "motor-traction-motor"
+    ]
+  },
+  {
+    "q": "推进电机为什么特别强调低速大扭矩",
+    "expect": [
+      "motor-traction-motor"
+    ]
+  },
+  {
+    "q": "爆炸视图为什么沿转子轴线把零件摊开",
+    "expect": [
+      "motor-motor-exploded-view"
+    ]
+  },
+  {
+    "q": "看拆解图时怎么按拆装顺序认出零件",
+    "expect": [
+      "motor-motor-exploded-view"
+    ]
+  },
+  {
+    "q": "零件展开图的编号和明细表怎么对应",
+    "expect": [
+      "motor-motor-exploded-view"
+    ]
+  },
+  {
+    "q": "定子组件浸漆后为什么还要检查端部漆膜",
+    "expect": [
+      "motor-stator-assembly"
+    ]
+  },
+  {
+    "q": "定子铁芯绕组总成在装配图里怎么编号",
+    "expect": [
+      "motor-stator-assembly"
+    ]
+  },
+  {
+    "q": "定子嵌装件和机座之间的配合是什么",
+    "expect": [
+      "motor-stator-assembly"
+    ]
+  },
+  {
+    "q": "转子组件动平衡超差会有什么表现",
+    "expect": [
+      "motor-rotor-assembly"
+    ]
+  },
+  {
+    "q": "转子嵌装件和转轴是怎么固定的",
+    "expect": [
+      "motor-rotor-assembly"
+    ]
+  },
+  {
+    "q": "Rotor 组件装好后气隙不均匀怎么查",
+    "expect": [
+      "motor-rotor-assembly"
+    ]
+  },
+  {
+    "q": "机身端盖组件上的止口和轴承室起什么作用",
+    "expect": [
+      "motor-frame-and-end-bells"
+    ]
+  },
+  {
+    "q": "Frame 外壳上为什么要做散热筋",
+    "expect": [
+      "motor-frame-and-end-bells"
+    ]
+  },
+  {
+    "q": "机座底脚螺栓松动会有什么后果",
+    "expect": [
+      "motor-frame-and-end-bells"
+    ]
+  },
+  {
+    "q": "轴承系统为什么常用一固一浮的布置",
+    "expect": [
+      "motor-bearings-and-shaft-system"
+    ]
+  },
+  {
+    "q": "轴系组件两端都固定死会有什么后果",
+    "expect": [
+      "motor-bearings-and-shaft-system"
+    ]
+  },
+  {
+    "q": "Bearing 轴系里的电蚀异响怎么识别",
+    "expect": [
+      "motor-bearings-and-shaft-system"
+    ]
+  },
+  {
+    "q": "接线箱里的铜排为什么要压接",
+    "expect": [
+      "motor-terminal-box-and-leads"
+    ]
+  },
+  {
+    "q": "出线盒受潮后为什么容易出现爬电",
+    "expect": [
+      "motor-terminal-box-and-leads"
+    ]
+  },
+  {
+    "q": "端子盒里六个引出端分别对应什么",
+    "expect": [
+      "motor-terminal-box-and-leads"
+    ]
+  },
+  {
+    "q": "电机铭牌上的功率电压电流怎么一起读",
+    "expect": [
+      "motor-nameplate-and-ratings"
+    ]
+  },
+  {
+    "q": "额定值铭牌为什么还要标绝缘和防护等级",
+    "expect": [
+      "motor-nameplate-and-ratings"
+    ]
+  },
+  {
+    "q": "额定参数里的S1工作制是指什么",
+    "expect": [
+      "motor-nameplate-and-ratings"
+    ]
+  },
+  {
+    "q": "配合关系网里的径向止口和轴承链怎么串起来",
+    "expect": [
+      "motor-assembly-relationships"
+    ]
+  },
+  {
+    "q": "装配配合链中轴向定位靠哪些零件完成",
+    "expect": [
+      "motor-assembly-relationships"
+    ]
+  },
+  {
+    "q": "定位关系靠什么防止转子轴向窜动",
+    "expect": [
+      "motor-assembly-relationships"
+    ]
+  },
+  {
+    "q": "磁力线为什么总是闭合的曲线",
+    "expect": [
+      "motor-magnetic-field-basics"
+    ]
+  },
+  {
+    "q": "磁感线图像的疏密表示什么",
+    "expect": [
+      "motor-magnetic-field-basics"
+    ]
+  },
+  {
+    "q": "磁场方向和强弱在图上怎么看出来",
+    "expect": [
+      "motor-magnetic-field-basics"
+    ]
+  },
+  {
+    "q": "磁路为什么可以把铁芯和气隙串起来算",
+    "expect": [
+      "motor-magnetic-circuit-concept"
+    ]
+  },
+  {
+    "q": "磁阻回路里气隙增大需要更多励磁吗",
+    "expect": [
+      "motor-magnetic-circuit-concept"
+    ]
+  },
+  {
+    "q": "等效磁路怎么把复杂结构简化成电路",
+    "expect": [
+      "motor-magnetic-circuit-concept"
+    ]
+  },
+  {
+    "q": "安匝和磁动势之间是什么关系",
+    "expect": [
+      "motor-ampere-law-and-mmf"
+    ]
+  },
+  {
+    "q": "励磁磁动势在电机里由什么产生",
+    "expect": [
+      "motor-ampere-law-and-mmf"
+    ]
+  },
+  {
+    "q": "磁动势和磁场强度怎么区分",
+    "expect": [
+      "motor-ampere-law-and-mmf"
+    ]
+  },
+  {
+    "q": "磁感应强度的单位特斯拉怎么理解",
+    "expect": [
+      "motor-flux-density-and-permeability"
+    ]
+  },
+  {
+    "q": "气隙磁密超过多少特斯拉就算偏高",
+    "expect": [
+      "motor-flux-density-and-permeability"
+    ]
+  },
+  {
+    "q": "磁导率下降说明材料进饱和了吗",
+    "expect": [
+      "motor-flux-density-and-permeability"
+    ]
+  },
+  {
+    "q": "饱和曲线拐点之后磁密为什么涨不上去",
+    "expect": [
+      "motor-magnetization-curve"
+    ]
+  },
+  {
+    "q": "磁化特性曲线怎么用来估空载电流",
+    "expect": [
+      "motor-magnetization-curve"
+    ]
+  },
+  {
+    "q": "磁化曲线膝点对应的磁密是多少",
+    "expect": [
+      "motor-magnetization-curve"
+    ]
+  },
+  {
+    "q": "硅钢里为什么要加硅元素",
+    "expect": [
+      "motor-ferromagnetic-materials"
+    ]
+  },
+  {
+    "q": "软磁材料为什么容易磁化也容易退磁",
+    "expect": [
+      "motor-ferromagnetic-materials"
+    ]
+  },
+  {
+    "q": "磁性材料的磁畴在磁化时怎么转",
+    "expect": [
+      "motor-ferromagnetic-materials"
+    ]
+  },
+  {
+    "q": "磁滞回线包围的面积代表什么",
+    "expect": [
+      "motor-hysteresis-loss"
+    ]
+  },
+  {
+    "q": "电机铁芯磁滞发热为什么随频率翻倍",
+    "expect": [
+      "motor-hysteresis-loss"
+    ]
+  },
+  {
+    "q": "回线损耗和涡流损耗怎么区分",
+    "expect": [
+      "motor-hysteresis-loss"
+    ]
+  },
+  {
+    "q": "涡流发热为什么在高频下越来越严重",
+    "expect": [
+      "motor-eddy-current-loss"
+    ]
+  },
+  {
+    "q": "感应涡流损耗怎么靠叠片和绝缘漆压下去",
+    "expect": [
+      "motor-eddy-current-loss"
+    ]
+  },
+  {
+    "q": "为什么把铁芯叠薄能减小涡流",
+    "expect": [
+      "motor-eddy-current-loss"
+    ]
+  },
+  {
+    "q": "电磁感应定律为什么强调磁通变化率",
+    "expect": [
+      "motor-faraday-law"
+    ]
+  },
+  {
+    "q": "磁生电定律描述的是磁铁插进线圈的什么现象",
+    "expect": [
+      "motor-faraday-law"
+    ]
+  },
+  {
+    "q": "法拉第定律说的动磁生电是怎么回事",
+    "expect": [
+      "motor-faraday-law"
+    ]
+  },
+  {
+    "q": "绕组电动势为什么和转速成正比",
+    "expect": [
+      "motor-induced-emf-in-coil"
+    ]
+  },
+  {
+    "q": "匝链电动势里的匝链到底指什么",
+    "expect": [
+      "motor-induced-emf-in-coil"
+    ]
+  },
+  {
+    "q": "感应电动势的大小跟线圈匝数有什么关系",
+    "expect": [
+      "motor-induced-emf-in-coil"
+    ]
+  },
+  {
+    "q": "楞次定则里的感应电流方向怎么判断",
+    "expect": [
+      "motor-lenz-law"
+    ]
+  },
+  {
+    "q": "感应方向定律能解释涡流制动吗",
+    "expect": [
+      "motor-lenz-law"
+    ]
+  },
+  {
+    "q": "楞次当年是用什么实验说明感应方向的",
+    "expect": [
+      "motor-lenz-law"
+    ]
+  },
+  {
+    "q": "安培力公式里磁场电流长度都要垂直吗",
+    "expect": [
+      "motor-force-on-current-conductor"
+    ]
+  },
+  {
+    "q": "电磁力在电机里是怎么推动导体转的",
+    "expect": [
+      "motor-force-on-current-conductor"
+    ]
+  },
+  {
+    "q": "洛伦兹力和安培力到底有什么区别",
+    "expect": [
+      "motor-force-on-current-conductor"
+    ]
+  },
+  {
+    "q": "左手定则判安培力方向时手心朝哪",
+    "expect": [
+      "motor-left-right-hand-rules"
+    ]
+  },
+  {
+    "q": "右手定则什么时候用来判感应电流",
+    "expect": [
+      "motor-left-right-hand-rules"
+    ]
+  },
+  {
+    "q": "右手螺旋定则和安培定则怎么区分",
+    "expect": [
+      "motor-left-right-hand-rules"
+    ]
+  },
+  {
+    "q": "转矩来源是不是力乘以力臂那么简单",
+    "expect": [
+      "motor-torque-generation-basics"
+    ]
+  },
+  {
+    "q": "力矩合成为什么要把圆周导体切向力相加",
+    "expect": [
+      "motor-torque-generation-basics"
+    ]
+  },
+  {
+    "q": "电磁转矩在电机里到底是哪两股力合成的",
+    "expect": [
+      "motor-torque-generation-basics"
+    ]
+  },
+  {
+    "q": "旋转磁动势是怎么由三相绕组产生的",
+    "expect": [
+      "motor-rotating-magnetic-field"
+    ]
+  },
+  {
+    "q": "合成磁场为什么幅值不变还能匀速转",
+    "expect": [
+      "motor-rotating-magnetic-field"
+    ]
+  },
+  {
+    "q": "旋转磁势波对调两根相线为什么会反转",
+    "expect": [
+      "motor-rotating-magnetic-field"
+    ]
+  },
+  {
+    "q": "三相电的瞬时功率为什么能保持恒定",
+    "expect": [
+      "motor-three-phase-ac"
+    ]
+  },
+  {
+    "q": "三相制为什么比单相省导线",
+    "expect": [
+      "motor-three-phase-ac"
+    ]
+  },
+  {
+    "q": "三相交流电的电流瞬时和为什么是零",
+    "expect": [
+      "motor-three-phase-ac"
+    ]
+  },
+  {
+    "q": "相位差为四分之一周期代表什么关系",
+    "expect": [
+      "motor-phase-and-phasing"
+    ]
+  },
+  {
+    "q": "相角在正弦波形图上怎么读",
+    "expect": [
+      "motor-phase-and-phasing"
+    ]
+  },
+  {
+    "q": "相序接反了电机会不会反转",
+    "expect": [
+      "motor-phase-and-phasing"
+    ]
+  },
+  {
+    "q": "有效值为什么按发热量等效成直流",
+    "expect": [
+      "motor-rms-and-peak-values"
+    ]
+  },
+  {
+    "q": "峰值和有效值之间为什么差根号2",
+    "expect": [
+      "motor-rms-and-peak-values"
+    ]
+  },
+  {
+    "q": "均方根值是怎么算的和有效值一样吗",
+    "expect": [
+      "motor-rms-and-peak-values"
+    ]
+  },
+  {
+    "q": "同步转速公式里的极对数怎么数",
+    "expect": [
+      "motor-speed-frequency-pole-pairs"
+    ]
+  },
+  {
+    "q": "50Hz四极电机的磁场转速是多少",
+    "expect": [
+      "motor-speed-frequency-pole-pairs"
+    ]
+  },
+  {
+    "q": "极对数换算为什么2极电机转3000转",
+    "expect": [
+      "motor-speed-frequency-pole-pairs"
+    ]
+  },
+  {
+    "q": "功率流图里输入电功率都损耗在哪了",
+    "expect": [
+      "motor-power-flow-in-motor"
+    ]
+  },
+  {
+    "q": "能量流从电源到轴端要经过哪些损耗",
+    "expect": [
+      "motor-power-flow-in-motor"
+    ]
+  },
+  {
+    "q": "效率瀑布图为什么低速大转矩时掉得厉害",
+    "expect": [
+      "motor-power-flow-in-motor"
+    ]
+  },
+  {
+    "q": "视在功率为什么比有功功率大",
+    "expect": [
+      "motor-power-factor-basics"
+    ]
+  },
+  {
+    "q": "有功功率在电机里最后变成了什么",
+    "expect": [
+      "motor-power-factor-basics"
+    ]
+  },
+  {
+    "q": "无功功率为什么不能省掉还要补偿",
+    "expect": [
+      "motor-power-factor-basics"
+    ]
+  },
+  {
+    "q": "感抗为什么随频率升高而变大",
+    "expect": [
+      "motor-reactance-and-impedance"
+    ]
+  },
+  {
+    "q": "交流阻抗里的电阻和电抗怎么合成",
+    "expect": [
+      "motor-reactance-and-impedance"
+    ]
+  },
+  {
+    "q": "电感电抗在高速电机里为什么会限制电流",
+    "expect": [
+      "motor-reactance-and-impedance"
+    ]
+  },
+  {
+    "q": "趋肤效应为什么高频电流都跑到导线表面",
+    "expect": [
+      "motor-skin-effect-in-wires"
+    ]
+  },
+  {
+    "q": "集肤效应会让交流电阻增大多少",
+    "expect": [
+      "motor-skin-effect-in-wires"
+    ]
+  },
+  {
+    "q": "导线里的表层电流集中跟邻近效应差在哪",
+    "expect": [
+      "motor-skin-effect-in-wires"
+    ]
+  },
+  {
+    "q": "气隙储能为什么是机电能量转换的关键",
+    "expect": [
+      "motor-magnetic-energy-and-air-gap"
+    ]
+  },
+  {
+    "q": "机电转换场里的能量密度怎么算",
+    "expect": [
+      "motor-magnetic-energy-and-air-gap"
+    ]
+  },
+  {
+    "q": "磁场能量为什么主要集中在空气隙里",
+    "expect": [
+      "motor-magnetic-energy-and-air-gap"
+    ]
+  },
+  {
+    "q": "磁路总览里磁钢到定子齿的回路怎么绕",
+    "expect": [
+      "motor-pmsm-body-overview"
+    ]
+  },
+  {
+    "q": "本体地图把电机本体拆成哪几块来看",
+    "expect": [
+      "motor-pmsm-body-overview"
+    ]
+  },
+  {
+    "q": "PMSM 全景图里磁钢到气隙的磁路怎么走",
+    "expect": [
+      "motor-pmsm-body-overview"
+    ]
+  },
+  {
+    "q": "表贴转子的瓦片磁钢靠什么固定",
+    "expect": [
+      "motor-surface-mounted-pm-rotor"
+    ]
+  },
+  {
+    "q": "贴片式转子在高速下磁钢会飞脱吗",
+    "expect": [
+      "motor-surface-mounted-pm-rotor"
+    ]
+  },
+  {
+    "q": "表贴式转子为什么多用在伺服直驱",
+    "expect": [
+      "motor-surface-mounted-pm-rotor"
+    ]
+  },
+  {
+    "q": "内嵌转子的磁桥为什么怕离心力",
+    "expect": [
+      "motor-interior-pm-rotor-salience"
+    ]
+  },
+  {
+    "q": "埋磁转子为什么直轴电感小于交轴电感",
+    "expect": [
+      "motor-interior-pm-rotor-salience"
+    ]
+  },
+  {
+    "q": "凸极性是怎么帮内嵌式转子多出力矩的",
+    "expect": [
+      "motor-interior-pm-rotor-salience"
+    ]
+  },
+  {
+    "q": "永磁磁链为什么等于每极磁通乘匝数",
+    "expect": [
+      "motor-air-gap-flux-and-psi-f"
+    ]
+  },
+  {
+    "q": "匝链磁通和每极磁通差一个绕组系数吗",
+    "expect": [
+      "motor-air-gap-flux-and-psi-f"
+    ]
+  },
+  {
+    "q": "永磁磁通链大小靠什么实验测出来",
+    "expect": [
+      "motor-air-gap-flux-and-psi-f"
+    ]
+  },
+  {
+    "q": "反电动势为什么和转速成正比",
+    "expect": [
+      "motor-back-emf-basics"
+    ]
+  },
+  {
+    "q": "反电势是怎么被磁钢磁链变化感应出来的",
+    "expect": [
+      "motor-back-emf-basics"
+    ]
+  },
+  {
+    "q": "电机滑行时感应反压为什么让回收电流反向",
+    "expect": [
+      "motor-back-emf-basics"
+    ]
+  },
+  {
+    "q": "梯形波反电动势适合配什么驱动方式",
+    "expect": [
+      "motor-back-emf-waveform-sine-vs-trapezoid"
+    ]
+  },
+  {
+    "q": "正弦度怎么看用示波器测什么",
+    "expect": [
+      "motor-back-emf-waveform-sine-vs-trapezoid"
+    ]
+  },
+  {
+    "q": "波形畸变率高的电机会有什么振动",
+    "expect": [
+      "motor-back-emf-waveform-sine-vs-trapezoid"
+    ]
+  },
+  {
+    "q": "电磁转矩方程里的id和iq怎么分工",
+    "expect": [
+      "motor-torque-equation-psi-f-times-iq"
+    ]
+  },
+  {
+    "q": "转矩公式为什么表贴机可以把id设成零",
+    "expect": [
+      "motor-torque-equation-psi-f-times-iq"
+    ]
+  },
+  {
+    "q": "dq 转矩方程里磁阻项前面的负号怎么理解",
+    "expect": [
+      "motor-torque-equation-psi-f-times-iq"
+    ]
+  },
+  {
+    "q": "磁阻转矩项前面的负号是怎么来的",
+    "expect": [
+      "motor-reluctance-torque"
+    ]
+  },
+  {
+    "q": "凸极转矩为什么要加负的直轴电流",
+    "expect": [
+      "motor-reluctance-torque"
+    ]
+  },
+  {
+    "q": "Reluctance torque 和内嵌式磁钢有关系吗",
+    "expect": [
+      "motor-reluctance-torque"
+    ]
+  },
+  {
+    "q": "直轴交轴是怎么跟着转子一起转的",
+    "expect": [
+      "motor-dq-axes-concept"
+    ]
+  },
+  {
+    "q": "dq 坐标系里的id和iq分别对应什么",
+    "expect": [
+      "motor-dq-axes-concept"
+    ]
+  },
+  {
+    "q": "旋转坐标系下电角度为什么是机械角度的p倍",
+    "expect": [
+      "motor-dq-axes-concept"
+    ]
+  },
+  {
+    "q": "最大转矩电流比为什么表贴机电流角是零",
+    "expect": [
+      "motor-current-angle-and-mtpa"
+    ]
+  },
+  {
+    "q": "电流角策略为什么要逐台标定",
+    "expect": [
+      "motor-current-angle-and-mtpa"
+    ]
+  },
+  {
+    "q": "最优电流角是怎么扫描出来的",
+    "expect": [
+      "motor-current-angle-and-mtpa"
+    ]
+  },
+  {
+    "q": "弱磁控制为什么要在基速以上才用",
+    "expect": [
+      "motor-field-weakening-concept"
+    ]
+  },
+  {
+    "q": "去磁扩速和永磁体真的退磁是一回事吗",
+    "expect": [
+      "motor-field-weakening-concept"
+    ]
+  },
+  {
+    "q": "弱磁扩速靠什么把气隙磁链削薄",
+    "expect": [
+      "motor-field-weakening-concept"
+    ]
+  },
+  {
+    "q": "电压预算不够为什么高速时带不动负载",
+    "expect": [
+      "motor-voltage-equation-and-emf-limit"
+    ]
+  },
+  {
+    "q": "反电动势上限是被母线电压顶住的吗",
+    "expect": [
+      "motor-voltage-equation-and-emf-limit"
+    ]
+  },
+  {
+    "q": "电压约束下电机的扩速比怎么算",
+    "expect": [
+      "motor-voltage-equation-and-emf-limit"
+    ]
+  },
+  {
+    "q": "定位转矩为什么用手转电机时有顿挫",
+    "expect": [
+      "motor-cogging-torque"
+    ]
+  },
+  {
+    "q": "槽定位力矩靠斜极和极槽配合怎么削弱",
+    "expect": [
+      "motor-cogging-torque"
+    ]
+  },
+  {
+    "q": "齿槽效应在断电时为什么还能感觉到",
+    "expect": [
+      "motor-cogging-torque"
+    ]
+  },
+  {
+    "q": "转矩波动在转矩传感器上为什么是波浪线",
+    "expect": [
+      "motor-torque-ripple"
+    ]
+  },
+  {
+    "q": "转矩纹波的六倍电频率是怎么来的",
+    "expect": [
+      "motor-torque-ripple"
+    ]
+  },
+  {
+    "q": "Torque ripple 为什么在恒流驱动下仍然存在",
+    "expect": [
+      "motor-torque-ripple"
+    ]
+  },
+  {
+    "q": "转矩常数和反电动势常数在SI下为什么数值相等",
+    "expect": [
+      "motor-kt-and-ke-constants"
+    ]
+  },
+  {
+    "q": "转矩灵敏度用每安培多少牛米怎么测",
+    "expect": [
+      "motor-kt-and-ke-constants"
+    ]
+  },
+  {
+    "q": "反电动势常数和磁链之间怎么换算",
+    "expect": [
+      "motor-kt-and-ke-constants"
+    ]
+  },
+  {
+    "q": "极对数选择为什么会影响轭部厚度和匝数",
+    "expect": [
+      "motor-pole-pairs-in-pmsm"
+    ]
+  },
+  {
+    "q": "磁极数设计多了为什么会增加电频率",
+    "expect": [
+      "motor-pole-pairs-in-pmsm"
+    ]
+  },
+  {
+    "q": "极数多的电机为什么齿槽基频更高",
+    "expect": [
+      "motor-pole-pairs-in-pmsm"
+    ]
+  },
+  {
+    "q": "转矩转速包络图里基速之后为什么开始掉转矩",
+    "expect": [
+      "motor-power-torque-speed-relation"
+    ]
+  },
+  {
+    "q": "恒转矩恒功率两个区是怎么分界的",
+    "expect": [
+      "motor-power-torque-speed-relation"
+    ]
+  },
+  {
+    "q": "恒功率区为什么电压受限而电流不涨",
+    "expect": [
+      "motor-power-torque-speed-relation"
+    ]
+  },
+  {
+    "q": "损耗构成里铜损铁损机械损耗各占多少",
+    "expect": [
+      "motor-pmsm-loss-overview"
+    ]
+  },
+  {
+    "q": "四族损耗在低速大转矩时谁主导",
+    "expect": [
+      "motor-pmsm-loss-overview"
+    ]
+  },
+  {
+    "q": "损耗分账为什么磁钢涡流不算进定子铁损",
+    "expect": [
+      "motor-pmsm-loss-overview"
+    ]
+  },
+  {
+    "q": "绕组铜损为什么随温度升高而增大",
+    "expect": [
+      "motor-copper-loss"
+    ]
+  },
+  {
+    "q": "定子铜损在低速大转矩工况下占大头吗",
+    "expect": [
+      "motor-copper-loss"
+    ]
+  },
+  {
+    "q": "Ohmic 损耗和直流电阻发热是一回事吗",
+    "expect": [
+      "motor-copper-loss"
+    ]
+  },
+  {
+    "q": "铁芯损耗为什么随转速升高而变大",
+    "expect": [
+      "motor-iron-loss-in-pmsm"
+    ]
+  },
+  {
+    "q": "磁滞涡流损耗怎么区分各自占比",
+    "expect": [
+      "motor-iron-loss-in-pmsm"
+    ]
+  },
+  {
+    "q": "定子铁损里为什么高速空载就占大头",
+    "expect": [
+      "motor-iron-loss-in-pmsm"
+    ]
+  },
+  {
+    "q": "磁钢热风险里剩磁和内禀矫顽力哪个掉得快",
+    "expect": [
+      "motor-magnet-temperature-risk"
+    ]
+  },
+  {
+    "q": "热退磁在多少度会变成不可恢复",
+    "expect": [
+      "motor-magnet-temperature-risk"
+    ]
+  },
+  {
+    "q": "不可逆退磁和工作点压过膝点有什么关系",
+    "expect": [
+      "motor-magnet-temperature-risk"
+    ]
+  },
+  {
+    "q": "去磁校核为什么要把堵转和短路都算上",
+    "expect": [
+      "motor-short-circuit-demag-protection"
+    ]
+  },
+  {
+    "q": "防退磁设计靠哪些手段保护磁钢",
+    "expect": [
+      "motor-short-circuit-demag-protection"
+    ]
+  },
+  {
+    "q": "去磁最严酷的工况为什么是三相短路",
+    "expect": [
+      "motor-short-circuit-demag-protection"
+    ]
+  }
+]
