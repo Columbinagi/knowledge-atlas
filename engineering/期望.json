@@ -2,8 +2,8 @@
   "_说明": "产物与内容快照期望的唯一来源（2026-12-19 整顿批；2027-01-01 T44-B 拆为 shared/offline/online 三段）。可机算项跑 node engineering/期望.mjs --update [--target=offline|online] 重算；shared.matSearch.hits 是浏览器搜索词「未注公差」的命中数，机算不了，人工维护。",
   "shared": {
     "template": {
-      "bytes": 827213,
-      "sha256": "AFA9260F7EF19BE0FACB990F73B23932C51C0D09640179AB2167278B75B94253"
+      "bytes": 832317,
+      "sha256": "42EF4B4A16474483ADB6237283E0A823FD68277C3D2F5E0F5782E9A784D1BB27"
     },
     "atlases": [
       "nev",
@@ -54,14 +54,14 @@
     }
   },
   "offline": {
-    "bytes": 28814016,
-    "sha256": "947A3B1E402E1AED63A5A03EC9902136EFABA4465580A1B475DF8C166463DF9F"
+    "bytes": 28819120,
+    "sha256": "A142538D5615BE7AC9DD9FCD4CDDD231530FDC5FE7070C2456CC953532C4C63B"
   },
   "online": {
     "files": 31,
-    "bytes": 17212591,
-    "indexBytes": 1033449,
-    "indexSha256": "FEB037EDE7179442903C8BE6E0F5C4E26EEA3B8773FA1F7E929D8BE53A7A9A3C",
+    "bytes": 17217695,
+    "indexBytes": 1038553,
+    "indexSha256": "5A71D488940C890E84D5AEBC7C60CBFBB381361560BA832F3B42158C253A036F",
     "dataSha256": "0071B477540C9C57D0265C25E89733A1B411CE78A069848B89D9FC87406B6478"
   }
 }
