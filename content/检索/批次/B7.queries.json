@@ -1,0 +1,1407 @@
+[
+  {
+    "q": "车电知识地图",
+    "expect": [
+      "elec-elec-overview"
+    ]
+  },
+  {
+    "q": "车规芯片是什么",
+    "expect": [
+      "elec-automotive-semiconductor"
+    ]
+  },
+  {
+    "q": "车规MCU是什么芯片",
+    "expect": [
+      "elec-automotive-mcu"
+    ]
+  },
+  {
+    "q": "智能座舱芯片有哪些",
+    "expect": [
+      "elec-automotive-soc"
+    ]
+  },
+  {
+    "q": "车载NPU是什么",
+    "expect": [
+      "elec-automotive-ai-accelerator"
+    ]
+  },
+  {
+    "q": "DSP芯片干嘛用",
+    "expect": [
+      "elec-dsp"
+    ]
+  },
+  {
+    "q": "车载FPGA用途",
+    "expect": [
+      "elec-automotive-fpga"
+    ]
+  },
+  {
+    "q": "ASIC芯片是什么",
+    "expect": [
+      "elec-custom-asic"
+    ]
+  },
+  {
+    "q": "车规模拟芯片有哪些",
+    "expect": [
+      "elec-analog-ic"
+    ]
+  },
+  {
+    "q": "PMIC电源管理芯片",
+    "expect": [
+      "elec-pmic"
+    ]
+  },
+  {
+    "q": "车规存储器有哪几种",
+    "expect": [
+      "elec-automotive-memory"
+    ]
+  },
+  {
+    "q": "EEPROM和Flash区别",
+    "expect": [
+      "elec-eeprom-nvram"
+    ]
+  },
+  {
+    "q": "芯片封装是干嘛的",
+    "expect": [
+      "elec-ic-packaging"
+    ]
+  },
+  {
+    "q": "Chiplet芯粒封装",
+    "expect": [
+      "elec-advanced-packaging"
+    ]
+  },
+  {
+    "q": "28nm和7nm差别",
+    "expect": [
+      "elec-chip-process-nodes"
+    ]
+  },
+  {
+    "q": "SiC和GaN区别",
+    "expect": [
+      "elec-semiconductor-materials"
+    ]
+  },
+  {
+    "q": "AEC-Q100是什么",
+    "expect": [
+      "elec-aec-q100"
+    ]
+  },
+  {
+    "q": "TDDB是什么意思",
+    "expect": [
+      "elec-chip-failure-mechanisms"
+    ]
+  },
+  {
+    "q": "芯片ESD保护电路",
+    "expect": [
+      "elec-esd-protection-chip"
+    ]
+  },
+  {
+    "q": "暗电流怎么控制",
+    "expect": [
+      "elec-low-power-design"
+    ]
+  },
+  {
+    "q": "锁步核是什么",
+    "expect": [
+      "elec-chip-level-safety"
+    ]
+  },
+  {
+    "q": "缺芯潮原因",
+    "expect": [
+      "elec-chip-supply-chain"
+    ]
+  },
+  {
+    "q": "芯片设计流程有哪些步骤",
+    "expect": [
+      "elec-chip-design-flow"
+    ]
+  },
+  {
+    "q": "电力电子是学什么",
+    "expect": [
+      "elec-power-electronics-overview"
+    ]
+  },
+  {
+    "q": "IGBT是什么器件",
+    "expect": [
+      "elec-igbt"
+    ]
+  },
+  {
+    "q": "碳化硅MOSFET是什么",
+    "expect": [
+      "elec-sic-mosfet"
+    ]
+  },
+  {
+    "q": "GaN HEMT器件",
+    "expect": [
+      "elec-gan-device"
+    ]
+  },
+  {
+    "q": "续流二极管作用",
+    "expect": [
+      "elec-power-diode"
+    ]
+  },
+  {
+    "q": "栅极驱动芯片作用",
+    "expect": [
+      "elec-gate-driver-ic"
+    ]
+  },
+  {
+    "q": "数字隔离器和光耦区别",
+    "expect": [
+      "elec-isolated-supply"
+    ]
+  },
+  {
+    "q": "电机控制器和逆变器区别",
+    "expect": [
+      "elec-traction-inverter"
+    ]
+  },
+  {
+    "q": "FOC矢量控制原理",
+    "expect": [
+      "elec-foc-control"
+    ]
+  },
+  {
+    "q": "SVPWM调制原理",
+    "expect": [
+      "elec-pwm-modulation"
+    ]
+  },
+  {
+    "q": "车载DC-DC变换器",
+    "expect": [
+      "elec-dc-dc-converter"
+    ]
+  },
+  {
+    "q": "PFC功率因数校正是干嘛",
+    "expect": [
+      "elec-pfc-circuit"
+    ]
+  },
+  {
+    "q": "LLC谐振变换器原理",
+    "expect": [
+      "elec-llc-resonant-converter"
+    ]
+  },
+  {
+    "q": "OBC车载充电机",
+    "expect": [
+      "elec-onboard-charger"
+    ]
+  },
+  {
+    "q": "功率模块DBC封装",
+    "expect": [
+      "elec-power-module-packaging"
+    ]
+  },
+  {
+    "q": "功率器件结温怎么算",
+    "expect": [
+      "elec-power-thermal-design"
+    ]
+  },
+  {
+    "q": "分流电阻测电流",
+    "expect": [
+      "elec-current-sensing"
+    ]
+  },
+  {
+    "q": "预充电阻干什么用",
+    "expect": [
+      "elec-precharge-circuit"
+    ]
+  },
+  {
+    "q": "退饱和保护是什么",
+    "expect": [
+      "elec-power-fault-protection"
+    ]
+  },
+  {
+    "q": "电池AFE芯片作用",
+    "expect": [
+      "elec-battery-afe"
+    ]
+  },
+  {
+    "q": "三合一电驱是什么",
+    "expect": [
+      "elec-edrive-integration"
+    ]
+  },
+  {
+    "q": "高压泄放电阻作用",
+    "expect": [
+      "elec-hv-safety-discharge"
+    ]
+  },
+  {
+    "q": "汽车传感器有哪些",
+    "expect": [
+      "elec-sensor-overview"
+    ]
+  },
+  {
+    "q": "旋转变压器原理",
+    "expect": [
+      "elec-resolver"
+    ]
+  },
+  {
+    "q": "磁编码器工作原理",
+    "expect": [
+      "elec-magnetic-encoder"
+    ]
+  },
+  {
+    "q": "霍尔电流传感器原理",
+    "expect": [
+      "elec-hall-current-sensor"
+    ]
+  },
+  {
+    "q": "NTC热敏电阻测温",
+    "expect": [
+      "elec-temperature-sensor"
+    ]
+  },
+  {
+    "q": "汽车压力传感器原理",
+    "expect": [
+      "elec-pressure-sensor"
+    ]
+  },
+  {
+    "q": "MEMS传感器是什么",
+    "expect": [
+      "elec-mems-sensor"
+    ]
+  },
+  {
+    "q": "IMU惯性传感器",
+    "expect": [
+      "elec-inertial-sensor"
+    ]
+  },
+  {
+    "q": "倒车雷达超声波",
+    "expect": [
+      "elec-ultrasonic-sensor"
+    ]
+  },
+  {
+    "q": "77G毫米波雷达",
+    "expect": [
+      "elec-radar-sensor"
+    ]
+  },
+  {
+    "q": "车载摄像头模组是什么",
+    "expect": [
+      "elec-camera-module"
+    ]
+  },
+  {
+    "q": "激光雷达LiDAR原理",
+    "expect": [
+      "elec-lidar-sensor"
+    ]
+  },
+  {
+    "q": "气体传感器热失控预警",
+    "expect": [
+      "elec-gas-sensor"
+    ]
+  },
+  {
+    "q": "SENT协议是什么",
+    "expect": [
+      "elec-sent-interface"
+    ]
+  },
+  {
+    "q": "汽车执行器有哪些",
+    "expect": [
+      "elec-actuator-overview"
+    ]
+  },
+  {
+    "q": "车窗直流电机",
+    "expect": [
+      "elec-dc-motor-actuator"
+    ]
+  },
+  {
+    "q": "电磁阀和比例阀区别",
+    "expect": [
+      "elec-solenoid-actuator"
+    ]
+  },
+  {
+    "q": "压电执行器原理",
+    "expect": [
+      "elec-piezo-actuator"
+    ]
+  },
+  {
+    "q": "智能执行器是什么",
+    "expect": [
+      "elec-smart-actuator"
+    ]
+  },
+  {
+    "q": "信号调理电路作用",
+    "expect": [
+      "elec-signal-conditioning"
+    ]
+  },
+  {
+    "q": "车载网络总线有哪些",
+    "expect": [
+      "elec-invehicle-network-overview"
+    ]
+  },
+  {
+    "q": "CAN总线原理",
+    "expect": [
+      "elec-can-bus"
+    ]
+  },
+  {
+    "q": "CAN FD能传多少数据",
+    "expect": [
+      "elec-can-fd"
+    ]
+  },
+  {
+    "q": "CAN XL是什么",
+    "expect": [
+      "elec-can-xl"
+    ]
+  },
+  {
+    "q": "LIN总线低成本",
+    "expect": [
+      "elec-lin-bus"
+    ]
+  },
+  {
+    "q": "FlexRay时间触发总线",
+    "expect": [
+      "elec-flexray"
+    ]
+  },
+  {
+    "q": "车载以太网和普通以太网区别",
+    "expect": [
+      "elec-automotive-ethernet"
+    ]
+  },
+  {
+    "q": "车载以太网PHY芯片",
+    "expect": [
+      "elec-ethernet-phy"
+    ]
+  },
+  {
+    "q": "TSN时间敏感网络",
+    "expect": [
+      "elec-tsn"
+    ]
+  },
+  {
+    "q": "UDS诊断协议",
+    "expect": [
+      "elec-uds-diagnostics"
+    ]
+  },
+  {
+    "q": "DoIP以太网诊断",
+    "expect": [
+      "elec-doip"
+    ]
+  },
+  {
+    "q": "T-Box是什么",
+    "expect": [
+      "elec-telematics-module"
+    ]
+  },
+  {
+    "q": "车机蓝牙和BLE",
+    "expect": [
+      "elec-bt-wifi"
+    ]
+  },
+  {
+    "q": "UWB数字钥匙",
+    "expect": [
+      "elec-uwb"
+    ]
+  },
+  {
+    "q": "鲨鱼鳍天线原理",
+    "expect": [
+      "elec-vehicle-antenna"
+    ]
+  },
+  {
+    "q": "汽车网络管理NM",
+    "expect": [
+      "elec-network-management"
+    ]
+  },
+  {
+    "q": "CAN Bus-Off怎么恢复",
+    "expect": [
+      "elec-busoff-handling"
+    ]
+  },
+  {
+    "q": "SecOC报文认证",
+    "expect": [
+      "elec-secoc"
+    ]
+  },
+  {
+    "q": "SerDes串行器解串器",
+    "expect": [
+      "elec-lvds-serdes"
+    ]
+  },
+  {
+    "q": "XCP标定协议",
+    "expect": [
+      "elec-xcp-calibration"
+    ]
+  },
+  {
+    "q": "ECU电子控制单元",
+    "expect": [
+      "elec-ecu-overview"
+    ]
+  },
+  {
+    "q": "域控制器和ECU区别",
+    "expect": [
+      "elec-domain-controller"
+    ]
+  },
+  {
+    "q": "区域控制器是什么",
+    "expect": [
+      "elec-zonal-controller"
+    ]
+  },
+  {
+    "q": "AUTOSAR CP架构",
+    "expect": [
+      "elec-autosar-cp"
+    ]
+  },
+  {
+    "q": "AUTOSAR AP是什么",
+    "expect": [
+      "elec-autosar-ap"
+    ]
+  },
+  {
+    "q": "车载RTOS是什么",
+    "expect": [
+      "elec-automotive-rtos"
+    ]
+  },
+  {
+    "q": "Hypervisor虚拟化隔离",
+    "expect": [
+      "elec-hypervisor"
+    ]
+  },
+  {
+    "q": "SOME/IP协议",
+    "expect": [
+      "elec-someip"
+    ]
+  },
+  {
+    "q": "DDS中间件是什么",
+    "expect": [
+      "elec-dds-middleware"
+    ]
+  },
+  {
+    "q": "OTA升级是什么",
+    "expect": [
+      "elec-ota-update"
+    ]
+  },
+  {
+    "q": "ASIL等级怎么分",
+    "expect": [
+      "elec-asil-functional-safety"
+    ]
+  },
+  {
+    "q": "功能安全机制有哪些",
+    "expect": [
+      "elec-safety-mechanisms"
+    ]
+  },
+  {
+    "q": "汽车网络安全ISO 21434",
+    "expect": [
+      "elec-automotive-cybersecurity"
+    ]
+  },
+  {
+    "q": "MISRA C规范",
+    "expect": [
+      "elec-misra-coding"
+    ]
+  },
+  {
+    "q": "交叉编译工具链怎么用",
+    "expect": [
+      "elec-cross-toolchain"
+    ]
+  },
+  {
+    "q": "AUTOSAR RTE是什么",
+    "expect": [
+      "elec-rte-swc"
+    ]
+  },
+  {
+    "q": "Bootloader引导程序",
+    "expect": [
+      "elec-bootloader"
+    ]
+  },
+  {
+    "q": "车载操作系统有哪些",
+    "expect": [
+      "elec-vehicle-os"
+    ]
+  },
+  {
+    "q": "软件V模型开发",
+    "expect": [
+      "elec-v-model"
+    ]
+  },
+  {
+    "q": "汽车软件CI/CD",
+    "expect": [
+      "elec-automotive-cicd"
+    ]
+  },
+  {
+    "q": "电子电气架构EEA",
+    "expect": [
+      "elec-eea-overview"
+    ]
+  },
+  {
+    "q": "E/E架构演进路线",
+    "expect": [
+      "elec-architecture-evolution"
+    ]
+  },
+  {
+    "q": "五域架构是什么",
+    "expect": [
+      "elec-domain-centralized-arch"
+    ]
+  },
+  {
+    "q": "区域控制架构Zonal",
+    "expect": [
+      "elec-zonal-architecture"
+    ]
+  },
+  {
+    "q": "整车线束总成",
+    "expect": [
+      "elec-wiring-harness"
+    ]
+  },
+  {
+    "q": "汽车连接器端子",
+    "expect": [
+      "elec-connector-technology"
+    ]
+  },
+  {
+    "q": "整车电源分配系统",
+    "expect": [
+      "elec-power-distribution"
+    ]
+  },
+  {
+    "q": "搭铁和接地区别",
+    "expect": [
+      "elec-grounding-design"
+    ]
+  },
+  {
+    "q": "整车功耗预算",
+    "expect": [
+      "elec-power-budget"
+    ]
+  },
+  {
+    "q": "车载网络拓扑设计",
+    "expect": [
+      "elec-network-topology-design"
+    ]
+  },
+  {
+    "q": "车载网关路由",
+    "expect": [
+      "elec-gateway"
+    ]
+  },
+  {
+    "q": "DBC文件是什么",
+    "expect": [
+      "elec-dbc-signal-matrix"
+    ]
+  },
+  {
+    "q": "电子部件布置是什么",
+    "expect": [
+      "elec-ee-packaging"
+    ]
+  },
+  {
+    "q": "汽车SOA服务化架构",
+    "expect": [
+      "elec-soa"
+    ]
+  },
+  {
+    "q": "Fail-Operational是什么",
+    "expect": [
+      "elec-fail-operational"
+    ]
+  },
+  {
+    "q": "冗余架构设计",
+    "expect": [
+      "elec-redundancy-architecture"
+    ]
+  },
+  {
+    "q": "软件定义汽车SDV",
+    "expect": [
+      "elec-sdv-architecture"
+    ]
+  },
+  {
+    "q": "高速信号完整性SI",
+    "expect": [
+      "elec-signal-integrity"
+    ]
+  },
+  {
+    "q": "电磁兼容EMC是什么",
+    "expect": [
+      "elec-emc-overview"
+    ]
+  },
+  {
+    "q": "传导发射和辐射发射",
+    "expect": [
+      "elec-emi-emissions"
+    ]
+  },
+  {
+    "q": "电磁抗扰EMS试验",
+    "expect": [
+      "elec-immunity-ems"
+    ]
+  },
+  {
+    "q": "共模噪声和差模噪声",
+    "expect": [
+      "elec-common-differential-mode"
+    ]
+  },
+  {
+    "q": "EMI滤波器设计",
+    "expect": [
+      "elec-emi-filtering"
+    ]
+  },
+  {
+    "q": "电磁屏蔽法拉第笼",
+    "expect": [
+      "elec-shielding-design"
+    ]
+  },
+  {
+    "q": "PCB布局电磁兼容设计",
+    "expect": [
+      "elec-pcb-layout-emc"
+    ]
+  },
+  {
+    "q": "抛负载Load Dump",
+    "expect": [
+      "elec-automotive-transients"
+    ]
+  },
+  {
+    "q": "系统级ESD抗扰",
+    "expect": [
+      "elec-esd-immunity"
+    ]
+  },
+  {
+    "q": "可靠性工程浴盆曲线",
+    "expect": [
+      "elec-reliability-overview"
+    ]
+  },
+  {
+    "q": "加速寿命试验",
+    "expect": [
+      "elec-reliability-testing"
+    ]
+  },
+  {
+    "q": "FMEA和FTA区别",
+    "expect": [
+      "elec-fmea-fta"
+    ]
+  },
+  {
+    "q": "降额设计是什么",
+    "expect": [
+      "elec-derating-design"
+    ]
+  },
+  {
+    "q": "任务剖面是什么",
+    "expect": [
+      "elec-mission-profile"
+    ]
+  },
+  {
+    "q": "三防设计包括什么",
+    "expect": [
+      "elec-corrosion-protection"
+    ]
+  },
+  {
+    "q": "焊点疲劳振动",
+    "expect": [
+      "elec-vibration-fatigue"
+    ]
+  },
+  {
+    "q": "现场失效分析怎么做",
+    "expect": [
+      "elec-field-failure-analysis"
+    ]
+  },
+  {
+    "q": "质量闭环怎么做",
+    "expect": [
+      "elec-quality-loop"
+    ]
+  },
+  {
+    "q": "PCBA制造流程",
+    "expect": [
+      "elec-pcba-flow"
+    ]
+  },
+  {
+    "q": "PCB制板流程",
+    "expect": [
+      "elec-pcb-fabrication"
+    ]
+  },
+  {
+    "q": "SMT贴片工艺",
+    "expect": [
+      "elec-smt-assembly"
+    ]
+  },
+  {
+    "q": "回流焊温度曲线",
+    "expect": [
+      "elec-reflow-soldering"
+    ]
+  },
+  {
+    "q": "波峰焊和选择性焊接",
+    "expect": [
+      "elec-wave-selective-soldering"
+    ]
+  },
+  {
+    "q": "SPI锡膏检测和AOI",
+    "expect": [
+      "elec-spi-aoi"
+    ]
+  },
+  {
+    "q": "ICT在线测试",
+    "expect": [
+      "elec-ict-testing"
+    ]
+  },
+  {
+    "q": "EOL下线检测",
+    "expect": [
+      "elec-functional-eol-test"
+    ]
+  },
+  {
+    "q": "HIL硬件在环测试",
+    "expect": [
+      "elec-hil-testing"
+    ]
+  },
+  {
+    "q": "EMC测试电波暗室",
+    "expect": [
+      "elec-emc-test-execution"
+    ]
+  },
+  {
+    "q": "ESS环境应力筛选",
+    "expect": [
+      "elec-burn-in-ess"
+    ]
+  },
+  {
+    "q": "三防漆涂覆工艺",
+    "expect": [
+      "elec-conformal-coating"
+    ]
+  },
+  {
+    "q": "压接工艺免焊",
+    "expect": [
+      "elec-press-fit-and-tht"
+    ]
+  },
+  {
+    "q": "X-ray焊点检测",
+    "expect": [
+      "elec-xray-inspection"
+    ]
+  },
+  {
+    "q": "制造静电防护ESD",
+    "expect": [
+      "elec-esd-manufacturing-control"
+    ]
+  },
+  {
+    "q": "MES生产追溯",
+    "expect": [
+      "elec-traceability-mes"
+    ]
+  },
+  {
+    "q": "IQC来料检验",
+    "expect": [
+      "elec-incoming-quality"
+    ]
+  },
+  {
+    "q": "直通率FPY",
+    "expect": [
+      "elec-yield-rework"
+    ]
+  },
+  {
+    "q": "新产品导入NPI",
+    "expect": [
+      "elec-npi-ramp"
+    ]
+  },
+  {
+    "q": "车规级半导体和消费级区别",
+    "expect": [
+      "elec-automotive-semiconductor"
+    ]
+  },
+  {
+    "q": "车规MCU用在哪些地方",
+    "expect": [
+      "elec-automotive-mcu"
+    ]
+  },
+  {
+    "q": "车规MCU和SoC区别",
+    "expect": [
+      "elec-automotive-mcu",
+      "elec-automotive-soc"
+    ]
+  },
+  {
+    "q": "车载NPU算力怎么算",
+    "expect": [
+      "elec-automotive-ai-accelerator"
+    ]
+  },
+  {
+    "q": "FPGA和ASIC区别",
+    "expect": [
+      "elec-automotive-fpga",
+      "elec-custom-asic"
+    ]
+  },
+  {
+    "q": "AEC-Q100认证是什么",
+    "expect": [
+      "elec-aec-q100"
+    ]
+  },
+  {
+    "q": "芯片失效有哪些机理",
+    "expect": [
+      "elec-chip-failure-mechanisms"
+    ]
+  },
+  {
+    "q": "芯片流片是什么意思",
+    "expect": [
+      "elec-chip-design-flow"
+    ]
+  },
+  {
+    "q": "IGBT和SiC MOSFET区别",
+    "expect": [
+      "elec-igbt",
+      "elec-sic-mosfet"
+    ]
+  },
+  {
+    "q": "氮化镓开关管高频应用",
+    "expect": [
+      "elec-gan-device"
+    ]
+  },
+  {
+    "q": "隔离驱动芯片作用",
+    "expect": [
+      "elec-gate-driver-ic"
+    ]
+  },
+  {
+    "q": "FOC和直接转矩控制区别",
+    "expect": [
+      "elec-foc-control"
+    ]
+  },
+  {
+    "q": "车载DC-DC是干嘛的",
+    "expect": [
+      "elec-dc-dc-converter"
+    ]
+  },
+  {
+    "q": "LLC软开关ZVS原理",
+    "expect": [
+      "elec-llc-resonant-converter"
+    ]
+  },
+  {
+    "q": "OBC和充电桩区别",
+    "expect": [
+      "elec-onboard-charger"
+    ]
+  },
+  {
+    "q": "绝缘监测IMD是什么",
+    "expect": [
+      "elec-hv-safety-discharge"
+    ]
+  },
+  {
+    "q": "旋变和编码器区别",
+    "expect": [
+      "elec-resolver",
+      "elec-magnetic-encoder"
+    ]
+  },
+  {
+    "q": "闭环霍尔电流传感器原理",
+    "expect": [
+      "elec-hall-current-sensor"
+    ]
+  },
+  {
+    "q": "77GHz毫米波雷达原理",
+    "expect": [
+      "elec-radar-sensor"
+    ]
+  },
+  {
+    "q": "车载摄像头CIS是什么",
+    "expect": [
+      "elec-camera-module"
+    ]
+  },
+  {
+    "q": "激光雷达测距原理",
+    "expect": [
+      "elec-lidar-sensor"
+    ]
+  },
+  {
+    "q": "电池热失控气体传感器",
+    "expect": [
+      "elec-gas-sensor"
+    ]
+  },
+  {
+    "q": "SAE J2716是什么",
+    "expect": [
+      "elec-sent-interface"
+    ]
+  },
+  {
+    "q": "CAN FD和经典CAN区别",
+    "expect": [
+      "elec-can-fd",
+      "elec-can-bus"
+    ]
+  },
+  {
+    "q": "CAN XL和CAN FD区别",
+    "expect": [
+      "elec-can-xl",
+      "elec-can-fd"
+    ]
+  },
+  {
+    "q": "LIN总线和CAN区别",
+    "expect": [
+      "elec-lin-bus",
+      "elec-can-bus"
+    ]
+  },
+  {
+    "q": "单对以太网SPE是什么",
+    "expect": [
+      "elec-automotive-ethernet"
+    ]
+  },
+  {
+    "q": "100BASE-T1和1000BASE-T1区别",
+    "expect": [
+      "elec-ethernet-phy"
+    ]
+  },
+  {
+    "q": "UDS诊断服务有哪些",
+    "expect": [
+      "elec-uds-diagnostics"
+    ]
+  },
+  {
+    "q": "T-Box车载通信模块",
+    "expect": [
+      "elec-telematics-module"
+    ]
+  },
+  {
+    "q": "AUTOSAR CP和AP区别",
+    "expect": [
+      "elec-autosar-cp",
+      "elec-autosar-ap"
+    ]
+  },
+  {
+    "q": "车载Hypervisor怎么隔离",
+    "expect": [
+      "elec-hypervisor"
+    ]
+  },
+  {
+    "q": "SOME/IP服务发现流程",
+    "expect": [
+      "elec-someip"
+    ]
+  },
+  {
+    "q": "DDS和SOME/IP区别",
+    "expect": [
+      "elec-dds-middleware",
+      "elec-someip"
+    ]
+  },
+  {
+    "q": "ASIL D和ASIL B区别",
+    "expect": [
+      "elec-asil-functional-safety"
+    ]
+  },
+  {
+    "q": "车载OS选型谱系",
+    "expect": [
+      "elec-vehicle-os"
+    ]
+  },
+  {
+    "q": "EEA电子电气架构是什么",
+    "expect": [
+      "elec-eea-overview"
+    ]
+  },
+  {
+    "q": "五域架构是哪五域",
+    "expect": [
+      "elec-domain-centralized-arch"
+    ]
+  },
+  {
+    "q": "区域架构和域集中架构区别",
+    "expect": [
+      "elec-zonal-architecture",
+      "elec-domain-centralized-arch"
+    ]
+  },
+  {
+    "q": "整车线束怎么做",
+    "expect": [
+      "elec-wiring-harness"
+    ]
+  },
+  {
+    "q": "智能配电PDU是什么",
+    "expect": [
+      "elec-power-distribution"
+    ]
+  },
+  {
+    "q": "CAN网关协议转换",
+    "expect": [
+      "elec-gateway"
+    ]
+  },
+  {
+    "q": "汽车EMC标准有哪些",
+    "expect": [
+      "elec-emc-overview"
+    ]
+  },
+  {
+    "q": "传导发射和辐射发射区别",
+    "expect": [
+      "elec-emi-emissions"
+    ]
+  },
+  {
+    "q": "电磁抗扰和电磁发射区别",
+    "expect": [
+      "elec-immunity-ems",
+      "elec-emi-emissions"
+    ]
+  },
+  {
+    "q": "共模噪声和差模噪声区别",
+    "expect": [
+      "elec-common-differential-mode"
+    ]
+  },
+  {
+    "q": "PCB叠层设计EMC",
+    "expect": [
+      "elec-pcb-layout-emc"
+    ]
+  },
+  {
+    "q": "系统级ESD和芯片级ESD区别",
+    "expect": [
+      "elec-esd-immunity",
+      "elec-esd-protection-chip"
+    ]
+  },
+  {
+    "q": "PCBA和PCB区别",
+    "expect": [
+      "elec-pcba-flow"
+    ]
+  },
+  {
+    "q": "SMT贴片工艺流程",
+    "expect": [
+      "elec-smt-assembly"
+    ]
+  },
+  {
+    "q": "回流焊和波峰焊区别",
+    "expect": [
+      "elec-reflow-soldering",
+      "elec-wave-selective-soldering"
+    ]
+  },
+  {
+    "q": "SPI和AOI检测区别",
+    "expect": [
+      "elec-spi-aoi"
+    ]
+  },
+  {
+    "q": "HIL硬件在环是什么",
+    "expect": [
+      "elec-hil-testing"
+    ]
+  },
+  {
+    "q": "新产品导入NPI流程",
+    "expect": [
+      "elec-npi-ramp"
+    ]
+  },
+  {
+    "q": "车载信息安全威胁分析",
+    "expect": [
+      "elec-automotive-cybersecurity"
+    ]
+  },
+  {
+    "q": "X-ray检测BGA焊点",
+    "expect": [
+      "elec-xray-inspection"
+    ]
+  },
+  {
+    "q": "周末去哪玩好",
+    "expect": []
+  },
+  {
+    "q": "城市周边自驾游",
+    "expect": []
+  },
+  {
+    "q": "民宿怎么选不踩雷",
+    "expect": []
+  },
+  {
+    "q": "景区门票怎么预约",
+    "expect": []
+  },
+  {
+    "q": "网约车安全注意事项",
+    "expect": []
+  },
+  {
+    "q": "坐飞机行李限重",
+    "expect": []
+  },
+  {
+    "q": "托运宠物流程",
+    "expect": []
+  },
+  {
+    "q": "高铁上能带什么",
+    "expect": []
+  },
+  {
+    "q": "火车卧铺上铺舒服吗",
+    "expect": []
+  },
+  {
+    "q": "出国旅游换汇",
+    "expect": []
+  },
+  {
+    "q": "签证照片尺寸",
+    "expect": []
+  },
+  {
+    "q": "护照丢了怎么补办",
+    "expect": []
+  },
+  {
+    "q": "时差怎么倒",
+    "expect": []
+  },
+  {
+    "q": "旅行保险买哪种",
+    "expect": []
+  },
+  {
+    "q": "爬山需要带什么",
+    "expect": []
+  },
+  {
+    "q": "海边旅游防晒",
+    "expect": []
+  },
+  {
+    "q": "网红打卡点怎么拍",
+    "expect": []
+  },
+  {
+    "q": "拍照姿势大全",
+    "expect": []
+  },
+  {
+    "q": "手机拍夜景技巧",
+    "expect": []
+  },
+  {
+    "q": "视频剪辑怎么入门",
+    "expect": []
+  },
+  {
+    "q": "直播设备清单",
+    "expect": []
+  },
+  {
+    "q": "播客录制的麦克风",
+    "expect": []
+  },
+  {
+    "q": "公众号涨粉方法",
+    "expect": []
+  },
+  {
+    "q": "小红书笔记怎么写",
+    "expect": []
+  }
+]

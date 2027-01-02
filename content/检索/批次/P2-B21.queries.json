@@ -1,0 +1,1202 @@
+[
+  {
+    "q": "刚入行车电知识地图该怎么用",
+    "expect": [
+      "elec-elec-overview"
+    ]
+  },
+  {
+    "q": "先看哪篇图鉴导读能理清主题分工",
+    "expect": [
+      "elec-elec-overview"
+    ]
+  },
+  {
+    "q": "EE 图鉴首页适合新手按什么顺序读",
+    "expect": [
+      "elec-elec-overview"
+    ]
+  },
+  {
+    "q": "汽车电子导读能帮我判断话题归哪张卡吗",
+    "expect": [
+      "elec-elec-overview"
+    ]
+  },
+  {
+    "q": "车规芯片和消费级芯片到底差在哪",
+    "expect": [
+      "elec-automotive-semiconductor"
+    ]
+  },
+  {
+    "q": "车规芯片为什么对缺陷率要求接近零",
+    "expect": [
+      "elec-automotive-semiconductor"
+    ]
+  },
+  {
+    "q": "汽车级半导体要过哪些温度和寿命考核",
+    "expect": [
+      "elec-automotive-semiconductor"
+    ]
+  },
+  {
+    "q": "车规级器件和工业级器件的考核维度差在哪",
+    "expect": [
+      "elec-automotive-semiconductor"
+    ]
+  },
+  {
+    "q": "车规 MCU 为什么强调实时确定性",
+    "expect": [
+      "elec-automotive-mcu"
+    ]
+  },
+  {
+    "q": "微控制器和片上系统到底怎么选",
+    "expect": [
+      "elec-automotive-mcu"
+    ]
+  },
+  {
+    "q": "单片机在车身控制里还有优势吗",
+    "expect": [
+      "elec-automotive-mcu"
+    ]
+  },
+  {
+    "q": "车规微控制器和算力芯片哪个更适合实时控制",
+    "expect": [
+      "elec-automotive-mcu"
+    ]
+  },
+  {
+    "q": "智能座舱芯片为什么要外挂内存和散热",
+    "expect": [
+      "elec-automotive-soc"
+    ]
+  },
+  {
+    "q": "智驾芯片的算力是怎么堆出来的",
+    "expect": [
+      "elec-automotive-soc"
+    ]
+  },
+  {
+    "q": "系统级芯片和普通控制芯片的本质区别",
+    "expect": [
+      "elec-automotive-soc"
+    ]
+  },
+  {
+    "q": "车载计算芯片靠什么撑起多屏交互",
+    "expect": [
+      "elec-automotive-soc"
+    ]
+  },
+  {
+    "q": "NPU 跑神经网络为什么比 CPU 省电",
+    "expect": [
+      "elec-automotive-ai-accelerator"
+    ]
+  },
+  {
+    "q": "神经网络加速器只看 TOPS 数字靠谱吗",
+    "expect": [
+      "elec-automotive-ai-accelerator"
+    ]
+  },
+  {
+    "q": "推理加速器在车端一般承担哪些任务",
+    "expect": [
+      "elec-automotive-ai-accelerator"
+    ]
+  },
+  {
+    "q": "矩阵加速器适合做乘法累加运算吗",
+    "expect": [
+      "elec-automotive-ai-accelerator"
+    ]
+  },
+  {
+    "q": "电机电流环为什么偏爱 DSP 做运算",
+    "expect": [
+      "elec-dsp"
+    ]
+  },
+  {
+    "q": "数字信号处理器和通用控制芯片差在哪",
+    "expect": [
+      "elec-dsp"
+    ]
+  },
+  {
+    "q": "信号处理器做 FFT 比堆算力更合适吗",
+    "expect": [
+      "elec-dsp"
+    ]
+  },
+  {
+    "q": "上电后 DSP 芯片为什么要先搬代码到内存",
+    "expect": [
+      "elec-dsp"
+    ]
+  },
+  {
+    "q": "车载 FPGA 怎么帮车厂先跑通新接口",
+    "expect": [
+      "elec-automotive-fpga"
+    ]
+  },
+  {
+    "q": "可编程逻辑器件适合小批量阶段吗",
+    "expect": [
+      "elec-automotive-fpga"
+    ]
+  },
+  {
+    "q": "门阵列为什么开发快但单片成本高",
+    "expect": [
+      "elec-automotive-fpga"
+    ]
+  },
+  {
+    "q": "现场可编程门阵列能做接口桥接吗",
+    "expect": [
+      "elec-automotive-fpga"
+    ]
+  },
+  {
+    "q": "车企自研芯片为什么先挑算法稳定的地方",
+    "expect": [
+      "elec-custom-asic"
+    ]
+  },
+  {
+    "q": "ASIC 一次投片失败要损失多少钱",
+    "expect": [
+      "elec-custom-asic"
+    ]
+  },
+  {
+    "q": "专用集成电路量大了以后成本才会降吗",
+    "expect": [
+      "elec-custom-asic"
+    ]
+  },
+  {
+    "q": "专用芯片把算法固化进硅片有什么代价",
+    "expect": [
+      "elec-custom-asic"
+    ]
+  },
+  {
+    "q": "模拟器件为什么对电压噪声这么敏感",
+    "expect": [
+      "elec-analog-ic"
+    ]
+  },
+  {
+    "q": "模拟前端芯片在传感器后面起什么作用",
+    "expect": [
+      "elec-analog-ic"
+    ]
+  },
+  {
+    "q": "信号链芯片和数字芯片的设计纪律有何不同",
+    "expect": [
+      "elec-analog-ic"
+    ]
+  },
+  {
+    "q": "线性 IC 除了放大还能做基准和转换吗",
+    "expect": [
+      "elec-analog-ic"
+    ]
+  },
+  {
+    "q": "PMIC 为什么要管好几路电压的上电时序",
+    "expect": [
+      "elec-pmic"
+    ]
+  },
+  {
+    "q": "PMIC 芯片和单路稳压器有什么不同",
+    "expect": [
+      "elec-pmic"
+    ]
+  },
+  {
+    "q": "电源管理 IC 怎么配合功能安全做电压监控",
+    "expect": [
+      "elec-pmic"
+    ]
+  },
+  {
+    "q": "多路稳压器比一堆分立 LDO 省空间吗",
+    "expect": [
+      "elec-pmic"
+    ]
+  },
+  {
+    "q": "车规内存怎么按程序仓和数据仓分开选型",
+    "expect": [
+      "elec-automotive-memory"
+    ]
+  },
+  {
+    "q": "车载存储芯片里 NOR 和 NAND 各自存什么",
+    "expect": [
+      "elec-automotive-memory"
+    ]
+  },
+  {
+    "q": "汽车级存储器在高温下反复擦写会怎么退化",
+    "expect": [
+      "elec-automotive-memory"
+    ]
+  },
+  {
+    "q": "Automotive Memory 和普通消费存储差在哪",
+    "expect": [
+      "elec-automotive-memory"
+    ]
+  },
+  {
+    "q": "EEPROM 和 Flash 为什么一个按字节改一个按块擦",
+    "expect": [
+      "elec-eeprom-nvram"
+    ]
+  },
+  {
+    "q": "NVRAM 断电保存标定数据靠什么介质",
+    "expect": [
+      "elec-eeprom-nvram"
+    ]
+  },
+  {
+    "q": "参数存储为什么偏爱小容量但高频写的器件",
+    "expect": [
+      "elec-eeprom-nvram"
+    ]
+  },
+  {
+    "q": "铁电存储器适合高频记录里程吗",
+    "expect": [
+      "elec-eeprom-nvram"
+    ]
+  },
+  {
+    "q": "芯片封装形式为什么要配合产线贴装精度",
+    "expect": [
+      "elec-ic-packaging"
+    ]
+  },
+  {
+    "q": "集成电路封装从引线到 BGA 有什么讲究",
+    "expect": [
+      "elec-ic-packaging"
+    ]
+  },
+  {
+    "q": "封测环节怎么保护芯片免受应力和水汽",
+    "expect": [
+      "elec-ic-packaging"
+    ]
+  },
+  {
+    "q": "IC 封装为什么要评估产线返修条件",
+    "expect": [
+      "elec-ic-packaging"
+    ]
+  },
+  {
+    "q": "芯粒集成为什么能用成熟制程拼出大算力",
+    "expect": [
+      "elec-advanced-packaging"
+    ]
+  },
+  {
+    "q": "Chiplet 把大芯片拆开造有哪些代价",
+    "expect": [
+      "elec-advanced-packaging"
+    ]
+  },
+  {
+    "q": "2.5D 封装和 3D 封装哪个更适合堆叠内存",
+    "expect": [
+      "elec-advanced-packaging"
+    ]
+  },
+  {
+    "q": "异构集成在车载大芯片里怎么混用不同工艺",
+    "expect": [
+      "elec-advanced-packaging"
+    ]
+  },
+  {
+    "q": "工艺节点名字里的纳米数字还能信吗",
+    "expect": [
+      "elec-chip-process-nodes"
+    ]
+  },
+  {
+    "q": "纳米制程和实际晶体管密度为什么不是一回事",
+    "expect": [
+      "elec-chip-process-nodes"
+    ]
+  },
+  {
+    "q": "制程工艺选型要看良率还是看能效",
+    "expect": [
+      "elec-chip-process-nodes"
+    ]
+  },
+  {
+    "q": "技术节点为什么汽车芯片偏爱成熟几代",
+    "expect": [
+      "elec-chip-process-nodes"
+    ]
+  },
+  {
+    "q": "宽禁带半导体比硅强在击穿电场还是迁移率",
+    "expect": [
+      "elec-semiconductor-materials"
+    ]
+  },
+  {
+    "q": "第三代半导体在高压和高频上怎么分工",
+    "expect": [
+      "elec-semiconductor-materials"
+    ]
+  },
+  {
+    "q": "功率半导体材料为什么从硅走向宽禁带",
+    "expect": [
+      "elec-semiconductor-materials"
+    ]
+  },
+  {
+    "q": "GaN 材料适合高压电驱主开关吗",
+    "expect": [
+      "elec-semiconductor-materials"
+    ]
+  },
+  {
+    "q": "AEC-Q100 的温度循环考核到底怎么分等级",
+    "expect": [
+      "elec-aec-q100"
+    ]
+  },
+  {
+    "q": "AEC-Q 认证和功能安全认证是一回事吗",
+    "expect": [
+      "elec-aec-q100"
+    ]
+  },
+  {
+    "q": "Q100 认证和 Q200 分别考核什么器件",
+    "expect": [
+      "elec-aec-q100"
+    ]
+  },
+  {
+    "q": "车规认证为什么还要分器件温度等级",
+    "expect": [
+      "elec-aec-q100"
+    ]
+  },
+  {
+    "q": "失效物理能解释芯片用久了为什么会坏吗",
+    "expect": [
+      "elec-chip-failure-mechanisms"
+    ]
+  },
+  {
+    "q": "芯片老化机理里哪些是长期应力造成的",
+    "expect": [
+      "elec-chip-failure-mechanisms"
+    ]
+  },
+  {
+    "q": "可靠性物理怎么看栅氧经时击穿",
+    "expect": [
+      "elec-chip-failure-mechanisms"
+    ]
+  },
+  {
+    "q": "TDDB 和 NBTI 分别对应哪类器件退化",
+    "expect": [
+      "elec-chip-failure-mechanisms"
+    ]
+  },
+  {
+    "q": "ESD 为什么最容易从芯片 IO 口打进来",
+    "expect": [
+      "elec-esd-protection-chip"
+    ]
+  },
+  {
+    "q": "静电防护电路和板级 TVS 是重复设计吗",
+    "expect": [
+      "elec-esd-protection-chip"
+    ]
+  },
+  {
+    "q": "片上防护的 HBM 和 CDM 等级怎么看",
+    "expect": [
+      "elec-esd-protection-chip"
+    ]
+  },
+  {
+    "q": "IO 防护电路在产线装配后异常时怎么排查",
+    "expect": [
+      "elec-esd-protection-chip"
+    ]
+  },
+  {
+    "q": "整车停放两周亏电为什么先查静态电流控制",
+    "expect": [
+      "elec-low-power-design"
+    ]
+  },
+  {
+    "q": "休眠设计没做好会让暗电流超标吗",
+    "expect": [
+      "elec-low-power-design"
+    ]
+  },
+  {
+    "q": "低功耗电路设计怎么平衡唤醒速度和待机功耗",
+    "expect": [
+      "elec-low-power-design"
+    ]
+  },
+  {
+    "q": "功耗管理在模块级怎么做逐路断电排查",
+    "expect": [
+      "elec-low-power-design"
+    ]
+  },
+  {
+    "q": "锁步架构为什么是高安全控制器的标配",
+    "expect": [
+      "elec-chip-level-safety"
+    ]
+  },
+  {
+    "q": "硬件安全机制和软件监控怎么互补",
+    "expect": [
+      "elec-chip-level-safety"
+    ]
+  },
+  {
+    "q": "片上诊断机制里的 ECC 和 BIST 各管什么",
+    "expect": [
+      "elec-chip-level-safety"
+    ]
+  },
+  {
+    "q": "安全岛承担哪些故障收集和反应任务",
+    "expect": [
+      "elec-chip-level-safety"
+    ]
+  },
+  {
+    "q": "芯片供货链遇到晶圆厂停产该怎么切换",
+    "expect": [
+      "elec-chip-supply-chain"
+    ]
+  },
+  {
+    "q": "半导体供应链为什么强调多源和分级库存",
+    "expect": [
+      "elec-chip-supply-chain"
+    ]
+  },
+  {
+    "q": "缺芯潮过去之后车厂还该保留哪些常态机制",
+    "expect": [
+      "elec-chip-supply-chain"
+    ]
+  },
+  {
+    "q": "器件供应管理怎么提前识别停产后断供风险",
+    "expect": [
+      "elec-chip-supply-chain"
+    ]
+  },
+  {
+    "q": "集成电路设计流程哪个环节最烧时间和钱",
+    "expect": [
+      "elec-chip-design-flow"
+    ]
+  },
+  {
+    "q": "芯片开发流程里验证通常占多久",
+    "expect": [
+      "elec-chip-design-flow"
+    ]
+  },
+  {
+    "q": "从 RTL 到流片要经过哪些签核步骤",
+    "expect": [
+      "elec-chip-design-flow"
+    ]
+  },
+  {
+    "q": "芯片研发周期为什么比软件迭代慢这么多",
+    "expect": [
+      "elec-chip-design-flow"
+    ]
+  },
+  {
+    "q": "电力电子主要研究直流和交流怎么互转吗",
+    "expect": [
+      "elec-power-electronics-overview"
+    ]
+  },
+  {
+    "q": "电能变换有哪几大类升压降压和逆变",
+    "expect": [
+      "elec-power-electronics-overview"
+    ]
+  },
+  {
+    "q": "功率变换器为什么效率每提高一点都很值",
+    "expect": [
+      "elec-power-electronics-overview"
+    ]
+  },
+  {
+    "q": "开关变换技术和线性稳压的本质区别在哪",
+    "expect": [
+      "elec-power-electronics-overview"
+    ]
+  },
+  {
+    "q": "绝缘栅双极晶体管为什么在中高压大电流场景更划算",
+    "expect": [
+      "elec-igbt"
+    ]
+  },
+  {
+    "q": "IGBT 模块在四百伏平台还有成本优势吗",
+    "expect": [
+      "elec-igbt"
+    ]
+  },
+  {
+    "q": "IGBT 单管和碳化硅开关管怎么选",
+    "expect": [
+      "elec-igbt"
+    ]
+  },
+  {
+    "q": "功率开关管导通压降为什么比硅 MOSFET 大",
+    "expect": [
+      "elec-igbt"
+    ]
+  },
+  {
+    "q": "SiC MOSFET 在八百伏电驱里省电省在哪",
+    "expect": [
+      "elec-sic-mosfet"
+    ]
+  },
+  {
+    "q": "碳化硅场效应管为什么开关损耗比硅器件低",
+    "expect": [
+      "elec-sic-mosfet"
+    ]
+  },
+  {
+    "q": "4H-SiC MOSFET 的栅氧可靠性为什么难做",
+    "expect": [
+      "elec-sic-mosfet"
+    ]
+  },
+  {
+    "q": "SiC 功率开关管在八百伏平台比硅器件强在哪",
+    "expect": [
+      "elec-sic-mosfet"
+    ]
+  },
+  {
+    "q": "氮化镓晶体管为什么适合做高频快充",
+    "expect": [
+      "elec-gan-device"
+    ]
+  },
+  {
+    "q": "GaN HEMT 是横向结构还是垂直结构",
+    "expect": [
+      "elec-gan-device"
+    ]
+  },
+  {
+    "q": "增强型 GaN 为什么比耗尽型更受车规欢迎",
+    "expect": [
+      "elec-gan-device"
+    ]
+  },
+  {
+    "q": "常关断 GaN 在 48V 变换器里有什么好处",
+    "expect": [
+      "elec-gan-device"
+    ]
+  },
+  {
+    "q": "整流二极管在交流输入第一级起什么作用",
+    "expect": [
+      "elec-power-diode"
+    ]
+  },
+  {
+    "q": "续流二极管给感性电流提供什么泄放回路",
+    "expect": [
+      "elec-power-diode"
+    ]
+  },
+  {
+    "q": "快恢复二极管反向恢复损耗为什么关键",
+    "expect": [
+      "elec-power-diode"
+    ]
+  },
+  {
+    "q": "续流管和整流管能不能用同一种器件",
+    "expect": [
+      "elec-power-diode"
+    ]
+  },
+  {
+    "q": "栅极驱动芯片为什么要给开关管灌大电流",
+    "expect": [
+      "elec-gate-driver-ic"
+    ]
+  },
+  {
+    "q": "门极驱动器上桥臂为什么必须做隔离",
+    "expect": [
+      "elec-gate-driver-ic"
+    ]
+  },
+  {
+    "q": "驱动 IC 的负压关断怎么防止误导通",
+    "expect": [
+      "elec-gate-driver-ic"
+    ]
+  },
+  {
+    "q": "Gate Driver 和栅极电阻在开关速度上怎么分工",
+    "expect": [
+      "elec-gate-driver-ic"
+    ]
+  },
+  {
+    "q": "隔离供电为什么绕不开变压器和磁耦合",
+    "expect": [
+      "elec-isolated-supply"
+    ]
+  },
+  {
+    "q": "数字隔离器和光耦隔离在寿命上差多少",
+    "expect": [
+      "elec-isolated-supply"
+    ]
+  },
+  {
+    "q": "磁隔离跨几百伏屏障怎么保证信号不误翻转",
+    "expect": [
+      "elec-isolated-supply"
+    ]
+  },
+  {
+    "q": "隔离电源在浮动地的高压侧怎么给驱动供电",
+    "expect": [
+      "elec-isolated-supply"
+    ]
+  },
+  {
+    "q": "电机控制器把电池直流变成三相交流的原理",
+    "expect": [
+      "elec-traction-inverter"
+    ]
+  },
+  {
+    "q": "电驱控制器在能量回收时反向工作是怎么回事",
+    "expect": [
+      "elec-traction-inverter"
+    ]
+  },
+  {
+    "q": "驱动逆变器母线电容和纹波有什么关系",
+    "expect": [
+      "elec-traction-inverter"
+    ]
+  },
+  {
+    "q": "逆变级在电驱里负责什么功率变换",
+    "expect": [
+      "elec-traction-inverter"
+    ]
+  },
+  {
+    "q": "磁场定向控制为什么能让扭矩跟踏板线性对应",
+    "expect": [
+      "elec-foc-control"
+    ]
+  },
+  {
+    "q": "交流电机矢量控制要做哪两次坐标变换",
+    "expect": [
+      "elec-foc-control"
+    ]
+  },
+  {
+    "q": "转子磁场控制的核心是解耦励磁和转矩吗",
+    "expect": [
+      "elec-foc-control"
+    ]
+  },
+  {
+    "q": "FOC 算法对转子位置反馈精度要求有多高",
+    "expect": [
+      "elec-foc-control"
+    ]
+  },
+  {
+    "q": "脉冲宽度调制靠占空比怎么等效出正弦电压",
+    "expect": [
+      "elec-pwm-modulation"
+    ]
+  },
+  {
+    "q": "SVPWM 的电压利用率为什么比正弦调制高",
+    "expect": [
+      "elec-pwm-modulation"
+    ]
+  },
+  {
+    "q": "载波调制选多少开关频率才能兼顾噪声和损耗",
+    "expect": [
+      "elec-pwm-modulation"
+    ]
+  },
+  {
+    "q": "PWM 控制死区时间设长了会产生什么后果",
+    "expect": [
+      "elec-pwm-modulation"
+    ]
+  },
+  {
+    "q": "DC/DC 把四百伏高压降到十二伏是怎么隔离的",
+    "expect": [
+      "elec-dc-dc-converter"
+    ]
+  },
+  {
+    "q": "DC-DC 变换器全程工作为什么行车中不能停",
+    "expect": [
+      "elec-dc-dc-converter"
+    ]
+  },
+  {
+    "q": "高低压变换器在转向助力启动瞬间为什么会掉压",
+    "expect": [
+      "elec-dc-dc-converter"
+    ]
+  },
+  {
+    "q": "车载直流变换器给十二伏蓄电池补电的原理",
+    "expect": [
+      "elec-dc-dc-converter"
+    ]
+  },
+  {
+    "q": "功率因数校正器为什么让输入电流跟着电压走",
+    "expect": [
+      "elec-pfc-circuit"
+    ]
+  },
+  {
+    "q": "有源功率因数校正比无源方案强在哪里",
+    "expect": [
+      "elec-pfc-circuit"
+    ]
+  },
+  {
+    "q": "升压 PFC 的后级为什么还要接隔离变换",
+    "expect": [
+      "elec-pfc-circuit"
+    ]
+  },
+  {
+    "q": "主动式 PFC 在交流充电频繁中断时先查什么",
+    "expect": [
+      "elec-pfc-circuit"
+    ]
+  },
+  {
+    "q": "LLC 谐振电路靠调频怎么实现稳压输出",
+    "expect": [
+      "elec-llc-resonant-converter"
+    ]
+  },
+  {
+    "q": "软开关变换器为什么能几乎消除开关损耗",
+    "expect": [
+      "elec-llc-resonant-converter"
+    ]
+  },
+  {
+    "q": "LLC 拓扑在电池电压接近上限时为什么顶不上去",
+    "expect": [
+      "elec-llc-resonant-converter"
+    ]
+  },
+  {
+    "q": "ZVS 软开关为什么需要合适的励磁电感",
+    "expect": [
+      "elec-llc-resonant-converter"
+    ]
+  },
+  {
+    "q": "车载充电器把家用交流电变成电池充电电流要几步",
+    "expect": [
+      "elec-onboard-charger"
+    ]
+  },
+  {
+    "q": "OBC 为什么只在插枪充电时才工作",
+    "expect": [
+      "elec-onboard-charger"
+    ]
+  },
+  {
+    "q": "慢充充电机和直流快充桩的分工差在哪",
+    "expect": [
+      "elec-onboard-charger"
+    ]
+  },
+  {
+    "q": "车载 AC-DC 怎么兼顾双向供电和对外放电",
+    "expect": [
+      "elec-onboard-charger"
+    ]
+  },
+  {
+    "q": "功率模块封装里键合线脱落是怎么发生的",
+    "expect": [
+      "elec-power-module-packaging"
+    ]
+  },
+  {
+    "q": "SiC 模块用的 DBC 陶瓷基板怎么兼顾绝缘和散热",
+    "expect": [
+      "elec-power-module-packaging"
+    ]
+  },
+  {
+    "q": "DBC 封装为什么铜层要做得厚还能刻图形",
+    "expect": [
+      "elec-power-module-packaging"
+    ]
+  },
+  {
+    "q": "功率封装体系里灌封和底板各起什么作用",
+    "expect": [
+      "elec-power-module-packaging"
+    ]
+  },
+  {
+    "q": "结温为什么会成为电驱模块峰值出力的瓶颈",
+    "expect": [
+      "elec-power-thermal-design"
+    ]
+  },
+  {
+    "q": "热阻怎么从芯片结到冷却液逐级计算",
+    "expect": [
+      "elec-power-thermal-design"
+    ]
+  },
+  {
+    "q": "液冷设计为什么光加大流量不一定降结温",
+    "expect": [
+      "elec-power-thermal-design"
+    ]
+  },
+  {
+    "q": "相电流检测的固定偏置是怎么来的",
+    "expect": [
+      "elec-current-sensing"
+    ]
+  },
+  {
+    "q": "分流电阻串在电机相线里为什么还会发热",
+    "expect": [
+      "elec-current-sensing"
+    ]
+  },
+  {
+    "q": "电流采样运放的共模抑制比该怎么挑",
+    "expect": [
+      "elec-current-sensing"
+    ]
+  },
+  {
+    "q": "预充电阻为什么会烧断导致预充超时",
+    "expect": [
+      "elec-precharge-circuit"
+    ]
+  },
+  {
+    "q": "主接触器在上电前怎么判断有没有粘连",
+    "expect": [
+      "elec-precharge-circuit"
+    ]
+  },
+  {
+    "q": "预充回路为什么不能直接拿主接触器硬合闸",
+    "expect": [
+      "elec-precharge-circuit"
+    ]
+  },
+  {
+    "q": "退饱和检测为什么能在微秒级识别短路",
+    "expect": [
+      "elec-power-fault-protection"
+    ]
+  },
+  {
+    "q": "过流保护和软件检测速度差了多少倍",
+    "expect": [
+      "elec-power-fault-protection"
+    ]
+  },
+  {
+    "q": "短路保护链从驱动芯片到保险丝怎么分工",
+    "expect": [
+      "elec-power-fault-protection"
+    ]
+  },
+  {
+    "q": "AFE 芯片怎么给几十上百节串联单体采电压",
+    "expect": [
+      "elec-battery-afe"
+    ]
+  },
+  {
+    "q": "电池监控芯片只负责采集和均衡吗",
+    "expect": [
+      "elec-battery-afe"
+    ]
+  },
+  {
+    "q": "电池管理前端芯片的均衡通道怎么控制",
+    "expect": [
+      "elec-battery-afe"
+    ]
+  },
+  {
+    "q": "三合一电驱为什么是主驱集成的基本盘",
+    "expect": [
+      "elec-edrive-integration"
+    ]
+  },
+  {
+    "q": "多合一电驱总成把哪些电源件也塞进去了",
+    "expect": [
+      "elec-edrive-integration"
+    ]
+  },
+  {
+    "q": "电驱动桥集成后为什么维修耦合更深",
+    "expect": [
+      "elec-edrive-integration"
+    ]
+  },
+  {
+    "q": "主动放电电路在碰撞后怎么快速泄放母线电压",
+    "expect": [
+      "elec-hv-safety-discharge"
+    ]
+  },
+  {
+    "q": "绝缘监测怎么测高压对车身的绝缘电阻",
+    "expect": [
+      "elec-hv-safety-discharge"
+    ]
+  },
+  {
+    "q": "被动放电电阻要多大才能在静置时耗光残余电荷",
+    "expect": [
+      "elec-hv-safety-discharge"
+    ]
+  },
+  {
+    "q": "车规传感器和消费电子里的器件差在哪儿",
+    "expect": [
+      "elec-sensor-overview"
+    ]
+  },
+  {
+    "q": "汽车传感器按被测物理量可以分成哪几类",
+    "expect": [
+      "elec-sensor-overview"
+    ]
+  },
+  {
+    "q": "传感器家族里敏感元件和调理输出怎么串联",
+    "expect": [
+      "elec-sensor-overview"
+    ]
+  },
+  {
+    "q": "旋变为什么在电机舱高温油污环境下比磁编更稳",
+    "expect": [
+      "elec-resolver"
+    ]
+  },
+  {
+    "q": "无刷旋转变压器的电磁耦合怎么算出转子角度",
+    "expect": [
+      "elec-resolver"
+    ]
+  },
+  {
+    "q": "电磁式角度传感器和光电编码器比谁更耐油污",
+    "expect": [
+      "elec-resolver"
+    ]
+  },
+  {
+    "q": "磁性编码器怕不怕电机里的杂散磁场干扰",
+    "expect": [
+      "elec-magnetic-encoder"
+    ]
+  },
+  {
+    "q": "磁角度传感器靠一颗小磁铁怎么测转角",
+    "expect": [
+      "elec-magnetic-encoder"
+    ]
+  },
+  {
+    "q": "AMR 和 GMR 磁阻编码器在车上有哪些应用",
+    "expect": [
+      "elec-magnetic-encoder"
+    ]
+  },
+  {
+    "q": "闭环霍尔测大电流为什么温漂比开环小",
+    "expect": [
+      "elec-hall-current-sensor"
+    ]
+  },
+  {
+    "q": "磁通门电流传感器为什么能做得更精准",
+    "expect": [
+      "elec-hall-current-sensor"
+    ]
+  },
+  {
+    "q": "零磁通电流传感器和普通霍尔差在什么架构",
+    "expect": [
+      "elec-hall-current-sensor"
+    ]
+  },
+  {
+    "q": "NTC 热敏电阻测电芯温度为什么便宜又好用",
+    "expect": [
+      "elec-temperature-sensor"
+    ]
+  },
+  {
+    "q": "铂电阻比热敏电阻线性好但为什么贵",
+    "expect": [
+      "elec-temperature-sensor"
+    ]
+  },
+  {
+    "q": "温度探头贴在电机绕组上响应慢要怎么补偿",
+    "expect": [
+      "elec-temperature-sensor"
+    ]
+  },
+  {
+    "q": "压阻式压力传感器在制动液压闭环里怎么用",
+    "expect": [
+      "elec-pressure-sensor"
+    ]
+  },
+  {
+    "q": "压力变送器和压力开关输出的信号有什么区别",
+    "expect": [
+      "elec-pressure-sensor"
+    ]
+  },
+  {
+    "q": "油压传感器为什么要耐刹车油腐蚀",
+    "expect": [
+      "elec-pressure-sensor"
+    ]
+  },
+  {
+    "q": "微机电系统为什么能把机械结构刻在硅片上",
+    "expect": [
+      "elec-mems-sensor"
+    ]
+  },
+  {
+    "q": "硅微机械传感器的封装应力为什么会影响精度",
+    "expect": [
+      "elec-mems-sensor"
+    ]
+  },
+  {
+    "q": "MEMS 器件释放工艺和普通芯片封装有什么不同",
+    "expect": [
+      "elec-mems-sensor"
+    ]
+  },
+  {
+    "q": "加速度计静止时为什么还能读出重力分量",
+    "expect": [
+      "elec-inertial-sensor"
+    ]
+  },
+  {
+    "q": "陀螺仪输出的是角速度还是角度",
+    "expect": [
+      "elec-inertial-sensor"
+    ]
+  },
+  {
+    "q": "IMU 短时航位推算为什么久了会飘",
+    "expect": [
+      "elec-inertial-sensor"
+    ]
+  },
+  {
+    "q": "倒车雷达在泊车时怎么靠回波算距离",
+    "expect": [
+      "elec-ultrasonic-sensor"
+    ]
+  },
+  {
+    "q": "超声波雷达为什么在低速避障才用四十千赫兹",
+    "expect": [
+      "elec-ultrasonic-sensor"
+    ]
+  },
+  {
+    "q": "声呐探头装在保险杠上为什么怕泥水覆盖",
+    "expect": [
+      "elec-ultrasonic-sensor"
+    ]
+  }
+]

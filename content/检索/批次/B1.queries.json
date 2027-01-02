@@ -1,0 +1,2010 @@
+[
+  {
+    "q": "材料图鉴怎么用",
+    "expect": [
+      "mat-overview"
+    ]
+  },
+  {
+    "q": "Q235是什么材料",
+    "expect": [
+      "mat-q235"
+    ]
+  },
+  {
+    "q": "Q235和Q345区别",
+    "expect": [
+      "mat-q235"
+    ]
+  },
+  {
+    "q": "16Mn是什么钢",
+    "expect": [
+      "mat-q345"
+    ]
+  },
+  {
+    "q": "Q345B和Q355区别",
+    "expect": [
+      "mat-q345"
+    ]
+  },
+  {
+    "q": "45号钢硬度多少",
+    "expect": [
+      "mat-steel-45"
+    ]
+  },
+  {
+    "q": "45钢和40Cr哪个强度高",
+    "expect": [
+      "mat-steel-45"
+    ]
+  },
+  {
+    "q": "20号钢能渗碳吗",
+    "expect": [
+      "mat-steel-20"
+    ]
+  },
+  {
+    "q": "40Cr调质后硬度多少",
+    "expect": [
+      "mat-40cr"
+    ]
+  },
+  {
+    "q": "40Cr和42CrMo区别",
+    "expect": [
+      "mat-40cr"
+    ]
+  },
+  {
+    "q": "20CrMnTi渗碳钢",
+    "expect": [
+      "mat-20crmnti"
+    ]
+  },
+  {
+    "q": "20CrMnTi齿轮渗碳温度",
+    "expect": [
+      "mat-20crmnti"
+    ]
+  },
+  {
+    "q": "42CrMo对应什么钢",
+    "expect": [
+      "mat-42crmo"
+    ]
+  },
+  {
+    "q": "42CrMo和4140是一回事吗",
+    "expect": [
+      "mat-42crmo"
+    ]
+  },
+  {
+    "q": "65锰钢是弹簧钢吗",
+    "expect": [
+      "mat-65mn"
+    ]
+  },
+  {
+    "q": "65Mn淬火硬度多少",
+    "expect": [
+      "mat-65mn"
+    ]
+  },
+  {
+    "q": "GCr15轴承钢",
+    "expect": [
+      "mat-gcr15"
+    ]
+  },
+  {
+    "q": "GCr15和100Cr6区别",
+    "expect": [
+      "mat-gcr15"
+    ]
+  },
+  {
+    "q": "Cr12MoV热处理硬度",
+    "expect": [
+      "mat-cr12mov"
+    ]
+  },
+  {
+    "q": "Cr12MoV和D2区别",
+    "expect": [
+      "mat-cr12mov"
+    ]
+  },
+  {
+    "q": "H13模具钢",
+    "expect": [
+      "mat-h13"
+    ]
+  },
+  {
+    "q": "H13和4Cr5MoSiV1一样吗",
+    "expect": [
+      "mat-h13"
+    ]
+  },
+  {
+    "q": "Y15易切削钢含硫吗",
+    "expect": [
+      "mat-y15"
+    ]
+  },
+  {
+    "q": "304不锈钢和316区别",
+    "expect": [
+      "mat-304"
+    ]
+  },
+  {
+    "q": "18-8不锈钢是304吗",
+    "expect": [
+      "mat-304"
+    ]
+  },
+  {
+    "q": "316L和304哪个耐腐蚀",
+    "expect": [
+      "mat-316l"
+    ]
+  },
+  {
+    "q": "316L超低碳是什么意思",
+    "expect": [
+      "mat-316l"
+    ]
+  },
+  {
+    "q": "430不锈铁会生锈吗",
+    "expect": [
+      "mat-430"
+    ]
+  },
+  {
+    "q": "430和304不锈钢区别",
+    "expect": [
+      "mat-430"
+    ]
+  },
+  {
+    "q": "420不锈钢做刀会生锈吗",
+    "expect": [
+      "mat-420"
+    ]
+  },
+  {
+    "q": "17-4PH不锈钢",
+    "expect": [
+      "mat-17-4ph"
+    ]
+  },
+  {
+    "q": "630不锈钢是什么材质",
+    "expect": [
+      "mat-17-4ph"
+    ]
+  },
+  {
+    "q": "2205不锈钢耐点蚀吗",
+    "expect": [
+      "mat-2205"
+    ]
+  },
+  {
+    "q": "2205和316L哪个耐氯离子",
+    "expect": [
+      "mat-2205"
+    ]
+  },
+  {
+    "q": "310S耐高温多少度",
+    "expect": [
+      "mat-310s"
+    ]
+  },
+  {
+    "q": "310S和304耐热区别",
+    "expect": [
+      "mat-310s"
+    ]
+  },
+  {
+    "q": "HT250是什么铸铁",
+    "expect": [
+      "mat-ht250"
+    ]
+  },
+  {
+    "q": "HT250铸件硬度多少",
+    "expect": [
+      "mat-ht250"
+    ]
+  },
+  {
+    "q": "球墨铸铁QT450-10",
+    "expect": [
+      "mat-qt450-10"
+    ]
+  },
+  {
+    "q": "QT450-10和HT250哪个强度高",
+    "expect": [
+      "mat-qt450-10"
+    ]
+  },
+  {
+    "q": "蠕墨铸铁RuT450用途",
+    "expect": [
+      "mat-rut450"
+    ]
+  },
+  {
+    "q": "ZG270-500是什么铸钢",
+    "expect": [
+      "mat-zg270-500"
+    ]
+  },
+  {
+    "q": "ZG270-500和ZG310-570区别",
+    "expect": [
+      "mat-zg270-500"
+    ]
+  },
+  {
+    "q": "KmTBCr15高铬铸铁",
+    "expect": [
+      "mat-high-chrome-iron"
+    ]
+  },
+  {
+    "q": "1050纯铝",
+    "expect": [
+      "mat-al-1050"
+    ]
+  },
+  {
+    "q": "3003铝板防锈吗",
+    "expect": [
+      "mat-al-3003"
+    ]
+  },
+  {
+    "q": "5052防锈铝用途",
+    "expect": [
+      "mat-al-5052"
+    ]
+  },
+  {
+    "q": "5052和5083区别",
+    "expect": [
+      "mat-al-5052"
+    ]
+  },
+  {
+    "q": "5083船用铝耐海水吗",
+    "expect": [
+      "mat-al-5083"
+    ]
+  },
+  {
+    "q": "5083和5052哪个强度高",
+    "expect": [
+      "mat-al-5083"
+    ]
+  },
+  {
+    "q": "6061T6铝合金",
+    "expect": [
+      "mat-al-6061"
+    ]
+  },
+  {
+    "q": "6061和6063铝型材区别",
+    "expect": [
+      "mat-al-6061"
+    ]
+  },
+  {
+    "q": "6063-T5建筑铝型材",
+    "expect": [
+      "mat-al-6063"
+    ]
+  },
+  {
+    "q": "6063挤压铝和6061哪个好",
+    "expect": [
+      "mat-al-6063"
+    ]
+  },
+  {
+    "q": "6082欧标结构铝",
+    "expect": [
+      "mat-al-6082"
+    ]
+  },
+  {
+    "q": "LY12是什么铝合金",
+    "expect": [
+      "mat-al-2024"
+    ]
+  },
+  {
+    "q": "2024和7075航空铝区别",
+    "expect": [
+      "mat-al-2024"
+    ]
+  },
+  {
+    "q": "7075T6超硬铝",
+    "expect": [
+      "mat-al-7075"
+    ]
+  },
+  {
+    "q": "7075和2024哪个强度高",
+    "expect": [
+      "mat-al-7075"
+    ]
+  },
+  {
+    "q": "ADC12压铸铝",
+    "expect": [
+      "mat-adc12"
+    ]
+  },
+  {
+    "q": "ADC12和A380区别",
+    "expect": [
+      "mat-adc12"
+    ]
+  },
+  {
+    "q": "ZL101A对应什么铝",
+    "expect": [
+      "mat-a356"
+    ]
+  },
+  {
+    "q": "A356和ZL101A区别",
+    "expect": [
+      "mat-a356"
+    ]
+  },
+  {
+    "q": "ZAlSi12是什么材料",
+    "expect": [
+      "mat-zl102"
+    ]
+  },
+  {
+    "q": "ZL104铸造铝",
+    "expect": [
+      "mat-zl104"
+    ]
+  },
+  {
+    "q": "ZL104能热处理强化吗",
+    "expect": [
+      "mat-zl104"
+    ]
+  },
+  {
+    "q": "T2紫铜和TP2区别",
+    "expect": [
+      "mat-t2-copper",
+      "mat-tp2"
+    ]
+  },
+  {
+    "q": "H62是什么黄铜",
+    "expect": [
+      "mat-h62"
+    ]
+  },
+  {
+    "q": "H62和H59黄铜区别",
+    "expect": [
+      "mat-h62",
+      "mat-h59"
+    ]
+  },
+  {
+    "q": "H59黄铜用途",
+    "expect": [
+      "mat-h59"
+    ]
+  },
+  {
+    "q": "QSn6.5-0.1磷青铜",
+    "expect": [
+      "mat-qsn6-5-0-1"
+    ]
+  },
+  {
+    "q": "铍青铜QBe2有毒吗",
+    "expect": [
+      "mat-qbe2"
+    ]
+  },
+  {
+    "q": "QBe2和QSn6.5-0.1区别",
+    "expect": [
+      "mat-qbe2"
+    ]
+  },
+  {
+    "q": "Gr2纯钛是什么",
+    "expect": [
+      "mat-ta2"
+    ]
+  },
+  {
+    "q": "TA2和TC4区别",
+    "expect": [
+      "mat-ta2"
+    ]
+  },
+  {
+    "q": "TC4和Ti-6Al-4V一样吗",
+    "expect": [
+      "mat-tc4"
+    ]
+  },
+  {
+    "q": "TC4钛合金焊接裂纹",
+    "expect": [
+      "mat-tc4"
+    ]
+  },
+  {
+    "q": "AZ91D压铸镁合金",
+    "expect": [
+      "mat-az91d"
+    ]
+  },
+  {
+    "q": "AZ91D和AZ31区别",
+    "expect": [
+      "mat-az91d"
+    ]
+  },
+  {
+    "q": "ZAMAK3是什么锌合金",
+    "expect": [
+      "mat-zamak3"
+    ]
+  },
+  {
+    "q": "ZAMAK 3和ZAMAK 5区别",
+    "expect": [
+      "mat-zamak3"
+    ]
+  },
+  {
+    "q": "硅锰弹簧钢60Si2Mn",
+    "expect": [
+      "mat-60si2mn"
+    ]
+  },
+  {
+    "q": "60Si2Mn和50CrVA区别",
+    "expect": [
+      "mat-60si2mn"
+    ]
+  },
+  {
+    "q": "50CrVA淬火硬度",
+    "expect": [
+      "mat-50crva"
+    ]
+  },
+  {
+    "q": "50CrVA和60Si2Mn怎么选",
+    "expect": [
+      "mat-50crva"
+    ]
+  },
+  {
+    "q": "T10A是什么钢",
+    "expect": [
+      "mat-t10"
+    ]
+  },
+  {
+    "q": "T10和9SiCr区别",
+    "expect": [
+      "mat-t10"
+    ]
+  },
+  {
+    "q": "M2高速钢W6Mo5Cr4V2",
+    "expect": [
+      "mat-m2-hss"
+    ]
+  },
+  {
+    "q": "M2和M42高速钢区别",
+    "expect": [
+      "mat-m2-hss"
+    ]
+  },
+  {
+    "q": "粉末冶金高速钢PM HSS",
+    "expect": [
+      "mat-pm-hss"
+    ]
+  },
+  {
+    "q": "9SiCr量具钢",
+    "expect": [
+      "mat-9sicr"
+    ]
+  },
+  {
+    "q": "Q390B是什么钢",
+    "expect": [
+      "mat-q390"
+    ]
+  },
+  {
+    "q": "Q460高强钢",
+    "expect": [
+      "mat-q460"
+    ]
+  },
+  {
+    "q": "Q460和Q690区别",
+    "expect": [
+      "mat-q460"
+    ]
+  },
+  {
+    "q": "38CrMoAlA氮化钢",
+    "expect": [
+      "mat-38crmoal"
+    ]
+  },
+  {
+    "q": "38CrMoAl渗氮硬度多少",
+    "expect": [
+      "mat-38crmoal"
+    ]
+  },
+  {
+    "q": "440C不锈钢",
+    "expect": [
+      "mat-440c"
+    ]
+  },
+  {
+    "q": "440C和420不锈钢区别",
+    "expect": [
+      "mat-440c"
+    ]
+  },
+  {
+    "q": "904L耐硫酸吗",
+    "expect": [
+      "mat-904l"
+    ]
+  },
+  {
+    "q": "904L和316L区别",
+    "expect": [
+      "mat-904l"
+    ]
+  },
+  {
+    "q": "2507超级双相钢",
+    "expect": [
+      "mat-2507"
+    ]
+  },
+  {
+    "q": "2507和2205区别",
+    "expect": [
+      "mat-2507"
+    ]
+  },
+  {
+    "q": "321不锈钢耐高温吗",
+    "expect": [
+      "mat-321"
+    ]
+  },
+  {
+    "q": "321和304区别",
+    "expect": [
+      "mat-321"
+    ]
+  },
+  {
+    "q": "15-5PH沉淀硬化",
+    "expect": [
+      "mat-15-5ph"
+    ]
+  },
+  {
+    "q": "15-5PH和17-4PH区别",
+    "expect": [
+      "mat-15-5ph"
+    ]
+  },
+  {
+    "q": "QAl9-4耐磨吗",
+    "expect": [
+      "mat-qal9-4"
+    ]
+  },
+  {
+    "q": "HSn62-1海军黄铜",
+    "expect": [
+      "mat-hsn62-1"
+    ]
+  },
+  {
+    "q": "B10白铜管",
+    "expect": [
+      "mat-b10"
+    ]
+  },
+  {
+    "q": "C18150铬锆铜",
+    "expect": [
+      "mat-crzr-copper"
+    ]
+  },
+  {
+    "q": "铬锆铜电阻焊电极",
+    "expect": [
+      "mat-crzr-copper"
+    ]
+  },
+  {
+    "q": "W-Cu合金用途",
+    "expect": [
+      "mat-tungsten-copper"
+    ]
+  },
+  {
+    "q": "钨铜触头为什么耐烧蚀",
+    "expect": [
+      "mat-tungsten-copper"
+    ]
+  },
+  {
+    "q": "氩弧焊钨极",
+    "expect": [
+      "mat-tungsten-electrode"
+    ]
+  },
+  {
+    "q": "TC11热强钛合金",
+    "expect": [
+      "mat-tc11"
+    ]
+  },
+  {
+    "q": "TC11和TC4区别",
+    "expect": [
+      "mat-tc11"
+    ]
+  },
+  {
+    "q": "TA15近α钛合金",
+    "expect": [
+      "mat-ta15"
+    ]
+  },
+  {
+    "q": "GH4169对应Inconel 718吗",
+    "expect": [
+      "mat-gh4169"
+    ]
+  },
+  {
+    "q": "GH4169和GH2132区别",
+    "expect": [
+      "mat-gh4169"
+    ]
+  },
+  {
+    "q": "因瓦合金4J36膨胀系数",
+    "expect": [
+      "mat-4j36"
+    ]
+  },
+  {
+    "q": "因瓦合金为什么热膨胀小",
+    "expect": [
+      "mat-4j36"
+    ]
+  },
+  {
+    "q": "3J53弹性合金",
+    "expect": [
+      "mat-3j53"
+    ]
+  },
+  {
+    "q": "4J29 Kovar合金",
+    "expect": [
+      "mat-4j29"
+    ]
+  },
+  {
+    "q": "可伐合金Kovar封接玻璃",
+    "expect": [
+      "mat-4j29"
+    ]
+  },
+  {
+    "q": "YG8钨钴合金",
+    "expect": [
+      "mat-yg8"
+    ]
+  },
+  {
+    "q": "YG8和YG6区别",
+    "expect": [
+      "mat-yg8"
+    ]
+  },
+  {
+    "q": "取向硅钢和非取向硅钢区别",
+    "expect": [
+      "mat-silicon-steel"
+    ]
+  },
+  {
+    "q": "电工钢牌号怎么看",
+    "expect": [
+      "mat-silicon-steel"
+    ]
+  },
+  {
+    "q": "坡莫合金1J79",
+    "expect": [
+      "mat-permalloy"
+    ]
+  },
+  {
+    "q": "铝镍钴磁钢",
+    "expect": [
+      "mat-alnico"
+    ]
+  },
+  {
+    "q": "铝镍钴和钕铁硼区别",
+    "expect": [
+      "mat-alnico"
+    ]
+  },
+  {
+    "q": "钐钴永磁耐高温吗",
+    "expect": [
+      "mat-smco"
+    ]
+  },
+  {
+    "q": "钐钴和钕铁硼哪个好",
+    "expect": [
+      "mat-smco"
+    ]
+  },
+  {
+    "q": "钕铁硼强磁",
+    "expect": [
+      "mat-ndfeb"
+    ]
+  },
+  {
+    "q": "钕铁硼和铝镍钴区别",
+    "expect": [
+      "mat-ndfeb"
+    ]
+  },
+  {
+    "q": "DP590双相钢",
+    "expect": [
+      "mat-dp590"
+    ]
+  },
+  {
+    "q": "DP590和22MnB5区别",
+    "expect": [
+      "mat-dp590"
+    ]
+  },
+  {
+    "q": "热成形硼钢22MnB5",
+    "expect": [
+      "mat-22mnb5"
+    ]
+  },
+  {
+    "q": "22MnB5和DP590哪个强度高",
+    "expect": [
+      "mat-22mnb5"
+    ]
+  },
+  {
+    "q": "哈德菲尔德钢",
+    "expect": [
+      "mat-mn13"
+    ]
+  },
+  {
+    "q": "Mn13耐磨吗",
+    "expect": [
+      "mat-mn13"
+    ]
+  },
+  {
+    "q": "考顿钢是什么",
+    "expect": [
+      "mat-09cupcrni"
+    ]
+  },
+  {
+    "q": "09CuPCrNi耐候钢用途",
+    "expect": [
+      "mat-09cupcrni"
+    ]
+  },
+  {
+    "q": "09MnNiDR低温容器钢",
+    "expect": [
+      "mat-09mnnidr"
+    ]
+  },
+  {
+    "q": "09MnNiDR最低使用温度",
+    "expect": [
+      "mat-09mnnidr"
+    ]
+  },
+  {
+    "q": "Q345R和Q245R区别",
+    "expect": [
+      "mat-q345r"
+    ]
+  },
+  {
+    "q": "16MnR是Q345R吗",
+    "expect": [
+      "mat-q345r"
+    ]
+  },
+  {
+    "q": "X70对应L485吗",
+    "expect": [
+      "mat-x70"
+    ]
+  },
+  {
+    "q": "X70和X80管线钢区别",
+    "expect": [
+      "mat-x70"
+    ]
+  },
+  {
+    "q": "CrWMn微变形钢",
+    "expect": [
+      "mat-crwmn"
+    ]
+  },
+  {
+    "q": "5CrNiMo锤锻模钢",
+    "expect": [
+      "mat-5crnimo"
+    ]
+  },
+  {
+    "q": "DC53模具钢",
+    "expect": [
+      "mat-dc53"
+    ]
+  },
+  {
+    "q": "DC53和Cr12MoV区别",
+    "expect": [
+      "mat-dc53"
+    ]
+  },
+  {
+    "q": "S136模具钢",
+    "expect": [
+      "mat-s136"
+    ]
+  },
+  {
+    "q": "301不锈钢弹簧",
+    "expect": [
+      "mat-301"
+    ]
+  },
+  {
+    "q": "300M起落架钢",
+    "expect": [
+      "mat-300m"
+    ]
+  },
+  {
+    "q": "18Ni-300时效钢",
+    "expect": [
+      "mat-18ni"
+    ]
+  },
+  {
+    "q": "439不锈钢排气系统",
+    "expect": [
+      "mat-439"
+    ]
+  },
+  {
+    "q": "60Si2CrVA悬架弹簧",
+    "expect": [
+      "mat-60si2crva"
+    ]
+  },
+  {
+    "q": "20Cr渗碳处理硬度",
+    "expect": [
+      "mat-20cr"
+    ]
+  },
+  {
+    "q": "P20模具钢",
+    "expect": [
+      "mat-p20"
+    ]
+  },
+  {
+    "q": "M42高速钢",
+    "expect": [
+      "mat-m42"
+    ]
+  },
+  {
+    "q": "M42和M2哪个硬",
+    "expect": [
+      "mat-m42"
+    ]
+  },
+  {
+    "q": "YT15硬质合金",
+    "expect": [
+      "mat-yt15"
+    ]
+  },
+  {
+    "q": "YT15和YG8区别",
+    "expect": [
+      "mat-yt15"
+    ]
+  },
+  {
+    "q": "410不锈钢",
+    "expect": [
+      "mat-410"
+    ]
+  },
+  {
+    "q": "H68黄铜用途",
+    "expect": [
+      "mat-h68"
+    ]
+  },
+  {
+    "q": "B30铜镍合金耐海水吗",
+    "expect": [
+      "mat-b30"
+    ]
+  },
+  {
+    "q": "NM400耐磨板",
+    "expect": [
+      "mat-nm400"
+    ]
+  },
+  {
+    "q": "双金属耐磨板堆焊",
+    "expect": [
+      "mat-hardfacing-plate"
+    ]
+  },
+  {
+    "q": "Monel400耐海水吗",
+    "expect": [
+      "mat-monel-400"
+    ]
+  },
+  {
+    "q": "哈氏合金C-276耐腐蚀吗",
+    "expect": [
+      "mat-hastelloy-c276"
+    ]
+  },
+  {
+    "q": "C276和904L谁更耐腐蚀",
+    "expect": [
+      "mat-hastelloy-c276"
+    ]
+  },
+  {
+    "q": "Q245R容器板",
+    "expect": [
+      "mat-q245r"
+    ]
+  },
+  {
+    "q": "35CrMo是什么钢",
+    "expect": [
+      "mat-35crmo"
+    ]
+  },
+  {
+    "q": "35CrMo和SCM435区别",
+    "expect": [
+      "mat-35crmo"
+    ]
+  },
+  {
+    "q": "40CrNiMoA合金钢",
+    "expect": [
+      "mat-40crnimoa"
+    ]
+  },
+  {
+    "q": "40CrNiMoA和4340区别",
+    "expect": [
+      "mat-40crnimoa"
+    ]
+  },
+  {
+    "q": "15CrMo钢管耐温",
+    "expect": [
+      "mat-15crmo"
+    ]
+  },
+  {
+    "q": "12Cr1MoV锅炉管",
+    "expect": [
+      "mat-12cr1mov"
+    ]
+  },
+  {
+    "q": "201不锈钢会生锈吗",
+    "expect": [
+      "mat-201"
+    ]
+  },
+  {
+    "q": "304L和304区别",
+    "expect": [
+      "mat-304l"
+    ]
+  },
+  {
+    "q": "3Cr13不锈钢",
+    "expect": [
+      "mat-3cr13"
+    ]
+  },
+  {
+    "q": "A380压铸铝",
+    "expect": [
+      "mat-a380"
+    ]
+  },
+  {
+    "q": "3004罐体铝",
+    "expect": [
+      "mat-al-3004"
+    ]
+  },
+  {
+    "q": "AlSi10Mg打印铝粉",
+    "expect": [
+      "mat-alsi10mg"
+    ]
+  },
+  {
+    "q": "8011家用铝箔",
+    "expect": [
+      "mat-al-8011"
+    ]
+  },
+  {
+    "q": "HPb59-1易切削黄铜",
+    "expect": [
+      "mat-hpb59-1"
+    ]
+  },
+  {
+    "q": "德银是什么白铜",
+    "expect": [
+      "mat-bzn15-20"
+    ]
+  },
+  {
+    "q": "QSi3-1无磁弹簧铜",
+    "expect": [
+      "mat-qsi3-1"
+    ]
+  },
+  {
+    "q": "ZQSn10-1是什么材料",
+    "expect": [
+      "mat-zcusn10p1"
+    ]
+  },
+  {
+    "q": "TP2焊接紫铜",
+    "expect": [
+      "mat-tp2"
+    ]
+  },
+  {
+    "q": "OFHC无氧铜",
+    "expect": [
+      "mat-tu1"
+    ]
+  },
+  {
+    "q": "电解铜箔厚度一般多少",
+    "expect": [
+      "mat-cu-foil"
+    ]
+  },
+  {
+    "q": "铜包铝线能代替铜线吗",
+    "expect": [
+      "mat-cca-wire"
+    ]
+  },
+  {
+    "q": "C194引线框架铜",
+    "expect": [
+      "mat-c194"
+    ]
+  },
+  {
+    "q": "AZ31B镁板",
+    "expect": [
+      "mat-az31"
+    ]
+  },
+  {
+    "q": "ZAMAK5锌合金",
+    "expect": [
+      "mat-zamak5"
+    ]
+  },
+  {
+    "q": "N6纯镍和Ni200",
+    "expect": [
+      "mat-n6"
+    ]
+  },
+  {
+    "q": "铅锑合金板栅",
+    "expect": [
+      "mat-pb-sb-alloy"
+    ]
+  },
+  {
+    "q": "巴氏合金轴瓦怎么选",
+    "expect": [
+      "mat-babbitt"
+    ]
+  },
+  {
+    "q": "QT600-3高强球铁",
+    "expect": [
+      "mat-qt600-3"
+    ]
+  },
+  {
+    "q": "黑心可锻铸铁KTH350-10",
+    "expect": [
+      "mat-kth350-10"
+    ]
+  },
+  {
+    "q": "U71Mn钢轨",
+    "expect": [
+      "mat-u71mn"
+    ]
+  },
+  {
+    "q": "DC01冷轧板",
+    "expect": [
+      "mat-dc01"
+    ]
+  },
+  {
+    "q": "SPHC热轧卷",
+    "expect": [
+      "mat-sphc"
+    ]
+  },
+  {
+    "q": "08Al深冲钢",
+    "expect": [
+      "mat-steel-08"
+    ]
+  },
+  {
+    "q": "Q420B高强钢",
+    "expect": [
+      "mat-q420"
+    ]
+  },
+  {
+    "q": "Q690D高强钢",
+    "expect": [
+      "mat-q690"
+    ]
+  },
+  {
+    "q": "30CrMnSiA航空钢",
+    "expect": [
+      "mat-30crmnsia"
+    ]
+  },
+  {
+    "q": "冷轧带肋钢筋CRB550",
+    "expect": [
+      "mat-crb550"
+    ]
+  },
+  {
+    "q": "冷镦钢和ML线材",
+    "expect": [
+      "mat-coldheading"
+    ]
+  },
+  {
+    "q": "离心球墨铸铁管",
+    "expect": [
+      "mat-di-pipe"
+    ]
+  },
+  {
+    "q": "ADI等温淬火球铁",
+    "expect": [
+      "mat-adi"
+    ]
+  },
+  {
+    "q": "单晶高温合金叶片",
+    "expect": [
+      "mat-single-crystal-superalloy"
+    ]
+  },
+  {
+    "q": "Cr20Ni80电热丝",
+    "expect": [
+      "mat-nicr8020"
+    ]
+  },
+  {
+    "q": "铁粉芯磁粉芯",
+    "expect": [
+      "mat-fesial-core"
+    ]
+  },
+  {
+    "q": "粘结钕铁硼磁体",
+    "expect": [
+      "mat-bonded-ndfeb"
+    ]
+  },
+  {
+    "q": "热双金属片",
+    "expect": [
+      "mat-thermostat-bimetal"
+    ]
+  },
+  {
+    "q": "AlMg3是什么铝",
+    "expect": [
+      "mat-al-5754"
+    ]
+  },
+  {
+    "q": "55CrSi弹簧钢",
+    "expect": [
+      "mat-55sicr"
+    ]
+  },
+  {
+    "q": "QT500球铁",
+    "expect": [
+      "mat-qt500-7"
+    ]
+  },
+  {
+    "q": "18Cr2Ni4WA渗碳钢",
+    "expect": [
+      "mat-18cr2ni4wa"
+    ]
+  },
+  {
+    "q": "HT300孕育铸铁",
+    "expect": [
+      "mat-ht300"
+    ]
+  },
+  {
+    "q": "Ni-Resist镍铸铁",
+    "expect": [
+      "mat-ni-resist"
+    ]
+  },
+  {
+    "q": "HAl77-2冷凝管",
+    "expect": [
+      "mat-hal77-2"
+    ]
+  },
+  {
+    "q": "ZCuZn38Mn2Pb1",
+    "expect": [
+      "mat-zcuzn38mn2p1"
+    ]
+  },
+  {
+    "q": "2014-T6锻铝",
+    "expect": [
+      "mat-al-2014"
+    ]
+  },
+  {
+    "q": "2219-T87航天铝",
+    "expect": [
+      "mat-al-2219"
+    ]
+  },
+  {
+    "q": "Inconel 600",
+    "expect": [
+      "mat-inconel-600"
+    ]
+  },
+  {
+    "q": "GH2132高温合金",
+    "expect": [
+      "mat-gh2132"
+    ]
+  },
+  {
+    "q": "司太立合金",
+    "expect": [
+      "mat-stellite"
+    ]
+  },
+  {
+    "q": "YG6钨钴合金",
+    "expect": [
+      "mat-yg6"
+    ]
+  },
+  {
+    "q": "YW1刀片",
+    "expect": [
+      "mat-yw1"
+    ]
+  },
+  {
+    "q": "钢结硬质合金GT35",
+    "expect": [
+      "mat-gt35"
+    ]
+  },
+  {
+    "q": "G20CrNi2MoA轴承钢",
+    "expect": [
+      "mat-g20crni2mo"
+    ]
+  },
+  {
+    "q": "热浸镀锌钢板",
+    "expect": [
+      "mat-galvanized-steel"
+    ]
+  },
+  {
+    "q": "WE43稀土镁合金",
+    "expect": [
+      "mat-we43"
+    ]
+  },
+  {
+    "q": "254SMO是什么钢",
+    "expect": [
+      "mat-smo254"
+    ]
+  },
+  {
+    "q": "17-7PH不锈钢",
+    "expect": [
+      "mat-17-7ph"
+    ]
+  },
+  {
+    "q": "25Cr2MoVA螺栓钢",
+    "expect": [
+      "mat-25cr2mova"
+    ]
+  },
+  {
+    "q": "12CrNi3A渗碳钢",
+    "expect": [
+      "mat-12crni3"
+    ]
+  },
+  {
+    "q": "F45MnVS微合金钢",
+    "expect": [
+      "mat-f45mnvs"
+    ]
+  },
+  {
+    "q": "6101导电铝",
+    "expect": [
+      "mat-al-6101"
+    ]
+  },
+  {
+    "q": "ZG310-570铸钢件",
+    "expect": [
+      "mat-zg310-570"
+    ]
+  },
+  {
+    "q": "ZL109活塞铝",
+    "expect": [
+      "mat-zl109"
+    ]
+  },
+  {
+    "q": "IF钢无间隙原子",
+    "expect": [
+      "mat-if-steel"
+    ]
+  },
+  {
+    "q": "镀铝钢板耐高温吗",
+    "expect": [
+      "mat-aluminized-steel"
+    ]
+  },
+  {
+    "q": "SPTE镀锡板",
+    "expect": [
+      "mat-tinplate"
+    ]
+  },
+  {
+    "q": "TFS镀铬铁",
+    "expect": [
+      "mat-tfs"
+    ]
+  },
+  {
+    "q": "TRIP钢",
+    "expect": [
+      "mat-trip-steel"
+    ]
+  },
+  {
+    "q": "AH36船板",
+    "expect": [
+      "mat-ah36"
+    ]
+  },
+  {
+    "q": "DT4电工纯铁",
+    "expect": [
+      "mat-dt4"
+    ]
+  },
+  {
+    "q": "NAB镍铝青铜",
+    "expect": [
+      "mat-nab"
+    ]
+  },
+  {
+    "q": "2195铝锂合金",
+    "expect": [
+      "mat-al-li"
+    ]
+  },
+  {
+    "q": "TZM钼合金用途",
+    "expect": [
+      "mat-tzm"
+    ]
+  },
+  {
+    "q": "康铜CuNi40",
+    "expect": [
+      "mat-constantan"
+    ]
+  },
+  {
+    "q": "K型热电偶丝",
+    "expect": [
+      "mat-thermocouple-alloy"
+    ]
+  },
+  {
+    "q": "35VB 10.9级螺栓",
+    "expect": [
+      "mat-35vb"
+    ]
+  },
+  {
+    "q": "HRB500钢筋",
+    "expect": [
+      "mat-hrb500"
+    ]
+  },
+  {
+    "q": "琴钢丝是什么材料",
+    "expect": [
+      "mat-piano-wire"
+    ]
+  },
+  {
+    "q": "10B21冷镦硼钢",
+    "expect": [
+      "mat-boron-steel"
+    ]
+  },
+  {
+    "q": "粉末冶金含油轴承",
+    "expect": [
+      "mat-pm-iron"
+    ]
+  },
+  {
+    "q": "MIM金属注射成形",
+    "expect": [
+      "mat-mim"
+    ]
+  },
+  {
+    "q": "铂铑热电偶",
+    "expect": [
+      "mat-pt-rh"
+    ]
+  },
+  {
+    "q": "金属橡胶减振器",
+    "expect": [
+      "mat-metal-rubber"
+    ]
+  },
+  {
+    "q": "TiCN金属陶瓷",
+    "expect": [
+      "mat-cermet"
+    ]
+  },
+  {
+    "q": "CCS铜包钢线",
+    "expect": [
+      "mat-ccs-wire"
+    ]
+  },
+  {
+    "q": "3Cr2W8V模具钢",
+    "expect": [
+      "mat-3cr2w8v"
+    ]
+  },
+  {
+    "q": "WHA高比重钨合金",
+    "expect": [
+      "mat-wha"
+    ]
+  },
+  {
+    "q": "钽金属耐腐蚀吗",
+    "expect": [
+      "mat-tantalum"
+    ]
+  },
+  {
+    "q": "HDPE是什么塑料",
+    "expect": [
+      "mat-hdpe"
+    ]
+  },
+  {
+    "q": "HDPE和LDPE区别",
+    "expect": [
+      "mat-hdpe"
+    ]
+  },
+  {
+    "q": "LDPE和HDPE哪个软",
+    "expect": [
+      "mat-ldpe"
+    ]
+  },
+  {
+    "q": "LDPE保鲜膜能加热吗",
+    "expect": [
+      "mat-ldpe"
+    ]
+  },
+  {
+    "q": "UHMWPE是什么材料",
+    "expect": [
+      "mat-uhmwpe"
+    ]
+  },
+  {
+    "q": "超高分子量聚乙烯耐磨吗",
+    "expect": [
+      "mat-uhmwpe"
+    ]
+  },
+  {
+    "q": "PP聚丙烯耐高温吗",
+    "expect": [
+      "mat-pp"
+    ]
+  },
+  {
+    "q": "PP和PE区别",
+    "expect": [
+      "mat-pp"
+    ]
+  },
+  {
+    "q": "PVC硬质和软质区别",
+    "expect": [
+      "mat-pvc"
+    ]
+  },
+  {
+    "q": "PVC管耐酸碱吗",
+    "expect": [
+      "mat-pvc"
+    ]
+  },
+  {
+    "q": "PS塑料透明吗",
+    "expect": [
+      "mat-ps"
+    ]
+  },
+  {
+    "q": "PS和ABS区别",
+    "expect": [
+      "mat-ps"
+    ]
+  },
+  {
+    "q": "ABS塑料耐高温吗",
+    "expect": [
+      "mat-abs"
+    ]
+  },
+  {
+    "q": "ABS和PC哪个强度高",
+    "expect": [
+      "mat-abs"
+    ]
+  },
+  {
+    "q": "PC塑料为什么透明",
+    "expect": [
+      "mat-pc"
+    ]
+  },
+  {
+    "q": "PC和PMMA区别",
+    "expect": [
+      "mat-pc"
+    ]
+  },
+  {
+    "q": "尼龙6和尼龙66区别",
+    "expect": [
+      "mat-pa6"
+    ]
+  },
+  {
+    "q": "PA6吸水后强度下降吗",
+    "expect": [
+      "mat-pa6"
+    ]
+  },
+  {
+    "q": "尼龙66耐温多少",
+    "expect": [
+      "mat-pa66"
+    ]
+  },
+  {
+    "q": "PA66和PA12区别",
+    "expect": [
+      "mat-pa66"
+    ]
+  },
+  {
+    "q": "尼龙12是什么材料",
+    "expect": [
+      "mat-pa12"
+    ]
+  },
+  {
+    "q": "赛钢是什么材料",
+    "expect": [
+      "mat-pom"
+    ]
+  },
+  {
+    "q": "POM和尼龙哪个耐磨",
+    "expect": [
+      "mat-pom"
+    ]
+  },
+  {
+    "q": "PBT塑料耐水解吗",
+    "expect": [
+      "mat-pbt"
+    ]
+  },
+  {
+    "q": "PET宝特瓶料",
+    "expect": [
+      "mat-pet"
+    ]
+  },
+  {
+    "q": "PET和PBT区别",
+    "expect": [
+      "mat-pet"
+    ]
+  },
+  {
+    "q": "PMMA和PC区别",
+    "expect": [
+      "mat-pmma"
+    ]
+  },
+  {
+    "q": "PMMA耐刮擦吗",
+    "expect": [
+      "mat-pmma"
+    ]
+  },
+  {
+    "q": "PPE是什么塑料",
+    "expect": [
+      "mat-ppo"
+    ]
+  },
+  {
+    "q": "ASA耐候ABS",
+    "expect": [
+      "mat-asa"
+    ]
+  },
+  {
+    "q": "聚醚醚酮PEEK耐温多少",
+    "expect": [
+      "mat-peek"
+    ]
+  },
+  {
+    "q": "PEEK和PI哪个耐高温",
+    "expect": [
+      "mat-peek"
+    ]
+  },
+  {
+    "q": "PEI透明耐高温塑料",
+    "expect": [
+      "mat-pei"
+    ]
+  },
+  {
+    "q": "聚酰亚胺长期耐温多少度",
+    "expect": [
+      "mat-pi"
+    ]
+  },
+  {
+    "q": "LCP塑料是什么",
+    "expect": [
+      "mat-lcp"
+    ]
+  },
+  {
+    "q": "PPS玻纤增强GF40",
+    "expect": [
+      "mat-pps"
+    ]
+  },
+  {
+    "q": "PTFE特氟龙耐温多少",
+    "expect": [
+      "mat-ptfe"
+    ]
+  },
+  {
+    "q": "环氧树脂EP",
+    "expect": [
+      "mat-ep"
+    ]
+  },
+  {
+    "q": "酚醛树脂电木",
+    "expect": [
+      "mat-pf"
+    ]
+  },
+  {
+    "q": "不饱和聚酯和环氧树脂区别",
+    "expect": [
+      "mat-up"
+    ]
+  },
+  {
+    "q": "聚氨酯PU是塑料还是橡胶",
+    "expect": [
+      "mat-pur"
+    ]
+  },
+  {
+    "q": "TPU聚氨酯弹性体",
+    "expect": [
+      "mat-tpu"
+    ]
+  },
+  {
+    "q": "TPU和TPE区别",
+    "expect": [
+      "mat-tpu"
+    ]
+  },
+  {
+    "q": "TPE是什么材料",
+    "expect": [
+      "mat-tpe"
+    ]
+  },
+  {
+    "q": "红烧肉怎么做",
+    "expect": []
+  },
+  {
+    "q": "番茄炒蛋先放蛋还是番茄",
+    "expect": []
+  },
+  {
+    "q": "隔夜菜能不能吃",
+    "expect": []
+  },
+  {
+    "q": "空气炸锅烤鸡翅温度",
+    "expect": []
+  },
+  {
+    "q": "奶茶几分糖好喝",
+    "expect": []
+  },
+  {
+    "q": "咖啡和茶能一起喝吗",
+    "expect": []
+  },
+  {
+    "q": "早餐吃什么不容易饿",
+    "expect": []
+  },
+  {
+    "q": "减脂期晚饭怎么搭配",
+    "expect": []
+  },
+  {
+    "q": "跑步膝盖疼怎么办",
+    "expect": []
+  },
+  {
+    "q": "每天走一万步有用吗",
+    "expect": []
+  },
+  {
+    "q": "怎么练出马甲线",
+    "expect": []
+  },
+  {
+    "q": "游泳多久能学会",
+    "expect": []
+  },
+  {
+    "q": "周末带娃去游乐场攻略",
+    "expect": []
+  },
+  {
+    "q": "宝宝辅食添加顺序",
+    "expect": []
+  },
+  {
+    "q": "小孩发烧物理降温方法",
+    "expect": []
+  },
+  {
+    "q": "幼儿园分离焦虑怎么缓解",
+    "expect": []
+  },
+  {
+    "q": "出差行李清单",
+    "expect": []
+  },
+  {
+    "q": "高铁儿童票怎么买",
+    "expect": []
+  },
+  {
+    "q": "护照过期了怎么换",
+    "expect": []
+  },
+  {
+    "q": "机票改签手续费多少",
+    "expect": []
+  },
+  {
+    "q": "酒店房间怎么选安静",
+    "expect": []
+  },
+  {
+    "q": "个人所得税怎么退税",
+    "expect": []
+  },
+  {
+    "q": "公积金提取条件",
+    "expect": []
+  },
+  {
+    "q": "信用卡分期利息怎么算",
+    "expect": []
+  },
+  {
+    "q": "基金定投多久合适",
+    "expect": []
+  },
+  {
+    "q": "房租押金不退怎么办",
+    "expect": []
+  },
+  {
+    "q": "简历怎么写项目经历",
+    "expect": []
+  },
+  {
+    "q": "面试谈薪资技巧",
+    "expect": []
+  },
+  {
+    "q": "离职证明必须给吗",
+    "expect": []
+  }
+]

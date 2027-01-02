@@ -1,0 +1,2401 @@
+[
+  {
+    "term": "电机知识图鉴总览",
+    "cardId": "motor-how-to-use-this-atlas",
+    "aliases": [
+      "总览",
+      "导读",
+      "使用说明",
+      "阅读地图",
+      "学习路线",
+      "图鉴总览",
+      "电机知识图鉴"
+    ]
+  },
+  {
+    "term": "电机分类总览",
+    "cardId": "motor-motor-family-overview",
+    "aliases": [
+      "电机族谱",
+      "电机分类图",
+      "电机类型地图",
+      "电机总览",
+      "电机分类"
+    ]
+  },
+  {
+    "term": "直流有刷电机",
+    "cardId": "motor-brushed-dc-motor",
+    "aliases": [
+      "有刷直流电机",
+      "整流子电机",
+      "碳刷电机",
+      "DC 有刷电机",
+      "有刷电机",
+      "直流电机"
+    ]
+  },
+  {
+    "term": "笼型异步电机",
+    "cardId": "motor-squirrel-cage-induction-motor",
+    "aliases": [
+      "鼠笼电机",
+      "感应电机",
+      "笼式转子电机",
+      "异步电动机",
+      "笼型转子"
+    ]
+  },
+  {
+    "term": "绕线转子异步电机",
+    "cardId": "motor-wound-rotor-induction-motor",
+    "aliases": [
+      "滑环电机",
+      "绕线式电机",
+      "滑环异步机",
+      "Wound-rotor 机",
+      "绕线转子"
+    ]
+  },
+  {
+    "term": "永磁同步电机 PMSM",
+    "cardId": "motor-permanent-magnet-synchronous-motor",
+    "aliases": [
+      "PMSM",
+      "永磁同步机",
+      "永磁电机",
+      "PM 同步电机",
+      "永磁同步电机",
+      "永磁同步电动机",
+      "Permanent Magnet Synchronous Motor"
+    ]
+  },
+  {
+    "term": "无刷直流电机 BLDC",
+    "cardId": "motor-brushless-dc-motor",
+    "aliases": [
+      "BLDC",
+      "无刷电机",
+      "电子换向直流电机",
+      "方波永磁电机",
+      "无刷直流电机",
+      "Brushless DC motor"
+    ]
+  },
+  {
+    "term": "同步磁阻电机 SynRM",
+    "cardId": "motor-synchronous-reluctance-motor",
+    "aliases": [
+      "同步磁阻机",
+      "Reluctance 同步电机",
+      "无永磁同步电机",
+      "磁阻同步电机",
+      "同步磁阻",
+      "SynRM"
+    ]
+  },
+  {
+    "term": "开关磁阻电机 SRM",
+    "cardId": "motor-switched-reluctance-motor",
+    "aliases": [
+      "开关磁阻机",
+      "SR 电机",
+      "双凸极磁阻电机",
+      "脉冲磁阻电机",
+      "SRM",
+      "开关磁阻"
+    ]
+  },
+  {
+    "term": "永磁辅助同步磁阻电机 PMaSynRM",
+    "cardId": "motor-pm-assisted-synchronous-reluctance-motor",
+    "aliases": [
+      "永磁辅助磁阻机",
+      "PMa-SynRM",
+      "铁氧体辅助同步磁阻电机",
+      "混合励磁磁阻机",
+      "PMaSynRM",
+      "永磁辅助磁阻"
+    ]
+  },
+  {
+    "term": "直线电机",
+    "cardId": "motor-linear-motor",
+    "aliases": [
+      "线性电机",
+      "直线马达",
+      "平移电机",
+      "Linear motor",
+      "直线感应电机"
+    ]
+  },
+  {
+    "term": "伺服电机",
+    "cardId": "motor-servo-motor",
+    "aliases": [
+      "伺服马达",
+      "伺服系统",
+      "闭环伺服电机",
+      "AC 伺服",
+      "伺服电动机"
+    ]
+  },
+  {
+    "term": "驱动电机（牵引电机）",
+    "cardId": "motor-traction-motor",
+    "aliases": [
+      "牵引电机",
+      "车用电机",
+      "推进电机",
+      "EV 驱动电机",
+      "驱动电机"
+    ]
+  },
+  {
+    "term": "整机爆炸图",
+    "cardId": "motor-motor-exploded-view",
+    "aliases": [
+      "爆炸视图",
+      "拆解图",
+      "零件展开图",
+      "Exploded view",
+      "爆炸图",
+      "爆炸示意"
+    ]
+  },
+  {
+    "term": "定子总成",
+    "cardId": "motor-stator-assembly",
+    "aliases": [
+      "定子组件",
+      "定子铁芯绕组总成",
+      "Stator 组件",
+      "定子嵌装件",
+      "定子",
+      "Stator"
+    ]
+  },
+  {
+    "term": "转子总成",
+    "cardId": "motor-rotor-assembly",
+    "aliases": [
+      "转子组件",
+      "Rotor 组件",
+      "转子嵌装件",
+      "转子",
+      "Rotor",
+      "Rotor assembly"
+    ]
+  },
+  {
+    "term": "机座与端盖",
+    "cardId": "motor-frame-and-end-bells",
+    "aliases": [
+      "机壳",
+      "端盖",
+      "Frame 外壳",
+      "机身端盖组件",
+      "机座",
+      "Frame"
+    ]
+  },
+  {
+    "term": "轴承与轴系",
+    "cardId": "motor-bearings-and-shaft-system",
+    "aliases": [
+      "轴承系统",
+      "轴系组件",
+      "Bearing 轴系",
+      "轴承与轴系"
+    ]
+  },
+  {
+    "term": "接线盒与引线",
+    "cardId": "motor-terminal-box-and-leads",
+    "aliases": [
+      "接线箱",
+      "出线盒",
+      "端子盒",
+      "Terminal box",
+      "接线盒"
+    ]
+  },
+  {
+    "term": "铭牌与参数",
+    "cardId": "motor-nameplate-and-ratings",
+    "aliases": [
+      "电机铭牌",
+      "额定值铭牌",
+      "Nameplate",
+      "额定参数",
+      "铭牌"
+    ]
+  },
+  {
+    "term": "装配关系",
+    "cardId": "motor-assembly-relationships",
+    "aliases": [
+      "配合关系网",
+      "装配配合链",
+      "Assembly fit network",
+      "定位关系",
+      "装配关系",
+      "配合关系"
+    ]
+  },
+  {
+    "term": "磁场与磁感线",
+    "cardId": "motor-magnetic-field-basics",
+    "aliases": [
+      "磁场",
+      "磁力线",
+      "磁感线图像",
+      "Magnetic field",
+      "磁感线",
+      "磁通"
+    ]
+  },
+  {
+    "term": "磁路与磁阻",
+    "cardId": "motor-magnetic-circuit-concept",
+    "aliases": [
+      "磁路",
+      "磁阻回路",
+      "等效磁路",
+      "Magnetic path",
+      "磁阻"
+    ]
+  },
+  {
+    "term": "安培定律与磁动势",
+    "cardId": "motor-ampere-law-and-mmf",
+    "aliases": [
+      "安匝",
+      "磁势",
+      "Ampere 环路定律",
+      "励磁磁动势",
+      "磁动势",
+      "MMF"
+    ]
+  },
+  {
+    "term": "磁通密度与磁导率",
+    "cardId": "motor-flux-density-and-permeability",
+    "aliases": [
+      "磁密",
+      "磁感应强度",
+      "气隙磁密",
+      "磁通密度",
+      "磁导率"
+    ]
+  },
+  {
+    "term": "磁化曲线与饱和",
+    "cardId": "motor-magnetization-curve",
+    "aliases": [
+      "B-H 曲线",
+      "饱和曲线",
+      "磁化特性",
+      "磁化段",
+      "磁化曲线"
+    ]
+  },
+  {
+    "term": "铁磁材料",
+    "cardId": "motor-ferromagnetic-materials",
+    "aliases": [
+      "铁磁材料",
+      "磁性材料",
+      "硅钢",
+      "软磁材料"
+    ]
+  },
+  {
+    "term": "磁滞损耗",
+    "cardId": "motor-hysteresis-loss",
+    "aliases": [
+      "磁滞发热",
+      "回线损耗",
+      "Hysteresis 损耗",
+      "磁滞回线",
+      "磁滞"
+    ]
+  },
+  {
+    "term": "涡流损耗",
+    "cardId": "motor-eddy-current-loss",
+    "aliases": [
+      "涡流发热",
+      "Eddy loss",
+      "感应涡流损耗",
+      "涡流",
+      "eddy current"
+    ]
+  },
+  {
+    "term": "法拉第电磁感应定律",
+    "cardId": "motor-faraday-law",
+    "aliases": [
+      "电磁感应定律",
+      "感应定律",
+      "Faraday 定律",
+      "磁生电定律",
+      "法拉第定律",
+      "电磁感应",
+      "Faraday's law"
+    ]
+  },
+  {
+    "term": "线圈感应电动势",
+    "cardId": "motor-induced-emf-in-coil",
+    "aliases": [
+      "绕组电动势",
+      "匝链电动势",
+      "Coil EMF",
+      "感应电压",
+      "感应电动势",
+      "EMF"
+    ]
+  },
+  {
+    "term": "楞次定律",
+    "cardId": "motor-lenz-law",
+    "aliases": [
+      "楞次定则",
+      "感应方向定律",
+      "Lenz 定律",
+      "反变化定律",
+      "楞次",
+      "Lenz's law"
+    ]
+  },
+  {
+    "term": "载流导体的安培力",
+    "cardId": "motor-force-on-current-conductor",
+    "aliases": [
+      "安培力",
+      "电磁力",
+      "F=BIL",
+      "洛伦兹力",
+      "BIL"
+    ]
+  },
+  {
+    "term": "左右手定则",
+    "cardId": "motor-left-right-hand-rules",
+    "aliases": [
+      "手型定则",
+      "方向定则",
+      "左手定则",
+      "右手定则",
+      "手性速查",
+      "右手螺旋定则"
+    ]
+  },
+  {
+    "term": "转矩的产生",
+    "cardId": "motor-torque-generation-basics",
+    "aliases": [
+      "转矩来源",
+      "力矩合成",
+      "电磁转矩的由来",
+      "电磁转矩",
+      "转矩"
+    ]
+  },
+  {
+    "term": "旋转磁场",
+    "cardId": "motor-rotating-magnetic-field",
+    "aliases": [
+      "旋转磁动势",
+      "合成磁场",
+      "Rotating field",
+      "旋转磁势波",
+      "旋转磁场",
+      "磁动势波"
+    ]
+  },
+  {
+    "term": "三相交流电",
+    "cardId": "motor-three-phase-ac",
+    "aliases": [
+      "三相电",
+      "三相制",
+      "Three-phase system",
+      "三相电源",
+      "三相交流",
+      "三相电流",
+      "三相电压"
+    ]
+  },
+  {
+    "term": "相位与相位差",
+    "cardId": "motor-phase-and-phasing",
+    "aliases": [
+      "相角",
+      "相位角",
+      "Phase angle",
+      "错相",
+      "相位差",
+      "相序"
+    ]
+  },
+  {
+    "term": "有效值与峰值",
+    "cardId": "motor-rms-and-peak-values",
+    "aliases": [
+      "均方根值",
+      "正弦有效值",
+      "有效值",
+      "峰值",
+      "RMS",
+      "峰峰值"
+    ]
+  },
+  {
+    "term": "转速、频率与极对数",
+    "cardId": "motor-speed-frequency-pole-pairs",
+    "aliases": [
+      "同步转速公式",
+      "60f",
+      "极对数换算",
+      "磁场转速",
+      "同步转速",
+      "极对数"
+    ]
+  },
+  {
+    "term": "电机的功率流",
+    "cardId": "motor-power-flow-in-motor",
+    "aliases": [
+      "功率流图",
+      "能量流",
+      "效率瀑布",
+      "损耗分配",
+      "功率流"
+    ]
+  },
+  {
+    "term": "功率因数",
+    "cardId": "motor-power-factor-basics",
+    "aliases": [
+      "功率因数角",
+      "cos φ",
+      "有功占比",
+      "PF",
+      "视在功率",
+      "有功功率",
+      "无功功率"
+    ]
+  },
+  {
+    "term": "感抗与阻抗",
+    "cardId": "motor-reactance-and-impedance",
+    "aliases": [
+      "电感电抗",
+      "ωL",
+      "交流阻抗",
+      "X 与 Z",
+      "感抗",
+      "阻抗"
+    ]
+  },
+  {
+    "term": "导线的集肤效应",
+    "cardId": "motor-skin-effect-in-wires",
+    "aliases": [
+      "趋肤效应",
+      "表层电流集中",
+      "Skin effect",
+      "交流电阻增大",
+      "集肤效应"
+    ]
+  },
+  {
+    "term": "气隙与磁场储能",
+    "cardId": "motor-magnetic-energy-and-air-gap",
+    "aliases": [
+      "气隙储能",
+      "耦合场",
+      "能量密度",
+      "机电转换场",
+      "气隙",
+      "磁场能量"
+    ]
+  },
+  {
+    "term": "PMSM 本体总览",
+    "cardId": "motor-pmsm-body-overview",
+    "aliases": [
+      "PMSM 全景",
+      "磁路总览",
+      "本体地图",
+      "PMSM overview",
+      "永磁同步电机"
+    ]
+  },
+  {
+    "term": "表贴式永磁转子",
+    "cardId": "motor-surface-mounted-pm-rotor",
+    "aliases": [
+      "SPM",
+      "表贴转子",
+      "贴片式转子",
+      "Surface PM 转子",
+      "表贴式转子"
+    ]
+  },
+  {
+    "term": "内嵌式转子与凸极性",
+    "cardId": "motor-interior-pm-rotor-salience",
+    "aliases": [
+      "IPM",
+      "内嵌转子",
+      "埋磁转子",
+      "IPMSM",
+      "内嵌式转子",
+      "凸极性"
+    ]
+  },
+  {
+    "term": "气隙磁通与磁链",
+    "cardId": "motor-air-gap-flux-and-psi-f",
+    "aliases": [
+      "永磁磁链",
+      "ψf",
+      "匝链磁通",
+      "永磁磁通链",
+      "磁链",
+      "气隙磁通"
+    ]
+  },
+  {
+    "term": "反电动势是什么",
+    "cardId": "motor-back-emf-basics",
+    "aliases": [
+      "反 EMF",
+      "感应反压",
+      "Back EMF",
+      "反向电动势",
+      "反电动势",
+      "反电势"
+    ]
+  },
+  {
+    "term": "反电动势波形",
+    "cardId": "motor-back-emf-waveform-sine-vs-trapezoid",
+    "aliases": [
+      "EMF 波形",
+      "正弦度",
+      "梯形波反电动势",
+      "波形畸变率",
+      "反电动势波形",
+      "梯形波"
+    ]
+  },
+  {
+    "term": "转矩方程",
+    "cardId": "motor-torque-equation-psi-f-times-iq",
+    "aliases": [
+      "电磁转矩方程",
+      "转矩公式",
+      "T=ψf·iq",
+      "dq 转矩方程"
+    ]
+  },
+  {
+    "term": "磁阻转矩",
+    "cardId": "motor-reluctance-torque",
+    "aliases": [
+      "磁阻转矩项",
+      "凸极转矩",
+      "Reluctance torque",
+      "磁阻转矩"
+    ]
+  },
+  {
+    "term": "d 轴与 q 轴",
+    "cardId": "motor-dq-axes-concept",
+    "aliases": [
+      "直轴交轴",
+      "dq 坐标系",
+      "旋转坐标系",
+      "直轴",
+      "交轴",
+      "d轴",
+      "q轴"
+    ]
+  },
+  {
+    "term": "电流角与最大转矩电流比",
+    "cardId": "motor-current-angle-and-mtpa",
+    "aliases": [
+      "MTPA",
+      "最优电流角",
+      "电流角策略",
+      "转矩角优化",
+      "最大转矩电流比",
+      "电流角"
+    ]
+  },
+  {
+    "term": "弱磁的概念",
+    "cardId": "motor-field-weakening-concept",
+    "aliases": [
+      "弱磁控制",
+      "去磁扩速",
+      "Field weakening",
+      "削磁运行",
+      "弱磁",
+      "弱磁扩速"
+    ]
+  },
+  {
+    "term": "电压方程与反电动势上限",
+    "cardId": "motor-voltage-equation-and-emf-limit",
+    "aliases": [
+      "电压预算",
+      "稳态电压方程",
+      "反电动势上限",
+      "电压约束",
+      "电压方程"
+    ]
+  },
+  {
+    "term": "齿槽转矩",
+    "cardId": "motor-cogging-torque",
+    "aliases": [
+      "定位转矩",
+      "Cogging",
+      "槽定位力矩",
+      "齿槽效应",
+      "齿槽转矩"
+    ]
+  },
+  {
+    "term": "转矩脉动",
+    "cardId": "motor-torque-ripple",
+    "aliases": [
+      "转矩波动",
+      "Torque ripple",
+      "转矩纹波",
+      "转矩脉动"
+    ]
+  },
+  {
+    "term": "转矩常数与反电动势常数",
+    "cardId": "motor-kt-and-ke-constants",
+    "aliases": [
+      "KT",
+      "KE",
+      "转矩灵敏度",
+      "反电动势系数",
+      "电机常数对",
+      "转矩常数",
+      "反电动势常数",
+      "电机常数"
+    ]
+  },
+  {
+    "term": "PMSM 的极对数",
+    "cardId": "motor-pole-pairs-in-pmsm",
+    "aliases": [
+      "极对数选择",
+      "p 值",
+      "磁极数设计",
+      "Pole-pair 选型",
+      "极对数",
+      "极数"
+    ]
+  },
+  {
+    "term": "功率、转矩与转速",
+    "cardId": "motor-power-torque-speed-relation",
+    "aliases": [
+      "转矩转速包络",
+      "恒转矩恒功率",
+      "P=T·ω",
+      "输出特性",
+      "恒功率区",
+      "恒转矩区"
+    ]
+  },
+  {
+    "term": "PMSM 损耗总览",
+    "cardId": "motor-pmsm-loss-overview",
+    "aliases": [
+      "损耗构成",
+      "四族损耗",
+      "损耗分账",
+      "Loss breakdown",
+      "PMSM 损耗"
+    ]
+  },
+  {
+    "term": "铜损",
+    "cardId": "motor-copper-loss",
+    "aliases": [
+      "绕组铜损",
+      "I²R 损耗",
+      "定子铜损",
+      "Ohmic 损耗",
+      "铜损"
+    ]
+  },
+  {
+    "term": "PMSM 的铁损",
+    "cardId": "motor-iron-loss-in-pmsm",
+    "aliases": [
+      "铁芯损耗",
+      "磁滞涡流损耗",
+      "Iron loss",
+      "定子铁损",
+      "铁损"
+    ]
+  },
+  {
+    "term": "永磁体的温度风险",
+    "cardId": "motor-magnet-temperature-risk",
+    "aliases": [
+      "磁钢热风险",
+      "温度系数",
+      "热退磁",
+      "Thermal demag",
+      "不可逆退磁",
+      "退磁风险"
+    ]
+  },
+  {
+    "term": "短路与去磁风险",
+    "cardId": "motor-short-circuit-demag-protection",
+    "aliases": [
+      "短路工况",
+      "去磁校核",
+      "短路电流",
+      "防退磁设计",
+      "去磁",
+      "退磁"
+    ]
+  },
+  {
+    "term": "位置传感与同步",
+    "cardId": "motor-position-sensing-and-synchronism",
+    "aliases": [
+      "转子位置检测",
+      "电角度获取",
+      "失步",
+      "电角度",
+      "编码器",
+      "霍尔",
+      "无感控制"
+    ]
+  },
+  {
+    "term": "PMSM 与 BLDC 的边界",
+    "cardId": "motor-pmsm-vs-bldc-boundary",
+    "aliases": [
+      "PMSM",
+      "BLDC 分界",
+      "正弦与梯形之争",
+      "同步机家族谱",
+      "BLDC",
+      "无刷直流",
+      "永磁同步"
+    ]
+  },
+  {
+    "term": "定子铁芯与叠片",
+    "cardId": "motor-stator-laminated-core",
+    "aliases": [
+      "定子铁心",
+      "叠片铁芯",
+      "硅钢叠片",
+      "定子冲片组",
+      "定子铁芯"
+    ]
+  },
+  {
+    "term": "定子槽与齿",
+    "cardId": "motor-stator-slots-and-teeth",
+    "aliases": [
+      "冲片槽形",
+      "齿槽",
+      "开槽",
+      "槽形设计",
+      "定子槽",
+      "槽形"
+    ]
+  },
+  {
+    "term": "集中绕组与分布绕组",
+    "cardId": "motor-concentrated-vs-distributed-winding",
+    "aliases": [
+      "齿绕绕组",
+      "分数槽集中绕组",
+      "跨槽分布绕组",
+      "集中式与分布式线圈",
+      "集中绕组",
+      "分布绕组"
+    ]
+  },
+  {
+    "term": "每极每相槽数 q",
+    "cardId": "motor-slots-per-pole-per-phase",
+    "aliases": [
+      "槽数分配比",
+      "每极每相槽分布",
+      "q 值",
+      "每极每相槽数比",
+      "每极每相槽数",
+      "分数槽"
+    ]
+  },
+  {
+    "term": "绕组节距",
+    "cardId": "motor-coil-pitch",
+    "aliases": [
+      "线圈跨距",
+      "线圈节距",
+      "整距与短距",
+      "极距比",
+      "节距",
+      "短距",
+      "整距",
+      "极距"
+    ]
+  },
+  {
+    "term": "双层绕组",
+    "cardId": "motor-double-layer-winding",
+    "aliases": [
+      "双层叠绕",
+      "两层绕组",
+      "槽内双层布线",
+      "双层嵌线",
+      "双层绕组"
+    ]
+  },
+  {
+    "term": "单层绕组",
+    "cardId": "motor-single-layer-winding",
+    "aliases": [
+      "单层嵌线",
+      "一层绕组",
+      "单层链式",
+      "单层交叉式",
+      "单层绕组"
+    ]
+  },
+  {
+    "term": "叠绕组与波绕组",
+    "cardId": "motor-lap-and-wave-winding",
+    "aliases": [
+      "叠式绕组",
+      "波形绕组",
+      "叠绕与波绕连接",
+      "绕组连接拓扑",
+      "叠绕组",
+      "波绕组",
+      "叠绕",
+      "波绕"
+    ]
+  },
+  {
+    "term": "相带与槽相属",
+    "cardId": "motor-phase-belts-60",
+    "aliases": [
+      "槽相分配",
+      "相带划分",
+      "60 度相带",
+      "槽属相表",
+      "相带",
+      "槽相属"
+    ]
+  },
+  {
+    "term": "槽满率",
+    "cardId": "motor-slot-fill-factor",
+    "aliases": [
+      "槽填充率",
+      "槽内铜占比",
+      "嵌线系数",
+      "槽利用率",
+      "槽满率"
+    ]
+  },
+  {
+    "term": "线径与并联支路",
+    "cardId": "motor-wire-gauge-and-parallel-paths",
+    "aliases": [
+      "并绕",
+      "多根并绕",
+      "并联支路数",
+      "支路对数",
+      "线径",
+      "并联支路"
+    ]
+  },
+  {
+    "term": "扁线绕组（发卡绕组）",
+    "cardId": "motor-hairpin-winding",
+    "aliases": [
+      "发卡绕组",
+      "矩形导线绕组",
+      "扁铜线绕组",
+      "U 形插条绕组",
+      "扁线绕组",
+      "Hairpin"
+    ]
+  },
+  {
+    "term": "绕组端部与整形",
+    "cardId": "motor-end-turns-and-forming",
+    "aliases": [
+      "端部绕组",
+      "线圈端部",
+      "喇叭口",
+      "端部伸出段",
+      "绕组端部"
+    ]
+  },
+  {
+    "term": "绕组系数",
+    "cardId": "motor-winding-factor",
+    "aliases": [
+      "绕组利用系数",
+      "基波绕组系数",
+      "kw",
+      "线圈分布与节距综合系数",
+      "绕组系数"
+    ]
+  },
+  {
+    "term": "分布系数",
+    "cardId": "motor-distribution-factor",
+    "aliases": [
+      "分布因数",
+      "槽分布系数",
+      "绕组分布折扣",
+      "kdn",
+      "分布系数",
+      "kd"
+    ]
+  },
+  {
+    "term": "节距系数",
+    "cardId": "motor-pitch-factor",
+    "aliases": [
+      "节距因数",
+      "短距系数",
+      "跨距折扣",
+      "kp",
+      "节距系数"
+    ]
+  },
+  {
+    "term": "谐波与绕组设计",
+    "cardId": "motor-harmonics-and-winding-design",
+    "aliases": [
+      "谐波抑制",
+      "绕组滤波",
+      "低次谐波削弱",
+      "磁动势谐波"
+    ]
+  },
+  {
+    "term": "槽绝缘与相绝缘",
+    "cardId": "motor-slot-and-phase-insulation",
+    "aliases": [
+      "三级绝缘",
+      "槽衬绝缘",
+      "相间绝缘",
+      "匝间与对地绝缘",
+      "槽绝缘",
+      "匝间绝缘",
+      "对地绝缘"
+    ]
+  },
+  {
+    "term": "浸漆与绝缘处理",
+    "cardId": "motor-varnish-impregnation",
+    "aliases": [
+      "真空浸漆",
+      "VPI 处理",
+      "滴浸",
+      "绝缘漆处理",
+      "浸漆",
+      "VPI"
+    ]
+  },
+  {
+    "term": "绝缘等级与温升裕度",
+    "cardId": "motor-insulation-class",
+    "aliases": [
+      "耐热等级",
+      "绝缘耐温等级",
+      "温升等级",
+      "热等级裕度",
+      "绝缘等级",
+      "温升限值"
+    ]
+  },
+  {
+    "term": "星形与三角形接法",
+    "cardId": "motor-star-delta-connection",
+    "aliases": [
+      "Y 接与 Δ 接",
+      "星接角接",
+      "中点与闭环接法",
+      "绕组接法",
+      "三角形接法",
+      "Y接",
+      "Δ接"
+    ]
+  },
+  {
+    "term": "绕组失效模式",
+    "cardId": "motor-winding-failure-modes",
+    "aliases": [
+      "绕组烧毁",
+      "匝间短路链",
+      "绝缘失效路径",
+      "绕组故障升级",
+      "匝间短路",
+      "绝缘失效",
+      "绕组失效",
+      "相间短路"
+    ]
+  },
+  {
+    "term": "转子总览",
+    "cardId": "motor-rotor-overview",
+    "aliases": [
+      "电枢转子",
+      "转轴组合件",
+      "转子",
+      "转子结构"
+    ]
+  },
+  {
+    "term": "转子铁芯",
+    "cardId": "motor-rotor-laminated-core",
+    "aliases": [
+      "转子叠片",
+      "转子冲片",
+      "转子铁心",
+      "转子叠片组",
+      "转子铁芯"
+    ]
+  },
+  {
+    "term": "永磁材料族",
+    "cardId": "motor-magnet-material-families",
+    "aliases": [
+      "永磁体材料",
+      "磁体三大类",
+      "铁氧体",
+      "钕铁硼",
+      "钐钴",
+      "永磁材料分类",
+      "永磁材料",
+      "铝镍钴"
+    ]
+  },
+  {
+    "term": "磁钢牌号族",
+    "cardId": "motor-magnet-grade-families",
+    "aliases": [
+      "磁钢规格",
+      "钕铁硼牌号",
+      "耐温等级",
+      "磁性能分档",
+      "磁钢牌号",
+      "N35",
+      "N42",
+      "N52"
+    ]
+  },
+  {
+    "term": "剩磁与矫顽力",
+    "cardId": "motor-remanence-and-coercivity",
+    "aliases": [
+      "剩余磁感应强度与矫顽力",
+      "Br",
+      "Hcj",
+      "剩磁",
+      "矫顽力",
+      "内禀矫顽力"
+    ]
+  },
+  {
+    "term": "退磁曲线与工作点",
+    "cardId": "motor-demag-curve-working-point",
+    "aliases": [
+      "第二象限曲线",
+      "去磁曲线",
+      "磁钢工作点",
+      "负载线交点",
+      "退磁曲线",
+      "工作点",
+      "回复线",
+      "负载线"
+    ]
+  },
+  {
+    "term": "磁能积",
+    "cardId": "motor-energy-product-bhmax",
+    "aliases": [
+      "最大磁能积",
+      "(BH)max",
+      "能积",
+      "磁能积"
+    ]
+  },
+  {
+    "term": "磁钢的温度特性",
+    "cardId": "motor-temperature-effects-on-magnets",
+    "aliases": [
+      "磁钢温升特性",
+      "可逆与不可逆退磁",
+      "温度系数",
+      "热退磁",
+      "可逆退磁",
+      "不可逆退磁",
+      "剩磁温度系数"
+    ]
+  },
+  {
+    "term": "表贴式转子结构",
+    "cardId": "motor-surface-pm-rotor-structure",
+    "aliases": [
+      "SPM 结构",
+      "贴片转子",
+      "外贴磁钢转子",
+      "表面式永磁转子",
+      "表贴式转子",
+      "SPM"
+    ]
+  },
+  {
+    "term": "内嵌式转子结构",
+    "cardId": "motor-interior-pm-rotor-structure",
+    "aliases": [
+      "IPM 结构",
+      "埋入式转子",
+      "内置磁钢转子",
+      "内嵌永磁转子",
+      "内嵌式转子",
+      "IPM",
+      "内嵌永磁"
+    ]
+  },
+  {
+    "term": "V 形磁钢布置",
+    "cardId": "motor-v-shape-magnet-layout",
+    "aliases": [
+      "V 形磁路",
+      "V 字排列",
+      "人字形磁钢",
+      "多层磁钢布置",
+      "V形磁钢",
+      "V形布置",
+      "多层磁钢",
+      "双层磁钢"
+    ]
+  },
+  {
+    "term": "隔磁槽与隔磁桥",
+    "cardId": "motor-flux-barriers-and-bridges",
+    "aliases": [
+      "磁障槽",
+      "磁桥",
+      "磁障与桥",
+      "空气槽与连接桥",
+      "隔磁槽",
+      "隔磁桥",
+      "磁障",
+      "空气槽"
+    ]
+  },
+  {
+    "term": "转子磁路饱和",
+    "cardId": "motor-rotor-saturation",
+    "aliases": [
+      "磁饱和",
+      "转子磁密饱和",
+      "铁芯饱和状态",
+      "饱和设计",
+      "局部饱和",
+      "磁密饱和"
+    ]
+  },
+  {
+    "term": "磁钢固定方式",
+    "cardId": "motor-magnet-retention-methods",
+    "aliases": [
+      "磁钢紧固",
+      "磁钢安装方式",
+      "粘接",
+      "绑扎",
+      "护套",
+      "磁体固定",
+      "磁钢固定"
+    ]
+  },
+  {
+    "term": "充磁方式",
+    "cardId": "motor-magnetization-methods",
+    "aliases": [
+      "整机充磁",
+      "脉冲充磁",
+      "装配后充磁",
+      "辐向",
+      "平行充磁",
+      "充磁",
+      "辐向充磁",
+      "整体充磁",
+      "后充磁"
+    ]
+  },
+  {
+    "term": "转子斜极与分段",
+    "cardId": "motor-rotor-skew-and-segmentation",
+    "aliases": [
+      "磁钢斜置",
+      "斜极",
+      "分段斜极",
+      "轴向错位磁钢",
+      "转子斜极",
+      "斜槽"
+    ]
+  },
+  {
+    "term": "转子平衡",
+    "cardId": "motor-rotor-balancing",
+    "aliases": [
+      "动平衡",
+      "转子校正",
+      "去重平衡",
+      "配重平衡",
+      "静平衡",
+      "去重",
+      "配重"
+    ]
+  },
+  {
+    "term": "自启动永磁转子",
+    "cardId": "motor-line-start-pm-rotor",
+    "aliases": [
+      "线启动转子",
+      "带笼永磁转子",
+      "LSPM 转子",
+      "混合转子",
+      "自启动永磁",
+      "LSPM"
+    ]
+  },
+  {
+    "term": "转子失效模式",
+    "cardId": "motor-rotor-failure-modes",
+    "aliases": [
+      "转子故障模式",
+      "转子失效分析",
+      "退磁与松脱",
+      "转子事故链",
+      "转子失效",
+      "退磁",
+      "扫膛"
+    ]
+  },
+  {
+    "term": "转子设计取舍",
+    "cardId": "motor-rotor-design-tradeoffs",
+    "aliases": [
+      "转子权衡",
+      "性能强度成本四角",
+      "转子设计"
+    ]
+  },
+  {
+    "term": "机座号",
+    "cardId": "motor-frame-size-designation",
+    "aliases": [
+      "中心高",
+      "机座规格",
+      "轴中心高命名",
+      "机座代号",
+      "机座号",
+      "轴中心高"
+    ]
+  },
+  {
+    "term": "机座",
+    "cardId": "motor-motor-frame",
+    "aliases": [
+      "外壳",
+      "机壳",
+      "座体",
+      "机座"
+    ]
+  },
+  {
+    "term": "端盖",
+    "cardId": "motor-end-bell",
+    "aliases": [
+      "端罩",
+      "轴承端盖",
+      "前端盖",
+      "后端盖",
+      "端盖"
+    ]
+  },
+  {
+    "term": "轴承与轴系",
+    "cardId": "motor-bearing-and-shaft-system",
+    "aliases": [
+      "轴承布置",
+      "轴系配置",
+      "固定-浮动布局",
+      "轴承支撑系统",
+      "固定端",
+      "浮动端",
+      "固定-浮动"
+    ]
+  },
+  {
+    "term": "轴",
+    "cardId": "motor-motor-shaft",
+    "aliases": [
+      "转轴",
+      "主轴",
+      "转子轴",
+      "传动轴",
+      "电机轴"
+    ]
+  },
+  {
+    "term": "轴伸",
+    "cardId": "motor-shaft-extension",
+    "aliases": [
+      "输出轴段",
+      "轴伸出端",
+      "传动端轴",
+      "单伸",
+      "双伸",
+      "轴伸",
+      "轴伸长度",
+      "轴伸直径"
+    ]
+  },
+  {
+    "term": "键与键槽",
+    "cardId": "motor-shaft-key",
+    "aliases": [
+      "平键",
+      "传扭键",
+      "键连接",
+      "楔键",
+      "半圆键",
+      "键槽"
+    ]
+  },
+  {
+    "term": "法兰",
+    "cardId": "motor-mounting-flange",
+    "aliases": [
+      "法兰盘",
+      "安装法兰",
+      "FF",
+      "FT 法兰",
+      "凸缘安装面",
+      "法兰",
+      "法兰安装"
+    ]
+  },
+  {
+    "term": "安装方式代号",
+    "cardId": "motor-mounting-arrangement-codes",
+    "aliases": [
+      "IM 代号",
+      "安装代号",
+      "B3",
+      "B5",
+      "B35",
+      "卧立式编码",
+      "安装方式",
+      "IM B3"
+    ]
+  },
+  {
+    "term": "卧式与立式安装",
+    "cardId": "motor-horizontal-vs-vertical-mounting",
+    "aliases": [
+      "卧装",
+      "立装",
+      "安装朝向",
+      "垂直安装"
+    ]
+  },
+  {
+    "term": "IP 防护等级",
+    "cardId": "motor-ip-ingress-protection",
+    "aliases": [
+      "防护等级",
+      "IP 代码",
+      "防尘防水等级",
+      "外壳防护",
+      "IP防护等级",
+      "IP68",
+      "IP54",
+      "IP55"
+    ]
+  },
+  {
+    "term": "IC 冷却方式",
+    "cardId": "motor-ic-cooling-codes",
+    "aliases": [
+      "冷却代号",
+      "IC 代码",
+      "冷却方式分级",
+      "通风冷却编码",
+      "IC 冷却",
+      "冷却方式",
+      "自扇冷",
+      "IC411"
+    ]
+  },
+  {
+    "term": "密封",
+    "cardId": "motor-motor-sealing",
+    "aliases": [
+      "防护密封",
+      "轴封与静密封",
+      "防水结构",
+      "密封",
+      "电机密封",
+      "轴封",
+      "油封"
+    ]
+  },
+  {
+    "term": "风罩与风扇",
+    "cardId": "motor-fan-cowl-and-fan",
+    "aliases": [
+      "风扇罩",
+      "轴流风扇",
+      "冷却风机",
+      "风路组件",
+      "风罩",
+      "风扇"
+    ]
+  },
+  {
+    "term": "接线盒结构",
+    "cardId": "motor-terminal-box-structure",
+    "aliases": [
+      "接线箱",
+      "端子盒",
+      "出线盒",
+      "端子箱",
+      "接线盒"
+    ]
+  },
+  {
+    "term": "吊装与地脚",
+    "cardId": "motor-lifting-and-feet",
+    "aliases": [
+      "吊环螺钉",
+      "底脚孔",
+      "安装找平",
+      "起吊点",
+      "吊环",
+      "地脚",
+      "底脚"
+    ]
+  },
+  {
+    "term": "振动",
+    "cardId": "motor-motor-vibration",
+    "aliases": [
+      "电机振动",
+      "振动烈度",
+      "振动评定",
+      "振动限值",
+      "振动等级",
+      "振动速度"
+    ]
+  },
+  {
+    "term": "噪声与 NVH",
+    "cardId": "motor-motor-noise-nvh",
+    "aliases": [
+      "电机噪声",
+      "NVH",
+      "电磁噪声",
+      "风扇噪声",
+      "声功率级",
+      "噪声"
+    ]
+  },
+  {
+    "term": "对中与联轴器",
+    "cardId": "motor-alignment-and-coupling",
+    "aliases": [
+      "轴线对中",
+      "找正",
+      "联轴器安装",
+      "同轴度校准",
+      "对中",
+      "联轴器",
+      "同轴度"
+    ]
+  },
+  {
+    "term": "表面粗糙度与加工",
+    "cardId": "motor-surface-roughness-machining",
+    "aliases": [
+      "表面光洁度",
+      "粗糙度等级",
+      "微观不平度",
+      "Ra 值",
+      "表面粗糙度",
+      "粗糙度",
+      "Ra"
+    ]
+  },
+  {
+    "term": "尺寸公差与配合基础",
+    "cardId": "motor-fit-tolerance-basics",
+    "aliases": [
+      "公差配合",
+      "尺寸链基础",
+      "ISO 公差体系",
+      "配合制",
+      "公差与配合",
+      "尺寸公差"
+    ]
+  },
+  {
+    "term": "止口配合",
+    "cardId": "motor-spigot-fit-frame-end-bell",
+    "aliases": [
+      "定位凸缘配合",
+      "机座端盖配合",
+      "止口公差",
+      "定位圆配合",
+      "止口",
+      "止口配合"
+    ]
+  },
+  {
+    "term": "轴承配合",
+    "cardId": "motor-bearing-fits-inner-outer",
+    "aliases": [
+      "轴承室配合",
+      "内外圈公差",
+      "轴承安装配合",
+      "轴承座圈配合",
+      "轴承配合",
+      "轴承室"
+    ]
+  },
+  {
+    "term": "轴伸与键的配合",
+    "cardId": "motor-shaft-extension-key-fits",
+    "aliases": [
+      "轴伸公差",
+      "键槽配合",
+      "传动端配合",
+      "毂孔配合"
+    ]
+  },
+  {
+    "term": "形位公差与基准",
+    "cardId": "motor-geometric-tolerance-datums",
+    "aliases": [
+      "几何公差",
+      "GD&T",
+      "形位公差框格",
+      "基准体系",
+      "形位公差",
+      "基准"
+    ]
+  },
+  {
+    "term": "公差链与装配间隙",
+    "cardId": "motor-tolerance-chain-axial-clearance",
+    "aliases": [
+      "尺寸链",
+      "轴向链",
+      "装配间隙计算",
+      "累积公差",
+      "公差链",
+      "装配间隙"
+    ]
+  },
+  {
+    "term": "电工硅钢总览",
+    "cardId": "motor-electrical-steel-overview",
+    "aliases": [
+      "硅钢片",
+      "电工钢片",
+      "电机钢",
+      "叠片钢",
+      "电工硅钢",
+      "硅钢",
+      "电工钢"
+    ]
+  },
+  {
+    "term": "无取向与取向硅钢",
+    "cardId": "motor-non-oriented-vs-oriented",
+    "aliases": [
+      "各向同性硅钢",
+      "晶粒取向硅钢",
+      "GO 硅钢",
+      "NGO 硅钢",
+      "无取向硅钢",
+      "取向硅钢",
+      "NGO",
+      "GO"
+    ]
+  },
+  {
+    "term": "铁损等级与牌号",
+    "cardId": "motor-iron-loss-grade-naming",
+    "aliases": [
+      "铁损等级",
+      "电工钢牌号",
+      "W 系牌号",
+      "50W470"
+    ]
+  },
+  {
+    "term": "叠片厚度",
+    "cardId": "motor-lamination-thickness",
+    "aliases": [
+      "片厚",
+      "硅钢厚度",
+      "叠片规格",
+      "叠片厚度",
+      "0.35mm"
+    ]
+  },
+  {
+    "term": "冲压工艺与模具",
+    "cardId": "motor-stamping-process",
+    "aliases": [
+      "冲片工艺",
+      "级进冲压",
+      "落料冲槽",
+      "冲片模具",
+      "冲压",
+      "冲片",
+      "级进模"
+    ]
+  },
+  {
+    "term": "激光切割与样件",
+    "cardId": "motor-laser-cutting-prototypes",
+    "aliases": [
+      "激光冲片",
+      "激光下料",
+      "样机铁芯切割",
+      "无模切割",
+      "激光切割",
+      "光纤激光"
+    ]
+  },
+  {
+    "term": "叠片紧固方式",
+    "cardId": "motor-lamination-stacking-methods",
+    "aliases": [
+      "叠压方式",
+      "铁芯紧固",
+      "铁芯固定",
+      "焊接",
+      "胶粘",
+      "自粘",
+      "叠片紧固"
+    ]
+  },
+  {
+    "term": "叠压系数与退火",
+    "cardId": "motor-stacking-factor-annealing",
+    "aliases": [
+      "铁芯叠压系数",
+      "填充系数",
+      "叠片退火",
+      "叠压系数"
+    ]
+  },
+  {
+    "term": "叠片绝缘涂层",
+    "cardId": "motor-lamination-insulation-coating",
+    "aliases": [
+      "片间绝缘",
+      "C5 涂层",
+      "绝缘膜",
+      "叠片涂层",
+      "绝缘涂层"
+    ]
+  },
+  {
+    "term": "漆包线",
+    "cardId": "motor-magnet-wire-overview",
+    "aliases": [
+      "电磁线",
+      "绕组线",
+      "漆包铜线",
+      "绝缘铜线",
+      "漆包线"
+    ]
+  },
+  {
+    "term": "扁线的制造",
+    "cardId": "motor-flat-wire-manufacturing",
+    "aliases": [
+      "矩形导线",
+      "扁铜线",
+      "hairpin 线材",
+      "扁平电磁线",
+      "扁线",
+      "矩形漆包线"
+    ]
+  },
+  {
+    "term": "磁钢制造总览",
+    "cardId": "motor-magnet-manufacturing-overview",
+    "aliases": [
+      "钕铁硼制造",
+      "永磁体制备",
+      "磁体工艺",
+      "烧结磁钢工艺",
+      "烧结钕铁硼",
+      "磁钢制造",
+      "钕铁硼"
+    ]
+  },
+  {
+    "term": "充磁工艺",
+    "cardId": "motor-magnetizing-process",
+    "aliases": [
+      "磁化工艺",
+      "充磁工序",
+      "脉冲充磁",
+      "磁化处理",
+      "充磁工艺",
+      "充磁",
+      "饱和充磁"
+    ]
+  },
+  {
+    "term": "磁钢测量与分档",
+    "cardId": "motor-magnet-measurement-sorting",
+    "aliases": [
+      "磁钢分档",
+      "配对选磁",
+      "磁性能检验",
+      "Br 分档",
+      "磁钢测量",
+      "磁通测量",
+      "磁性能分档"
+    ]
+  },
+  {
+    "term": "机座的铸造与压铸",
+    "cardId": "motor-frame-casting-processes",
+    "aliases": [
+      "机座毛坯工艺",
+      "铸铁机座",
+      "铝压铸机座",
+      "机加工机座",
+      "压铸机座"
+    ]
+  },
+  {
+    "term": "端盖压铸",
+    "cardId": "motor-aluminum-end-bell-casting",
+    "aliases": [
+      "端盖铸造",
+      "铝合金端盖",
+      "压铸端盖",
+      "端盖毛坯工艺",
+      "端盖压铸"
+    ]
+  },
+  {
+    "term": "笼条压铸",
+    "cardId": "motor-rotor-cage-casting",
+    "aliases": [
+      "转子压铝",
+      "鼠笼压铸",
+      "笼条铸造",
+      "端环一体成型",
+      "笼条压铸",
+      "铸铝转子",
+      "压铸转子",
+      "端环"
+    ]
+  },
+  {
+    "term": "装配工艺总览",
+    "cardId": "motor-motor-assembly-process",
+    "aliases": [
+      "总装工艺",
+      "装配流程",
+      "整机装配",
+      "总装线",
+      "电机装配",
+      "装配工艺"
+    ]
+  },
+  {
+    "term": "需求与指标",
+    "cardId": "motor-requirements-and-specs",
+    "aliases": [
+      "指标定义",
+      "需求翻译",
+      "规格书",
+      "技术要求",
+      "技术协议"
+    ]
+  },
+  {
+    "term": "额定点与过载",
+    "cardId": "motor-rated-point-and-overload",
+    "aliases": [
+      "额定工况",
+      "峰值能力",
+      "过载倍数",
+      "工作点定义",
+      "额定点",
+      "过载能力",
+      "峰值转矩",
+      "短时过载"
+    ]
+  },
+  {
+    "term": "转速范围设计",
+    "cardId": "motor-speed-range-design",
+    "aliases": [
+      "基速与扩速比",
+      "恒功率区设计",
+      "调速范围",
+      "高速区设计",
+      "基速",
+      "扩速比",
+      "最高转速"
+    ]
+  },
+  {
+    "term": "极槽配合",
+    "cardId": "motor-slot-pole-combination",
+    "aliases": [
+      "极数槽数选择",
+      "槽极比",
+      "绕组排布方案",
+      "q 组合",
+      "极槽配合",
+      "分数槽",
+      "9槽8极",
+      "12槽10极"
+    ]
+  },
+  {
+    "term": "匝数与线径",
+    "cardId": "motor-turns-and-wire-sizing",
+    "aliases": [
+      "绕组参数设计",
+      "匝径匹配",
+      "绕组主参数",
+      "匝数线规",
+      "匝数",
+      "线径",
+      "线规"
+    ]
+  },
+  {
+    "term": "磁钢选择",
+    "cardId": "motor-magnet-selection-in-design",
+    "aliases": [
+      "磁钢选型",
+      "牌号选择",
+      "永磁体选材",
+      "耐温等级选择",
+      "磁钢选择"
+    ]
+  },
+  {
+    "term": "磁路校核",
+    "cardId": "motor-magnetic-circuit-check",
+    "aliases": [
+      "磁路计算",
+      "磁密核算",
+      "磁负荷校核",
+      "饱和检查",
+      "磁负荷"
+    ]
+  },
+  {
+    "term": "损耗与效率设计",
+    "cardId": "motor-loss-efficiency-design",
+    "aliases": [
+      "损耗预算",
+      "效率设计",
+      "损耗分解",
+      "效率目标分解",
+      "损耗与效率"
+    ]
+  },
+  {
+    "term": "热校核",
+    "cardId": "motor-thermal-check-design",
+    "aliases": [
+      "温升核算",
+      "热设计校核",
+      "热阻核算",
+      "温度裕度检查",
+      "热校核",
+      "热设计",
+      "热阻"
+    ]
+  },
+  {
+    "term": "机械校核",
+    "cardId": "motor-mechanical-check-design",
+    "aliases": [
+      "强度校核",
+      "转子机械校核",
+      "高速强度检查",
+      "结构校核",
+      "机械校核",
+      "转子强度"
+    ]
+  },
+  {
+    "term": "轴承寿命校核",
+    "cardId": "motor-bearing-life-design",
+    "aliases": [
+      "轴承 L10 寿命",
+      "当量载荷折算",
+      "轴承选型校核",
+      "B10 寿命",
+      "轴承寿命",
+      "L10",
+      "L10 寿命",
+      "基本额定寿命"
+    ]
+  },
+  {
+    "term": "临界转速校核",
+    "cardId": "motor-critical-speed-check",
+    "aliases": [
+      "临界转速分析",
+      "一阶临界",
+      "共振转速",
+      "转子动力学校核",
+      "临界转速",
+      "转子动力学"
+    ]
+  },
+  {
+    "term": "公差链设计",
+    "cardId": "motor-tolerance-chain-design",
+    "aliases": [
+      "尺寸链计算",
+      "公差分配",
+      "装配链分析",
+      "轴向链设计",
+      "公差链设计",
+      "公差链"
+    ]
+  },
+  {
+    "term": "面向制造的设计",
+    "cardId": "motor-dfm-motor-design",
+    "aliases": [
+      "可制造性设计",
+      "工艺前置审查",
+      "DFM 检查",
+      "可生产性设计",
+      "DFM",
+      "DFA"
+    ]
+  },
+  {
+    "term": "与逆变器的匹配",
+    "cardId": "motor-inverter-matching",
+    "aliases": [
+      "电机控制器匹配",
+      "电压电流窗口",
+      "逆变器适配",
+      "驱动匹配",
+      "控制器匹配",
+      "母线电压",
+      "电机控制器"
+    ]
+  },
+  {
+    "term": "与减速器的匹配",
+    "cardId": "motor-reducer-matching",
+    "aliases": [
+      "减速比匹配",
+      "齿轮箱匹配",
+      "传动比设计",
+      "机电匹配",
+      "减速比",
+      "传动比"
+    ]
+  },
+  {
+    "term": "设计输出",
+    "cardId": "motor-design-output-bom-drawings",
+    "aliases": [
+      "设计交付物",
+      "图纸包",
+      "BOM 清单",
+      "技术文件包",
+      "设计输出",
+      "BOM",
+      "物料清单",
+      "技术文件"
+    ]
+  },
+  {
+    "term": "设计评审",
+    "cardId": "motor-design-review-process",
+    "aliases": [
+      "方案评审",
+      "阶段评审",
+      "闸门评审",
+      "DR",
+      "设计评审",
+      "评审检查表"
+    ]
+  },
+  {
+    "term": "变更管理",
+    "cardId": "motor-change-management-design",
+    "aliases": [
+      "工程变更",
+      "ECN",
+      "设计变更流程",
+      "图纸改版管理",
+      "变更管理",
+      "设计变更",
+      "图纸改版",
+      "变更流程"
+    ]
+  },
+  {
+    "term": "平台化设计",
+    "cardId": "motor-platform-design-motors",
+    "aliases": [
+      "系列化设计",
+      "模块化平台",
+      "共用件策略",
+      "产品族设计",
+      "平台化设计",
+      "平台化",
+      "共用件"
+    ]
+  },
+  {
+    "term": "可靠性目标",
+    "cardId": "motor-reliability-targets",
+    "aliases": [
+      "寿命目标",
+      "可靠性分配",
+      "失效预算",
+      "耐久目标",
+      "可靠性目标",
+      "可靠性",
+      "MTBF"
+    ]
+  },
+  {
+    "term": "NVH 目标",
+    "cardId": "motor-nvh-targets-design",
+    "aliases": [
+      "噪声振动目标",
+      "声学指标",
+      "NVH 规格",
+      "静音指标",
+      "NVH 目标",
+      "NVH 指标",
+      "振动目标"
+    ]
+  },
+  {
+    "term": "成本意识",
+    "cardId": "motor-cost-awareness-design",
+    "aliases": [
+      "成本设计",
+      "设计经济性",
+      "降本设计",
+      "目标成本"
+    ]
+  },
+  {
+    "term": "案例 A：需求到绕组",
+    "cardId": "motor-case-a-requirement-to-winding",
+    "aliases": [
+      "从需求到参数",
+      "教学案例 A",
+      "案例 A",
+      "需求到绕组"
+    ]
+  },
+  {
+    "term": "案例 B：校核链",
+    "cardId": "motor-case-b-em-thermal-mechanical",
+    "aliases": [
+      "校核流程演示",
+      "磁热机三关",
+      "教学案例 B",
+      "案例 B",
+      "校核链"
+    ]
+  },
+  {
+    "term": "案例 C：样机与迭代",
+    "cardId": "motor-case-c-prototype-iteration",
+    "aliases": [
+      "样机迭代",
+      "设计闭环案例",
+      "验证迭代",
+      "教学案例 C",
+      "案例 C",
+      "样机与迭代"
+    ]
+  },
+  {
+    "term": "测试总览",
+    "cardId": "motor-test-overview",
+    "aliases": [
+      "电机试验体系",
+      "出厂检验",
+      "型式试验",
+      "例行试验",
+      "电机测试",
+      "测试总览",
+      "电机试验"
+    ]
+  },
+  {
+    "term": "绝缘电阻与耐压测试",
+    "cardId": "motor-insulation-resistance-hipot",
+    "aliases": [
+      "绝缘测试",
+      "兆欧表测试",
+      "耐压试验",
+      "介电强度试验",
+      "绝缘电阻",
+      "耐压测试",
+      "绝缘电阻测试",
+      "Hi-Pot"
+    ]
+  },
+  {
+    "term": "绕组电阻测量",
+    "cardId": "motor-winding-resistance-measurement",
+    "aliases": [
+      "直流电阻测试",
+      "相电阻测量",
+      "绕组电阻",
+      "直流电阻",
+      "相电阻",
+      "四线法"
+    ]
+  },
+  {
+    "term": "反电动势测试",
+    "cardId": "motor-back-emf-test",
+    "aliases": [
+      "EMF 测试",
+      "空载反电动势",
+      "拖动测 EMF",
+      "发电机法测试",
+      "反电动势测试",
+      "反电动势",
+      "发电机法"
+    ]
+  },
+  {
+    "term": "转矩转速曲线测试",
+    "cardId": "motor-torque-speed-curve-test",
+    "aliases": [
+      "测功机测试",
+      "T-n 曲线",
+      "特性曲线测试",
+      "台架测试",
+      "转矩转速曲线",
+      "测功机"
+    ]
+  },
+  {
+    "term": "效率 MAP 测试",
+    "cardId": "motor-efficiency-map-test",
+    "aliases": [
+      "效率云图",
+      "效率地图测试",
+      "全工况效率测试",
+      "MAP 试验",
+      "效率地图",
+      "效率测试"
+    ]
+  },
+  {
+    "term": "温升试验",
+    "cardId": "motor-temperature-rise-test",
+    "aliases": [
+      "发热试验",
+      "热稳定试验",
+      "温升测试",
+      "热试验",
+      "温升试验",
+      "温升"
+    ]
+  },
+  {
+    "term": "齿槽转矩测试",
+    "cardId": "motor-cogging-torque-test",
+    "aliases": [
+      "定位力矩测试",
+      "齿槽测试",
+      "慢转测矩",
+      "无激磁转矩测试",
+      "齿槽转矩测试",
+      "定位力矩",
+      "慢转法"
+    ]
+  },
+  {
+    "term": "振动与噪声测试",
+    "cardId": "motor-vibration-noise-test",
+    "aliases": [
+      "振动测试",
+      "噪声测试",
+      "声学测试",
+      "NVH 实测",
+      "噪声测量"
+    ]
+  },
+  {
+    "term": "磁钢充磁后检验",
+    "cardId": "motor-magnet-inspection-after-magnetizing",
+    "aliases": [
+      "充磁后检验",
+      "磁位检查",
+      "充磁验收",
+      "磁通抽测"
+    ]
+  },
+  {
+    "term": "IEC 60034 系列标准",
+    "cardId": "motor-iec-60034-family",
+    "aliases": [
+      "IEC 旋转电机标准",
+      "60034 系列",
+      "电机国际标准族",
+      "IEC 标准地图",
+      "IEC 60034",
+      "IEC 标准"
+    ]
+  },
+  {
+    "term": "效率等级 IE",
+    "cardId": "motor-efficiency-class-ie",
+    "aliases": [
+      "IE 分级",
+      "效率等级",
+      "IE 代码",
+      "能效等级",
+      "IE",
+      "IE3",
+      "IE4",
+      "IE5"
+    ]
+  },
+  {
+    "term": "IP 与 IC 的标准参照",
+    "cardId": "motor-ip-ic-standard-references",
+    "aliases": [
+      "防护与冷却标准引用",
+      "IP",
+      "IC 标注规范",
+      "代号标准出处",
+      "铭牌代号依据",
+      "IC 标准",
+      "IP 代码",
+      "IC 代码"
+    ]
+  },
+  {
+    "term": "振动限值标准",
+    "cardId": "motor-vibration-limit-standards",
+    "aliases": [
+      "振动烈度限值",
+      "振动等级",
+      "N 级",
+      "R 级",
+      "S 级",
+      "振动评定",
+      "振动限值",
+      "振动限值标准"
+    ]
+  },
+  {
+    "term": "失效总览",
+    "cardId": "motor-failure-overview",
+    "aliases": [
+      "故障地图",
+      "失效模式总览",
+      "诊断入口",
+      "排故路线图",
+      "失效总览",
+      "失效模式",
+      "失效分析"
+    ]
+  },
+  {
+    "term": "轴承失效分析",
+    "cardId": "motor-bearing-failure-analysis",
+    "aliases": [
+      "轴承失效诊断",
+      "滚道形貌分析",
+      "轴承尸检",
+      "失效轴承判读",
+      "轴承失效",
+      "轴承失效分析"
+    ]
+  },
+  {
+    "term": "绕组烧毁与绝缘失效",
+    "cardId": "motor-winding-burnout-insulation-failure",
+    "aliases": [
+      "绕组失效分析",
+      "烧毁判读",
+      "绝缘失效诊断",
+      "重绕原因分析",
+      "绕组烧毁",
+      "绕组失效",
+      "绝缘失效",
+      "匝间短路"
+    ]
+  },
+  {
+    "term": "失效分析闭环",
+    "cardId": "motor-failure-analysis-loop",
+    "aliases": [
+      "失效闭环",
+      "故障改进流程",
+      "根因闭环",
+      "失效分析闭环",
+      "失效分析",
+      "8D",
+      "纠正措施"
+    ]
+  }
+]

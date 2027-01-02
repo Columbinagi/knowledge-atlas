@@ -1,0 +1,2021 @@
+[
+  {
+    "q": "玻璃胶和硅酮胶区别",
+    "expect": [
+      "mat-silicone-sealant"
+    ]
+  },
+  {
+    "q": "硅酮密封胶耐候性",
+    "expect": [
+      "mat-silicone-sealant"
+    ]
+  },
+  {
+    "q": "HPC混凝土是什么",
+    "expect": [
+      "mat-hpc"
+    ]
+  },
+  {
+    "q": "PVC地胶适合医院吗",
+    "expect": [
+      "mat-pvc-floor"
+    ]
+  },
+  {
+    "q": "卷材地板和片材地板区别",
+    "expect": [
+      "mat-pvc-floor"
+    ]
+  },
+  {
+    "q": "铝塑板和铝单板区别",
+    "expect": [
+      "mat-acp",
+      "mat-aluminum-panel"
+    ]
+  },
+  {
+    "q": "透水混凝土为什么能透水",
+    "expect": [
+      "mat-pervious-concrete"
+    ]
+  },
+  {
+    "q": "无砂混凝土怎么施工",
+    "expect": [
+      "mat-pervious-concrete"
+    ]
+  },
+  {
+    "q": "砂基透水砖和透水混凝土区别",
+    "expect": [
+      "mat-sand-pervious-brick",
+      "mat-pervious-concrete"
+    ]
+  },
+  {
+    "q": "MS胶和硅酮胶哪个好",
+    "expect": [
+      "mat-ms-sealant"
+    ]
+  },
+  {
+    "q": "改性硅烷密封胶能刷漆吗",
+    "expect": [
+      "mat-ms-sealant"
+    ]
+  },
+  {
+    "q": "P·O水泥是什么",
+    "expect": [
+      "mat-cement"
+    ]
+  },
+  {
+    "q": "水泥砂浆和混合砂浆区别",
+    "expect": [
+      "mat-mortar"
+    ]
+  },
+  {
+    "q": "砌筑抹灰用什么砂浆",
+    "expect": [
+      "mat-mortar"
+    ]
+  },
+  {
+    "q": "生石灰怎么变成熟石灰",
+    "expect": [
+      "mat-lime"
+    ]
+  },
+  {
+    "q": "半水石膏加水会怎样",
+    "expect": [
+      "mat-gypsum-plaster"
+    ]
+  },
+  {
+    "q": "抹灰石膏和腻子区别",
+    "expect": [
+      "mat-gypsum-plaster"
+    ]
+  },
+  {
+    "q": "膨胀珍珠岩保温板怎么用",
+    "expect": [
+      "mat-expanded-perlite"
+    ]
+  },
+  {
+    "q": "泡沫玻璃和岩棉保温区别",
+    "expect": [
+      "mat-foam-glass"
+    ]
+  },
+  {
+    "q": "泡沫玻璃防水吗",
+    "expect": [
+      "mat-foam-glass"
+    ]
+  },
+  {
+    "q": "磨石子地面怎么施工",
+    "expect": [
+      "mat-terrazzo"
+    ]
+  },
+  {
+    "q": "瓷砖胶C1和C2区别",
+    "expect": [
+      "mat-tile-adhesive"
+    ]
+  },
+  {
+    "q": "薄贴法用什么瓷砖胶",
+    "expect": [
+      "mat-tile-adhesive"
+    ]
+  },
+  {
+    "q": "软木是木头吗",
+    "expect": [
+      "mat-cork"
+    ]
+  },
+  {
+    "q": "道路沥青标号怎么看",
+    "expect": [
+      "mat-road-asphalt"
+    ]
+  },
+  {
+    "q": "沥青路面为什么高温变软",
+    "expect": [
+      "mat-road-asphalt"
+    ]
+  },
+  {
+    "q": "橡胶沥青和SBS改性沥青区别",
+    "expect": [
+      "mat-rubber-asphalt"
+    ]
+  },
+  {
+    "q": "JS防水涂料怎么用",
+    "expect": [
+      "mat-js-waterproof"
+    ]
+  },
+  {
+    "q": "聚合物水泥防水涂料适合卫生间吗",
+    "expect": [
+      "mat-js-waterproof"
+    ]
+  },
+  {
+    "q": "涤纶和锦纶哪个耐磨",
+    "expect": [
+      "mat-polyester-fiber",
+      "mat-nylon-fiber"
+    ]
+  },
+  {
+    "q": "锦纶和涤纶哪个耐磨",
+    "expect": [
+      "mat-nylon-fiber",
+      "mat-polyester-fiber"
+    ]
+  },
+  {
+    "q": "尼龙纤维为什么弹力好",
+    "expect": [
+      "mat-nylon-fiber"
+    ]
+  },
+  {
+    "q": "莱卡和氨纶是一回事吗",
+    "expect": [
+      "mat-spandex"
+    ]
+  },
+  {
+    "q": "人造棉和纯棉区别",
+    "expect": [
+      "mat-viscose"
+    ]
+  },
+  {
+    "q": "粘胶纤维为什么湿水变弱",
+    "expect": [
+      "mat-viscose"
+    ]
+  },
+  {
+    "q": "腈纶为什么叫人造羊毛",
+    "expect": [
+      "mat-acrylic-fiber"
+    ]
+  },
+  {
+    "q": "丙纶为什么能浮在水上",
+    "expect": [
+      "mat-pp-fiber"
+    ]
+  },
+  {
+    "q": "PP纤维用在混凝土里吗",
+    "expect": [
+      "mat-pp-fiber"
+    ]
+  },
+  {
+    "q": "CLT木结构能盖高楼吗",
+    "expect": [
+      "mat-clt"
+    ]
+  },
+  {
+    "q": "重组竹能做户外地板吗",
+    "expect": [
+      "mat-recombined-bamboo"
+    ]
+  },
+  {
+    "q": "竹重组材密度有多大",
+    "expect": [
+      "mat-recombined-bamboo"
+    ]
+  },
+  {
+    "q": "玻镁板防火吗",
+    "expect": [
+      "mat-mgo-board"
+    ]
+  },
+  {
+    "q": "岩棉夹芯板和EPS夹芯板区别",
+    "expect": [
+      "mat-sandwich-panel"
+    ]
+  },
+  {
+    "q": "彩钢夹芯板保温效果",
+    "expect": [
+      "mat-sandwich-panel"
+    ]
+  },
+  {
+    "q": "树脂瓦和陶瓷瓦哪个好",
+    "expect": [
+      "mat-resin-tile"
+    ]
+  },
+  {
+    "q": "TPO防水卷材和EPDM哪个好",
+    "expect": [
+      "mat-tpo-membrane"
+    ]
+  },
+  {
+    "q": "TPO卷材能热风焊接吗",
+    "expect": [
+      "mat-tpo-membrane"
+    ]
+  },
+  {
+    "q": "三元乙丙防水卷材寿命",
+    "expect": [
+      "mat-epdm-membrane"
+    ]
+  },
+  {
+    "q": "SPC地板和强化地板区别",
+    "expect": [
+      "mat-spc-floor",
+      "mat-laminate-flooring"
+    ]
+  },
+  {
+    "q": "石塑地板防水吗",
+    "expect": [
+      "mat-spc-floor"
+    ]
+  },
+  {
+    "q": "室外篮球场悬浮地板",
+    "expect": [
+      "mat-pp-sport-floor"
+    ]
+  },
+  {
+    "q": "陶粒回填卫生间好吗",
+    "expect": [
+      "mat-ceramsite"
+    ]
+  },
+  {
+    "q": "页岩陶粒和建筑陶粒区别",
+    "expect": [
+      "mat-ceramsite"
+    ]
+  },
+  {
+    "q": "压裂支撑剂是做什么的",
+    "expect": [
+      "mat-proppant"
+    ]
+  },
+  {
+    "q": "ALC板和加气块区别",
+    "expect": [
+      "mat-alc-panel"
+    ]
+  },
+  {
+    "q": "ALC轻质条板隔墙怎么样",
+    "expect": [
+      "mat-alc-panel"
+    ]
+  },
+  {
+    "q": "吊顶轻钢龙骨怎么选",
+    "expect": [
+      "mat-light-steel-keel"
+    ]
+  },
+  {
+    "q": "UHPC混凝土强度有多高",
+    "expect": [
+      "mat-uhpc"
+    ]
+  },
+  {
+    "q": "活性粉末混凝土和普通混凝土区别",
+    "expect": [
+      "mat-uhpc"
+    ]
+  },
+  {
+    "q": "空心砌块和空心砖区别",
+    "expect": [
+      "mat-hollow-block"
+    ]
+  },
+  {
+    "q": "强化木地板和实木复合区别",
+    "expect": [
+      "mat-laminate-flooring"
+    ]
+  },
+  {
+    "q": "强化地板怕水吗",
+    "expect": [
+      "mat-laminate-flooring"
+    ]
+  },
+  {
+    "q": "矿棉板吊顶吸音吗",
+    "expect": [
+      "mat-mineral-fiber-board"
+    ]
+  },
+  {
+    "q": "厨房吊顶用铝扣板还是石膏板",
+    "expect": [
+      "mat-aluminum-ceiling"
+    ]
+  },
+  {
+    "q": "铝扣板厚度多少合适",
+    "expect": [
+      "mat-aluminum-ceiling"
+    ]
+  },
+  {
+    "q": "硅藻泥除甲醛是真的吗",
+    "expect": [
+      "mat-diatom-mud"
+    ]
+  },
+  {
+    "q": "文化石墙面怎么施工",
+    "expect": [
+      "mat-culture-stone"
+    ]
+  },
+  {
+    "q": "人造文化石和天然石材区别",
+    "expect": [
+      "mat-culture-stone"
+    ]
+  },
+  {
+    "q": "软瓷是什么材料",
+    "expect": [
+      "mat-mcm"
+    ]
+  },
+  {
+    "q": "泡沫混凝土能承重吗",
+    "expect": [
+      "mat-foam-concrete"
+    ]
+  },
+  {
+    "q": "发泡混凝土怎么施工",
+    "expect": [
+      "mat-foam-concrete"
+    ]
+  },
+  {
+    "q": "断桥铝门窗隔热原理",
+    "expect": [
+      "mat-thermal-break-alu"
+    ]
+  },
+  {
+    "q": "沥青瓦寿命多久",
+    "expect": [
+      "mat-asphalt-shingle"
+    ]
+  },
+  {
+    "q": "玻纤瓦和彩钢瓦区别",
+    "expect": [
+      "mat-asphalt-shingle",
+      "mat-color-steel-tile"
+    ]
+  },
+  {
+    "q": "彩钢瓦生锈怎么办",
+    "expect": [
+      "mat-color-steel-tile"
+    ]
+  },
+  {
+    "q": "陶土板幕墙和玻璃幕墙区别",
+    "expect": [
+      "mat-terra-cotta-panel"
+    ]
+  },
+  {
+    "q": "陶板干挂怎么施工",
+    "expect": [
+      "mat-terra-cotta-panel"
+    ]
+  },
+  {
+    "q": "自粘防水卷材怎么施工",
+    "expect": [
+      "mat-self-adhered-membrane"
+    ]
+  },
+  {
+    "q": "聚氨酯防水涂料911是什么",
+    "expect": [
+      "mat-pu-waterproof"
+    ]
+  },
+  {
+    "q": "单组分和双组分聚氨酯区别",
+    "expect": [
+      "mat-pu-waterproof"
+    ]
+  },
+  {
+    "q": "聚羧酸减水剂掺量多少",
+    "expect": [
+      "mat-pce-superplasticizer"
+    ]
+  },
+  {
+    "q": "水泥自流平怎么施工",
+    "expect": [
+      "mat-self-leveling"
+    ]
+  },
+  {
+    "q": "自流平砂浆和普通水泥砂浆区别",
+    "expect": [
+      "mat-self-leveling"
+    ]
+  },
+  {
+    "q": "耐水腻子和普通腻子区别",
+    "expect": [
+      "mat-wall-putty"
+    ]
+  },
+  {
+    "q": "环氧地坪和固化地坪区别",
+    "expect": [
+      "mat-epoxy-flooring"
+    ]
+  },
+  {
+    "q": "工业地坪怎么选",
+    "expect": [
+      "mat-epoxy-flooring"
+    ]
+  },
+  {
+    "q": "钢结构重防腐涂装几道漆",
+    "expect": [
+      "mat-heavy-duty-coating"
+    ]
+  },
+  {
+    "q": "防腐木和塑木哪个好",
+    "expect": [
+      "mat-preserved-wood"
+    ]
+  },
+  {
+    "q": "ACQ防腐木环保吗",
+    "expect": [
+      "mat-preserved-wood"
+    ]
+  },
+  {
+    "q": "生态板和颗粒板区别",
+    "expect": [
+      "mat-melamine-faced-board"
+    ]
+  },
+  {
+    "q": "铝单板和铝塑板区别",
+    "expect": [
+      "mat-aluminum-panel"
+    ]
+  },
+  {
+    "q": "氟碳铝板会褪色吗",
+    "expect": [
+      "mat-aluminum-panel"
+    ]
+  },
+  {
+    "q": "真石漆和干挂石材区别",
+    "expect": [
+      "mat-stone-paint"
+    ]
+  },
+  {
+    "q": "乳胶漆和硅藻泥区别",
+    "expect": [
+      "mat-latex-paint",
+      "mat-diatom-mud"
+    ]
+  },
+  {
+    "q": "内墙涂料选哑光还是丝光",
+    "expect": [
+      "mat-latex-paint"
+    ]
+  },
+  {
+    "q": "无机涂料和乳胶漆区别",
+    "expect": [
+      "mat-mineral-paint",
+      "mat-latex-paint"
+    ]
+  },
+  {
+    "q": "钢结构防火涂料怎么选",
+    "expect": [
+      "mat-intumescent-paint"
+    ]
+  },
+  {
+    "q": "防火涂料遇火为什么会膨胀",
+    "expect": [
+      "mat-intumescent-paint"
+    ]
+  },
+  {
+    "q": "电缆穿墙防火封堵做法",
+    "expect": [
+      "mat-firestop"
+    ]
+  },
+  {
+    "q": "粉煤灰掺进混凝土有什么用",
+    "expect": [
+      "mat-fly-ash"
+    ]
+  },
+  {
+    "q": "飞灰和粉煤灰是一回事吗",
+    "expect": [
+      "mat-fly-ash"
+    ]
+  },
+  {
+    "q": "设备灌浆料怎么用",
+    "expect": [
+      "mat-grouting-material"
+    ]
+  },
+  {
+    "q": "直埋保温管怎么补口",
+    "expect": [
+      "mat-preinsulated-pipe"
+    ]
+  },
+  {
+    "q": "管中管保温管结构",
+    "expect": [
+      "mat-preinsulated-pipe"
+    ]
+  },
+  {
+    "q": "镍钛合金为什么有记忆",
+    "expect": [
+      "mat-niti-sma"
+    ]
+  },
+  {
+    "q": "金属玻璃和普通金属区别",
+    "expect": [
+      "mat-amorphous-alloy"
+    ]
+  },
+  {
+    "q": "气凝胶保温毡怎么用",
+    "expect": [
+      "mat-aerogel"
+    ]
+  },
+  {
+    "q": "气凝胶为什么叫冻结的烟",
+    "expect": [
+      "mat-aerogel"
+    ]
+  },
+  {
+    "q": "磁流体为什么会被磁铁吸住",
+    "expect": [
+      "mat-ferrofluid"
+    ]
+  },
+  {
+    "q": "相变材料工作原理",
+    "expect": [
+      "mat-pcm"
+    ]
+  },
+  {
+    "q": "石蜡相变材料用在哪",
+    "expect": [
+      "mat-pcm"
+    ]
+  },
+  {
+    "q": "热电材料怎么发电",
+    "expect": [
+      "mat-thermoelectric"
+    ]
+  },
+  {
+    "q": "超导材料为什么电阻为零",
+    "expect": [
+      "mat-superconductor"
+    ]
+  },
+  {
+    "q": "YBCO高温超导温度",
+    "expect": [
+      "mat-superconductor"
+    ]
+  },
+  {
+    "q": "石墨烯为什么这么强",
+    "expect": [
+      "mat-graphene"
+    ]
+  },
+  {
+    "q": "碳纳米管和石墨烯区别",
+    "expect": [
+      "mat-cnt",
+      "mat-graphene"
+    ]
+  },
+  {
+    "q": "CNT导电剂用在锂电池吗",
+    "expect": [
+      "mat-cnt"
+    ]
+  },
+  {
+    "q": "液态金属导热膏安全吗",
+    "expect": [
+      "mat-liquid-metal"
+    ]
+  },
+  {
+    "q": "超高分子量聚乙烯纤维防弹吗",
+    "expect": [
+      "mat-uhmwpe-fiber"
+    ]
+  },
+  {
+    "q": "UHMWPE纤维为什么能浮水",
+    "expect": [
+      "mat-uhmwpe-fiber"
+    ]
+  },
+  {
+    "q": "泡沫铝吸音还是吸能",
+    "expect": [
+      "mat-aluminum-foam"
+    ]
+  },
+  {
+    "q": "培育钻石和天然钻石区别",
+    "expect": [
+      "mat-synthetic-diamond"
+    ]
+  },
+  {
+    "q": "CVD金刚石怎么做",
+    "expect": [
+      "mat-synthetic-diamond"
+    ]
+  },
+  {
+    "q": "石英晶体为什么能当时钟",
+    "expect": [
+      "mat-quartz-crystal"
+    ]
+  },
+  {
+    "q": "贮氢合金怎么储存氢气",
+    "expect": [
+      "mat-hydrogen-alloy"
+    ]
+  },
+  {
+    "q": "LaNi5储氢材料原理",
+    "expect": [
+      "mat-hydrogen-alloy"
+    ]
+  },
+  {
+    "q": "形状记忆聚合物怎么恢复原形",
+    "expect": [
+      "mat-smp"
+    ]
+  },
+  {
+    "q": "Terfenol-D为什么能伸缩",
+    "expect": [
+      "mat-terfenol-d"
+    ]
+  },
+  {
+    "q": "铽镝铁合金用途",
+    "expect": [
+      "mat-terfenol-d"
+    ]
+  },
+  {
+    "q": "单晶硅和多晶硅区别",
+    "expect": [
+      "mat-mono-si"
+    ]
+  },
+  {
+    "q": "SOI晶圆为什么能降漏电",
+    "expect": [
+      "mat-soi-wafer"
+    ]
+  },
+  {
+    "q": "绝缘体上硅是什么结构",
+    "expect": [
+      "mat-soi-wafer"
+    ]
+  },
+  {
+    "q": "砷化镓为什么适合做射频",
+    "expect": [
+      "mat-gaas"
+    ]
+  },
+  {
+    "q": "碳化硅衬底怎么长",
+    "expect": [
+      "mat-sic-substrate"
+    ]
+  },
+  {
+    "q": "4H-SiC和6H-SiC区别",
+    "expect": [
+      "mat-sic-substrate"
+    ]
+  },
+  {
+    "q": "蓝宝石镜片为什么耐磨",
+    "expect": [
+      "mat-sapphire"
+    ]
+  },
+  {
+    "q": "ITO为什么透光又导电",
+    "expect": [
+      "mat-ito"
+    ]
+  },
+  {
+    "q": "ITO和银纳米线哪个好",
+    "expect": [
+      "mat-ito",
+      "mat-silver-nanowire"
+    ]
+  },
+  {
+    "q": "磁流变液为什么一加磁场就变稠",
+    "expect": [
+      "mat-mr-fluid"
+    ]
+  },
+  {
+    "q": "铜基记忆合金和镍钛合金区别",
+    "expect": [
+      "mat-cu-sma"
+    ]
+  },
+  {
+    "q": "阻尼合金为什么能减振",
+    "expect": [
+      "mat-damping-alloy"
+    ]
+  },
+  {
+    "q": "电磁屏蔽材料怎么选",
+    "expect": [
+      "mat-emi-shielding"
+    ]
+  },
+  {
+    "q": "EMI屏蔽和吸波材料区别",
+    "expect": [
+      "mat-emi-shielding",
+      "mat-wave-absorber"
+    ]
+  },
+  {
+    "q": "光伏银浆怎么降银",
+    "expect": [
+      "mat-silver-paste"
+    ]
+  },
+  {
+    "q": "银包铜粉能替代银浆吗",
+    "expect": [
+      "mat-silver-coated-copper"
+    ]
+  },
+  {
+    "q": "SAC305熔点多少",
+    "expect": [
+      "mat-sac305"
+    ]
+  },
+  {
+    "q": "无铅焊料SAC305和锡铅区别",
+    "expect": [
+      "mat-sac305"
+    ]
+  },
+  {
+    "q": "导热硅脂和导热垫哪个好",
+    "expect": [
+      "mat-tim"
+    ]
+  },
+  {
+    "q": "白光LED怎么做出来的",
+    "expect": [
+      "mat-yag-phosphor"
+    ]
+  },
+  {
+    "q": "CT探测器用什么闪烁晶体",
+    "expect": [
+      "mat-scintillator"
+    ]
+  },
+  {
+    "q": "闪烁晶体怎么把X光变可见光",
+    "expect": [
+      "mat-scintillator"
+    ]
+  },
+  {
+    "q": "Nd:YAG激光晶体为什么常见",
+    "expect": [
+      "mat-nd-yag"
+    ]
+  },
+  {
+    "q": "铌酸锂为什么叫光学界硅",
+    "expect": [
+      "mat-linbo3"
+    ]
+  },
+  {
+    "q": "环氧塑封料为什么加硅微粉",
+    "expect": [
+      "mat-emc"
+    ]
+  },
+  {
+    "q": "FR-4板为什么是绿色",
+    "expect": [
+      "mat-fr4"
+    ]
+  },
+  {
+    "q": "FR-4覆铜板阻燃吗",
+    "expect": [
+      "mat-fr4"
+    ]
+  },
+  {
+    "q": "挠性覆铜板和无胶基材区别",
+    "expect": [
+      "mat-fccl"
+    ]
+  },
+  {
+    "q": "光刻胶正胶和负胶区别",
+    "expect": [
+      "mat-photoresist"
+    ]
+  },
+  {
+    "q": "OLED发光材料为什么会亮",
+    "expect": [
+      "mat-oled-material"
+    ]
+  },
+  {
+    "q": "钙钛矿太阳能电池为什么效率高",
+    "expect": [
+      "mat-perovskite-pv"
+    ]
+  },
+  {
+    "q": "LFP和三元锂哪个好",
+    "expect": [
+      "mat-lfp"
+    ]
+  },
+  {
+    "q": "磷酸铁锂正极为什么安全",
+    "expect": [
+      "mat-lfp"
+    ]
+  },
+  {
+    "q": "锂电电解液由什么组成",
+    "expect": [
+      "mat-li-electrolyte"
+    ]
+  },
+  {
+    "q": "锂电隔膜为什么用PE",
+    "expect": [
+      "mat-li-separator"
+    ]
+  },
+  {
+    "q": "吸波材料和屏蔽材料区别",
+    "expect": [
+      "mat-wave-absorber"
+    ]
+  },
+  {
+    "q": "永磁铁氧体和钕铁硼区别",
+    "expect": [
+      "mat-hard-ferrite"
+    ]
+  },
+  {
+    "q": "夜光粉为什么白天吸光晚上亮",
+    "expect": [
+      "mat-glow-pigment"
+    ]
+  },
+  {
+    "q": "超级电容炭为什么能秒充",
+    "expect": [
+      "mat-edlc-carbon"
+    ]
+  },
+  {
+    "q": "光热电站熔盐怎么储热",
+    "expect": [
+      "mat-molten-salt"
+    ]
+  },
+  {
+    "q": "液晶材料为什么能显示",
+    "expect": [
+      "mat-liquid-crystal"
+    ]
+  },
+  {
+    "q": "氮化镓为什么能做快充",
+    "expect": [
+      "mat-gan"
+    ]
+  },
+  {
+    "q": "GaN和SiC哪个适合高压",
+    "expect": [
+      "mat-gan"
+    ]
+  },
+  {
+    "q": "石英光纤为什么能传光",
+    "expect": [
+      "mat-optical-fiber"
+    ]
+  },
+  {
+    "q": "G.652光纤是什么",
+    "expect": [
+      "mat-optical-fiber"
+    ]
+  },
+  {
+    "q": "AR眼镜光波导原理",
+    "expect": [
+      "mat-ar-waveguide"
+    ]
+  },
+  {
+    "q": "石墨负极理论容量多少",
+    "expect": [
+      "mat-graphite-anode"
+    ]
+  },
+  {
+    "q": "人造石墨和天然石墨负极区别",
+    "expect": [
+      "mat-graphite-anode"
+    ]
+  },
+  {
+    "q": "NCM811是什么意思",
+    "expect": [
+      "mat-ncm-ternary"
+    ]
+  },
+  {
+    "q": "固态电解质三大路线哪个好",
+    "expect": [
+      "mat-solid-electrolyte"
+    ]
+  },
+  {
+    "q": "硫化物固态电解质怕水吗",
+    "expect": [
+      "mat-solid-electrolyte"
+    ]
+  },
+  {
+    "q": "钠离子电池正极有哪几种",
+    "expect": [
+      "mat-na-cathode"
+    ]
+  },
+  {
+    "q": "硅碳负极为什么容量高",
+    "expect": [
+      "mat-si-c-anode"
+    ]
+  },
+  {
+    "q": "硅碳负极膨胀怎么解决",
+    "expect": [
+      "mat-si-c-anode"
+    ]
+  },
+  {
+    "q": "量子点为什么颜色可调",
+    "expect": [
+      "mat-quantum-dot"
+    ]
+  },
+  {
+    "q": "偏光片为什么能挡光",
+    "expect": [
+      "mat-polarizer"
+    ]
+  },
+  {
+    "q": "PVA偏光膜怎么做的",
+    "expect": [
+      "mat-polarizer"
+    ]
+  },
+  {
+    "q": "磷化铟为什么用于光通信",
+    "expect": [
+      "mat-inp"
+    ]
+  },
+  {
+    "q": "碲化镉薄膜发电好不好",
+    "expect": [
+      "mat-cdte-thin-film"
+    ]
+  },
+  {
+    "q": "CdTe薄膜电池为什么便宜",
+    "expect": [
+      "mat-cdte-thin-film"
+    ]
+  },
+  {
+    "q": "羟基磷灰石和骨骼成分一样吗",
+    "expect": [
+      "mat-hydroxyapatite"
+    ]
+  },
+  {
+    "q": "手机石墨散热膜有用吗",
+    "expect": [
+      "mat-graphite-film"
+    ]
+  },
+  {
+    "q": "人工石墨片和石墨烯膜区别",
+    "expect": [
+      "mat-graphite-film"
+    ]
+  },
+  {
+    "q": "刹车片为什么会热衰退",
+    "expect": [
+      "mat-friction-material"
+    ]
+  },
+  {
+    "q": "水凝胶为什么能锁水",
+    "expect": [
+      "mat-hydrogel"
+    ]
+  },
+  {
+    "q": "PVA水凝胶怎么制备",
+    "expect": [
+      "mat-hydrogel"
+    ]
+  },
+  {
+    "q": "银纳米线和ITO哪个好",
+    "expect": [
+      "mat-silver-nanowire"
+    ]
+  },
+  {
+    "q": "KTP晶体有什么用",
+    "expect": [
+      "mat-nlo-crystal"
+    ]
+  },
+  {
+    "q": "1064nm激光怎么变成绿光",
+    "expect": [
+      "mat-nlo-crystal"
+    ]
+  },
+  {
+    "q": "硫系玻璃为什么能透红外",
+    "expect": [
+      "mat-chalcogenide-glass"
+    ]
+  },
+  {
+    "q": "核电燃料包壳为什么用锆合金",
+    "expect": [
+      "mat-zirconium-alloy"
+    ]
+  },
+  {
+    "q": "锆合金为什么耐腐蚀",
+    "expect": [
+      "mat-zirconium-alloy"
+    ]
+  },
+  {
+    "q": "光伏玻璃为什么用超白",
+    "expect": [
+      "mat-pv-glass"
+    ]
+  },
+  {
+    "q": "导电胶和焊锡哪个好",
+    "expect": [
+      "mat-conductive-adhesive"
+    ]
+  },
+  {
+    "q": "银胶低温固化吗",
+    "expect": [
+      "mat-conductive-adhesive"
+    ]
+  },
+  {
+    "q": "抗菌材料怎么选",
+    "expect": [
+      "mat-antimicrobial-material"
+    ]
+  },
+  {
+    "q": "飞船返回舱为什么用烧蚀材料",
+    "expect": [
+      "mat-ablative-material"
+    ]
+  },
+  {
+    "q": "酚醛烧蚀材料原理",
+    "expect": [
+      "mat-ablative-material"
+    ]
+  },
+  {
+    "q": "纳米纤维素和普通纤维素区别",
+    "expect": [
+      "mat-nanocellulose"
+    ]
+  },
+  {
+    "q": "高熵合金为什么成分这么多种",
+    "expect": [
+      "mat-high-entropy-alloy"
+    ]
+  },
+  {
+    "q": "FCC和BCC高熵合金区别",
+    "expect": [
+      "mat-high-entropy-alloy"
+    ]
+  },
+  {
+    "q": "可降解镁合金支架安全吗",
+    "expect": [
+      "mat-biodegradable-magnesium"
+    ]
+  },
+  {
+    "q": "C60富勒烯是什么形状",
+    "expect": [
+      "mat-fullerene"
+    ]
+  },
+  {
+    "q": "足球烯为什么叫富勒烯",
+    "expect": [
+      "mat-fullerene"
+    ]
+  },
+  {
+    "q": "质子交换膜为什么只让质子过",
+    "expect": [
+      "mat-pem"
+    ]
+  },
+  {
+    "q": "反渗透膜和超滤膜区别",
+    "expect": [
+      "mat-ro-membrane"
+    ]
+  },
+  {
+    "q": "RO膜为什么能除盐",
+    "expect": [
+      "mat-ro-membrane"
+    ]
+  },
+  {
+    "q": "血液透析膜用什么材料",
+    "expect": [
+      "mat-dialysis-membrane"
+    ]
+  },
+  {
+    "q": "电池铝箔为什么做正极集流体",
+    "expect": [
+      "mat-battery-al-foil"
+    ]
+  },
+  {
+    "q": "涂碳铝箔有什么用",
+    "expect": [
+      "mat-battery-al-foil"
+    ]
+  },
+  {
+    "q": "硬碳负极为什么能储钠",
+    "expect": [
+      "mat-hard-carbon"
+    ]
+  },
+  {
+    "q": "LMFP和LFP区别",
+    "expect": [
+      "mat-lmfp"
+    ]
+  },
+  {
+    "q": "钴酸锂为什么适合手机",
+    "expect": [
+      "mat-licoo2"
+    ]
+  },
+  {
+    "q": "LCO和三元锂区别",
+    "expect": [
+      "mat-licoo2"
+    ]
+  },
+  {
+    "q": "铂碳催化剂为什么贵",
+    "expect": [
+      "mat-ptc-catalyst"
+    ]
+  },
+  {
+    "q": "燃料电池碳纸有什么用",
+    "expect": [
+      "mat-carbon-paper"
+    ]
+  },
+  {
+    "q": "气体扩散层排水怎么做",
+    "expect": [
+      "mat-carbon-paper"
+    ]
+  },
+  {
+    "q": "燃料电池双极板材料有几种",
+    "expect": [
+      "mat-bipolar-plate"
+    ]
+  },
+  {
+    "q": "溅射靶材为什么这么纯",
+    "expect": [
+      "mat-sputtering-target"
+    ]
+  },
+  {
+    "q": "PVD镀膜靶材怎么用",
+    "expect": [
+      "mat-sputtering-target"
+    ]
+  },
+  {
+    "q": "倒装芯片底部填充胶作用",
+    "expect": [
+      "mat-underfill"
+    ]
+  },
+  {
+    "q": "键合铜线为什么替代金线",
+    "expect": [
+      "mat-bonding-wire"
+    ]
+  },
+  {
+    "q": "键合丝直径多少",
+    "expect": [
+      "mat-bonding-wire"
+    ]
+  },
+  {
+    "q": "扩散膜雾度和透光率怎么平衡",
+    "expect": [
+      "mat-diffusion-film"
+    ]
+  },
+  {
+    "q": "UTG玻璃为什么能折叠",
+    "expect": [
+      "mat-utg"
+    ]
+  },
+  {
+    "q": "MXene怎么刻蚀出来的",
+    "expect": [
+      "mat-mxene"
+    ]
+  },
+  {
+    "q": "二硫化钼为什么能润滑",
+    "expect": [
+      "mat-mos2"
+    ]
+  },
+  {
+    "q": "全钒液流电池为什么能量在液体里",
+    "expect": [
+      "mat-vrf-electrolyte"
+    ]
+  },
+  {
+    "q": "光触媒真的能除甲醛吗",
+    "expect": [
+      "mat-tio2-photocatalyst"
+    ]
+  },
+  {
+    "q": "活性炭碘值越高越好吗",
+    "expect": [
+      "mat-activated-carbon"
+    ]
+  },
+  {
+    "q": "烧结银为什么耐高温",
+    "expect": [
+      "mat-sintered-silver"
+    ]
+  },
+  {
+    "q": "自修复材料怎么自己愈合",
+    "expect": [
+      "mat-self-healing"
+    ]
+  },
+  {
+    "q": "泡沫镍孔隙率多少",
+    "expect": [
+      "mat-nickel-foam"
+    ]
+  },
+  {
+    "q": "MOF比表面积有多大",
+    "expect": [
+      "mat-mof"
+    ]
+  },
+  {
+    "q": "活性氧化铝和分子筛区别",
+    "expect": [
+      "mat-activated-alumina"
+    ]
+  },
+  {
+    "q": "热管为什么导热这么快",
+    "expect": [
+      "mat-heat-pipe"
+    ]
+  },
+  {
+    "q": "均热板和热管哪个好",
+    "expect": [
+      "mat-vapor-chamber",
+      "mat-heat-pipe"
+    ]
+  },
+  {
+    "q": "PCB干膜曝光显影原理",
+    "expect": [
+      "mat-dry-film"
+    ]
+  },
+  {
+    "q": "塑料光纤为什么只能短距",
+    "expect": [
+      "mat-pof"
+    ]
+  },
+  {
+    "q": "锗窗口为什么像黑镜子",
+    "expect": [
+      "mat-ge-window"
+    ]
+  },
+  {
+    "q": "OCA光学胶和LOCA区别",
+    "expect": [
+      "mat-oca"
+    ]
+  },
+  {
+    "q": "软包电池为什么用铝塑膜",
+    "expect": [
+      "mat-al-plastic-film"
+    ]
+  },
+  {
+    "q": "耐火云母带耐温多少",
+    "expect": [
+      "mat-mica-tape"
+    ]
+  },
+  {
+    "q": "REBCO带材和YBCO有什么区别",
+    "expect": [
+      "mat-rebco"
+    ]
+  },
+  {
+    "q": "2G高温超导带材怎么做的",
+    "expect": [
+      "mat-rebco"
+    ]
+  },
+  {
+    "q": "银氧化锡触头为什么替代银氧化镉",
+    "expect": [
+      "mat-agsn-contact"
+    ]
+  },
+  {
+    "q": "LED散热为什么用铝基板",
+    "expect": [
+      "mat-mcpcb"
+    ]
+  },
+  {
+    "q": "显示基板玻璃为什么不能含碱",
+    "expect": [
+      "mat-display-substrate-glass"
+    ]
+  },
+  {
+    "q": "TFT玻璃和普通玻璃区别",
+    "expect": [
+      "mat-display-substrate-glass"
+    ]
+  },
+  {
+    "q": "手机盖板玻璃怎么强化",
+    "expect": [
+      "mat-cover-glass"
+    ]
+  },
+  {
+    "q": "液冷板流道怎么设计",
+    "expect": [
+      "mat-liquid-cooling-plate"
+    ]
+  },
+  {
+    "q": "CBN为什么能切钢",
+    "expect": [
+      "mat-cbn"
+    ]
+  },
+  {
+    "q": "立方氮化硼和金刚石区别",
+    "expect": [
+      "mat-cbn"
+    ]
+  },
+  {
+    "q": "锡膏成分是什么",
+    "expect": [
+      "mat-solder-paste"
+    ]
+  },
+  {
+    "q": "IC载板和PCB区别",
+    "expect": [
+      "mat-ic-substrate"
+    ]
+  },
+  {
+    "q": "ABF膜为什么这么重要",
+    "expect": [
+      "mat-abf-film"
+    ]
+  },
+  {
+    "q": "感光介电膜怎么做微孔",
+    "expect": [
+      "mat-abf-film"
+    ]
+  },
+  {
+    "q": "球硅为什么能多填充",
+    "expect": [
+      "mat-spherical-silica"
+    ]
+  },
+  {
+    "q": "高纯石英砂和普通石英砂区别",
+    "expect": [
+      "mat-high-purity-quartz"
+    ]
+  },
+  {
+    "q": "尿不湿为什么能吸水",
+    "expect": [
+      "mat-sap"
+    ]
+  },
+  {
+    "q": "SAP吸水倍率多少",
+    "expect": [
+      "mat-sap"
+    ]
+  },
+  {
+    "q": "聚丙烯酰胺为什么能絮凝",
+    "expect": [
+      "mat-pam"
+    ]
+  },
+  {
+    "q": "壳聚糖从虾壳里怎么提取",
+    "expect": [
+      "mat-chitosan"
+    ]
+  },
+  {
+    "q": "柔性石墨垫片耐温多少",
+    "expect": [
+      "mat-flexible-graphite"
+    ]
+  },
+  {
+    "q": "膨胀石墨怎么做的",
+    "expect": [
+      "mat-flexible-graphite"
+    ]
+  },
+  {
+    "q": "氮化硼导热膜为什么绝缘",
+    "expect": [
+      "mat-bn-film"
+    ]
+  },
+  {
+    "q": "HEPA滤纸为什么能拦0.3微米",
+    "expect": [
+      "mat-hepa"
+    ]
+  },
+  {
+    "q": "高折射率镜片为什么更薄",
+    "expect": [
+      "mat-high-index-resin"
+    ]
+  },
+  {
+    "q": "1.74镜片适合高度近视吗",
+    "expect": [
+      "mat-high-index-resin"
+    ]
+  },
+  {
+    "q": "碲化镉汞为什么能探测红外",
+    "expect": [
+      "mat-mct"
+    ]
+  },
+  {
+    "q": "电子纸为什么断电还能显示",
+    "expect": [
+      "mat-e-paper"
+    ]
+  },
+  {
+    "q": "电弧炉为什么用石墨电极",
+    "expect": [
+      "mat-graphite-electrode"
+    ]
+  },
+  {
+    "q": "石墨电极怎么生产",
+    "expect": [
+      "mat-graphite-electrode"
+    ]
+  },
+  {
+    "q": "氧化铈为什么能抛玻璃",
+    "expect": [
+      "mat-cerium-oxide"
+    ]
+  },
+  {
+    "q": "金属化膜电容为什么自愈",
+    "expect": [
+      "mat-met-pp-film"
+    ]
+  },
+  {
+    "q": "电伴热带怎么选功率",
+    "expect": [
+      "mat-heating-trace"
+    ]
+  },
+  {
+    "q": "自限温电热带会过热吗",
+    "expect": [
+      "mat-heating-trace"
+    ]
+  },
+  {
+    "q": "热缩管为什么加热就缩",
+    "expect": [
+      "mat-heat-shrink-tubing"
+    ]
+  },
+  {
+    "q": "PI膜耐温多少度",
+    "expect": [
+      "mat-pi-film"
+    ]
+  },
+  {
+    "q": "CMP抛光液和抛光垫作用区别",
+    "expect": [
+      "mat-cmp-slurry"
+    ]
+  },
+  {
+    "q": "CMP抛光液成分",
+    "expect": [
+      "mat-cmp-slurry"
+    ]
+  },
+  {
+    "q": "引线框架为什么用铜合金",
+    "expect": [
+      "mat-leadframe"
+    ]
+  },
+  {
+    "q": "纳滤膜和反渗透膜区别",
+    "expect": [
+      "mat-nanofiltration",
+      "mat-ro-membrane"
+    ]
+  },
+  {
+    "q": "MBR膜和传统二沉池区别",
+    "expect": [
+      "mat-mbr-membrane"
+    ]
+  },
+  {
+    "q": "3D打印金属粉末粒径怎么选",
+    "expect": [
+      "mat-am-metal-powder"
+    ]
+  },
+  {
+    "q": "高纯石墨灰分多少",
+    "expect": [
+      "mat-high-purity-graphite"
+    ]
+  },
+  {
+    "q": "金刚线为什么越做越细",
+    "expect": [
+      "mat-diamond-wire"
+    ]
+  },
+  {
+    "q": "金刚线切割硅片原理",
+    "expect": [
+      "mat-diamond-wire"
+    ]
+  },
+  {
+    "q": "离子交换膜为什么只过一种离子",
+    "expect": [
+      "mat-ion-exchange-membrane"
+    ]
+  },
+  {
+    "q": "三元催化器为什么能净化尾气",
+    "expect": [
+      "mat-three-way-catalyst"
+    ]
+  },
+  {
+    "q": "纳米晶带材为什么高频损耗低",
+    "expect": [
+      "mat-nanocrystalline"
+    ]
+  },
+  {
+    "q": "纳米晶和铁氧体磁芯区别",
+    "expect": [
+      "mat-nanocrystalline"
+    ]
+  },
+  {
+    "q": "间位芳纶为什么阻燃",
+    "expect": [
+      "mat-pmia"
+    ]
+  },
+  {
+    "q": "漆包线漆膜为什么容易击穿",
+    "expect": [
+      "mat-enamelled-wire"
+    ]
+  },
+  {
+    "q": "热障涂层为什么能降温",
+    "expect": [
+      "mat-tbc"
+    ]
+  },
+  {
+    "q": "碳刷为什么用石墨做",
+    "expect": [
+      "mat-carbon-brush"
+    ]
+  },
+  {
+    "q": "锂电铜箔为什么越薄越好",
+    "expect": [
+      "mat-li-cu-foil"
+    ]
+  },
+  {
+    "q": "光伏焊带为什么涂锡",
+    "expect": [
+      "mat-pv-ribbon"
+    ]
+  },
+  {
+    "q": "PVDF粘结剂为什么用NMP",
+    "expect": [
+      "mat-li-binder"
+    ]
+  },
+  {
+    "q": "锂电导电剂有哪几种",
+    "expect": [
+      "mat-li-conductive-agent"
+    ]
+  },
+  {
+    "q": "浸没式冷却液会导电吗",
+    "expect": [
+      "mat-immersion-coolant"
+    ]
+  },
+  {
+    "q": "低介电玻璃布为什么高速板要用",
+    "expect": [
+      "mat-low-dk-glass-cloth"
+    ]
+  },
+  {
+    "q": "封接玻璃为什么能封真空",
+    "expect": [
+      "mat-sealing-glass"
+    ]
+  },
+  {
+    "q": "CMP抛光垫为什么多孔",
+    "expect": [
+      "mat-cmp-pad"
+    ]
+  },
+  {
+    "q": "46系大圆柱电池壳为什么用钢带",
+    "expect": [
+      "mat-battery-shell-steel"
+    ]
+  },
+  {
+    "q": "阳极箔为什么要腐蚀扩面",
+    "expect": [
+      "mat-anode-foil"
+    ]
+  },
+  {
+    "q": "婚礼流程安排",
+    "expect": []
+  },
+  {
+    "q": "婚纱照选片技巧",
+    "expect": []
+  },
+  {
+    "q": "伴手礼送什么合适",
+    "expect": []
+  },
+  {
+    "q": "生日礼物男生推荐",
+    "expect": []
+  },
+  {
+    "q": "情人节送花几朵",
+    "expect": []
+  },
+  {
+    "q": "结婚证需要带什么",
+    "expect": []
+  },
+  {
+    "q": "搬家吉日怎么选",
+    "expect": []
+  },
+  {
+    "q": "装修预算怎么分配",
+    "expect": []
+  },
+  {
+    "q": "租房看房注意事项",
+    "expect": []
+  },
+  {
+    "q": "二手房税费怎么算",
+    "expect": []
+  },
+  {
+    "q": "房贷提前还款划算吗",
+    "expect": []
+  },
+  {
+    "q": "车贷需要哪些资料",
+    "expect": []
+  },
+  {
+    "q": "存款利率哪家高",
+    "expect": []
+  },
+  {
+    "q": "黄金首饰怎么保养",
+    "expect": []
+  },
+  {
+    "q": "珍珠真假怎么看",
+    "expect": []
+  },
+  {
+    "q": "奢侈品包怎么鉴别",
+    "expect": []
+  },
+  {
+    "q": "护肤品成分怎么看",
+    "expect": []
+  },
+  {
+    "q": "新手化妆步骤",
+    "expect": []
+  },
+  {
+    "q": "眼影配色技巧",
+    "expect": []
+  },
+  {
+    "q": "头发静电怎么办",
+    "expect": []
+  },
+  {
+    "q": "香水留香时间多久",
+    "expect": []
+  },
+  {
+    "q": "美甲多久要卸",
+    "expect": []
+  },
+  {
+    "q": "健身房私教怎么选",
+    "expect": []
+  },
+  {
+    "q": "瑜伽入门课程",
+    "expect": []
+  },
+  {
+    "q": "拔罐后多久洗澡",
+    "expect": []
+  },
+  {
+    "q": "体检前一天注意事项",
+    "expect": []
+  },
+  {
+    "q": "牙齿美白哪种好",
+    "expect": []
+  },
+  {
+    "q": "近视手术安全吗",
+    "expect": []
+  },
+  {
+    "q": "失眠怎么快速入睡",
+    "expect": []
+  }
+]

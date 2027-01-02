@@ -1,0 +1,2204 @@
+[
+  {
+    "term": "材料知识图鉴总览",
+    "cardId": "mat-overview",
+    "aliases": [
+      "总览",
+      "导读",
+      "使用说明"
+    ]
+  },
+  {
+    "term": "Q235 碳素结构钢",
+    "cardId": "mat-q235",
+    "aliases": [
+      "A3 钢",
+      "普通碳素钢",
+      "Q235"
+    ]
+  },
+  {
+    "term": "Q345 低合金高强度结构钢",
+    "cardId": "mat-q345",
+    "aliases": [
+      "16Mn",
+      "Q355",
+      "Q345"
+    ]
+  },
+  {
+    "term": "45 优质碳素结构钢",
+    "cardId": "mat-steel-45",
+    "aliases": [
+      "45号钢",
+      "45碳结钢",
+      "45钢",
+      "优质碳素结构钢",
+      "中碳钢",
+      "45"
+    ]
+  },
+  {
+    "term": "20 优质碳素结构钢",
+    "cardId": "mat-steel-20",
+    "aliases": [
+      "20 钢",
+      "20 号钢",
+      "优质碳素结构钢",
+      "20"
+    ]
+  },
+  {
+    "term": "40Cr 合金结构钢",
+    "cardId": "mat-40cr",
+    "aliases": [
+      "40 铬钢",
+      "铬钢",
+      "40Cr"
+    ]
+  },
+  {
+    "term": "20CrMnTi 渗碳齿轮钢",
+    "cardId": "mat-20crmnti",
+    "aliases": [
+      "渗碳齿轮钢",
+      "18CrMnTi",
+      "齿轮钢",
+      "20CrMnTi"
+    ]
+  },
+  {
+    "term": "42CrMo 高强度合金钢",
+    "cardId": "mat-42crmo",
+    "aliases": [
+      "42 铬钼",
+      "CrMo 钢",
+      "4140",
+      "42CrMo"
+    ]
+  },
+  {
+    "term": "65Mn 弹簧钢",
+    "cardId": "mat-65mn",
+    "aliases": [
+      "锰弹簧钢",
+      "65 锰钢",
+      "弹簧锰钢",
+      "65Mn"
+    ]
+  },
+  {
+    "term": "GCr15 高碳铬轴承钢",
+    "cardId": "mat-gcr15",
+    "aliases": [
+      "GCr15",
+      "100Cr6",
+      "高碳铬轴承钢"
+    ]
+  },
+  {
+    "term": "Cr12MoV 冷作模具钢",
+    "cardId": "mat-cr12mov",
+    "aliases": [
+      "冷作模具钢",
+      "高铬模具钢",
+      "D2",
+      "Cr12MoV"
+    ]
+  },
+  {
+    "term": "H13 热作模具钢",
+    "cardId": "mat-h13",
+    "aliases": [
+      "4Cr5MoSiV1",
+      "H13",
+      "H13热作模具钢"
+    ]
+  },
+  {
+    "term": "Y15 易切削钢",
+    "cardId": "mat-y15",
+    "aliases": [
+      "易切削钢",
+      "Y15",
+      "硫易切削钢"
+    ]
+  },
+  {
+    "term": "304 奥氏体不锈钢",
+    "cardId": "mat-304",
+    "aliases": [
+      "18-8 不锈钢",
+      "06Cr19Ni10",
+      "S30408",
+      "304"
+    ]
+  },
+  {
+    "term": "316L 奥氏体不锈钢",
+    "cardId": "mat-316l",
+    "aliases": [
+      "022Cr17Ni12Mo2",
+      "超低碳 316",
+      "316L"
+    ]
+  },
+  {
+    "term": "430 铁素体不锈钢",
+    "cardId": "mat-430",
+    "aliases": [
+      "10Cr17",
+      "不锈铁",
+      "400 系不锈钢",
+      "430"
+    ]
+  },
+  {
+    "term": "420 马氏体不锈钢",
+    "cardId": "mat-420",
+    "aliases": [
+      "20Cr13",
+      "刀具不锈钢",
+      "420"
+    ]
+  },
+  {
+    "term": "17-4PH 沉淀硬化不锈钢",
+    "cardId": "mat-17-4ph",
+    "aliases": [
+      "沉淀硬化不锈钢",
+      "0Cr17Ni4Cu4Nb",
+      "630",
+      "PH17-4",
+      "17-4PH"
+    ]
+  },
+  {
+    "term": "2205 双相不锈钢",
+    "cardId": "mat-2205",
+    "aliases": [
+      "双相不锈钢",
+      "S31803",
+      "S32205",
+      "Duplex 2205",
+      "2205"
+    ]
+  },
+  {
+    "term": "310S 耐热不锈钢",
+    "cardId": "mat-310s",
+    "aliases": [
+      "06Cr25Ni20",
+      "310 耐热钢",
+      "25-20 钢",
+      "310S"
+    ]
+  },
+  {
+    "term": "HT250 灰铸铁",
+    "cardId": "mat-ht250",
+    "aliases": [
+      "灰铸铁",
+      "灰铁",
+      "HT250"
+    ]
+  },
+  {
+    "term": "QT450-10 球墨铸铁",
+    "cardId": "mat-qt450-10",
+    "aliases": [
+      "球铁",
+      "球墨铸铁",
+      "QT450-10"
+    ]
+  },
+  {
+    "term": "RuT450 蠕墨铸铁",
+    "cardId": "mat-rut450",
+    "aliases": [
+      "蠕铁",
+      "蠕墨铸铁",
+      "RuT450"
+    ]
+  },
+  {
+    "term": "ZG270-500 铸钢",
+    "cardId": "mat-zg270-500",
+    "aliases": [
+      "ZG270-500",
+      "ZG270-500铸钢",
+      "一般工程用铸造碳钢",
+      "铸造碳钢"
+    ]
+  },
+  {
+    "term": "高铬铸铁",
+    "cardId": "mat-high-chrome-iron",
+    "aliases": [
+      "抗磨白口铸铁",
+      "高铬耐磨铸铁",
+      "KmTBCr15",
+      "26 系列"
+    ]
+  },
+  {
+    "term": "1050 工业纯铝",
+    "cardId": "mat-al-1050",
+    "aliases": [
+      "工业纯铝",
+      "1050",
+      "1050工业纯铝"
+    ]
+  },
+  {
+    "term": "3003 防锈铝",
+    "cardId": "mat-al-3003",
+    "aliases": [
+      "防锈铝",
+      "3003",
+      "LF21"
+    ]
+  },
+  {
+    "term": "5052 防锈铝",
+    "cardId": "mat-al-5052",
+    "aliases": [
+      "5052",
+      "5052防锈铝",
+      "Al-Mg系"
+    ]
+  },
+  {
+    "term": "5083 铝镁合金",
+    "cardId": "mat-al-5083",
+    "aliases": [
+      "高镁防锈铝",
+      "5083",
+      "船用铝"
+    ]
+  },
+  {
+    "term": "6061 变形铝合金",
+    "cardId": "mat-al-6061",
+    "aliases": [
+      "6061",
+      "6xxx 系",
+      "锻铝",
+      "6061-T6"
+    ]
+  },
+  {
+    "term": "6063 挤压铝合金",
+    "cardId": "mat-al-6063",
+    "aliases": [
+      "挤压铝",
+      "6063",
+      "建筑型材铝",
+      "6063-T5"
+    ]
+  },
+  {
+    "term": "6082 变形铝合金",
+    "cardId": "mat-al-6082",
+    "aliases": [
+      "6082",
+      "欧标结构铝",
+      "6082-T6"
+    ]
+  },
+  {
+    "term": "2024 硬铝",
+    "cardId": "mat-al-2024",
+    "aliases": [
+      "硬铝",
+      "2024",
+      "LY12",
+      "2024-T3"
+    ]
+  },
+  {
+    "term": "7075 超硬铝",
+    "cardId": "mat-al-7075",
+    "aliases": [
+      "超硬铝",
+      "7075",
+      "7075-T6",
+      "T73",
+      "航空铝"
+    ]
+  },
+  {
+    "term": "ADC12 压铸铝合金",
+    "cardId": "mat-adc12",
+    "aliases": [
+      "压铸铝",
+      "ADC12",
+      "YL113"
+    ]
+  },
+  {
+    "term": "A356 铸造铝合金",
+    "cardId": "mat-a356",
+    "aliases": [
+      "铸造铝硅合金",
+      "A356",
+      "ZL101A"
+    ]
+  },
+  {
+    "term": "ZL102 铸造铝合金",
+    "cardId": "mat-zl102",
+    "aliases": [
+      "ZAlSi12",
+      "Al-Si12",
+      "102 号铸造铝",
+      "ZL102"
+    ]
+  },
+  {
+    "term": "ZL104 铸造铝合金",
+    "cardId": "mat-zl104",
+    "aliases": [
+      "铸铝 104",
+      "ZL104",
+      "ZL104铸造铝合金"
+    ]
+  },
+  {
+    "term": "T2 紫铜",
+    "cardId": "mat-t2-copper",
+    "aliases": [
+      "紫铜",
+      "纯铜",
+      "红铜",
+      "T2"
+    ]
+  },
+  {
+    "term": "H62 黄铜",
+    "cardId": "mat-h62",
+    "aliases": [
+      "H62",
+      "62 黄铜",
+      "铜锌合金",
+      "双相黄铜"
+    ]
+  },
+  {
+    "term": "H59 黄铜",
+    "cardId": "mat-h59",
+    "aliases": [
+      "H59",
+      "H59黄铜",
+      "普通黄铜"
+    ]
+  },
+  {
+    "term": "QSn6.5-0.1 锡青铜",
+    "cardId": "mat-qsn6-5-0-1",
+    "aliases": [
+      "锡磷青铜",
+      "磷青铜",
+      "QSn6.5-0.1"
+    ]
+  },
+  {
+    "term": "QBe2 铍青铜",
+    "cardId": "mat-qbe2",
+    "aliases": [
+      "铍青铜",
+      "铍铜",
+      "QBe2"
+    ]
+  },
+  {
+    "term": "TA2 工业纯钛",
+    "cardId": "mat-ta2",
+    "aliases": [
+      "工业纯钛",
+      "TA2",
+      "Gr2"
+    ]
+  },
+  {
+    "term": "TC4 钛合金",
+    "cardId": "mat-tc4",
+    "aliases": [
+      "TC4",
+      "Ti-6Al-4V",
+      "Gr5",
+      "TC4钛合金"
+    ]
+  },
+  {
+    "term": "AZ91D 镁合金",
+    "cardId": "mat-az91d",
+    "aliases": [
+      "AZ91D",
+      "AZ91",
+      "压铸镁合金"
+    ]
+  },
+  {
+    "term": "ZAMAK 3 压铸锌合金",
+    "cardId": "mat-zamak3",
+    "aliases": [
+      "ZAMAK 3",
+      "ZAMAK3压铸锌合金",
+      "压铸锌合金",
+      "Zn-4Al-0.05Mg"
+    ]
+  },
+  {
+    "term": "60Si2Mn 弹簧钢",
+    "cardId": "mat-60si2mn",
+    "aliases": [
+      "60 硅 2 锰",
+      "硅锰弹簧钢",
+      "60Si2Mn"
+    ]
+  },
+  {
+    "term": "50CrVA 弹簧钢",
+    "cardId": "mat-50crva",
+    "aliases": [
+      "50 铬钒",
+      "铬钒弹簧钢",
+      "50CrVA"
+    ]
+  },
+  {
+    "term": "T10 碳素工具钢",
+    "cardId": "mat-t10",
+    "aliases": [
+      "碳十",
+      "T10A",
+      "碳素工具钢 10",
+      "T10"
+    ]
+  },
+  {
+    "term": "M2 高速钢",
+    "cardId": "mat-m2-hss",
+    "aliases": [
+      "W6Mo5Cr4V2",
+      "6542",
+      "M-2",
+      "M2"
+    ]
+  },
+  {
+    "term": "粉末冶金高速钢",
+    "cardId": "mat-pm-hss",
+    "aliases": [
+      "PM 高速钢",
+      "粉末高速钢",
+      "粉末冶金 HSS"
+    ]
+  },
+  {
+    "term": "9SiCr 量具刃具钢",
+    "cardId": "mat-9sicr",
+    "aliases": [
+      "9 硅铬",
+      "九硅铬",
+      "9SiCr"
+    ]
+  },
+  {
+    "term": "Q390 低合金高强度结构钢",
+    "cardId": "mat-q390",
+    "aliases": [
+      "390 兆帕级高强钢",
+      "低合金高强度结构钢",
+      "Q390"
+    ]
+  },
+  {
+    "term": "Q460 低合金高强度结构钢",
+    "cardId": "mat-q460",
+    "aliases": [
+      "460 兆帕级高强钢",
+      "低合金高强度结构钢",
+      "Q460"
+    ]
+  },
+  {
+    "term": "38CrMoAl 渗氮钢",
+    "cardId": "mat-38crmoal",
+    "aliases": [
+      "38 铬钼铝",
+      "氮化钢",
+      "渗氮钢",
+      "38CrMoAl"
+    ]
+  },
+  {
+    "term": "440C 马氏体不锈钢",
+    "cardId": "mat-440c",
+    "aliases": [
+      "440-C",
+      "AISI 440C",
+      "440C"
+    ]
+  },
+  {
+    "term": "904L 超级奥氏体不锈钢",
+    "cardId": "mat-904l",
+    "aliases": [
+      "00Cr20Ni25Mo4.5Cu",
+      "超级奥氏体钢 904L",
+      "904L"
+    ]
+  },
+  {
+    "term": "2507 超级双相不锈钢",
+    "cardId": "mat-2507",
+    "aliases": [
+      "SAF 2507",
+      "超级双相钢 SDSS",
+      "2507"
+    ]
+  },
+  {
+    "term": "321 奥氏体不锈钢",
+    "cardId": "mat-321",
+    "aliases": [
+      "06Cr18Ni11Ti",
+      "钛稳定化 304",
+      "321"
+    ]
+  },
+  {
+    "term": "15-5PH 沉淀硬化不锈钢",
+    "cardId": "mat-15-5ph",
+    "aliases": [
+      "XM-12",
+      "15-5 沉淀硬化不锈钢",
+      "15-5PH"
+    ]
+  },
+  {
+    "term": "QAl9-4 铝青铜",
+    "cardId": "mat-qal9-4",
+    "aliases": [
+      "铝青铜 9-4",
+      "铁铝青铜",
+      "QAl9-4"
+    ]
+  },
+  {
+    "term": "HSn62-1 锡黄铜",
+    "cardId": "mat-hsn62-1",
+    "aliases": [
+      "海军黄铜",
+      "锡黄铜 62-1",
+      "HSn62-1"
+    ]
+  },
+  {
+    "term": "B10 白铜",
+    "cardId": "mat-b10",
+    "aliases": [
+      "白铜 BFe10-1-1",
+      "铜镍 90",
+      "10 管",
+      "B10"
+    ]
+  },
+  {
+    "term": "铬锆铜",
+    "cardId": "mat-crzr-copper",
+    "aliases": [
+      "铬锆铜 C18150",
+      "铬青铜",
+      "C18150"
+    ]
+  },
+  {
+    "term": "钨铜合金",
+    "cardId": "mat-tungsten-copper",
+    "aliases": [
+      "钨铜触头",
+      "W-Cu 假合金",
+      "W-Cu",
+      "钨铜合金"
+    ]
+  },
+  {
+    "term": "钨电极",
+    "cardId": "mat-tungsten-electrode",
+    "aliases": [
+      "氩弧焊钨极",
+      "TIG 钨针",
+      "钨棒"
+    ]
+  },
+  {
+    "term": "TC11 钛合金",
+    "cardId": "mat-tc11",
+    "aliases": [
+      "Ti-6.5Al-3.5Mo-1.5Zr-0.3Si",
+      "热强钛合金",
+      "TC11"
+    ]
+  },
+  {
+    "term": "TA15 钛合金",
+    "cardId": "mat-ta15",
+    "aliases": [
+      "Ti-6.5Al-2Zr-1Mo-1V",
+      "近 α 钛合金",
+      "TA15"
+    ]
+  },
+  {
+    "term": "GH4169 高温合金",
+    "cardId": "mat-gh4169",
+    "aliases": [
+      "镍基高温合金 718 型",
+      "GH169",
+      "GH4169"
+    ]
+  },
+  {
+    "term": "4J36 因瓦合金",
+    "cardId": "mat-4j36",
+    "aliases": [
+      "因瓦合金",
+      "Invar",
+      "低膨胀合金 4J36",
+      "4J36"
+    ]
+  },
+  {
+    "term": "3J53 恒弹性合金",
+    "cardId": "mat-3j53",
+    "aliases": [
+      "恒弹性合金",
+      "3J53 弹性合金",
+      "Ni-SpanC",
+      "3J53"
+    ]
+  },
+  {
+    "term": "4J29 可伐合金",
+    "cardId": "mat-4j29",
+    "aliases": [
+      "可伐合金",
+      "Kovar",
+      "铁镍钴玻封合金",
+      "4J29"
+    ]
+  },
+  {
+    "term": "YG8 硬质合金",
+    "cardId": "mat-yg8",
+    "aliases": [
+      "钨钴合金 8",
+      "硬质合金 YG8",
+      "YG8"
+    ]
+  },
+  {
+    "term": "硅钢片",
+    "cardId": "mat-silicon-steel",
+    "aliases": [
+      "电工钢",
+      "矽钢片",
+      "取向",
+      "无取向硅钢"
+    ]
+  },
+  {
+    "term": "坡莫合金",
+    "cardId": "mat-permalloy",
+    "aliases": [
+      "1J79",
+      "铁镍软磁合金",
+      "高磁导合金"
+    ]
+  },
+  {
+    "term": "铝镍钴永磁",
+    "cardId": "mat-alnico",
+    "aliases": [
+      "铝镍钴磁钢",
+      "AlNiCo 磁体",
+      "铝镍钴",
+      "Alnico"
+    ]
+  },
+  {
+    "term": "钐钴永磁",
+    "cardId": "mat-smco",
+    "aliases": [
+      "钐钴磁体",
+      "SmCo 永磁",
+      "钐钴",
+      "SmCo"
+    ]
+  },
+  {
+    "term": "钕铁硼永磁",
+    "cardId": "mat-ndfeb",
+    "aliases": [
+      "钕磁铁",
+      "强磁",
+      "NdFeB 磁体"
+    ]
+  },
+  {
+    "term": "DP590 双相钢汽车板",
+    "cardId": "mat-dp590",
+    "aliases": [
+      "双相钢 590",
+      "DP 钢 590",
+      "DP590"
+    ]
+  },
+  {
+    "term": "22MnB5 热成形钢",
+    "cardId": "mat-22mnb5",
+    "aliases": [
+      "热成形硼钢",
+      "PHS 1500",
+      "22MnB5"
+    ]
+  },
+  {
+    "term": "Mn13 高锰钢",
+    "cardId": "mat-mn13",
+    "aliases": [
+      "高锰钢",
+      "哈德菲尔德钢",
+      "Hadfield",
+      "Mn13"
+    ]
+  },
+  {
+    "term": "09CuPCrNi 耐候钢",
+    "cardId": "mat-09cupcrni",
+    "aliases": [
+      "耐候钢",
+      "考顿钢",
+      "锈红色钢板",
+      "09CuPCrNi"
+    ]
+  },
+  {
+    "term": "09MnNiDR 低温钢",
+    "cardId": "mat-09mnnidr",
+    "aliases": [
+      "低温容器钢 09MnNiDR",
+      "09MnNiDR低温钢",
+      "09MnNiDR"
+    ]
+  },
+  {
+    "term": "Q345R 容器钢",
+    "cardId": "mat-q345r",
+    "aliases": [
+      "16MnR",
+      "容器钢 Q345R",
+      "Q345R"
+    ]
+  },
+  {
+    "term": "X70 管线钢",
+    "cardId": "mat-x70",
+    "aliases": [
+      "管线钢 X70",
+      "L485",
+      "X70"
+    ]
+  },
+  {
+    "term": "CrWMn 冷作模具钢",
+    "cardId": "mat-crwmn",
+    "aliases": [
+      "铬钨锰钢",
+      "低变形工具钢",
+      "CrWMn"
+    ]
+  },
+  {
+    "term": "5CrNiMo 热作模具钢",
+    "cardId": "mat-5crnimo",
+    "aliases": [
+      "五铬镍钼",
+      "锤锻模钢",
+      "5CrNiMo"
+    ]
+  },
+  {
+    "term": "DC53 冷作模具钢",
+    "cardId": "mat-dc53",
+    "aliases": [
+      "DC53",
+      "Cr8Mo2SiV",
+      "DC53冷作模具钢"
+    ]
+  },
+  {
+    "term": "S136 不锈模具钢",
+    "cardId": "mat-s136",
+    "aliases": [
+      "S136",
+      "4Cr13 类不锈模具钢",
+      "4Cr13",
+      "S136不锈模具钢"
+    ]
+  },
+  {
+    "term": "301 弹簧不锈钢",
+    "cardId": "mat-301",
+    "aliases": [
+      "1Cr17Ni7",
+      "301 不锈弹簧钢",
+      "301"
+    ]
+  },
+  {
+    "term": "300M 超高强度钢",
+    "cardId": "mat-300m",
+    "aliases": [
+      "4340M",
+      "起落架钢",
+      "300M超高强度钢",
+      "300M"
+    ]
+  },
+  {
+    "term": "18Ni 马氏体时效钢",
+    "cardId": "mat-18ni",
+    "aliases": [
+      "马氏体时效钢",
+      "18Ni-300",
+      "18Ni"
+    ]
+  },
+  {
+    "term": "439 铁素体不锈钢",
+    "cardId": "mat-439",
+    "aliases": [
+      "钛稳定化铁素体不锈钢",
+      "排气系统不锈钢",
+      "439"
+    ]
+  },
+  {
+    "term": "60Si2CrVA 弹簧钢",
+    "cardId": "mat-60si2crva",
+    "aliases": [
+      "硅铬钒弹簧钢",
+      "悬架弹簧钢",
+      "60Si2CrVA"
+    ]
+  },
+  {
+    "term": "20Cr 渗碳钢",
+    "cardId": "mat-20cr",
+    "aliases": [
+      "20 铬钢",
+      "铬渗碳钢",
+      "20Cr"
+    ]
+  },
+  {
+    "term": "P20 塑料模具钢",
+    "cardId": "mat-p20",
+    "aliases": [
+      "3Cr2Mo",
+      "预硬塑料模具钢",
+      "1.2311",
+      "P20"
+    ]
+  },
+  {
+    "term": "M42 超硬高速钢",
+    "cardId": "mat-m42",
+    "aliases": [
+      "W2Mo9Cr4VCo8",
+      "钴高速钢",
+      "1.3247",
+      "M42"
+    ]
+  },
+  {
+    "term": "YT15 钨钛钴硬质合金",
+    "cardId": "mat-yt15",
+    "aliases": [
+      "钨钛钴硬质合金",
+      "YT 类硬质合金",
+      "YT15"
+    ]
+  },
+  {
+    "term": "410 马氏体不锈钢",
+    "cardId": "mat-410",
+    "aliases": [
+      "12Cr13",
+      "S41008",
+      "铬 13 型不锈钢",
+      "410"
+    ]
+  },
+  {
+    "term": "H68 弹壳黄铜",
+    "cardId": "mat-h68",
+    "aliases": [
+      "68 黄铜",
+      "弹壳黄铜",
+      "C2680",
+      "H68"
+    ]
+  },
+  {
+    "term": "B30 白铜",
+    "cardId": "mat-b30",
+    "aliases": [
+      "30 白铜",
+      "铜镍合金",
+      "C71500",
+      "B30"
+    ]
+  },
+  {
+    "term": "NM400 耐磨钢板",
+    "cardId": "mat-nm400",
+    "aliases": [
+      "NM 耐磨板",
+      "耐磨钢板",
+      "400 级耐磨钢",
+      "NM400"
+    ]
+  },
+  {
+    "term": "堆焊耐磨复合钢板",
+    "cardId": "mat-hardfacing-plate",
+    "aliases": [
+      "堆焊耐磨板",
+      "耐磨复合板",
+      "双金属耐磨板"
+    ]
+  },
+  {
+    "term": "蒙乃尔 400",
+    "cardId": "mat-monel-400",
+    "aliases": [
+      "Monel 400",
+      "N04400",
+      "镍铜合金 400",
+      "蒙乃尔 400"
+    ]
+  },
+  {
+    "term": "哈氏合金 C-276",
+    "cardId": "mat-hastelloy-c276",
+    "aliases": [
+      "Hastelloy C-276",
+      "N10276",
+      "C-276 耐蚀合金"
+    ]
+  },
+  {
+    "term": "Q245R 容器钢",
+    "cardId": "mat-q245r",
+    "aliases": [
+      "20R",
+      "20g",
+      "容器碳素钢",
+      "Q245R 容器板",
+      "Q245R"
+    ]
+  },
+  {
+    "term": "35CrMo 合金结构钢",
+    "cardId": "mat-35crmo",
+    "aliases": [
+      "铬钼调质钢",
+      "35 铬钼",
+      "SCM435",
+      "35CrMo"
+    ]
+  },
+  {
+    "term": "40CrNiMoA 合金结构钢",
+    "cardId": "mat-40crnimoa",
+    "aliases": [
+      "铬镍钼调质钢",
+      "40 铬镍钼",
+      "4340",
+      "40CrNiMoA"
+    ]
+  },
+  {
+    "term": "15CrMo 耐热钢",
+    "cardId": "mat-15crmo",
+    "aliases": [
+      "铬钼钢",
+      "1Cr-0.5Mo",
+      "P11",
+      "T12",
+      "15CrMo"
+    ]
+  },
+  {
+    "term": "12Cr1MoV 高压锅炉管钢",
+    "cardId": "mat-12cr1mov",
+    "aliases": [
+      "铬钼钒钢",
+      "12 铬 1 钼钒",
+      "P12",
+      "12Cr1MoV"
+    ]
+  },
+  {
+    "term": "201 奥氏体不锈钢",
+    "cardId": "mat-201",
+    "aliases": [
+      "节镍不锈钢",
+      "200 系不锈钢",
+      "Cr-Mn-Ni-N 系",
+      "201"
+    ]
+  },
+  {
+    "term": "304L 低碳奥氏体不锈钢",
+    "cardId": "mat-304l",
+    "aliases": [
+      "超低碳 304",
+      "304L 不锈钢",
+      "022Cr19Ni10",
+      "304L"
+    ]
+  },
+  {
+    "term": "3Cr13 马氏体不锈钢",
+    "cardId": "mat-3cr13",
+    "aliases": [
+      "3 铬 13",
+      "30Cr13",
+      "不锈刀剪钢",
+      "3Cr13"
+    ]
+  },
+  {
+    "term": "A380 压铸铝合金",
+    "cardId": "mat-a380",
+    "aliases": [
+      "A380.1",
+      "YL113",
+      "383",
+      "A380压铸铝合金",
+      "A380"
+    ]
+  },
+  {
+    "term": "3004 铝合金",
+    "cardId": "mat-al-3004",
+    "aliases": [
+      "罐体铝",
+      "铝锰镁合金",
+      "3004 罐料",
+      "3004"
+    ]
+  },
+  {
+    "term": "AlSi10Mg 增材制造铝合金",
+    "cardId": "mat-alsi10mg",
+    "aliases": [
+      "打印铝粉",
+      "SLM 铝合金",
+      "近共晶铝硅镁",
+      "AlSi10Mg"
+    ]
+  },
+  {
+    "term": "8011 铝箔",
+    "cardId": "mat-al-8011",
+    "aliases": [
+      "家用铝箔",
+      "通用铝箔",
+      "8 系箔材",
+      "8011"
+    ]
+  },
+  {
+    "term": "HPb59-1 铅黄铜",
+    "cardId": "mat-hpb59-1",
+    "aliases": [
+      "易切削黄铜",
+      "铅黄铜",
+      "C3604",
+      "HPb59-1"
+    ]
+  },
+  {
+    "term": "BZn15-20 锌白铜",
+    "cardId": "mat-bzn15-20",
+    "aliases": [
+      "德银",
+      "洋白铜",
+      "镍银",
+      "白铜带",
+      "BZn15-20"
+    ]
+  },
+  {
+    "term": "QSi3-1 硅青铜",
+    "cardId": "mat-qsi3-1",
+    "aliases": [
+      "硅锰青铜",
+      "3-1 硅青铜",
+      "无磁弹簧铜",
+      "QSi3-1"
+    ]
+  },
+  {
+    "term": "ZCuSn10P1 铸造锡青铜",
+    "cardId": "mat-zcusn10p1",
+    "aliases": [
+      "10-1 锡青铜",
+      "铸造磷锡青铜",
+      "ZQSn10-1",
+      "ZCuSn10P1"
+    ]
+  },
+  {
+    "term": "TP2 磷脱氧铜",
+    "cardId": "mat-tp2",
+    "aliases": [
+      "磷脱氧铜",
+      "焊接紫铜",
+      "C12200",
+      "TP2"
+    ]
+  },
+  {
+    "term": "TU1 无氧铜",
+    "cardId": "mat-tu1",
+    "aliases": [
+      "无氧铜",
+      "OFC",
+      "OFHC",
+      "TU1"
+    ]
+  },
+  {
+    "term": "电解铜箔",
+    "cardId": "mat-cu-foil",
+    "aliases": [
+      "电子铜箔",
+      "ED 铜箔",
+      "电解铜箔"
+    ]
+  },
+  {
+    "term": "铜包铝线",
+    "cardId": "mat-cca-wire",
+    "aliases": [
+      "CCA 线",
+      "铜铝复合线",
+      "包铜铝线"
+    ]
+  },
+  {
+    "term": "C19400 铁青铜",
+    "cardId": "mat-c194",
+    "aliases": [
+      "铁青铜",
+      "引线框架铜",
+      "C194 铜",
+      "C19400"
+    ]
+  },
+  {
+    "term": "AZ31 变形镁合金",
+    "cardId": "mat-az31",
+    "aliases": [
+      "镁板",
+      "变形镁",
+      "AZ31B",
+      "AZ31"
+    ]
+  },
+  {
+    "term": "ZAMAK 5 压铸锌合金",
+    "cardId": "mat-zamak5",
+    "aliases": [
+      "5 号锌合金",
+      "ZnAl4Cu1",
+      "锌合金 5 号",
+      "ZAMAK 5"
+    ]
+  },
+  {
+    "term": "N6 纯镍",
+    "cardId": "mat-n6",
+    "aliases": [
+      "工业纯镍",
+      "电解镍板",
+      "Ni200",
+      "N6"
+    ]
+  },
+  {
+    "term": "铅锑合金",
+    "cardId": "mat-pb-sb-alloy",
+    "aliases": [
+      "板栅合金",
+      "硬铅",
+      "锑铅"
+    ]
+  },
+  {
+    "term": "锡基巴氏合金",
+    "cardId": "mat-babbitt",
+    "aliases": [
+      "巴氏合金",
+      "轴承合金",
+      "ZSnSb11Cu6"
+    ]
+  },
+  {
+    "term": "QT600-3 球墨铸铁",
+    "cardId": "mat-qt600-3",
+    "aliases": [
+      "高强球铁",
+      "600 级球墨铸铁",
+      "GGG60",
+      "EN-GJS-600-3",
+      "QT600-3"
+    ]
+  },
+  {
+    "term": "KTH350-10 可锻铸铁",
+    "cardId": "mat-kth350-10",
+    "aliases": [
+      "马铁",
+      "玛钢",
+      "黑心可锻铸铁",
+      "KTH350-10"
+    ]
+  },
+  {
+    "term": "U71Mn 钢轨钢",
+    "cardId": "mat-u71mn",
+    "aliases": [
+      "钢轨钢",
+      "U71Mn 钢轨",
+      "高碳轨钢",
+      "U71Mn"
+    ]
+  },
+  {
+    "term": "DC01 冷轧碳素钢板",
+    "cardId": "mat-dc01",
+    "aliases": [
+      "冷轧板",
+      "DC01 冷板",
+      "SPCC",
+      "DC01"
+    ]
+  },
+  {
+    "term": "SPHC 热轧碳素钢板",
+    "cardId": "mat-sphc",
+    "aliases": [
+      "热轧板",
+      "SPHC 热轧卷",
+      "热轧碳素钢带",
+      "SPHC"
+    ]
+  },
+  {
+    "term": "08 深冲碳素钢",
+    "cardId": "mat-steel-08",
+    "aliases": [
+      "08 钢",
+      "08Al 深冲钢",
+      "08F 沸腾钢版",
+      "08"
+    ]
+  },
+  {
+    "term": "Q420 低合金高强度结构钢",
+    "cardId": "mat-q420",
+    "aliases": [
+      "高强低合金钢",
+      "Q420B",
+      "420 级高强钢",
+      "Q420"
+    ]
+  },
+  {
+    "term": "Q690 高强结构钢",
+    "cardId": "mat-q690",
+    "aliases": [
+      "690 级工程机械钢",
+      "S690",
+      "Q690"
+    ]
+  },
+  {
+    "term": "30CrMnSiA 合金结构钢",
+    "cardId": "mat-30crmnsia",
+    "aliases": [
+      "30 铬锰硅",
+      "航空调质钢",
+      "30CrMnSiA 高级优质钢",
+      "30CrMnSiA"
+    ]
+  },
+  {
+    "term": "CRB550 冷轧带肋钢筋",
+    "cardId": "mat-crb550",
+    "aliases": [
+      "冷轧带肋钢筋",
+      "CRB550",
+      "月牙肋冷轧筋"
+    ]
+  },
+  {
+    "term": "冷镦钢",
+    "cardId": "mat-coldheading",
+    "aliases": [
+      "冷顶锻钢",
+      "ML 系线材",
+      "紧固件线材"
+    ]
+  },
+  {
+    "term": "球墨铸铁管",
+    "cardId": "mat-di-pipe",
+    "aliases": [
+      "球铁管",
+      "离心球墨铸铁管",
+      "DIP 管"
+    ]
+  },
+  {
+    "term": "ADI 等温淬火球墨铸铁",
+    "cardId": "mat-adi",
+    "aliases": [
+      "奥贝球铁",
+      "等温淬火球铁",
+      "ADI 球铁",
+      "ADI"
+    ]
+  },
+  {
+    "term": "单晶高温合金",
+    "cardId": "mat-single-crystal-superalloy",
+    "aliases": [
+      "单晶叶片合金",
+      "单晶镍基合金",
+      "SC 超合金"
+    ]
+  },
+  {
+    "term": "镍铬电热合金",
+    "cardId": "mat-nicr8020",
+    "aliases": [
+      "电热丝",
+      "Cr20Ni80",
+      "镍铬丝"
+    ]
+  },
+  {
+    "term": "磁粉芯",
+    "cardId": "mat-fesial-core",
+    "aliases": [
+      "铁粉芯",
+      "合金粉芯",
+      "压粉磁芯"
+    ]
+  },
+  {
+    "term": "粘结钕铁硼",
+    "cardId": "mat-bonded-ndfeb",
+    "aliases": [
+      "黏结钕铁硼",
+      "注射磁体",
+      "压延磁体"
+    ]
+  },
+  {
+    "term": "热双金属",
+    "cardId": "mat-thermostat-bimetal",
+    "aliases": [
+      "双金属片",
+      "热敏双金属",
+      "5J 系复合材料"
+    ]
+  },
+  {
+    "term": "5754 铝合金",
+    "cardId": "mat-al-5754",
+    "aliases": [
+      "AlMg3",
+      "欧洲系铝镁板",
+      "5754 汽车铝板",
+      "5754"
+    ]
+  },
+  {
+    "term": "55CrSi 气门弹簧钢",
+    "cardId": "mat-55sicr",
+    "aliases": [
+      "55CrSi",
+      "铬硅弹簧钢",
+      "气门簧钢"
+    ]
+  },
+  {
+    "term": "QT500-7 球墨铸铁",
+    "cardId": "mat-qt500-7",
+    "aliases": [
+      "球铁 500",
+      "QT500",
+      "ductile iron",
+      "QT500-7"
+    ]
+  },
+  {
+    "term": "18Cr2Ni4WA 重载渗碳钢",
+    "cardId": "mat-18cr2ni4wa",
+    "aliases": [
+      "18Cr2Ni4WA",
+      "18铬2镍4钨",
+      "重载齿轮钢"
+    ]
+  },
+  {
+    "term": "HT300 灰铸铁",
+    "cardId": "mat-ht300",
+    "aliases": [
+      "HT300",
+      "灰铁 300",
+      "孕育铸铁"
+    ]
+  },
+  {
+    "term": "镍奥氏体铸铁",
+    "cardId": "mat-ni-resist",
+    "aliases": [
+      "Ni-Resist",
+      "镍铸铁",
+      "奥氏体铸铁"
+    ]
+  },
+  {
+    "term": "HAl77-2 铝黄铜",
+    "cardId": "mat-hal77-2",
+    "aliases": [
+      "HAl77-2",
+      "铝黄铜",
+      "HAl77-2铝黄铜"
+    ]
+  },
+  {
+    "term": "铸造锰黄铜",
+    "cardId": "mat-zcuzn38mn2p1",
+    "aliases": [
+      "锰黄铜",
+      "ZCuZn38Mn2Pb1",
+      "铸造黄铜"
+    ]
+  },
+  {
+    "term": "2014 锻铝合金",
+    "cardId": "mat-al-2014",
+    "aliases": [
+      "2014",
+      "锻铝 2014",
+      "2014-T6"
+    ]
+  },
+  {
+    "term": "2219 铝合金",
+    "cardId": "mat-al-2219",
+    "aliases": [
+      "2219",
+      "航天铝",
+      "2219-T87"
+    ]
+  },
+  {
+    "term": "Ni-Cr-Fe 600 耐蚀合金",
+    "cardId": "mat-inconel-600",
+    "aliases": [
+      "600 合金",
+      "N06600",
+      "镍铬铁合金",
+      "Ni-Cr-Fe 600"
+    ]
+  },
+  {
+    "term": "GH2132 铁基高温合金",
+    "cardId": "mat-gh2132",
+    "aliases": [
+      "GH2132",
+      "铁基高温合金",
+      "A-286"
+    ]
+  },
+  {
+    "term": "司太立钴基耐磨合金",
+    "cardId": "mat-stellite",
+    "aliases": [
+      "司太立",
+      "Stellite",
+      "钴铬钨合金"
+    ]
+  },
+  {
+    "term": "YG6 硬质合金",
+    "cardId": "mat-yg6",
+    "aliases": [
+      "YG6",
+      "钨钴 6",
+      "硬质合金 YG6"
+    ]
+  },
+  {
+    "term": "YW1 通用硬质合金",
+    "cardId": "mat-yw1",
+    "aliases": [
+      "YW1",
+      "通用合金",
+      "万能硬质合金"
+    ]
+  },
+  {
+    "term": "GT35 钢结硬质合金",
+    "cardId": "mat-gt35",
+    "aliases": [
+      "GT35",
+      "钢结合金",
+      "钢结硬质合金"
+    ]
+  },
+  {
+    "term": "G20CrNi2Mo 渗碳轴承钢",
+    "cardId": "mat-g20crni2mo",
+    "aliases": [
+      "G20CrNi2Mo",
+      "渗碳轴承钢",
+      "G20CrNi2MoA"
+    ]
+  },
+  {
+    "term": "热镀锌板（GI）",
+    "cardId": "mat-galvanized-steel",
+    "aliases": [
+      "GI",
+      "镀锌板",
+      "热浸镀锌钢板"
+    ]
+  },
+  {
+    "term": "WE43 耐热镁合金",
+    "cardId": "mat-we43",
+    "aliases": [
+      "WE43",
+      "钇镁合金",
+      "稀土镁 WE43"
+    ]
+  },
+  {
+    "term": "254SMO 级 6Mo 超级奥氏体不锈钢",
+    "cardId": "mat-smo254",
+    "aliases": [
+      "6Mo 钢",
+      "254SMO",
+      "S31254"
+    ]
+  },
+  {
+    "term": "17-7PH 沉淀硬化不锈钢",
+    "cardId": "mat-17-7ph",
+    "aliases": [
+      "17-7PH",
+      "S17700",
+      "半奥氏体不锈钢"
+    ]
+  },
+  {
+    "term": "25Cr2MoVA 高温螺栓钢",
+    "cardId": "mat-25cr2mova",
+    "aliases": [
+      "25Cr2MoVA",
+      "高温螺栓钢",
+      "铬钼钒螺栓钢"
+    ]
+  },
+  {
+    "term": "12CrNi3 渗碳钢",
+    "cardId": "mat-12crni3",
+    "aliases": [
+      "12CrNi3",
+      "镍铬渗碳钢",
+      "12CrNi3A"
+    ]
+  },
+  {
+    "term": "F45MnVS 非调质钢",
+    "cardId": "mat-f45mnvs",
+    "aliases": [
+      "F45MnVS",
+      "非调质钢",
+      "微合金非调质钢"
+    ]
+  },
+  {
+    "term": "6101 导电铝合金",
+    "cardId": "mat-al-6101",
+    "aliases": [
+      "6101",
+      "导电铝",
+      "6101-T6"
+    ]
+  },
+  {
+    "term": "ZG310-570 铸钢",
+    "cardId": "mat-zg310-570",
+    "aliases": [
+      "ZG310-570",
+      "铸钢 570",
+      "碳素铸钢"
+    ]
+  },
+  {
+    "term": "ZL109 活塞铸造铝",
+    "cardId": "mat-zl109",
+    "aliases": [
+      "ZL109",
+      "活塞铝",
+      "Al-Si-Cu-Ni-Mg"
+    ]
+  },
+  {
+    "term": "IF 无间隙原子钢",
+    "cardId": "mat-if-steel",
+    "aliases": [
+      "IF 钢",
+      "无间隙原子钢",
+      "超深冲钢",
+      "IF"
+    ]
+  },
+  {
+    "term": "镀铝钢板",
+    "cardId": "mat-aluminized-steel",
+    "aliases": [
+      "镀铝板",
+      "Al-Si 涂层钢板",
+      "AS 钢板"
+    ]
+  },
+  {
+    "term": "马口铁（镀锡板）",
+    "cardId": "mat-tinplate",
+    "aliases": [
+      "镀锡板",
+      "马口铁",
+      "SPTE"
+    ]
+  },
+  {
+    "term": "镀铬铁 TFS",
+    "cardId": "mat-tfs",
+    "aliases": [
+      "TFS",
+      "镀铬薄钢板",
+      "无锡钢"
+    ]
+  },
+  {
+    "term": "TRIP 相变诱发塑性钢",
+    "cardId": "mat-trip-steel",
+    "aliases": [
+      "TRIP 钢",
+      "相变诱发塑性钢",
+      "TRIP780",
+      "TRIP"
+    ]
+  },
+  {
+    "term": "AH36 船板钢",
+    "cardId": "mat-ah36",
+    "aliases": [
+      "AH36",
+      "A36 船板",
+      "船用高强钢"
+    ]
+  },
+  {
+    "term": "DT4 电磁纯铁",
+    "cardId": "mat-dt4",
+    "aliases": [
+      "DT4",
+      "电磁纯铁",
+      "工业纯铁"
+    ]
+  },
+  {
+    "term": "镍铝青铜（NAB）",
+    "cardId": "mat-nab",
+    "aliases": [
+      "NAB",
+      "镍铝青铜",
+      "CuAl10Ni5Fe4"
+    ]
+  },
+  {
+    "term": "铝锂合金 2195",
+    "cardId": "mat-al-li",
+    "aliases": [
+      "2195",
+      "铝锂合金",
+      "Al-Li 航天合金"
+    ]
+  },
+  {
+    "term": "TZM 钼合金",
+    "cardId": "mat-tzm",
+    "aliases": [
+      "TZM",
+      "钼合金",
+      "Ti-Zr-Mo"
+    ]
+  },
+  {
+    "term": "康铜",
+    "cardId": "mat-constantan",
+    "aliases": [
+      "康铜",
+      "CuNi40",
+      "constantan"
+    ]
+  },
+  {
+    "term": "镍铬-镍硅热电偶合金",
+    "cardId": "mat-thermocouple-alloy",
+    "aliases": [
+      "K 型偶丝",
+      "镍铬镍硅",
+      "thermocouple K"
+    ]
+  },
+  {
+    "term": "35VB 高强螺栓钢",
+    "cardId": "mat-35vb",
+    "aliases": [
+      "35VB",
+      "高强螺栓钢",
+      "10.9 级螺栓钢"
+    ]
+  },
+  {
+    "term": "HRB500 高强钢筋",
+    "cardId": "mat-hrb500",
+    "aliases": [
+      "HRB500",
+      "四级钢",
+      "高强抗震钢筋"
+    ]
+  },
+  {
+    "term": "琴钢丝",
+    "cardId": "mat-piano-wire",
+    "aliases": [
+      "琴钢丝",
+      "高碳弹簧钢丝",
+      "钢琴弦"
+    ]
+  },
+  {
+    "term": "冷镦硼钢 10B21",
+    "cardId": "mat-boron-steel",
+    "aliases": [
+      "10B21",
+      "冷镦硼钢",
+      "硼钢紧固件"
+    ]
+  },
+  {
+    "term": "铁基粉末冶金件",
+    "cardId": "mat-pm-iron",
+    "aliases": [
+      "粉末冶金件",
+      "烧结铁基件",
+      "含油轴承"
+    ]
+  },
+  {
+    "term": "金属注射成形 MIM 零件",
+    "cardId": "mat-mim",
+    "aliases": [
+      "MIM",
+      "金属注射成型",
+      "注射成形金属件"
+    ]
+  },
+  {
+    "term": "铂铑合金",
+    "cardId": "mat-pt-rh",
+    "aliases": [
+      "铂铑",
+      "PtRh",
+      "铂铑热电偶"
+    ]
+  },
+  {
+    "term": "金属橡胶",
+    "cardId": "mat-metal-rubber",
+    "aliases": [
+      "金属橡胶减振器",
+      "丝网弹性体",
+      "钢丝网减振件"
+    ]
+  },
+  {
+    "term": "金属陶瓷（TiC/TiCN 基）",
+    "cardId": "mat-cermet",
+    "aliases": [
+      "金属陶瓷",
+      "cermet",
+      "TiCN 刀具"
+    ]
+  },
+  {
+    "term": "铜包钢线",
+    "cardId": "mat-ccs-wire",
+    "aliases": [
+      "CCS",
+      "铜包钢",
+      "copper clad steel"
+    ]
+  },
+  {
+    "term": "3Cr2W8V 热作模具钢",
+    "cardId": "mat-3cr2w8v",
+    "aliases": [
+      "3Cr2W8V",
+      "钨系模具钢",
+      "3Cr2W8V热作模具钢",
+      "钨系热作模具钢"
+    ]
+  },
+  {
+    "term": "高比重钨合金",
+    "cardId": "mat-wha",
+    "aliases": [
+      "钨基高密度合金",
+      "WHA",
+      "高密度钨合金"
+    ]
+  },
+  {
+    "term": "钽",
+    "cardId": "mat-tantalum",
+    "aliases": [
+      "Ta",
+      "钽金属",
+      "钽粉"
+    ]
+  },
+  {
+    "term": "HDPE 高密度聚乙烯",
+    "cardId": "mat-hdpe",
+    "aliases": [
+      "高密度聚乙烯",
+      "低压聚乙烯",
+      "PE-HD",
+      "2 号塑料",
+      "HDPE"
+    ]
+  },
+  {
+    "term": "LDPE 低密度聚乙烯",
+    "cardId": "mat-ldpe",
+    "aliases": [
+      "低密度聚乙烯",
+      "高压聚乙烯",
+      "PE-LD",
+      "4 号塑料",
+      "LDPE"
+    ]
+  },
+  {
+    "term": "UHMWPE 超高分子量聚乙烯",
+    "cardId": "mat-uhmwpe",
+    "aliases": [
+      "超高分子量聚乙烯",
+      "UPE",
+      "PE-UHMW",
+      "百万分子量聚乙烯",
+      "UHMWPE"
+    ]
+  },
+  {
+    "term": "PP 聚丙烯",
+    "cardId": "mat-pp",
+    "aliases": [
+      "聚丙烯",
+      "PP 树脂",
+      "5 号塑料",
+      "PP"
+    ]
+  },
+  {
+    "term": "PVC 聚氯乙烯",
+    "cardId": "mat-pvc",
+    "aliases": [
+      "聚氯乙烯",
+      "氯乙烯树脂",
+      "PVC 树脂",
+      "3 号塑料",
+      "PVC"
+    ]
+  },
+  {
+    "term": "PS 聚苯乙烯",
+    "cardId": "mat-ps",
+    "aliases": [
+      "聚苯乙烯",
+      "通用聚苯乙烯",
+      "GPPS",
+      "透明苯乙烯",
+      "PS"
+    ]
+  },
+  {
+    "term": "ABS 丙烯腈-丁二烯-苯乙烯共聚物",
+    "cardId": "mat-abs",
+    "aliases": [
+      "ABS 树脂",
+      "丙丁苯",
+      "ABS 工程塑料",
+      "ABS"
+    ]
+  },
+  {
+    "term": "PC 聚碳酸酯",
+    "cardId": "mat-pc",
+    "aliases": [
+      "聚碳酸酯",
+      "PC 树脂",
+      "防弹胶",
+      "PC"
+    ]
+  },
+  {
+    "term": "PA6 尼龙 6",
+    "cardId": "mat-pa6",
+    "aliases": [
+      "尼龙 6",
+      "聚酰胺 6",
+      "PA6 树脂",
+      "PA6"
+    ]
+  },
+  {
+    "term": "PA66 尼龙 66",
+    "cardId": "mat-pa66",
+    "aliases": [
+      "尼龙 66",
+      "聚酰胺 66",
+      "PA66 树脂",
+      "PA66"
+    ]
+  },
+  {
+    "term": "PA12 尼龙 12",
+    "cardId": "mat-pa12",
+    "aliases": [
+      "尼龙 12",
+      "聚酰胺 12",
+      "PA12 树脂",
+      "PA12"
+    ]
+  },
+  {
+    "term": "POM 聚甲醛",
+    "cardId": "mat-pom",
+    "aliases": [
+      "聚甲醛",
+      "赛钢",
+      "聚缩醛",
+      "POM 树脂",
+      "POM"
+    ]
+  },
+  {
+    "term": "PBT 聚对苯二甲酸丁二醇酯",
+    "cardId": "mat-pbt",
+    "aliases": [
+      "聚对苯二甲酸丁二醇酯",
+      "聚酯工程塑料",
+      "PBT 树脂",
+      "PBT"
+    ]
+  },
+  {
+    "term": "PET 聚对苯二甲酸乙二醇酯",
+    "cardId": "mat-pet",
+    "aliases": [
+      "聚对苯二甲酸乙二醇酯",
+      "宝特瓶料",
+      "PET"
+    ]
+  },
+  {
+    "term": "PMMA 聚甲基丙烯酸甲酯",
+    "cardId": "mat-pmma",
+    "aliases": [
+      "亚克力",
+      "有机玻璃",
+      "压克力",
+      "acrylic",
+      "PMMA"
+    ]
+  },
+  {
+    "term": "PPO 聚苯醚",
+    "cardId": "mat-ppo",
+    "aliases": [
+      "聚苯醚",
+      "PPE",
+      "改性聚苯醚",
+      "PPO 合金",
+      "PPO"
+    ]
+  },
+  {
+    "term": "ASA 丙烯腈-苯乙烯-丙烯酸酯共聚物",
+    "cardId": "mat-asa",
+    "aliases": [
+      "ASA",
+      "AAS",
+      "耐候 ABS"
+    ]
+  },
+  {
+    "term": "PEEK 聚醚醚酮",
+    "cardId": "mat-peek",
+    "aliases": [
+      "聚醚醚酮",
+      "PEEK",
+      "CF30 增强级"
+    ]
+  },
+  {
+    "term": "PEI 聚醚酰亚胺",
+    "cardId": "mat-pei",
+    "aliases": [
+      "聚醚酰亚胺",
+      "PEI",
+      "透明耐高温工程塑料"
+    ]
+  },
+  {
+    "term": "PI 聚酰亚胺",
+    "cardId": "mat-pi",
+    "aliases": [
+      "聚酰亚胺",
+      "PI",
+      "热塑性聚酰亚胺 TPI"
+    ]
+  },
+  {
+    "term": "LCP 液晶聚合物",
+    "cardId": "mat-lcp",
+    "aliases": [
+      "液晶聚合物",
+      "LCP",
+      "全芳香族聚酯"
+    ]
+  },
+  {
+    "term": "PPS 聚苯硫醚",
+    "cardId": "mat-pps",
+    "aliases": [
+      "聚苯硫醚",
+      "PPS",
+      "玻纤增强级 GF40"
+    ]
+  },
+  {
+    "term": "PTFE 聚四氟乙烯",
+    "cardId": "mat-ptfe",
+    "aliases": [
+      "聚四氟乙烯",
+      "F4",
+      "氟塑料",
+      "特氟龙类俗称",
+      "PTFE"
+    ]
+  },
+  {
+    "term": "EP 环氧树脂",
+    "cardId": "mat-ep",
+    "aliases": [
+      "环氧",
+      "EP",
+      "环氧胶",
+      "环氧灌封料"
+    ]
+  },
+  {
+    "term": "PF 酚醛树脂",
+    "cardId": "mat-pf",
+    "aliases": [
+      "酚醛",
+      "电木",
+      "胶木",
+      "PF"
+    ]
+  },
+  {
+    "term": "UP 不饱和聚酯",
+    "cardId": "mat-up",
+    "aliases": [
+      "不饱和聚酯",
+      "UP",
+      "聚酯玻璃钢树脂",
+      "玻璃钢树脂"
+    ]
+  },
+  {
+    "term": "PUR 聚氨酯",
+    "cardId": "mat-pur",
+    "aliases": [
+      "聚氨酯",
+      "PU",
+      "氨基甲酸酯",
+      "聚氨酯泡沫",
+      "弹性体",
+      "PUR"
+    ]
+  },
+  {
+    "term": "TPU 热塑性聚氨酯",
+    "cardId": "mat-tpu",
+    "aliases": [
+      "热塑性聚氨酯",
+      "TPU",
+      "聚氨酯弹性体"
+    ]
+  },
+  {
+    "term": "TPE 热塑性弹性体",
+    "cardId": "mat-tpe",
+    "aliases": [
+      "热塑性弹性体",
+      "TPE",
+      "SEBS 基弹性体",
+      "TPR"
+    ]
+  }
+]

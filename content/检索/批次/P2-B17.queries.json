@@ -1,0 +1,1202 @@
+[
+  {
+    "q": "注拉吹工艺做PET瓶坯为什么要先加热再拉吹",
+    "expect": [
+      "craft-stretch-blow-molding"
+    ]
+  },
+  {
+    "q": "拉吹成形做矿泉水瓶为什么瓶壁能这么薄",
+    "expect": [
+      "craft-stretch-blow-molding"
+    ]
+  },
+  {
+    "q": "双轴取向吹塑的瓶子为什么透明又耐压",
+    "expect": [
+      "craft-stretch-blow-molding"
+    ]
+  },
+  {
+    "q": "双向拉伸吹塑工艺对瓶坯温度有多敏感",
+    "expect": [
+      "craft-stretch-blow-molding"
+    ]
+  },
+  {
+    "q": "挤出流延做的包装膜为什么透明度这么高",
+    "expect": [
+      "craft-cast-film-extrusion"
+    ]
+  },
+  {
+    "q": "流延薄膜厚薄不均一般调哪些参数",
+    "expect": [
+      "craft-cast-film-extrusion"
+    ]
+  },
+  {
+    "q": "平膜挤出生产线速度为什么能开得很快",
+    "expect": [
+      "craft-cast-film-extrusion"
+    ]
+  },
+  {
+    "q": "流延薄膜贴冷却辊为什么越紧越好",
+    "expect": [
+      "craft-cast-film-extrusion"
+    ]
+  },
+  {
+    "q": "FFF打印的PLA手板为什么会翘边",
+    "expect": [
+      "craft-fdm"
+    ]
+  },
+  {
+    "q": "熔融挤出成形为什么层间强度总是不够",
+    "expect": [
+      "craft-fdm"
+    ]
+  },
+  {
+    "q": "丝材 3D 打印出来的零件表面为什么有层纹",
+    "expect": [
+      "craft-fdm"
+    ]
+  },
+  {
+    "q": "快速原型打样为什么常用桌面机而不是开模",
+    "expect": [
+      "craft-fdm"
+    ]
+  },
+  {
+    "q": "立体光刻做牙模的精度能到多少毫米",
+    "expect": [
+      "craft-sla-dlp"
+    ]
+  },
+  {
+    "q": "数字光处理打印机换树脂为什么要注意曝光时间",
+    "expect": [
+      "craft-sla-dlp"
+    ]
+  },
+  {
+    "q": "光敏树脂打印的件为什么长期放着会变脆",
+    "expect": [
+      "craft-sla-dlp"
+    ]
+  },
+  {
+    "q": "光固化成型后为什么还要酒精清洗和二次固化",
+    "expect": [
+      "craft-sla-dlp"
+    ]
+  },
+  {
+    "q": "激光烧结尼龙粉床为什么不用加支撑",
+    "expect": [
+      "craft-sls"
+    ]
+  },
+  {
+    "q": "粉末烧结打印的活关节为什么能直接成形",
+    "expect": [
+      "craft-sls"
+    ]
+  },
+  {
+    "q": "尼龙粉烧结件为什么表面有颗粒感",
+    "expect": [
+      "craft-sls"
+    ]
+  },
+  {
+    "q": "SLS打印小批量尼龙件为什么比开模划算",
+    "expect": [
+      "craft-sls"
+    ]
+  },
+  {
+    "q": "激光选区熔化做随形冷却水道为什么省周期",
+    "expect": [
+      "craft-slm"
+    ]
+  },
+  {
+    "q": "激光粉末床熔融打印金属件为什么需要氩气保护",
+    "expect": [
+      "craft-slm"
+    ]
+  },
+  {
+    "q": "SLM成形点阵结构时残余应力怎么控制",
+    "expect": [
+      "craft-slm"
+    ]
+  },
+  {
+    "q": "DMLS成形后线切割为什么容易变形",
+    "expect": [
+      "craft-slm"
+    ]
+  },
+  {
+    "q": "电子束选区熔化钛合金为什么变形比激光小",
+    "expect": [
+      "craft-ebm"
+    ]
+  },
+  {
+    "q": "EBM打印钛植入体为什么适合批量生产",
+    "expect": [
+      "craft-ebm"
+    ]
+  },
+  {
+    "q": "电子束粉床熔融为什么要在真空里进行",
+    "expect": [
+      "craft-ebm"
+    ]
+  },
+  {
+    "q": "选择性电子束熔融的粉床温度为什么那么高",
+    "expect": [
+      "craft-ebm"
+    ]
+  },
+  {
+    "q": "粘结剂喷射成形砂型为什么速度比激光快",
+    "expect": [
+      "craft-binder-jetting"
+    ]
+  },
+  {
+    "q": "砂型 3D 打印几百件一起打为什么成本低",
+    "expect": [
+      "craft-binder-jetting"
+    ]
+  },
+  {
+    "q": "喷胶打印的金属件烧结后为什么收缩明显",
+    "expect": [
+      "craft-binder-jetting"
+    ]
+  },
+  {
+    "q": "BJ打印的零件为什么不怕悬空结构",
+    "expect": [
+      "craft-binder-jetting"
+    ]
+  },
+  {
+    "q": "激光沉积成形送粉和送丝在实际中怎么选",
+    "expect": [
+      "craft-ded"
+    ]
+  },
+  {
+    "q": "LENS修复叶片时粉末利用率大概多少",
+    "expect": [
+      "craft-ded"
+    ]
+  },
+  {
+    "q": "直接能量沉积和粉末床增材有什么区别",
+    "expect": [
+      "craft-ded"
+    ]
+  },
+  {
+    "q": "DED修复旧件为什么热影响区比焊接小",
+    "expect": [
+      "craft-ded"
+    ]
+  },
+  {
+    "q": "连续纤维 3D 打印的碳纤维束是怎么铺进塑料里的",
+    "expect": [
+      "craft-continuous-fiber-printing"
+    ]
+  },
+  {
+    "q": "CFRT 打印的零件为什么强度接近金属",
+    "expect": [
+      "craft-continuous-fiber-printing"
+    ]
+  },
+  {
+    "q": "纤维增强 FDM喷头为什么普通款打不了",
+    "expect": [
+      "craft-continuous-fiber-printing"
+    ]
+  },
+  {
+    "q": "CFRT 打印的尼龙基材有哪些常见选择",
+    "expect": [
+      "craft-continuous-fiber-printing"
+    ]
+  },
+  {
+    "q": "多材料增材怎么在一件里做出不同硬度",
+    "expect": [
+      "craft-multi-material-printing"
+    ]
+  },
+  {
+    "q": "双喷头打印软硬材料交界处为什么容易开裂",
+    "expect": [
+      "craft-multi-material-printing"
+    ]
+  },
+  {
+    "q": "功能梯度材料打印的过渡区怎么设计成分",
+    "expect": [
+      "craft-multi-material-printing"
+    ]
+  },
+  {
+    "q": "多喷头打印换色时为什么要先清理喷嘴",
+    "expect": [
+      "craft-multi-material-printing"
+    ]
+  },
+  {
+    "q": "电弧增材制造两米大件为什么成本比粉床低",
+    "expect": [
+      "craft-waam"
+    ]
+  },
+  {
+    "q": "电弧熔丝增材的构件表面为什么很粗糙",
+    "expect": [
+      "craft-waam"
+    ]
+  },
+  {
+    "q": "丝材电弧增材后为什么要整体去应力",
+    "expect": [
+      "craft-waam"
+    ]
+  },
+  {
+    "q": "WAAM堆积薄壁件时热输入为什么不能太大",
+    "expect": [
+      "craft-waam"
+    ]
+  },
+  {
+    "q": "激光熔敷曲轴轴颈为什么基体只熔化薄薄一层",
+    "expect": [
+      "craft-laser-cladding"
+    ]
+  },
+  {
+    "q": "激光堆焊和普通电弧堆焊稀释率差在哪",
+    "expect": [
+      "craft-laser-cladding"
+    ]
+  },
+  {
+    "q": "激光修复磨损齿轮能不能恢复原尺寸",
+    "expect": [
+      "craft-laser-cladding"
+    ]
+  },
+  {
+    "q": "激光金属沉积用的合金粉末怎么选粒度",
+    "expect": [
+      "craft-laser-cladding"
+    ]
+  },
+  {
+    "q": "退火处理后的冷轧钢板为什么变软了",
+    "expect": [
+      "craft-annealing"
+    ]
+  },
+  {
+    "q": "软化退火一般用在冷加工前还是后",
+    "expect": [
+      "craft-annealing"
+    ]
+  },
+  {
+    "q": "完全退火亚共析钢为什么要加热到相变点以上",
+    "expect": [
+      "craft-annealing"
+    ]
+  },
+  {
+    "q": "冷轧后再结晶退火温度为什么比重结晶低",
+    "expect": [
+      "craft-annealing"
+    ]
+  },
+  {
+    "q": "常化处理锻件为什么晶粒更细",
+    "expect": [
+      "craft-normalizing"
+    ]
+  },
+  {
+    "q": "正常化空冷后中碳钢硬度大概多少",
+    "expect": [
+      "craft-normalizing"
+    ]
+  },
+  {
+    "q": "空冷热处理锻件为什么比炉冷省成本",
+    "expect": [
+      "craft-normalizing"
+    ]
+  },
+  {
+    "q": "Normalizing后的锻坯为什么更容易切削",
+    "expect": [
+      "craft-normalizing"
+    ]
+  },
+  {
+    "q": "淬硬后的45钢为什么脆得不能直接用",
+    "expect": [
+      "craft-quenching"
+    ]
+  },
+  {
+    "q": "沾火时冷却速度不够会有什么后果",
+    "expect": [
+      "craft-quenching"
+    ]
+  },
+  {
+    "q": "急冷硬化得到的马氏体为什么内应力很大",
+    "expect": [
+      "craft-quenching"
+    ]
+  },
+  {
+    "q": "Quenching过程中工件截面温差为什么会导致变形",
+    "expect": [
+      "craft-quenching"
+    ]
+  },
+  {
+    "q": "回火处理温度越高硬度为什么越低",
+    "expect": [
+      "craft-tempering"
+    ]
+  },
+  {
+    "q": "配火为什么能去掉急冷后产生的脆性",
+    "expect": [
+      "craft-tempering"
+    ]
+  },
+  {
+    "q": "回火稳定化一般用在量具还是刀具上",
+    "expect": [
+      "craft-tempering"
+    ]
+  },
+  {
+    "q": "Tempering温度不够会留下哪些问题",
+    "expect": [
+      "craft-tempering"
+    ]
+  },
+  {
+    "q": "淬火高温回火后轴类件为什么强韧兼顾",
+    "expect": [
+      "craft-quench-and-temper"
+    ]
+  },
+  {
+    "q": "QT 处理后的连杆硬度为什么不算高",
+    "expect": [
+      "craft-quench-and-temper"
+    ]
+  },
+  {
+    "q": "索氏体化处理得到什么组织更适合轴类",
+    "expect": [
+      "craft-quench-and-temper"
+    ]
+  },
+  {
+    "q": "QT 处理适合哪些机械结构件",
+    "expect": [
+      "craft-quench-and-temper"
+    ]
+  },
+  {
+    "q": "渗碳淬火齿轮为什么齿面硬齿根韧",
+    "expect": [
+      "craft-carburizing"
+    ]
+  },
+  {
+    "q": "表面渗碳层深度一般怎么控制",
+    "expect": [
+      "craft-carburizing"
+    ]
+  },
+  {
+    "q": "气体渗碳气氛里碳势是什么意思",
+    "expect": [
+      "craft-carburizing"
+    ]
+  },
+  {
+    "q": "真空渗碳为什么渗层更均匀",
+    "expect": [
+      "craft-carburizing"
+    ]
+  },
+  {
+    "q": "氮化处理后的丝杠为什么变形特别小",
+    "expect": [
+      "craft-nitriding"
+    ]
+  },
+  {
+    "q": "气体氮化时间那么长为什么不改快冷",
+    "expect": [
+      "craft-nitriding"
+    ]
+  },
+  {
+    "q": "离子氮化辉光放电是怎么回事",
+    "expect": [
+      "craft-nitriding"
+    ]
+  },
+  {
+    "q": "软氮化温度低为什么不影响心部性能",
+    "expect": [
+      "craft-nitriding"
+    ]
+  },
+  {
+    "q": "高频淬火轴颈为什么硬化层只有几毫米",
+    "expect": [
+      "craft-induction-hardening"
+    ]
+  },
+  {
+    "q": "感应加热淬火为什么节拍能按秒算",
+    "expect": [
+      "craft-induction-hardening"
+    ]
+  },
+  {
+    "q": "表面淬火后表层残余压应力从哪来",
+    "expect": [
+      "craft-induction-hardening"
+    ]
+  },
+  {
+    "q": "Induction Hardening为什么只适合含碳量足够的钢",
+    "expect": [
+      "craft-induction-hardening"
+    ]
+  },
+  {
+    "q": "固溶淬火后铝合金为什么要马上时效",
+    "expect": [
+      "craft-solution-treatment"
+    ]
+  },
+  {
+    "q": "固溶退火后不锈钢为什么不析出碳化物",
+    "expect": [
+      "craft-solution-treatment"
+    ]
+  },
+  {
+    "q": "水韧处理高锰钢为什么要热水淬",
+    "expect": [
+      "craft-solution-treatment"
+    ]
+  },
+  {
+    "q": "Solution Treatment温度不够会残留粗大第二相吗",
+    "expect": [
+      "craft-solution-treatment"
+    ]
+  },
+  {
+    "q": "沉淀硬化不锈钢为什么强度能翻倍",
+    "expect": [
+      "craft-age-hardening"
+    ]
+  },
+  {
+    "q": "析出强化合金在高温下为什么容易软化",
+    "expect": [
+      "craft-age-hardening"
+    ]
+  },
+  {
+    "q": "时效强化之前为什么一定要先固溶",
+    "expect": [
+      "craft-age-hardening"
+    ]
+  },
+  {
+    "q": "T6状态处理后的铝件为什么还要自然放置",
+    "expect": [
+      "craft-age-hardening"
+    ]
+  },
+  {
+    "q": "冷处理量块为什么能防止尺寸漂移",
+    "expect": [
+      "craft-cryogenic-treatment"
+    ]
+  },
+  {
+    "q": "冰冷处理淬火件残余奥氏体怎么降",
+    "expect": [
+      "craft-cryogenic-treatment"
+    ]
+  },
+  {
+    "q": "超深冷处理模具钢耐磨性为什么提高",
+    "expect": [
+      "craft-cryogenic-treatment"
+    ]
+  },
+  {
+    "q": "Cryogenic Treatment一般安排在哪个工序",
+    "expect": [
+      "craft-cryogenic-treatment"
+    ]
+  },
+  {
+    "q": "低温退火为什么能去应力又不改硬度",
+    "expect": [
+      "craft-stress-relief-annealing"
+    ]
+  },
+  {
+    "q": "消除应力退火粗加工后安排在哪个工序",
+    "expect": [
+      "craft-stress-relief-annealing"
+    ]
+  },
+  {
+    "q": "SR 处理保温时间怎么定才够消应力",
+    "expect": [
+      "craft-stress-relief-annealing"
+    ]
+  },
+  {
+    "q": "真空淬火模具钢为什么不会脱碳",
+    "expect": [
+      "craft-vacuum-heat-treatment"
+    ]
+  },
+  {
+    "q": "真空炉热处理淬火用什么气体冷却",
+    "expect": [
+      "craft-vacuum-heat-treatment"
+    ]
+  },
+  {
+    "q": "光亮热处理后的零件为什么不用再磨",
+    "expect": [
+      "craft-vacuum-heat-treatment"
+    ]
+  },
+  {
+    "q": "加工硬化为什么让冷拔钢丝越来越硬",
+    "expect": [
+      "craft-work-hardening"
+    ]
+  },
+  {
+    "q": "应变硬化后塑性下降为什么容易开裂",
+    "expect": [
+      "craft-work-hardening"
+    ]
+  },
+  {
+    "q": "冷变形强化后为什么零件会变脆",
+    "expect": [
+      "craft-work-hardening"
+    ]
+  },
+  {
+    "q": "奥氏体等温淬火为什么能一步拿到下贝氏体",
+    "expect": [
+      "craft-isothermal-quenching"
+    ]
+  },
+  {
+    "q": "贝氏体等温淬火浴温一般控制在哪个区间",
+    "expect": [
+      "craft-isothermal-quenching"
+    ]
+  },
+  {
+    "q": "ADI 处理球墨铸铁为什么强韧兼得",
+    "expect": [
+      "craft-isothermal-quenching"
+    ]
+  },
+  {
+    "q": "激光相变硬化模具刃口为什么变形小",
+    "expect": [
+      "craft-laser-hardening"
+    ]
+  },
+  {
+    "q": "激光表面淬火层深度为什么受导热限制",
+    "expect": [
+      "craft-laser-hardening"
+    ]
+  },
+  {
+    "q": "激光硬化后表层硬度由什么决定",
+    "expect": [
+      "craft-laser-hardening"
+    ]
+  },
+  {
+    "q": "HIP能不能消除打印件内部气孔",
+    "expect": [
+      "craft-hot-isostatic-pressing"
+    ]
+  },
+  {
+    "q": "热等静压致密化对打印件孔隙率要求多高",
+    "expect": [
+      "craft-hot-isostatic-pressing"
+    ]
+  },
+  {
+    "q": "热等静压烧结粉末为什么能一步成型",
+    "expect": [
+      "craft-hot-isostatic-pressing"
+    ]
+  },
+  {
+    "q": "球化处理高碳钢为什么能变软好冷镦",
+    "expect": [
+      "craft-spheroidizing"
+    ]
+  },
+  {
+    "q": "粒状珠光体退火后为什么切削性变好",
+    "expect": [
+      "craft-spheroidizing"
+    ]
+  },
+  {
+    "q": "球化退火处理保温时间长会不会过热",
+    "expect": [
+      "craft-spheroidizing"
+    ]
+  },
+  {
+    "q": "矫直细长轴时反向弯曲量怎么控制",
+    "expect": [
+      "craft-straightening"
+    ]
+  },
+  {
+    "q": "矫正弯曲轴类件为什么不能一次压过头",
+    "expect": [
+      "craft-straightening"
+    ]
+  },
+  {
+    "q": "调直高强度螺栓坯料为什么容易开裂",
+    "expect": [
+      "craft-straightening"
+    ]
+  },
+  {
+    "q": "马氏体分级淬火复杂件为什么变形小",
+    "expect": [
+      "craft-martempering"
+    ]
+  },
+  {
+    "q": "盐浴分级停留时间不够会有什么问题",
+    "expect": [
+      "craft-martempering"
+    ]
+  },
+  {
+    "q": "分级冷却淬火为什么只适用于小截面件",
+    "expect": [
+      "craft-martempering"
+    ]
+  },
+  {
+    "q": "室温时效铝合金为什么强度慢慢升高",
+    "expect": [
+      "craft-natural-aging"
+    ]
+  },
+  {
+    "q": "放置时效铸造件为什么能稳定尺寸",
+    "expect": [
+      "craft-natural-aging"
+    ]
+  },
+  {
+    "q": "T4 处理后的铝板为什么能自然变硬",
+    "expect": [
+      "craft-natural-aging"
+    ]
+  },
+  {
+    "q": "修边和去毛刺是不是同一道工序",
+    "expect": [
+      "craft-deburring"
+    ]
+  },
+  {
+    "q": "清刺用手工还是设备效率更高",
+    "expect": [
+      "craft-deburring"
+    ]
+  },
+  {
+    "q": "倒角去毛刺为什么要先确认孔口尺寸",
+    "expect": [
+      "craft-deburring"
+    ]
+  },
+  {
+    "q": "光整去毛刺能顺带把棱边磨圆吗",
+    "expect": [
+      "craft-deburring"
+    ]
+  },
+  {
+    "q": "喷丸处理弹簧为什么疲劳寿命能翻几倍",
+    "expect": [
+      "craft-shot-peening"
+    ]
+  },
+  {
+    "q": "丸粒强化后表面压应力层有多深",
+    "expect": [
+      "craft-shot-peening"
+    ]
+  },
+  {
+    "q": "喷丸用铸钢丸和不锈钢丸怎么选",
+    "expect": [
+      "craft-shot-peening"
+    ]
+  },
+  {
+    "q": "Shot Peening的覆盖率怎么判断达标没达标",
+    "expect": [
+      "craft-shot-peening"
+    ]
+  },
+  {
+    "q": "无损检测五种常规方法各自擅长查什么",
+    "expect": [
+      "craft-ndt-overview"
+    ]
+  },
+  {
+    "q": "无损探伤选方法时要先看工件什么条件",
+    "expect": [
+      "craft-ndt-overview"
+    ]
+  },
+  {
+    "q": "非破坏检测为什么不是完全不碰零件",
+    "expect": [
+      "craft-ndt-overview"
+    ]
+  },
+  {
+    "q": "无损评价比找缺陷多了哪些判断",
+    "expect": [
+      "craft-ndt-overview"
+    ]
+  },
+  {
+    "q": "UT查锻件内部白点为什么比射线灵",
+    "expect": [
+      "craft-ultrasonic-testing"
+    ]
+  },
+  {
+    "q": "超声波探伤找未熔合为什么用斜探头",
+    "expect": [
+      "craft-ultrasonic-testing"
+    ]
+  },
+  {
+    "q": "超声测厚能不能隔着涂层测钢板",
+    "expect": [
+      "craft-ultrasonic-testing"
+    ]
+  },
+  {
+    "q": "超声探伤前为什么要涂耦合剂",
+    "expect": [
+      "craft-ultrasonic-testing"
+    ]
+  },
+  {
+    "q": "RT底片为什么对裂纹不如超声敏感",
+    "expect": [
+      "craft-radiographic-testing"
+    ]
+  },
+  {
+    "q": "X 光探伤拍焊缝为什么还要考虑壁厚",
+    "expect": [
+      "craft-radiographic-testing"
+    ]
+  },
+  {
+    "q": "γ 探伤现场为什么必须划警戒区",
+    "expect": [
+      "craft-radiographic-testing"
+    ]
+  },
+  {
+    "q": "照相探伤底片怎么保存这么久",
+    "expect": [
+      "craft-radiographic-testing"
+    ]
+  },
+  {
+    "q": "磁粉探伤为什么只适用于铁磁材料",
+    "expect": [
+      "craft-magnetic-particle-testing"
+    ]
+  },
+  {
+    "q": "磁探时缺陷方向和磁力线平行会怎样",
+    "expect": [
+      "craft-magnetic-particle-testing"
+    ]
+  },
+  {
+    "q": "MT能查出不锈钢表面裂纹吗",
+    "expect": [
+      "craft-magnetic-particle-testing"
+    ]
+  },
+  {
+    "q": "荧光磁粉在黑光灯下为什么更灵敏",
+    "expect": [
+      "craft-magnetic-particle-testing"
+    ]
+  },
+  {
+    "q": "着色渗透能查不锈钢表面裂纹吗",
+    "expect": [
+      "craft-penetrant-testing"
+    ]
+  },
+  {
+    "q": "荧光渗透为什么对粗糙表面不敏感",
+    "expect": [
+      "craft-penetrant-testing"
+    ]
+  },
+  {
+    "q": "PT检测前为什么要先清洗干净油污",
+    "expect": [
+      "craft-penetrant-testing"
+    ]
+  },
+  {
+    "q": "探伤液检查中多余渗透液没擦净会怎样",
+    "expect": [
+      "craft-penetrant-testing"
+    ]
+  },
+  {
+    "q": "涡流探伤铜管为什么能在线高速检测",
+    "expect": [
+      "craft-eddy-current-testing"
+    ]
+  },
+  {
+    "q": "电磁涡流探伤对铁磁钢管为什么有趋肤效应",
+    "expect": [
+      "craft-eddy-current-testing"
+    ]
+  },
+  {
+    "q": "涡电流检测时提离效应为什么会干扰信号",
+    "expect": [
+      "craft-eddy-current-testing"
+    ]
+  },
+  {
+    "q": "远场涡流为什么能测厚壁管的内壁缺陷",
+    "expect": [
+      "craft-eddy-current-testing"
+    ]
+  },
+  {
+    "q": "金相检验为什么取样后要镶嵌抛光腐蚀",
+    "expect": [
+      "craft-metallographic-analysis"
+    ]
+  },
+  {
+    "q": "显微组织分析能看出奥氏体晶粒粗大吗",
+    "expect": [
+      "craft-metallographic-analysis"
+    ]
+  },
+  {
+    "q": "光镜观察组织为什么要先腐蚀试样",
+    "expect": [
+      "craft-metallographic-analysis"
+    ]
+  },
+  {
+    "q": "截面金相能判断镀层和基体结合吗",
+    "expect": [
+      "craft-metallographic-analysis"
+    ]
+  },
+  {
+    "q": "三坐标测量机测形位公差为什么必须恒温",
+    "expect": [
+      "craft-cmm-measurement"
+    ]
+  },
+  {
+    "q": "三坐标检测测头半径补偿为什么这么关键",
+    "expect": [
+      "craft-cmm-measurement"
+    ]
+  },
+  {
+    "q": "接触式坐标测量不规则曲面有什么局限",
+    "expect": [
+      "craft-cmm-measurement"
+    ]
+  },
+  {
+    "q": "三次元测量和影像仪测小零件哪个更准",
+    "expect": [
+      "craft-cmm-measurement"
+    ]
+  },
+  {
+    "q": "工业CT能看出铸件内部缩孔有多大吗",
+    "expect": [
+      "craft-industrial-ct"
+    ]
+  },
+  {
+    "q": "工业计算机断层扫描和普通X光片差在哪",
+    "expect": [
+      "craft-industrial-ct"
+    ]
+  },
+  {
+    "q": "X射线断层成像为什么能重建三维体素",
+    "expect": [
+      "craft-industrial-ct"
+    ]
+  },
+  {
+    "q": "XCT扫描点阵内腔为什么不会被遮挡",
+    "expect": [
+      "craft-industrial-ct"
+    ]
+  },
+  {
+    "q": "颗粒物清洁度检测萃取后为什么要烘干称重",
+    "expect": [
+      "craft-cleanliness-testing"
+    ]
+  },
+  {
+    "q": "零部件清洁度检测按多少微米颗粒算",
+    "expect": [
+      "craft-cleanliness-testing"
+    ]
+  },
+  {
+    "q": "技术清洁度不合格一般出在清洗哪步",
+    "expect": [
+      "craft-cleanliness-testing"
+    ]
+  },
+  {
+    "q": "气密性试验压力怎么定才安全可靠",
+    "expect": [
+      "craft-leak-testing"
+    ]
+  },
+  {
+    "q": "氦质谱检漏为什么比水泡法灵敏得多",
+    "expect": [
+      "craft-leak-testing"
+    ]
+  },
+  {
+    "q": "泄漏率测试的标准漏率单位怎么理解",
+    "expect": [
+      "craft-leak-testing"
+    ]
+  },
+  {
+    "q": "表面滚压曲轴圆角为什么能抗疲劳",
+    "expect": [
+      "craft-burnishing"
+    ]
+  },
+  {
+    "q": "深滚压和普通光整哪个压应力更深",
+    "expect": [
+      "craft-burnishing"
+    ]
+  },
+  {
+    "q": "滚珠滚压孔壁为什么比滚轮更适合内孔",
+    "expect": [
+      "craft-burnishing"
+    ]
+  },
+  {
+    "q": "布氏硬度压痕这么大为什么适合测铸件",
+    "expect": [
+      "craft-hardness-testing"
+    ]
+  },
+  {
+    "q": "洛氏硬度测薄硬层为什么要换标尺",
+    "expect": [
+      "craft-hardness-testing"
+    ]
+  },
+  {
+    "q": "维氏硬度测表面硬化层为什么要用低载荷",
+    "expect": [
+      "craft-hardness-testing"
+    ]
+  },
+  {
+    "q": "X射线应力测定能测多深的残余应力",
+    "expect": [
+      "craft-residual-stress-testing"
+    ]
+  },
+  {
+    "q": "盲孔法应力测定钻孔时为什么要慢慢钻",
+    "expect": [
+      "craft-residual-stress-testing"
+    ]
+  },
+  {
+    "q": "残余应力分析喷丸件要测几个方向",
+    "expect": [
+      "craft-residual-stress-testing"
+    ]
+  },
+  {
+    "q": "粗糙度检测的取样长度为什么要按工艺选",
+    "expect": [
+      "craft-roughness-measurement"
+    ]
+  },
+  {
+    "q": "光洁度测量中Ra和Rz有什么区别",
+    "expect": [
+      "craft-roughness-measurement"
+    ]
+  },
+  {
+    "q": "表面结构测量能同时评平面度吗",
+    "expect": [
+      "craft-roughness-measurement"
+    ]
+  },
+  {
+    "q": "直读光谱来料验牌号为什么先磨掉氧化层",
+    "expect": [
+      "craft-spectrometric-analysis"
+    ]
+  },
+  {
+    "q": "火花光谱打不锈钢为什么能出全成分",
+    "expect": [
+      "craft-spectrometric-analysis"
+    ]
+  },
+  {
+    "q": "PMI现场筛查合金牌号为什么不能代替实验室",
+    "expect": [
+      "craft-spectrometric-analysis"
+    ]
+  },
+  {
+    "q": "拉伸冲击试验为什么试样取向要按轧制方向",
+    "expect": [
+      "craft-mechanical-testing"
+    ]
+  },
+  {
+    "q": "机械性能试验的屈服强度为什么比硬度更直接",
+    "expect": [
+      "craft-mechanical-testing"
+    ]
+  },
+  {
+    "q": "力学试验取样位置不同结果为什么差很多",
+    "expect": [
+      "craft-mechanical-testing"
+    ]
+  },
+  {
+    "q": "酸浸去氧化皮后为什么必须马上中和",
+    "expect": [
+      "craft-acid-pickling"
+    ]
+  },
+  {
+    "q": "酸洗除鳞高强度钢为什么容易氢脆",
+    "expect": [
+      "craft-acid-pickling"
+    ]
+  },
+  {
+    "q": "浸酸时间过长会导致什么表面缺陷",
+    "expect": [
+      "craft-acid-pickling"
+    ]
+  },
+  {
+    "q": "振动研磨去毛刺为什么适合中小件批量",
+    "expect": [
+      "craft-vibratory-finishing"
+    ]
+  },
+  {
+    "q": "振动倒圆和手工去棱边哪个更均匀",
+    "expect": [
+      "craft-vibratory-finishing"
+    ]
+  },
+  {
+    "q": "涡流光饰磨料怎么选才能进内孔",
+    "expect": [
+      "craft-vibratory-finishing"
+    ]
+  }
+]

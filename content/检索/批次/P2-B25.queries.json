@@ -1,0 +1,1202 @@
+[
+  {
+    "q": "车上用的 SiC 为什么比硅基 IGBT 更省电也更贵",
+    "expect": [
+      "nev-sic-mosfet"
+    ]
+  },
+  {
+    "q": "碳化硅 MOSFET 开关损耗低是因为没有拖尾电流吗",
+    "expect": [
+      "nev-sic-mosfet"
+    ]
+  },
+  {
+    "q": "主驱逆变器里的碳化硅功率器件为什么怕高温高压",
+    "expect": [
+      "nev-sic-mosfet"
+    ]
+  },
+  {
+    "q": "SiC 功率模块塞进八百伏平台真能多跑多少续航",
+    "expect": [
+      "nev-sic-mosfet"
+    ]
+  },
+  {
+    "q": "电车电机和车轮之间的减速箱到底起什么作用",
+    "expect": [
+      "nev-reducer"
+    ]
+  },
+  {
+    "q": "单挡减速器为什么不能像燃油车那样换挡",
+    "expect": [
+      "nev-reducer"
+    ]
+  },
+  {
+    "q": "减速齿轮组的速比和电机最高转速怎么搭配选型",
+    "expect": [
+      "nev-reducer"
+    ]
+  },
+  {
+    "q": "电驱 Reduction Gear 和差速器总成是同一个东西吗",
+    "expect": [
+      "nev-reducer"
+    ]
+  },
+  {
+    "q": "电机的效率图应该怎么看高效区落在哪个位置",
+    "expect": [
+      "nev-efficiency-map"
+    ]
+  },
+  {
+    "q": "同一台电机效率场里峰值效率和常用工况差多少",
+    "expect": [
+      "nev-efficiency-map"
+    ]
+  },
+  {
+    "q": "电机 MAP 图里的彩色等高线到底代表什么含义",
+    "expect": [
+      "nev-efficiency-map"
+    ]
+  },
+  {
+    "q": "等效率线越密说明电机效率随工况变化越大吗",
+    "expect": [
+      "nev-efficiency-map"
+    ]
+  },
+  {
+    "q": "车用电机评价指标里持续功率为什么比峰值更关键",
+    "expect": [
+      "nev-motor-evaluation"
+    ]
+  },
+  {
+    "q": "电驱性能指标体系为什么一定要盯着高效区占比",
+    "expect": [
+      "nev-motor-evaluation"
+    ]
+  },
+  {
+    "q": "电机考核指标里的功率密度分母该按哪个重量算",
+    "expect": [
+      "nev-motor-evaluation"
+    ]
+  },
+  {
+    "q": "GB/T 18488-2024 对驱动电机高效区怎么规定",
+    "expect": [
+      "nev-motor-evaluation"
+    ]
+  },
+  {
+    "q": "E/E 架构里电控和驱动之间到底是什么分工关系",
+    "expect": [
+      "nev-eea-system"
+    ]
+  },
+  {
+    "q": "E/E 架构从踏板请求到电机要经过哪几级控制器",
+    "expect": [
+      "nev-eea-system"
+    ]
+  },
+  {
+    "q": "电子电气架构设计时控制器之间通信矩阵怎么定",
+    "expect": [
+      "nev-eea-system"
+    ]
+  },
+  {
+    "q": "EEA 演进要解决的是线束膨胀还是算力不够",
+    "expect": [
+      "nev-eea-evolution"
+    ]
+  },
+  {
+    "q": "E 架构演进分哪几个阶段每一段各换什么代价",
+    "expect": [
+      "nev-eea-evolution"
+    ]
+  },
+  {
+    "q": "整车架构集中化与区域化之后新功能为什么不用加硬件",
+    "expect": [
+      "nev-eea-evolution"
+    ]
+  },
+  {
+    "q": "域控把几十个 ECU 的活收进一个盒子后软件怎么跨域",
+    "expect": [
+      "nev-domain-controller"
+    ]
+  },
+  {
+    "q": "DCU 按功能域切整车为什么有的车说三个域五个域",
+    "expect": [
+      "nev-domain-controller"
+    ]
+  },
+  {
+    "q": "域控制单元到底怎么把分散的小控制器职责收拢",
+    "expect": [
+      "nev-domain-controller"
+    ]
+  },
+  {
+    "q": "功能域控制器和网关加一堆小盒子的方案怎么区分",
+    "expect": [
+      "nev-domain-controller"
+    ]
+  },
+  {
+    "q": "区域电子电气架构把控制器就近布置到底能省多少线",
+    "expect": [
+      "nev-zonal-architecture"
+    ]
+  },
+  {
+    "q": "中央计算加区域控制的实时性和供电冗余代价怎么算",
+    "expect": [
+      "nev-zonal-architecture"
+    ]
+  },
+  {
+    "q": "Zonal Architecture 把分区逻辑从功能改成位置图什么",
+    "expect": [
+      "nev-zonal-architecture"
+    ]
+  },
+  {
+    "q": "CAN 总线上的报文为什么按 ID 大小决定谁先发言",
+    "expect": [
+      "nev-can-bus"
+    ]
+  },
+  {
+    "q": "控制器局域网络里多个节点同时开口为什么不会撞车",
+    "expect": [
+      "nev-can-bus"
+    ]
+  },
+  {
+    "q": "车载 CAN 上某个节点突然消失是不是进了 bus-off",
+    "expect": [
+      "nev-can-bus"
+    ]
+  },
+  {
+    "q": "CAN 总线通信里报文 ID 为什么要在 DBC 文件里提前分配",
+    "expect": [
+      "nev-can-bus"
+    ]
+  },
+  {
+    "q": "汽车以太网为什么一车要塞好几个交换机而不是共享总线",
+    "expect": [
+      "nev-automotive-ethernet"
+    ]
+  },
+  {
+    "q": "车用以太网扛摄像头和激光雷达数据靠什么保证延迟",
+    "expect": [
+      "nev-automotive-ethernet"
+    ]
+  },
+  {
+    "q": "车载单对以太网把八芯压成双绞线解决什么问题",
+    "expect": [
+      "nev-automotive-ethernet"
+    ]
+  },
+  {
+    "q": "Automotive Ethernet 的千兆和百兆分别该用在哪些链路",
+    "expect": [
+      "nev-automotive-ethernet"
+    ]
+  },
+  {
+    "q": "LIN 总线为什么只适合车窗座椅这类慢速车身件",
+    "expect": [
+      "nev-lin-flexray"
+    ]
+  },
+  {
+    "q": "FlexRay 总线当年给转向和制动执行器用现在为什么少了",
+    "expect": [
+      "nev-lin-flexray"
+    ]
+  },
+  {
+    "q": "本地互联网络主从轮询一根单线怎么把成本压到最低",
+    "expect": [
+      "nev-lin-flexray"
+    ]
+  },
+  {
+    "q": "低速车身总线为什么不适合承担安全关键控制任务",
+    "expect": [
+      "nev-lin-flexray"
+    ]
+  },
+  {
+    "q": "整车线束到底重在哪为什么用电点越多它越复杂",
+    "expect": [
+      "nev-wiring-harness"
+    ]
+  },
+  {
+    "q": "汽车线束里橙色高压粗线和低压细线是同一门手艺吗",
+    "expect": [
+      "nev-wiring-harness"
+    ]
+  },
+  {
+    "q": "线束总成里的端子连接器和包裹固定件各管什么",
+    "expect": [
+      "nev-wiring-harness"
+    ]
+  },
+  {
+    "q": "布线系统里线长和重量统计口径为什么要先问年款配置",
+    "expect": [
+      "nev-wiring-harness"
+    ]
+  },
+  {
+    "q": "ASIL 等级是怎么用严重度暴露率可控性三维评出来的",
+    "expect": [
+      "nev-functional-safety"
+    ]
+  },
+  {
+    "q": "HARA 做完危害分析与风险评估之后怎么定安全目标",
+    "expect": [
+      "nev-functional-safety"
+    ]
+  },
+  {
+    "q": "汽车功能安全要求里 FTTI 和安全状态是什么关系",
+    "expect": [
+      "nev-functional-safety"
+    ]
+  },
+  {
+    "q": "汽车信息安全防的是有人操控车辆而不是零件自己坏掉吗",
+    "expect": [
+      "nev-automotive-cybersecurity"
+    ]
+  },
+  {
+    "q": "车载网络安全要守住手机控车和远程升级哪些入口",
+    "expect": [
+      "nev-automotive-cybersecurity"
+    ]
+  },
+  {
+    "q": "车辆信息安全怎么防止别人从车内总线改掉制动指令",
+    "expect": [
+      "nev-automotive-cybersecurity"
+    ]
+  },
+  {
+    "q": "油门踩到一半车没劲是不是扭矩仲裁把目标值压低了",
+    "expect": [
+      "nev-torque-request"
+    ]
+  },
+  {
+    "q": "踏板位置没变车反应为什么不一样是扭矩请求链在变吗",
+    "expect": [
+      "nev-torque-request"
+    ]
+  },
+  {
+    "q": "驾驶员需求扭矩为什么只是最终下发给电机的一路输入",
+    "expect": [
+      "nev-torque-request"
+    ]
+  },
+  {
+    "q": "限扭逻辑在低电量低温和湿滑路面按什么优先级压扭矩",
+    "expect": [
+      "nev-torque-request"
+    ]
+  },
+  {
+    "q": "整车配电里接触器预充电阻熔断器各管哪一段",
+    "expect": [
+      "nev-power-distribution"
+    ]
+  },
+  {
+    "q": "高压配电盒上电为什么先经过预充电阻等一两秒",
+    "expect": [
+      "nev-power-distribution"
+    ]
+  },
+  {
+    "q": "配电单元 PDU 里主接触器和预充电阻怎么排列",
+    "expect": [
+      "nev-power-distribution"
+    ]
+  },
+  {
+    "q": "DTC 故障码置位前为什么要先去抖和记冻结帧",
+    "expect": [
+      "nev-diagnostics-uds"
+    ]
+  },
+  {
+    "q": "UDS 诊断怎么读出异常时存下的冻结帧数据",
+    "expect": [
+      "nev-diagnostics-uds"
+    ]
+  },
+  {
+    "q": "OBD 诊断年检查的是排放相关故障还是全部故障",
+    "expect": [
+      "nev-diagnostics-uds"
+    ]
+  },
+  {
+    "q": "故障码诊断为什么不能拿到一串码就直接换零件",
+    "expect": [
+      "nev-diagnostics-uds"
+    ]
+  },
+  {
+    "q": "补能为什么不能只盯充电还得把散热统筹起来",
+    "expect": [
+      "nev-charging-thermal"
+    ]
+  },
+  {
+    "q": "充电时的热管理为什么要和电池冷却一起统一调度",
+    "expect": [
+      "nev-charging-thermal"
+    ]
+  },
+  {
+    "q": "热管理回路为什么既管电池散热又管座舱制热",
+    "expect": [
+      "nev-charging-thermal"
+    ]
+  },
+  {
+    "q": "家里的交流慢充桩本身为什么不做整流器",
+    "expect": [
+      "nev-ac-charging"
+    ]
+  },
+  {
+    "q": "同一根慢充桩给邻居的车为什么充得更快",
+    "expect": [
+      "nev-ac-charging"
+    ]
+  },
+  {
+    "q": "OBC 的额定功率和输入相数怎么决定充电速度",
+    "expect": [
+      "nev-ac-charging"
+    ]
+  },
+  {
+    "q": "On-Board Charger 装车上为什么同一根桩不同车速度不同",
+    "expect": [
+      "nev-ac-charging"
+    ]
+  },
+  {
+    "q": "高速服务区快充桩实际功率为什么远低于宣传峰值",
+    "expect": [
+      "nev-dc-fast-charging"
+    ]
+  },
+  {
+    "q": "DC 快充把整流模块从车上挪到桩上带来什么变化",
+    "expect": [
+      "nev-dc-fast-charging"
+    ]
+  },
+  {
+    "q": "直流充电功率到底由桩车还是电池当前状态决定",
+    "expect": [
+      "nev-dc-fast-charging"
+    ]
+  },
+  {
+    "q": "DCFC 的三段功率瓶颈该怎么逐段排查定位",
+    "expect": [
+      "nev-dc-fast-charging"
+    ]
+  },
+  {
+    "q": "充电接口插得上却充不了是连接没到位还是通信没谈拢",
+    "expect": [
+      "nev-charging-protocol"
+    ]
+  },
+  {
+    "q": "充电协议握手和参数配置在哪一步才允许闭合回路",
+    "expect": [
+      "nev-charging-protocol"
+    ]
+  },
+  {
+    "q": "国标和欧标充电标准枪头不同转接头能通用吗",
+    "expect": [
+      "nev-charging-protocol"
+    ]
+  },
+  {
+    "q": "同一根桩上不同电量的充电曲线为什么后段功率一路掉",
+    "expect": [
+      "nev-charging-curve"
+    ]
+  },
+  {
+    "q": "对比两辆车的快充曲线之前要先对齐哪几个口径",
+    "expect": [
+      "nev-charging-curve"
+    ]
+  },
+  {
+    "q": "充电倍率里的 1C 是怎么按电池容量换算成电流的",
+    "expect": [
+      "nev-charging-curve"
+    ]
+  },
+  {
+    "q": "C-rate 在低温下为什么被电池管理系统压得很低",
+    "expect": [
+      "nev-charging-curve"
+    ]
+  },
+  {
+    "q": "超充单枪功率做到兆瓦级靠的是高电压还是大电流",
+    "expect": [
+      "nev-megawatt-charging"
+    ]
+  },
+  {
+    "q": "超快充的枪线又粗又热为什么必须上液冷",
+    "expect": [
+      "nev-megawatt-charging"
+    ]
+  },
+  {
+    "q": "兆瓦闪充对配电网瞬时负荷和储能缓冲有什么要求",
+    "expect": [
+      "nev-megawatt-charging"
+    ]
+  },
+  {
+    "q": "换电模式把补能拆成机械更换和集中充电两段怎么算账",
+    "expect": [
+      "nev-battery-swap"
+    ]
+  },
+  {
+    "q": "车电分离只买车身按月租电池能把购车门槛降多少",
+    "expect": [
+      "nev-battery-swap"
+    ]
+  },
+  {
+    "q": "快换接口和通信协议要哪几件事对齐",
+    "expect": [
+      "nev-battery-swap"
+    ]
+  },
+  {
+    "q": "换电站补能给出租车网约车提高周转率靠什么",
+    "expect": [
+      "nev-battery-swap"
+    ]
+  },
+  {
+    "q": "V2G 让车在电网需要时放电回网要满足哪些条件",
+    "expect": [
+      "nev-v2g-v2l"
+    ]
+  },
+  {
+    "q": "V2L 用车上插座给露营电器供电是怎么反向取电的",
+    "expect": [
+      "nev-v2g-v2l"
+    ]
+  },
+  {
+    "q": "对外放电功能先分清电最终送给电器住宅还是电网",
+    "expect": [
+      "nev-v2g-v2l"
+    ]
+  },
+  {
+    "q": "汽车热管理为什么要把电池电驱座舱三处接到同一回路",
+    "expect": [
+      "nev-thermal-management"
+    ]
+  },
+  {
+    "q": "集成式热管理靠多通阀切换串并联省的是哪部分电",
+    "expect": [
+      "nev-thermal-management"
+    ]
+  },
+  {
+    "q": "整车热管理系统设计时阀件怎么切换冷却液流向",
+    "expect": [
+      "nev-thermal-management"
+    ]
+  },
+  {
+    "q": "热泵空调在零下十几度为什么制热量和能效比都掉",
+    "expect": [
+      "nev-heat-pump"
+    ]
+  },
+  {
+    "q": "座舱制热时电阻丝和热泵各自适合什么温度段",
+    "expect": [
+      "nev-heat-pump"
+    ]
+  },
+  {
+    "q": "PTC 加热冬天开暖风每小时到底多耗几度电",
+    "expect": [
+      "nev-heat-pump"
+    ]
+  },
+  {
+    "q": "补气增焓技术为什么能提升低温制热能力",
+    "expect": [
+      "nev-heat-pump"
+    ]
+  },
+  {
+    "q": "热管理耦合把电驱余热借给电池预热靠温差还是阀件",
+    "expect": [
+      "nev-thermal-coupling"
+    ]
+  },
+  {
+    "q": "冷启动时电驱的余热回收为什么其实拿不到多少热",
+    "expect": [
+      "nev-thermal-coupling"
+    ]
+  },
+  {
+    "q": "余热利用在冬天走串联冷却液还是并联支路更划算",
+    "expect": [
+      "nev-thermal-coupling"
+    ]
+  },
+  {
+    "q": "借热给暖风比直接烧电阻丝什么时候更省电",
+    "expect": [
+      "nev-thermal-coupling"
+    ]
+  },
+  {
+    "q": "冬季续航打七折到底是电池问题还是暖风开掉的",
+    "expect": [
+      "nev-cold-weather-strategy"
+    ]
+  },
+  {
+    "q": "低温续航宣传不衰减要先问温度开不开暖风和行程",
+    "expect": [
+      "nev-cold-weather-strategy"
+    ]
+  },
+  {
+    "q": "低温能耗里电池加热保温和暖风各占多大比例",
+    "expect": [
+      "nev-cold-weather-strategy"
+    ]
+  },
+  {
+    "q": "寒区续航想省电应该先减用热还是先插枪预热",
+    "expect": [
+      "nev-cold-weather-strategy"
+    ]
+  },
+  {
+    "q": "整车热安全说不起火不爆炸到底是在管电芯还是整台车",
+    "expect": [
+      "nev-thermal-safety"
+    ]
+  },
+  {
+    "q": "热失控防护里隔热排气和舱内隔离各拦哪一段",
+    "expect": [
+      "nev-thermal-safety"
+    ]
+  },
+  {
+    "q": "热蔓延阻断靠什么材料和结构把热拦在电池包内",
+    "expect": [
+      "nev-thermal-safety"
+    ]
+  },
+  {
+    "q": "智驾做决策之后执行机构跟不上会有什么后果",
+    "expect": [
+      "nev-adas-chassis"
+    ]
+  },
+  {
+    "q": "线控底盘为什么被看作自动驾驶落地前的执行基础",
+    "expect": [
+      "nev-adas-chassis"
+    ]
+  },
+  {
+    "q": "智能驾驶感知算法再好执行机构跟不上会怎样",
+    "expect": [
+      "nev-adas-chassis"
+    ]
+  },
+  {
+    "q": "ADAS & Chassis 为什么把感知决策和执行放一起学",
+    "expect": [
+      "nev-adas-chassis"
+    ]
+  },
+  {
+    "q": "驾驶自动化分级里 L2 和 L3 的分水岭在谁监控路况",
+    "expect": [
+      "nev-adas-levels"
+    ]
+  },
+  {
+    "q": "SAE 分级里 L3 在设计运行范围内出事算谁责任",
+    "expect": [
+      "nev-adas-levels"
+    ]
+  },
+  {
+    "q": "辅助驾驶等级宣传里的 L2.9 和准 L3 算哪一级",
+    "expect": [
+      "nev-adas-levels"
+    ]
+  },
+  {
+    "q": "SAE J3016 和国标对六级的划分是一致的吗",
+    "expect": [
+      "nev-adas-levels"
+    ]
+  },
+  {
+    "q": "感知硬件里摄像头毫米波雷达和激光雷达各自怕什么",
+    "expect": [
+      "nev-sensor-suite"
+    ]
+  },
+  {
+    "q": "车载传感器装这么多是堆料还是为了补各自盲区",
+    "expect": [
+      "nev-sensor-suite"
+    ]
+  },
+  {
+    "q": "自动驾驶传感器融合为什么一颗失效系统仍要能安全运行",
+    "expect": [
+      "nev-sensor-suite"
+    ]
+  },
+  {
+    "q": "传感器套件里超声波雷达为什么只负责近处低速场景",
+    "expect": [
+      "nev-sensor-suite"
+    ]
+  },
+  {
+    "q": "智驾算法从人写规则到从数据里学能力到底变了什么",
+    "expect": [
+      "nev-adas-algorithm"
+    ]
+  },
+  {
+    "q": "自动驾驶算法里感知和规划控制各自负责想还是动",
+    "expect": [
+      "nev-adas-algorithm"
+    ]
+  },
+  {
+    "q": "端到端大模型上车后远程升级为什么驾驶表现会变",
+    "expect": [
+      "nev-adas-algorithm"
+    ]
+  },
+  {
+    "q": "BEV 感知架构把多摄像头画面拼成俯视图解决什么",
+    "expect": [
+      "nev-adas-algorithm"
+    ]
+  },
+  {
+    "q": "座舱芯片和辅助驾驶芯片为什么非要做成两套独立算力",
+    "expect": [
+      "nev-smart-cockpit"
+    ]
+  },
+  {
+    "q": "智能座舱域里仪表中控语音和抬头显示都归它管吗",
+    "expect": [
+      "nev-smart-cockpit"
+    ]
+  },
+  {
+    "q": "车企把车叫第三生活空间座舱体验和安全怎么分界",
+    "expect": [
+      "nev-smart-cockpit"
+    ]
+  },
+  {
+    "q": "车机系统里仪表和中控为什么非要跑两个操作系统",
+    "expect": [
+      "nev-cockpit-os"
+    ]
+  },
+  {
+    "q": "车载 OS 用 QNX 跑仪表安卓跑娱乐靠什么隔离",
+    "expect": [
+      "nev-cockpit-os"
+    ]
+  },
+  {
+    "q": "座舱操作系统全栈自研和应用生态到底难在哪",
+    "expect": [
+      "nev-cockpit-os"
+    ]
+  },
+  {
+    "q": "线控转向系统取消转向柱之后方向盘手感从哪来",
+    "expect": [
+      "nev-steer-by-wire"
+    ]
+  },
+  {
+    "q": "SBW 用路感电机模拟手感那转向失灵了怎么办",
+    "expect": [
+      "nev-steer-by-wire"
+    ]
+  },
+  {
+    "q": "电传转向为什么是高阶自动驾驶必须补的最后一块",
+    "expect": [
+      "nev-steer-by-wire"
+    ]
+  },
+  {
+    "q": "转向线控解耦和可变转向比是一回事还是两件事",
+    "expect": [
+      "nev-steer-by-wire"
+    ]
+  },
+  {
+    "q": "线控制动系统为什么电车没有真空源还要用电子助力",
+    "expect": [
+      "nev-brake-by-wire"
+    ]
+  },
+  {
+    "q": "EHB 湿式方案靠电机建压怎么分配回收与摩擦制动",
+    "expect": [
+      "nev-brake-by-wire"
+    ]
+  },
+  {
+    "q": "EMB 干式电子机械制动为什么还没大规模普及",
+    "expect": [
+      "nev-brake-by-wire"
+    ]
+  },
+  {
+    "q": "One-Box 方案把踏板和卡钳解耦后脚感怎么标定",
+    "expect": [
+      "nev-brake-by-wire"
+    ]
+  },
+  {
+    "q": "空悬的单腔和双腔气室开起来差别到底大不大",
+    "expect": [
+      "nev-air-suspension"
+    ]
+  },
+  {
+    "q": "空气弹簧把高度和刚度都变成可调量比钢弹簧好在哪",
+    "expect": [
+      "nev-air-suspension"
+    ]
+  },
+  {
+    "q": "CDC 悬架真的能毫秒级调阻尼吗和普通减振器差多少",
+    "expect": [
+      "nev-air-suspension"
+    ]
+  },
+  {
+    "q": "魔毯悬架靠摄像头提前扫路况提前半秒动作是真的吗",
+    "expect": [
+      "nev-air-suspension"
+    ]
+  },
+  {
+    "q": "底盘域控制器把转向制动驱动悬架编排起来图什么",
+    "expect": [
+      "nev-chassis-domain"
+    ]
+  },
+  {
+    "q": "智能底盘做的纵向横向垂向三轴协同为什么单件做不到",
+    "expect": [
+      "nev-chassis-domain"
+    ]
+  },
+  {
+    "q": "底盘协同控制如何让急刹不点头变道不晃在毫秒级完成",
+    "expect": [
+      "nev-chassis-domain"
+    ]
+  },
+  {
+    "q": "底盘标定到底调哪些参数才能让车开起来像卡丁车",
+    "expect": [
+      "nev-chassis-tuning"
+    ]
+  },
+  {
+    "q": "操控调校是玄学吗弹簧阻尼衬套各自对应哪种手感",
+    "expect": [
+      "nev-chassis-tuning"
+    ]
+  },
+  {
+    "q": "主观评价在底盘验证里怎么和 K&C 台架客观测试配合",
+    "expect": [
+      "nev-chassis-tuning"
+    ]
+  },
+  {
+    "q": "底盘开发从硬件定稿到参数标定要经过多少轮迭代",
+    "expect": [
+      "nev-chassis-tuning"
+    ]
+  },
+  {
+    "q": "噪声振动与声振粗糙度这一整套为什么电车抱怨反而多",
+    "expect": [
+      "nev-vehicle-nvh"
+    ]
+  },
+  {
+    "q": "NVH 性能对比只看多少分贝会漏掉哪些信息",
+    "expect": [
+      "nev-vehicle-nvh"
+    ]
+  },
+  {
+    "q": "整车声品质里电机高频啸叫为什么比发动机更刺耳",
+    "expect": [
+      "nev-vehicle-nvh"
+    ]
+  },
+  {
+    "q": "Vehicle NVH 里掩蔽效应消失后胎噪路噪为什么裸露",
+    "expect": [
+      "nev-vehicle-nvh"
+    ]
+  },
+  {
+    "q": "自动泊车为什么比高速自动驾驶更早落地成实用功能",
+    "expect": [
+      "nev-intelligent-parking"
+    ]
+  },
+  {
+    "q": "APA 要求人留在车内负责还是车外遥控",
+    "expect": [
+      "nev-intelligent-parking"
+    ]
+  },
+  {
+    "q": "记忆泊车学完固定路线之后下一次能自己泊入吗",
+    "expect": [
+      "nev-intelligent-parking"
+    ]
+  },
+  {
+    "q": "代客泊车人下车后车自己找位出事算谁的责任",
+    "expect": [
+      "nev-intelligent-parking"
+    ]
+  },
+  {
+    "q": "能力地图把整车厂供应商新势力岗位拆开后怎么对照长板",
+    "expect": [
+      "nev-career-map"
+    ]
+  },
+  {
+    "q": "想转岗进新能源汽车行业该先补什么能力",
+    "expect": [
+      "nev-career-map"
+    ]
+  },
+  {
+    "q": "岗位地图和具体岗位职责表有什么不一样该怎么看",
+    "expect": [
+      "nev-career-map"
+    ]
+  },
+  {
+    "q": "岗位分类为什么要先看整车厂还是供应商再看职能",
+    "expect": [
+      "nev-role-map"
+    ]
+  },
+  {
+    "q": "职能地图里研发制造质量采购项目市场怎么划分",
+    "expect": [
+      "nev-role-map"
+    ]
+  },
+  {
+    "q": "车企组织架构里同名岗位在整车厂和供应商职责差在哪",
+    "expect": [
+      "nev-role-map"
+    ]
+  },
+  {
+    "q": "电机设计工程师日常是做电磁仿真还是画结构图纸",
+    "expect": [
+      "nev-motor-design-role"
+    ]
+  },
+  {
+    "q": "电磁设计工程师和结构热设计岗的职责边界怎么划",
+    "expect": [
+      "nev-motor-design-role"
+    ]
+  },
+  {
+    "q": "驱动电机设计的产出是方案仿真报告还是样机",
+    "expect": [
+      "nev-motor-design-role"
+    ]
+  },
+  {
+    "q": "电磁设计做方案时峰值参数和持续参数谁赢",
+    "expect": [
+      "nev-motor-design-role"
+    ]
+  },
+  {
+    "q": "电驱系统工程师管的是总成边界还是单个零件图纸",
+    "expect": [
+      "nev-edrive-system-role"
+    ]
+  },
+  {
+    "q": "系统集成工程师怎么定义电机齿轮箱和控制器的接口",
+    "expect": [
+      "nev-edrive-system-role"
+    ]
+  },
+  {
+    "q": "动力总成集成工程师要牵头做哪些总成级验证试验",
+    "expect": [
+      "nev-edrive-system-role"
+    ]
+  },
+  {
+    "q": "电驱系统集成最怕漏定义哪五类接口",
+    "expect": [
+      "nev-edrive-system-role"
+    ]
+  },
+  {
+    "q": "热管理工程师是同时管电池电机座舱三方需求的那批人吗",
+    "expect": [
+      "nev-thermal-role"
+    ]
+  },
+  {
+    "q": "热设计工程师把三方需求降成冷板管路阀件方案吗",
+    "expect": [
+      "nev-thermal-role"
+    ]
+  },
+  {
+    "q": "整车热管理工程师做完仿真为什么还要做实车标定",
+    "expect": [
+      "nev-thermal-role"
+    ]
+  },
+  {
+    "q": "NVH 工程师在电车时代基本功模态阶次和声学测试还够吗",
+    "expect": [
+      "nev-nvh-role"
+    ]
+  },
+  {
+    "q": "噪声振动工程师怎么把啸叫和路噪拆成可测量的对象",
+    "expect": [
+      "nev-nvh-role"
+    ]
+  },
+  {
+    "q": "声学工程师说分贝低不等于好听那窄带啸叫怎么评",
+    "expect": [
+      "nev-nvh-role"
+    ]
+  },
+  {
+    "q": "NVH Engineer 为什么电车没了发动机反而更忙",
+    "expect": [
+      "nev-nvh-role"
+    ]
+  },
+  {
+    "q": "电控软件工程师写扭矩策略为什么改一行要走很长的验证链",
+    "expect": [
+      "nev-controls-software-role"
+    ]
+  },
+  {
+    "q": "控制软件工程师和互联网软件开发在实时性和安全性上差在哪",
+    "expect": [
+      "nev-controls-software-role"
+    ]
+  },
+  {
+    "q": "嵌入式软件工程师在 AUTOSAR 分层架构里主要写哪一层",
+    "expect": [
+      "nev-controls-software-role"
+    ]
+  },
+  {
+    "q": "Control Software Engineer 为何离不开 HIL",
+    "expect": [
+      "nev-controls-software-role"
+    ]
+  },
+  {
+    "q": "试验工程师和设计岗的区别是给证据还是给方案",
+    "expect": [
+      "nev-test-validation-role"
+    ]
+  },
+  {
+    "q": "验证工程师判断证据链够不够要问哪四个问题",
+    "expect": [
+      "nev-test-validation-role"
+    ]
+  },
+  {
+    "q": "测试工程师做台架加速试验场路谱和实车路试各证明什么",
+    "expect": [
+      "nev-test-validation-role"
+    ]
+  },
+  {
+    "q": "DV/PV 试验里设计验证和产品验证的分界在哪",
+    "expect": [
+      "nev-test-validation-role"
+    ]
+  },
+  {
+    "q": "项目经理管节点和门禁评审为什么不管具体技术方案",
+    "expect": [
+      "nev-project-management-role"
+    ]
+  },
+  {
+    "q": "整车 PM 在项目量产推迟时先查哪个节点和门禁条件",
+    "expect": [
+      "nev-project-management-role"
+    ]
+  },
+  {
+    "q": "项目管理工程师要同时对接几十个部门怎么排期和显式化风险",
+    "expect": [
+      "nev-project-management-role"
+    ]
+  },
+  {
+    "q": "整车项目管理里门禁评审条件悬着为什么不能硬过",
+    "expect": [
+      "nev-project-management-role"
+    ]
+  },
+  {
+    "q": "质量工程师把失效拦在来料过程售后哪一段最划算",
+    "expect": [
+      "nev-quality-supplier-role"
+    ]
+  },
+  {
+    "q": "SQE 天天跟供应商扯皮到底在审核批准和变更哪件事上",
+    "expect": [
+      "nev-quality-supplier-role"
+    ]
+  },
+  {
+    "q": "APQP 在定点到量产前到底要走哪些阶段",
+    "expect": [
+      "nev-quality-supplier-role"
+    ]
+  },
+  {
+    "q": "能力清单把岗位要求拆成电磁结构热电控软件试验几类合理吗",
+    "expect": [
+      "nev-capability-self-assessment"
+    ]
+  },
+  {
+    "q": "技能自评用做过懂理有证三问逐类打分该怎么用",
+    "expect": [
+      "nev-capability-self-assessment"
+    ]
+  },
+  {
+    "q": "能力对照表和岗位描述对不上时以哪个为主尺",
+    "expect": [
+      "nev-capability-self-assessment"
+    ]
+  },
+  {
+    "q": "从相邻行业转行进新能源汽车哪些经验能直接带走",
+    "expect": [
+      "nev-career-transition"
+    ]
+  },
+  {
+    "q": "跨行进车企工况口径流程语言和工具链各要重建多久",
+    "expect": [
+      "nev-career-transition"
+    ]
+  },
+  {
+    "q": "能力迁移里学理方法和工程习惯为什么可以直接复用",
+    "expect": [
+      "nev-career-transition"
+    ]
+  },
+  {
+    "q": "转岗路径有产品岗平移项目内转岗和学历培训三条怎么选",
+    "expect": [
+      "nev-career-transition"
+    ]
+  }
+]

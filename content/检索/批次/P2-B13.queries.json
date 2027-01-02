@@ -1,0 +1,1202 @@
+[
+  {
+    "q": "TIM 填充芯片和散热器之间缝隙的作用是什么",
+    "expect": [
+      "mat-tim"
+    ]
+  },
+  {
+    "q": "导热硅脂涂太厚反而会让芯片温度升高吗",
+    "expect": [
+      "mat-tim"
+    ]
+  },
+  {
+    "q": "导热相变片在电池包冷却板上怎么选厚度",
+    "expect": [
+      "mat-tim"
+    ]
+  },
+  {
+    "q": "导热垫压缩量对界面热阻影响有多大",
+    "expect": [
+      "mat-tim"
+    ]
+  },
+  {
+    "q": "铈掺杂钇铝石榴石为什么能把蓝光变成白光",
+    "expect": [
+      "mat-yag-phosphor"
+    ]
+  },
+  {
+    "q": "LED 黄粉在车灯白光封装里为什么用量最大",
+    "expect": [
+      "mat-yag-phosphor"
+    ]
+  },
+  {
+    "q": "YAG:Ce 荧光粉的抗热猝灭性能怎么看",
+    "expect": [
+      "mat-yag-phosphor"
+    ]
+  },
+  {
+    "q": "闪烁体为什么要把射线先换成可见光再探测",
+    "expect": [
+      "mat-scintillator"
+    ]
+  },
+  {
+    "q": "NaI(Tl) 晶体在安检机里为什么容易潮解",
+    "expect": [
+      "mat-scintillator"
+    ]
+  },
+  {
+    "q": "LSO 做医学影像探测器为什么响应能跟上高计数率",
+    "expect": [
+      "mat-scintillator"
+    ]
+  },
+  {
+    "q": "掺钕钇铝石榴石怎么成为打标焊接激光的主力",
+    "expect": [
+      "mat-nd-yag"
+    ]
+  },
+  {
+    "q": "YAG 激光棒做高峰值脉冲为什么适合精密加工",
+    "expect": [
+      "mat-nd-yag"
+    ]
+  },
+  {
+    "q": "Nd:YAG 晶体在医美去黑和测距里怎么用",
+    "expect": [
+      "mat-nd-yag"
+    ]
+  },
+  {
+    "q": "LN 晶体做光通信调制器为什么响应速度快",
+    "expect": [
+      "mat-linbo3"
+    ]
+  },
+  {
+    "q": "铌酸锂单晶用提拉法长晶为什么容易开裂",
+    "expect": [
+      "mat-linbo3"
+    ]
+  },
+  {
+    "q": "LiNbO3 做声表面波滤波器有什么优势",
+    "expect": [
+      "mat-linbo3"
+    ]
+  },
+  {
+    "q": "epoxy molding compound 吸潮后回流焊爆米花开裂怎么办",
+    "expect": [
+      "mat-emc"
+    ]
+  },
+  {
+    "q": "环氧塑封料里填料占到七成为什么还叫环氧",
+    "expect": [
+      "mat-emc"
+    ]
+  },
+  {
+    "q": "塑封料传递模塑时固化收缩怎么控制",
+    "expect": [
+      "mat-emc"
+    ]
+  },
+  {
+    "q": "FR-4 copper-clad laminate 做刚性电路板为什么害怕吸潮",
+    "expect": [
+      "mat-fr4"
+    ]
+  },
+  {
+    "q": "FR-4 板材的玻璃化温度高低对高速电路有什么影响",
+    "expect": [
+      "mat-fr4"
+    ]
+  },
+  {
+    "q": "覆铜板按介电常数和损耗分档该怎么挑",
+    "expect": [
+      "mat-fr4"
+    ]
+  },
+  {
+    "q": "柔性覆铜板用两层法无胶和三层法差在哪",
+    "expect": [
+      "mat-fccl"
+    ]
+  },
+  {
+    "q": "FCCL 做手机排线反复弯折为什么压延铜更耐用",
+    "expect": [
+      "mat-fccl"
+    ]
+  },
+  {
+    "q": "FPC 基材卷状交货后到柔性电路板还要几步",
+    "expect": [
+      "mat-fccl"
+    ]
+  },
+  {
+    "q": "光致抗蚀剂为什么曝光后溶解度会改变",
+    "expect": [
+      "mat-photoresist"
+    ]
+  },
+  {
+    "q": "正胶显影后图形和掩模相反是怎么回事",
+    "expect": [
+      "mat-photoresist"
+    ]
+  },
+  {
+    "q": "负胶做先进封装凸点光刻为什么分辨率吃亏",
+    "expect": [
+      "mat-photoresist"
+    ]
+  },
+  {
+    "q": "有机电致发光材料为什么通电就能自己发光",
+    "expect": [
+      "mat-oled-material"
+    ]
+  },
+  {
+    "q": "TADF 发光材料为什么能提高激子利用率",
+    "expect": [
+      "mat-oled-material"
+    ]
+  },
+  {
+    "q": "OLED 有机材料怕水和氧到底该怎么封装",
+    "expect": [
+      "mat-oled-material"
+    ]
+  },
+  {
+    "q": "钙钛矿太阳能电池材料卡在稳定性怎么解决",
+    "expect": [
+      "mat-perovskite-pv"
+    ]
+  },
+  {
+    "q": "ABX3 晶格换卤素为什么能调吸光范围",
+    "expect": [
+      "mat-perovskite-pv"
+    ]
+  },
+  {
+    "q": "PSC 材料做叠层电池顶电池为什么受关注",
+    "expect": [
+      "mat-perovskite-pv"
+    ]
+  },
+  {
+    "q": "LFP 电池循环上万次为什么还怕低温",
+    "expect": [
+      "mat-lfp"
+    ]
+  },
+  {
+    "q": "LiFePO4 正极为什么充放电时体积变化小",
+    "expect": [
+      "mat-lfp"
+    ]
+  },
+  {
+    "q": "磷酸铁锂做储能电站为什么安全和寿命占优",
+    "expect": [
+      "mat-lfp"
+    ]
+  },
+  {
+    "q": "电解液在电池里运锂离子为什么既怕水又怕热",
+    "expect": [
+      "mat-li-electrolyte"
+    ]
+  },
+  {
+    "q": "LiPF6 在高温下分解为什么会让电解液产气",
+    "expect": [
+      "mat-li-electrolyte"
+    ]
+  },
+  {
+    "q": "锂盐溶液体系里溶剂比例为什么是电池厂机密",
+    "expect": [
+      "mat-li-electrolyte"
+    ]
+  },
+  {
+    "q": "微孔膜 PP/PE 基材",
+    "expect": [
+      "mat-li-separator"
+    ]
+  },
+  {
+    "q": "隔膜干法单拉和湿法双向拉伸怎么选",
+    "expect": [
+      "mat-li-separator"
+    ]
+  },
+  {
+    "q": "lithium battery separator 涂陶瓷后为什么热稳定更好",
+    "expect": [
+      "mat-li-separator"
+    ]
+  },
+  {
+    "q": "雷达吸波材料为什么靠损耗而不是把波弹回去",
+    "expect": [
+      "mat-wave-absorber"
+    ]
+  },
+  {
+    "q": "微波吸收材料在暗室里怎么做到不产生反射",
+    "expect": [
+      "mat-wave-absorber"
+    ]
+  },
+  {
+    "q": "microwave absorbing material 反射率怎么测",
+    "expect": [
+      "mat-wave-absorber"
+    ]
+  },
+  {
+    "q": "锶铁氧体磁瓦为什么便宜又抗退磁",
+    "expect": [
+      "mat-hard-ferrite"
+    ]
+  },
+  {
+    "q": "陶瓷磁体做音箱喇叭磁体为什么脆还常用",
+    "expect": [
+      "mat-hard-ferrite"
+    ]
+  },
+  {
+    "q": "铁氧体永磁在小家电电机里怎么选牌号",
+    "expect": [
+      "mat-hard-ferrite"
+    ]
+  },
+  {
+    "q": "夜光粉白天吸光晚上发光能持续多久",
+    "expect": [
+      "mat-glow-pigment"
+    ]
+  },
+  {
+    "q": "蓄光材料掺进涂料里为什么能不用电池发光",
+    "expect": [
+      "mat-glow-pigment"
+    ]
+  },
+  {
+    "q": "光致储能发光材料靠什么缺陷能级储存能量",
+    "expect": [
+      "mat-glow-pigment"
+    ]
+  },
+  {
+    "q": "双电层炭为什么能秒级充放电还循环几十万次",
+    "expect": [
+      "mat-edlc-carbon"
+    ]
+  },
+  {
+    "q": "电容活性炭比表面积越高为什么容量越大",
+    "expect": [
+      "mat-edlc-carbon"
+    ]
+  },
+  {
+    "q": "EDLC 炭水系和有机系两种路线怎么挑",
+    "expect": [
+      "mat-edlc-carbon"
+    ]
+  },
+  {
+    "q": "太阳盐在光热电站里怎么把白天热量存起来",
+    "expect": [
+      "mat-molten-salt"
+    ]
+  },
+  {
+    "q": "二元熔盐为什么凝固点高了会堵管道",
+    "expect": [
+      "mat-molten-salt"
+    ]
+  },
+  {
+    "q": "molten salt heat storage material 温度上限",
+    "expect": [
+      "mat-molten-salt"
+    ]
+  },
+  {
+    "q": "介晶材料为什么既有液体流动性又有取向有序",
+    "expect": [
+      "mat-liquid-crystal"
+    ]
+  },
+  {
+    "q": "液晶分子在电场里改变取向怎么控制透光",
+    "expect": [
+      "mat-liquid-crystal"
+    ]
+  },
+  {
+    "q": "LC 材料做成光阀为什么自己不发光",
+    "expect": [
+      "mat-liquid-crystal"
+    ]
+  },
+  {
+    "q": "GaN 快充为什么能在小体积里做到高功率",
+    "expect": [
+      "mat-gan"
+    ]
+  },
+  {
+    "q": "GaN-on-Si 外延做功率器件为什么怕衬底缺陷",
+    "expect": [
+      "mat-gan"
+    ]
+  },
+  {
+    "q": "gallium nitride 适合高频还是高压场景",
+    "expect": [
+      "mat-gan"
+    ]
+  },
+  {
+    "q": "光纤单模和多模的芯径差多少怎么选",
+    "expect": [
+      "mat-optical-fiber"
+    ]
+  },
+  {
+    "q": "G.652 常规单模光纤跑长途为什么比多模更省中继",
+    "expect": [
+      "mat-optical-fiber"
+    ]
+  },
+  {
+    "q": "光导纤维和铜缆比在工业传感里有什么优势",
+    "expect": [
+      "mat-optical-fiber"
+    ]
+  },
+  {
+    "q": "衍射波导镜片为什么能把大画面装进普通眼镜",
+    "expect": [
+      "mat-ar-waveguide"
+    ]
+  },
+  {
+    "q": "光栅波导纳米结构刻蚀为什么良率难提",
+    "expect": [
+      "mat-ar-waveguide"
+    ]
+  },
+  {
+    "q": "光导镜片表面浮雕光栅怎么做才能不彩虹纹",
+    "expect": [
+      "mat-ar-waveguide"
+    ]
+  },
+  {
+    "q": "人造石墨负极化到三千度为什么层间距变小",
+    "expect": [
+      "mat-graphite-anode"
+    ]
+  },
+  {
+    "q": "天然石墨负极做球形化处理是为了什么",
+    "expect": [
+      "mat-graphite-anode"
+    ]
+  },
+  {
+    "q": "LiC₆ 嵌锂后理论比容量为什么卡在三百七",
+    "expect": [
+      "mat-graphite-anode"
+    ]
+  },
+  {
+    "q": "NCM 正极镍比例越高为什么热稳定性越差",
+    "expect": [
+      "mat-ncm-ternary"
+    ]
+  },
+  {
+    "q": "镍钴锰酸锂做长续航车用电池为什么还怕热",
+    "expect": [
+      "mat-ncm-ternary"
+    ]
+  },
+  {
+    "q": "三元材料压实密度和循环寿命怎么平衡",
+    "expect": [
+      "mat-ncm-ternary"
+    ]
+  },
+  {
+    "q": "固体电解质为什么把液态的易燃风险换成了界面阻抗",
+    "expect": [
+      "mat-solid-electrolyte"
+    ]
+  },
+  {
+    "q": "全固态电解质硫化物和氧化物路线怎么选",
+    "expect": [
+      "mat-solid-electrolyte"
+    ]
+  },
+  {
+    "q": "SSE 做全固态电池为什么界面接触比电导率更难",
+    "expect": [
+      "mat-solid-electrolyte"
+    ]
+  },
+  {
+    "q": "钠电正极三种路线里为什么层状氧化物容量最高",
+    "expect": [
+      "mat-na-cathode"
+    ]
+  },
+  {
+    "q": "普鲁士蓝类似物结晶水去除不干净会有什么后果",
+    "expect": [
+      "mat-na-cathode"
+    ]
+  },
+  {
+    "q": "聚阴离子正极循环寿命长为什么能量密度低",
+    "expect": [
+      "mat-na-cathode"
+    ]
+  },
+  {
+    "q": "硅基负极掺进石墨里怎么抑制循环膨胀",
+    "expect": [
+      "mat-si-c-anode"
+    ]
+  },
+  {
+    "q": "氧化亚硅负极首效偏低是什么原因造成的",
+    "expect": [
+      "mat-si-c-anode"
+    ]
+  },
+  {
+    "q": "硅碳复合材料里碳骨架到底起什么作用",
+    "expect": [
+      "mat-si-c-anode"
+    ]
+  },
+  {
+    "q": "半导体纳米晶尺寸变大自然发光颜色怎么变",
+    "expect": [
+      "mat-quantum-dot"
+    ]
+  },
+  {
+    "q": "胶体量子点做显示色转换膜为什么色域高",
+    "expect": [
+      "mat-quantum-dot"
+    ]
+  },
+  {
+    "q": "CdSe 量子点为什么还要外面包一层硫化锌",
+    "expect": [
+      "mat-quantum-dot"
+    ]
+  },
+  {
+    "q": "偏振片上下各贴一片为什么缺一片就不能成像",
+    "expect": [
+      "mat-polarizer"
+    ]
+  },
+  {
+    "q": "TAC 保护膜贴在偏光膜两面到底防什么",
+    "expect": [
+      "mat-polarizer"
+    ]
+  },
+  {
+    "q": "POL 膜碘系染色后单轴拉伸为什么能起偏",
+    "expect": [
+      "mat-polarizer"
+    ]
+  },
+  {
+    "q": "磷化铟衬底为什么能外延出激光器和探测器",
+    "expect": [
+      "mat-inp"
+    ]
+  },
+  {
+    "q": "InP 材料做光通信激光器为什么对得上波长",
+    "expect": [
+      "mat-inp"
+    ]
+  },
+  {
+    "q": "InP 光子芯片在相干光模块里起什么作用",
+    "expect": [
+      "mat-inp"
+    ]
+  },
+  {
+    "q": "碲化镉组件玻璃上长薄膜为什么度电成本低",
+    "expect": [
+      "mat-cdte-thin-film"
+    ]
+  },
+  {
+    "q": "CdTe 太阳能电池吸光层只有一两微米为什么够用",
+    "expect": [
+      "mat-cdte-thin-film"
+    ]
+  },
+  {
+    "q": "cdte thin film 吸光层和晶硅比高温表现如何",
+    "expect": [
+      "mat-cdte-thin-film"
+    ]
+  },
+  {
+    "q": "羟基磷灰石陶瓷做骨缺损填充为什么能被骨长入",
+    "expect": [
+      "mat-hydroxyapatite"
+    ]
+  },
+  {
+    "q": "磷灰石生物陶瓷烧结后为什么结晶度比天然骨高",
+    "expect": [
+      "mat-hydroxyapatite"
+    ]
+  },
+  {
+    "q": "HA 涂层做金属植入物表面骨整合效果怎么样",
+    "expect": [
+      "mat-hydroxyapatite"
+    ]
+  },
+  {
+    "q": "人工石墨片面内导热为什么比法向高两个数量级",
+    "expect": [
+      "mat-graphite-film"
+    ]
+  },
+  {
+    "q": "石墨散热片贴在手机芯片上到底怎么摊开热量",
+    "expect": [
+      "mat-graphite-film"
+    ]
+  },
+  {
+    "q": "热扩散石墨膜厚度十几微米怎么做到高导热",
+    "expect": [
+      "mat-graphite-film"
+    ]
+  },
+  {
+    "q": "刹车片高温下摩擦系数掉下来是什么原因",
+    "expect": [
+      "mat-friction-material"
+    ]
+  },
+  {
+    "q": "摩阻材料里树脂粘结剂和纤维各起什么作用",
+    "expect": [
+      "mat-friction-material"
+    ]
+  },
+  {
+    "q": "无石棉有机摩擦材料为什么是行业底线",
+    "expect": [
+      "mat-friction-material"
+    ]
+  },
+  {
+    "q": "含水凝胶含水量高达九成为什么还能保持固体形状",
+    "expect": [
+      "mat-hydrogel"
+    ]
+  },
+  {
+    "q": "聚丙烯酰胺凝胶做软体机器人为什么受力能回弹",
+    "expect": [
+      "mat-hydrogel"
+    ]
+  },
+  {
+    "q": "医用敷料凝胶和海绵吸液原理差在哪",
+    "expect": [
+      "mat-hydrogel"
+    ]
+  },
+  {
+    "q": "纳米银线直径小于可见光波长为什么能透明导电",
+    "expect": [
+      "mat-silver-nanowire"
+    ]
+  },
+  {
+    "q": "AgNW 涂在柔性基材上怎么做成透明电极",
+    "expect": [
+      "mat-silver-nanowire"
+    ]
+  },
+  {
+    "q": "银线透明导电膜方阻和透光率怎么互相拉扯",
+    "expect": [
+      "mat-silver-nanowire"
+    ]
+  },
+  {
+    "q": "频率变换晶体把红外激光变成绿光靠什么原理",
+    "expect": [
+      "mat-nlo-crystal"
+    ]
+  },
+  {
+    "q": "KTP 晶体做绿光倍频为什么要按相位匹配角切",
+    "expect": [
+      "mat-nlo-crystal"
+    ]
+  },
+  {
+    "q": "BBO 晶体耐损伤阈值和透光波段怎么选",
+    "expect": [
+      "mat-nlo-crystal"
+    ]
+  },
+  {
+    "q": "红外硫系玻璃能模压成型为什么适合热成像镜头",
+    "expect": [
+      "mat-chalcogenide-glass"
+    ]
+  },
+  {
+    "q": "硫属玻璃透红外为什么普通光学玻璃做不到",
+    "expect": [
+      "mat-chalcogenide-glass"
+    ]
+  },
+  {
+    "q": "As2S3 玻璃在红外透波窗口里怎么用",
+    "expect": [
+      "mat-chalcogenide-glass"
+    ]
+  },
+  {
+    "q": "锆锡合金做核燃料包壳为什么要求热中子透明",
+    "expect": [
+      "mat-zirconium-alloy"
+    ]
+  },
+  {
+    "q": "Zircaloy-2 在高温水汽里靠什么氧化膜耐蚀",
+    "expect": [
+      "mat-zirconium-alloy"
+    ]
+  },
+  {
+    "q": "M5 合金用铌替代锡为什么抗腐蚀更好",
+    "expect": [
+      "mat-zirconium-alloy"
+    ]
+  },
+  {
+    "q": "压延光伏玻璃表面绒面为什么能提高发电量",
+    "expect": [
+      "mat-pv-glass"
+    ]
+  },
+  {
+    "q": "AR 镀膜光伏玻璃为什么能把透光率再抬一点",
+    "expect": [
+      "mat-pv-glass"
+    ]
+  },
+  {
+    "q": "pv glass 铁含量降到万分之一为什么更通透",
+    "expect": [
+      "mat-pv-glass"
+    ]
+  },
+  {
+    "q": "各向同性导电胶固化后为什么电阻比焊锡高",
+    "expect": [
+      "mat-conductive-adhesive"
+    ]
+  },
+  {
+    "q": "各向异性导电膜在柔性屏热压连接里怎么用",
+    "expect": [
+      "mat-conductive-adhesive"
+    ]
+  },
+  {
+    "q": "银胶粘接热敏元件为什么能低温固化",
+    "expect": [
+      "mat-conductive-adhesive"
+    ]
+  },
+  {
+    "q": "银离子抗菌材料用在电梯按键上为什么耐久性难评",
+    "expect": [
+      "mat-antimicrobial-material"
+    ]
+  },
+  {
+    "q": "抑菌材料掺进塑料里为什么只能长效低剂量抑菌",
+    "expect": [
+      "mat-antimicrobial-material"
+    ]
+  },
+  {
+    "q": "抗菌剂与抗菌制品评价为什么要限定菌种和条件",
+    "expect": [
+      "mat-antimicrobial-material"
+    ]
+  },
+  {
+    "q": "烧蚀材料为什么是故意烧掉自己来散热",
+    "expect": [
+      "mat-ablative-material"
+    ]
+  },
+  {
+    "q": "热防护材料再入大气层时靠什么带走热量",
+    "expect": [
+      "mat-ablative-material"
+    ]
+  },
+  {
+    "q": "碳化烧蚀层烧掉几厘米为什么还算正常工作",
+    "expect": [
+      "mat-ablative-material"
+    ]
+  },
+  {
+    "q": "纤维素纳米晶短而刚为什么适合做增强填料",
+    "expect": [
+      "mat-nanocellulose"
+    ]
+  },
+  {
+    "q": "纤维素纳米纤维长而柔为什么容易成膜",
+    "expect": [
+      "mat-nanocellulose"
+    ]
+  },
+  {
+    "q": "微纤化纤维素做食品流变助剂为什么能增稠",
+    "expect": [
+      "mat-nanocellulose"
+    ]
+  },
+  {
+    "q": "多主元合金为什么元素越乱反而越容易稳定",
+    "expect": [
+      "mat-high-entropy-alloy"
+    ]
+  },
+  {
+    "q": "等原子比合金中每种元素占比为什么定在百分之五到三十五",
+    "expect": [
+      "mat-high-entropy-alloy"
+    ]
+  },
+  {
+    "q": "FCC 高熵合金做低温强韧结构件有什么潜力",
+    "expect": [
+      "mat-high-entropy-alloy"
+    ]
+  },
+  {
+    "q": "医用可吸收镁做心血管支架为什么能自己消失",
+    "expect": [
+      "mat-biodegradable-magnesium"
+    ]
+  },
+  {
+    "q": "镁基生物材料在体液里降解太快怎么调控",
+    "expect": [
+      "mat-biodegradable-magnesium"
+    ]
+  },
+  {
+    "q": "WE43 医用体系为什么控杂质比强度更关键",
+    "expect": [
+      "mat-biodegradable-magnesium"
+    ]
+  },
+  {
+    "q": "足球烯分子为什么能当自由基清除剂",
+    "expect": [
+      "mat-fullerene"
+    ]
+  },
+  {
+    "q": "C60 做电子传输层为什么球笼结构占便宜",
+    "expect": [
+      "mat-fullerene"
+    ]
+  },
+  {
+    "q": "巴克敏斯特富勒烯球笼直径不到一纳米怎么测",
+    "expect": [
+      "mat-fullerene"
+    ]
+  },
+  {
+    "q": "PEM 膜干态几乎没有电导为什么必须吸水",
+    "expect": [
+      "mat-pem"
+    ]
+  },
+  {
+    "q": "全氟磺酸膜只让质子通过是怎么做到的",
+    "expect": [
+      "mat-pem"
+    ]
+  },
+  {
+    "q": "PFSA 膜疏水骨架和亲水侧链怎么分工",
+    "expect": [
+      "mat-pem"
+    ]
+  },
+  {
+    "q": "Nafion 类体系在干态和吸水后电导差多少",
+    "expect": [
+      "mat-pem"
+    ]
+  },
+  {
+    "q": "RO 膜活性层只有零点二微米为什么能脱盐",
+    "expect": [
+      "mat-ro-membrane"
+    ]
+  },
+  {
+    "q": "聚酰胺复合膜靠溶解扩散怎么挡住盐离子",
+    "expect": [
+      "mat-ro-membrane"
+    ]
+  },
+  {
+    "q": "海水淡化膜为什么不能靠筛孔原理工作",
+    "expect": [
+      "mat-ro-membrane"
+    ]
+  },
+  {
+    "q": "透析器膜做成中空纤维为什么能清毒素又挡蛋白",
+    "expect": [
+      "mat-dialysis-membrane"
+    ]
+  },
+  {
+    "q": "血液滤过膜在连续性肾脏替代治疗里怎么选孔径",
+    "expect": [
+      "mat-dialysis-membrane"
+    ]
+  },
+  {
+    "q": "hemodialysis membrane 接触血液为什么还怕凝血",
+    "expect": [
+      "mat-dialysis-membrane"
+    ]
+  },
+  {
+    "q": "正极集流体铝箔表面粗化涂碳有什么作用",
+    "expect": [
+      "mat-battery-al-foil"
+    ]
+  },
+  {
+    "q": "涂碳铝箔做钠电正负极都能用为什么省钱",
+    "expect": [
+      "mat-battery-al-foil"
+    ]
+  },
+  {
+    "q": "battery aluminum foil 厚度做到十几微米为什么还怕针孔",
+    "expect": [
+      "mat-battery-al-foil"
+    ]
+  },
+  {
+    "q": "无定形碳负极为什么钠离子比锂离子更好住进去",
+    "expect": [
+      "mat-hard-carbon"
+    ]
+  },
+  {
+    "q": "钠电硬碳首效偏低为什么和表面官能团有关",
+    "expect": [
+      "mat-hard-carbon"
+    ]
+  },
+  {
+    "q": "硬碳前驱体用椰壳和沥青做出来的性能差在哪",
+    "expect": [
+      "mat-hard-carbon"
+    ]
+  },
+  {
+    "q": "磷酸锰铁锂双电压平台为什么能量密度更高",
+    "expect": [
+      "mat-lmfp"
+    ]
+  },
+  {
+    "q": "LMFP 电压平台抬高后为什么高温锰溶出更麻烦",
+    "expect": [
+      "mat-lmfp"
+    ]
+  },
+  {
+    "q": "lithium manganese iron phosphate 电压平台多高",
+    "expect": [
+      "mat-lmfp"
+    ]
+  },
+  {
+    "q": "钴酸锂压实密度最高为什么消费电子离不开它",
+    "expect": [
+      "mat-licoo2"
+    ]
+  },
+  {
+    "q": "LCO 电池为什么电压高但在动力上用不上",
+    "expect": [
+      "mat-licoo2"
+    ]
+  },
+  {
+    "q": "LiCoO₂ 高压档为什么几乎都要做表面包覆",
+    "expect": [
+      "mat-licoo2"
+    ]
+  },
+  {
+    "q": "铂碳催化剂里铂颗粒为什么吸附中间体要刚刚好",
+    "expect": [
+      "mat-ptc-catalyst"
+    ]
+  },
+  {
+    "q": "Pt/C 催化剂铂载量越高为什么成本占大头",
+    "expect": [
+      "mat-ptc-catalyst"
+    ]
+  },
+  {
+    "q": "燃料电池催化剂为什么极难找到廉价替代",
+    "expect": [
+      "mat-ptc-catalyst"
+    ]
+  },
+  {
+    "q": "气体扩散层为什么既要透气导电又要能排水",
+    "expect": [
+      "mat-carbon-paper"
+    ]
+  },
+  {
+    "q": "GDL 碳纸带微孔层和不带微孔层怎么选",
+    "expect": [
+      "mat-carbon-paper"
+    ]
+  },
+  {
+    "q": "碳纤维扩散纸抄造成网后为什么要树脂浸渍碳化",
+    "expect": [
+      "mat-carbon-paper"
+    ]
+  },
+  {
+    "q": "流场板把氢气空气分开同时还要带走水和热吗",
+    "expect": [
+      "mat-bipolar-plate"
+    ]
+  },
+  {
+    "q": "双极板选石墨还是金属为什么看耐蚀和成本",
+    "expect": [
+      "mat-bipolar-plate"
+    ]
+  },
+  {
+    "q": "separator plate 在电堆里为什么数量比单电池多一倍",
+    "expect": [
+      "mat-bipolar-plate"
+    ]
+  },
+  {
+    "q": "溅射靶被氩离子轰击后原子怎么沉积成膜",
+    "expect": [
+      "mat-sputtering-target"
+    ]
+  },
+  {
+    "q": "PVD 靶材纯度做到五个九为什么还控ppb杂质",
+    "expect": [
+      "mat-sputtering-target"
+    ]
+  },
+  {
+    "q": "镀膜靶材为什么被叫做薄膜的喷墨墨盒",
+    "expect": [
+      "mat-sputtering-target"
+    ]
+  },
+  {
+    "q": "底填胶靠毛细作用自己流进芯片缝隙是真的吗",
+    "expect": [
+      "mat-underfill"
+    ]
+  },
+  {
+    "q": "倒装底填为什么要把焊球剪切应力分摊到胶层",
+    "expect": [
+      "mat-underfill"
+    ]
+  },
+  {
+    "q": "capillary underfill 低黏度和高玻璃化温度怎么兼顾",
+    "expect": [
+      "mat-underfill"
+    ]
+  },
+  {
+    "q": "键合丝只有几十微米为什么一根出问题整颗报废",
+    "expect": [
+      "mat-bonding-wire"
+    ]
+  },
+  {
+    "q": "铜线做芯片键合为什么导电更好还便宜",
+    "expect": [
+      "mat-bonding-wire"
+    ]
+  },
+  {
+    "q": "wire bond 超声焊接铝线为什么适合功率模块大电流",
+    "expect": [
+      "mat-bonding-wire"
+    ]
+  },
+  {
+    "q": "扩散膜雾度和透光率为什么天然互相拉扯",
+    "expect": [
+      "mat-diffusion-film"
+    ]
+  },
+  {
+    "q": "匀光膜把点光源揉成面光靠什么微珠",
+    "expect": [
+      "mat-diffusion-film"
+    ]
+  },
+  {
+    "q": "diffuser film 雾度做高为什么透光率会掉",
+    "expect": [
+      "mat-diffusion-film"
+    ]
+  },
+  {
+    "q": "UTG 弯到一两毫米半径不碎靠的是薄还是强化",
+    "expect": [
+      "mat-utg"
+    ]
+  },
+  {
+    "q": "折叠屏玻璃浸熔融钾盐做离子交换有什么作用",
+    "expect": [
+      "mat-utg"
+    ]
+  },
+  {
+    "q": "超薄玻璃三十微米为什么弯折次数和厚度都敏感",
+    "expect": [
+      "mat-utg"
+    ]
+  },
+  {
+    "q": "MXene 用含氟刻蚀剂剥掉铝层为什么能得到二维片",
+    "expect": [
+      "mat-mxene"
+    ]
+  },
+  {
+    "q": "Ti₃C₂Tx 表面端基为什么能调亲水性和层间距",
+    "expect": [
+      "mat-mxene"
+    ]
+  },
+  {
+    "q": "二维碳化物表面官能团为什么让层间距可调",
+    "expect": [
+      "mat-mxene"
+    ]
+  },
+  {
+    "q": "二硫化钼润滑剂在真空里为什么不容易失效",
+    "expect": [
+      "mat-mos2"
+    ]
+  },
+  {
+    "q": "固体润滑剂摩擦系数低到零点零五靠什么结构",
+    "expect": [
+      "mat-mos2"
+    ]
+  },
+  {
+    "q": "MoS₂ 薄膜在潮湿空气里为什么会慢慢氧化",
+    "expect": [
+      "mat-mos2"
+    ]
+  },
+  {
+    "q": "钒电解液充放电时为什么要在储罐和电堆间循环",
+    "expect": [
+      "mat-vrf-electrolyte"
+    ]
+  },
+  {
+    "q": "全钒液流电池液功率和容量为什么能分开设计",
+    "expect": [
+      "mat-vrf-electrolyte"
+    ]
+  },
+  {
+    "q": "VRB 电解液正负极串液为什么不会引入异种离子",
+    "expect": [
+      "mat-vrf-electrolyte"
+    ]
+  }
+]

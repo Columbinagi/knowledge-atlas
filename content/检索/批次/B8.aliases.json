@@ -1,0 +1,1307 @@
+[
+  {
+    "term": "新能源汽车知识图鉴总览",
+    "cardId": "nev-start-here",
+    "aliases": [
+      "总览",
+      "图鉴总览",
+      "知识地图",
+      "三层九主题"
+    ]
+  },
+  {
+    "term": "整车与平台",
+    "cardId": "nev-vehicle-platform",
+    "aliases": [
+      "整车",
+      "Vehicle & Platform",
+      "同平台"
+    ]
+  },
+  {
+    "term": "三电系统总览",
+    "cardId": "nev-three-electric",
+    "aliases": [
+      "三电",
+      "三电系统",
+      "Three-Electric"
+    ]
+  },
+  {
+    "term": "市场与产业链",
+    "cardId": "nev-market-chain",
+    "aliases": [
+      "产业链",
+      "终端市场",
+      "Market & Supply Chain"
+    ]
+  },
+  {
+    "term": "动力电池",
+    "cardId": "nev-battery-system",
+    "aliases": [
+      "动力电池包",
+      "电池包",
+      "Traction Battery"
+    ]
+  },
+  {
+    "term": "电控与电气架构",
+    "cardId": "nev-eea-system",
+    "aliases": [
+      "电控",
+      "E/E 架构",
+      "电子电气架构",
+      "E/E Architecture",
+      "EEA"
+    ]
+  },
+  {
+    "term": "补能与热管理",
+    "cardId": "nev-charging-thermal",
+    "aliases": [
+      "补能",
+      "热管理",
+      "Charging & Thermal",
+      "热管理回路"
+    ]
+  },
+  {
+    "term": "智能化与底盘",
+    "cardId": "nev-adas-chassis",
+    "aliases": [
+      "智驾",
+      "底盘",
+      "线控底盘",
+      "ADAS & Chassis",
+      "智能驾驶"
+    ]
+  },
+  {
+    "term": "岗位与能力地图",
+    "cardId": "nev-career-map",
+    "aliases": [
+      "转岗",
+      "能力地图",
+      "Career & Skills Map",
+      "岗位地图"
+    ]
+  },
+  {
+    "term": "电驱系统",
+    "cardId": "nev-edrive-system",
+    "aliases": [
+      "电驱总成",
+      "驱动总成",
+      "EDU",
+      "Electric Drive System",
+      "电驱"
+    ]
+  },
+  {
+    "term": "交流慢充与车载充电机",
+    "cardId": "nev-ac-charging",
+    "aliases": [
+      "交流慢充",
+      "慢充",
+      "交流充电",
+      "车载充电机",
+      "OBC",
+      "On-Board Charger",
+      "AC Slow Charging"
+    ]
+  },
+  {
+    "term": "辅助驾驶分级",
+    "cardId": "nev-adas-levels",
+    "aliases": [
+      "驾驶自动化分级",
+      "自动驾驶分级",
+      "L0 到 L5",
+      "SAE 分级",
+      "辅助驾驶等级",
+      "SAE J3016",
+      "ADAS Levels"
+    ]
+  },
+  {
+    "term": "电芯",
+    "cardId": "nev-battery-cell",
+    "aliases": [
+      "电芯",
+      "单体电池",
+      "电池单体",
+      "电池单元"
+    ]
+  },
+  {
+    "term": "电子电气架构演进",
+    "cardId": "nev-eea-evolution",
+    "aliases": [
+      "电子电气架构演进",
+      "E 架构演进",
+      "EEA 演进",
+      "架构集中化与区域化",
+      "分布式到集中式",
+      "E/E Architecture Evolution"
+    ]
+  },
+  {
+    "term": "三电能量流",
+    "cardId": "nev-energy-flow",
+    "aliases": [
+      "能量流",
+      "三电能量流",
+      "整车能量流",
+      "电能流动路径",
+      "Energy Flow"
+    ]
+  },
+  {
+    "term": "多合一电驱",
+    "cardId": "nev-multi-in-one-drive",
+    "aliases": [
+      "多合一总成",
+      "集成式电驱",
+      "X 合一",
+      "Multi-in-One e-Drive",
+      "多合一电驱",
+      "八合一",
+      "多合一"
+    ]
+  },
+  {
+    "term": "行业岗位地图",
+    "cardId": "nev-role-map",
+    "aliases": [
+      "岗位分类",
+      "职能地图",
+      "车企组织架构",
+      "Industry Role Map",
+      "岗位地图"
+    ]
+  },
+  {
+    "term": "产业链全景",
+    "cardId": "nev-supply-chain-map",
+    "aliases": [
+      "产业链全景",
+      "产业链分层",
+      "汽车产业链",
+      "供应链全景",
+      "Supply Chain Map"
+    ]
+  },
+  {
+    "term": "整车构成",
+    "cardId": "nev-vehicle-systems",
+    "aliases": [
+      "整车构成",
+      "整车组成",
+      "整车四大件",
+      "汽车构造",
+      "Vehicle Composition"
+    ]
+  },
+  {
+    "term": "直流快充",
+    "cardId": "nev-dc-fast-charging",
+    "aliases": [
+      "直流快充",
+      "快充",
+      "DC 快充",
+      "直流充电",
+      "大功率快充",
+      "DCFC",
+      "DC Fast Charging"
+    ]
+  },
+  {
+    "term": "域控制器",
+    "cardId": "nev-domain-controller",
+    "aliases": [
+      "域控",
+      "DCU",
+      "域控制单元",
+      "功能域控制器",
+      "域主控",
+      "Domain Controller"
+    ]
+  },
+  {
+    "term": "磷酸铁锂",
+    "cardId": "nev-lfp",
+    "aliases": [
+      "磷酸铁锂电池",
+      "LFP 电池",
+      "铁锂电池",
+      "LFP",
+      "LiFePO4"
+    ]
+  },
+  {
+    "term": "电机本体设计岗",
+    "cardId": "nev-motor-design-role",
+    "aliases": [
+      "电机设计工程师",
+      "电磁设计工程师",
+      "驱动电机设计",
+      "Motor Design Engineer",
+      "电磁设计"
+    ]
+  },
+  {
+    "term": "永磁同步电机",
+    "cardId": "nev-pmsm",
+    "aliases": [
+      "永磁电机",
+      "永磁同步驱动电机",
+      "PMSM",
+      "永磁同步"
+    ]
+  },
+  {
+    "term": "动力形式",
+    "cardId": "nev-powertrain-forms",
+    "aliases": [
+      "纯电",
+      "插混",
+      "增程",
+      "不插电混动",
+      "BEV",
+      "PHEV",
+      "EREV",
+      "HEV"
+    ]
+  },
+  {
+    "term": "感知硬件与传感器",
+    "cardId": "nev-sensor-suite",
+    "aliases": [
+      "感知硬件",
+      "车载传感器",
+      "自动驾驶传感器",
+      "传感器套件",
+      "Perception Sensors"
+    ]
+  },
+  {
+    "term": "垂直整合与自研自供",
+    "cardId": "nev-vertical-integration",
+    "aliases": [
+      "垂直整合",
+      "自研自供",
+      "纵向一体化",
+      "自制外购",
+      "自研自产",
+      "Vertical Integration"
+    ]
+  },
+  {
+    "term": "电压平台",
+    "cardId": "nev-voltage-platform",
+    "aliases": [
+      "高压平台",
+      "800V 平台",
+      "高压架构",
+      "电压等级",
+      "全域高压架构",
+      "Voltage Platform"
+    ]
+  },
+  {
+    "term": "感知与决策算法",
+    "cardId": "nev-adas-algorithm",
+    "aliases": [
+      "智驾算法",
+      "自动驾驶算法",
+      "感知与规划算法",
+      "端到端大模型",
+      "BEV 感知架构",
+      "BEV+Transformer"
+    ]
+  },
+  {
+    "term": "整车平台",
+    "cardId": "nev-car-platform",
+    "aliases": [
+      "车型平台",
+      "平台化",
+      "Vehicle Platform",
+      "原生纯电平台",
+      "油改电",
+      "纯电平台"
+    ]
+  },
+  {
+    "term": "充电接口与协议",
+    "cardId": "nev-charging-protocol",
+    "aliases": [
+      "充电接口",
+      "充电协议",
+      "充电标准",
+      "传导充电",
+      "充电连接装置",
+      "接口与协议",
+      "Charging Connectors & Protocols"
+    ]
+  },
+  {
+    "term": "电驱系统集成岗",
+    "cardId": "nev-edrive-system-role",
+    "aliases": [
+      "电驱系统工程师",
+      "系统集成工程师",
+      "动力总成集成工程师",
+      "E-Drive System Integration Engineer",
+      "电驱系统集成"
+    ]
+  },
+  {
+    "term": "扁线电机",
+    "cardId": "nev-hairpin-motor",
+    "aliases": [
+      "发卡电机",
+      "Hairpin",
+      "成型绕组电机",
+      "Hairpin Motor",
+      "扁线绕组"
+    ]
+  },
+  {
+    "term": "能量回收与制动协调",
+    "cardId": "nev-regen-braking",
+    "aliases": [
+      "能量回收",
+      "动能回收",
+      "再生制动",
+      "制动能量回收",
+      "协调式能量回收",
+      "CRBS",
+      "Regenerative Braking"
+    ]
+  },
+  {
+    "term": "销量口径",
+    "cardId": "nev-sales-metrics",
+    "aliases": [
+      "批发销量",
+      "零售销量",
+      "上险量",
+      "交付量",
+      "产销数据",
+      "销量统计口径",
+      "Sales Metrics"
+    ]
+  },
+  {
+    "term": "三元锂",
+    "cardId": "nev-ternary",
+    "aliases": [
+      "NCM 电池",
+      "NCA 电池",
+      "三元电池",
+      "三元锂离子电池",
+      "镍钴锰酸锂电池",
+      "Ternary Lithium",
+      "NCM",
+      "NCA"
+    ]
+  },
+  {
+    "term": "中央计算与区域架构",
+    "cardId": "nev-zonal-architecture",
+    "aliases": [
+      "中央计算与区域架构",
+      "区域电子电气架构",
+      "中央计算加区域控制",
+      "Zonal Architecture",
+      "物理区域架构",
+      "按位置分区",
+      "中央计算平台"
+    ]
+  },
+  {
+    "term": "CAN 总线",
+    "cardId": "nev-can-bus",
+    "aliases": [
+      "CAN",
+      "控制器局域网络",
+      "CAN 总线通信",
+      "车载 CAN",
+      "CAN 网络",
+      "CAN Bus",
+      "Controller Area Network"
+    ]
+  },
+  {
+    "term": "充电曲线与倍率",
+    "cardId": "nev-charging-curve",
+    "aliases": [
+      "充电曲线",
+      "快充曲线",
+      "充电倍率",
+      "C 倍率",
+      "C-rate",
+      "Charging Curve"
+    ]
+  },
+  {
+    "term": "锰铁锂",
+    "cardId": "nev-lmfp",
+    "aliases": [
+      "磷酸锰铁锂",
+      "锰铁锂",
+      "磷酸铁锰锂",
+      "LMFP"
+    ]
+  },
+  {
+    "term": "市场渗透率",
+    "cardId": "nev-market-penetration",
+    "aliases": [
+      "新能源渗透率",
+      "渗透率",
+      "电动化渗透率",
+      "NEV 渗透率",
+      "Market Penetration"
+    ]
+  },
+  {
+    "term": "油冷电机",
+    "cardId": "nev-oil-cooled-motor",
+    "aliases": [
+      "油冷电驱",
+      "喷油冷却电机",
+      "Oil-cooled Motor",
+      "油冷",
+      "喷油冷却",
+      "油冷电机"
+    ]
+  },
+  {
+    "term": "滑板底盘",
+    "cardId": "nev-skateboard-chassis",
+    "aliases": [
+      "滑板平台",
+      "上下分体式底盘",
+      "一体化智能底盘",
+      "Skateboard Chassis"
+    ]
+  },
+  {
+    "term": "智能座舱",
+    "cardId": "nev-smart-cockpit",
+    "aliases": [
+      "座舱",
+      "智能座舱域",
+      "第三生活空间",
+      "舱内智能化",
+      "Smart Cockpit"
+    ]
+  },
+  {
+    "term": "热管理岗",
+    "cardId": "nev-thermal-role",
+    "aliases": [
+      "热管理工程师",
+      "热设计工程师",
+      "整车热管理工程师",
+      "Thermal Management Engineer",
+      "热管理岗"
+    ]
+  },
+  {
+    "term": "三电分工与指标",
+    "cardId": "nev-three-electric-division",
+    "aliases": [
+      "三电分工",
+      "指标分工",
+      "三电指标分工",
+      "症状定位表",
+      "System Roles & Metrics"
+    ]
+  },
+  {
+    "term": "车载以太网",
+    "cardId": "nev-automotive-ethernet",
+    "aliases": [
+      "车载以太网",
+      "汽车以太网",
+      "车用以太网",
+      "车载单对以太网",
+      "Automotive Ethernet",
+      "单对以太网"
+    ]
+  },
+  {
+    "term": "车机操作系统与生态",
+    "cardId": "nev-cockpit-os",
+    "aliases": [
+      "车机系统",
+      "车载 OS",
+      "座舱操作系统",
+      "车机生态",
+      "Vehicle OS",
+      "一芯多系统"
+    ]
+  },
+  {
+    "term": "交流异步电机",
+    "cardId": "nev-induction-motor",
+    "aliases": [
+      "异步电机",
+      "感应电机",
+      "IM",
+      "Induction Motor",
+      "交流异步"
+    ]
+  },
+  {
+    "term": "超充与兆瓦级闪充",
+    "cardId": "nev-megawatt-charging",
+    "aliases": [
+      "超充",
+      "超快充",
+      "大功率充电",
+      "大功率快充",
+      "兆瓦闪充",
+      "兆瓦级超充",
+      "MCS 兆瓦充电系统",
+      "MCS"
+    ]
+  },
+  {
+    "term": "NVH 岗",
+    "cardId": "nev-nvh-role",
+    "aliases": [
+      "NVH 工程师",
+      "噪声振动工程师",
+      "声学工程师",
+      "NVH Engineer",
+      "NVH 岗"
+    ]
+  },
+  {
+    "term": "价格战与成本",
+    "cardId": "nev-price-war",
+    "aliases": [
+      "价格战",
+      "降价潮",
+      "成本结构",
+      "以价换量",
+      "Price War & Cost Structure"
+    ]
+  },
+  {
+    "term": "钠离子电池",
+    "cardId": "nev-sodium-ion",
+    "aliases": [
+      "钠电池",
+      "钠电",
+      "钠离子二次电池",
+      "SIB",
+      "Sodium-ion Battery"
+    ]
+  },
+  {
+    "term": "整车控制器 VCU",
+    "cardId": "nev-vcu",
+    "aliases": [
+      "整车控制器",
+      "VCU",
+      "动力总成控制器",
+      "Vehicle Control Unit"
+    ]
+  },
+  {
+    "term": "车型分级",
+    "cardId": "nev-vehicle-segments",
+    "aliases": [
+      "A00 级",
+      "A0 级",
+      "A 级",
+      "B 级",
+      "C 级",
+      "D 级",
+      "微型车",
+      "小型车",
+      "紧凑型车",
+      "中型车",
+      "中大型车"
+    ]
+  },
+  {
+    "term": "轴向磁通电机",
+    "cardId": "nev-axial-flux-motor",
+    "aliases": [
+      "盘式电机",
+      "AFPM",
+      "轴向磁通永磁电机",
+      "Axial Flux Motor",
+      "轴向磁通"
+    ]
+  },
+  {
+    "term": "换电",
+    "cardId": "nev-battery-swap",
+    "aliases": [
+      "换电模式",
+      "电池更换",
+      "快换",
+      "换电站补能",
+      "车电分离",
+      "电池包更换",
+      "Battery Swapping"
+    ]
+  },
+  {
+    "term": "电控软件岗",
+    "cardId": "nev-controls-software-role",
+    "aliases": [
+      "电控软件工程师",
+      "控制软件工程师",
+      "嵌入式软件工程师",
+      "Control Software Engineer",
+      "电控软件岗"
+    ]
+  },
+  {
+    "term": "风阻系数",
+    "cardId": "nev-drag-coefficient",
+    "aliases": [
+      "风阻系数",
+      "空气阻力系数",
+      "风阻",
+      "Cd",
+      "CdA",
+      "Drag Coefficient"
+    ]
+  },
+  {
+    "term": "插混与增程的三电",
+    "cardId": "nev-hybrid-three-electric",
+    "aliases": [
+      "混动三电",
+      "插混三电",
+      "增程三电",
+      "串联式混动",
+      "并联式混动",
+      "串并联混动",
+      "混联",
+      "P0–P4 电机位置"
+    ]
+  },
+  {
+    "term": "LIN 与 FlexRay",
+    "cardId": "nev-lin-flexray",
+    "aliases": [
+      "LIN 总线",
+      "FlexRay 总线",
+      "本地互联网络",
+      "Local Interconnect Network",
+      "LIN",
+      "FlexRay",
+      "低速车身总线"
+    ]
+  },
+  {
+    "term": "车企阵营与格局",
+    "cardId": "nev-oem-landscape",
+    "aliases": [
+      "车企阵营",
+      "造车阵营",
+      "主机厂格局",
+      "OEM 格局",
+      "车企分类",
+      "OEM Landscape"
+    ]
+  },
+  {
+    "term": "成组方式演进",
+    "cardId": "nev-pack-integration",
+    "aliases": [
+      "成组方式",
+      "电池包集成",
+      "无模组电池包",
+      "CTP",
+      "CTB",
+      "CTC",
+      "电池车身一体化",
+      "结构电池包",
+      "Pack Integration"
+    ]
+  },
+  {
+    "term": "线控转向",
+    "cardId": "nev-steer-by-wire",
+    "aliases": [
+      "线控转向系统",
+      "转向线控",
+      "SBW",
+      "电传转向",
+      "Steer-by-Wire"
+    ]
+  },
+  {
+    "term": "BMS 电池管理系统",
+    "cardId": "nev-bms",
+    "aliases": [
+      "BMS",
+      "电池管理系统",
+      "BMU",
+      "BCU",
+      "电池管理单元",
+      "Battery Management System"
+    ]
+  },
+  {
+    "term": "线控制动",
+    "cardId": "nev-brake-by-wire",
+    "aliases": [
+      "线控制动系统",
+      "电子制动",
+      "EHB",
+      "EMB",
+      "One-Box",
+      "Brake-by-Wire"
+    ]
+  },
+  {
+    "term": "双电机与四驱",
+    "cardId": "nev-dual-motor-awd",
+    "aliases": [
+      "双电机四驱",
+      "电动四驱",
+      "电四驱",
+      "双电机 AWD",
+      "双电机全轮驱动",
+      "Dual-Motor & AWD"
+    ]
+  },
+  {
+    "term": "出海与全球化",
+    "cardId": "nev-globalization",
+    "aliases": [
+      "汽车出海",
+      "整车出口",
+      "海外建厂",
+      "本地化生产",
+      "KD 组装",
+      "Going Global",
+      "出海"
+    ]
+  },
+  {
+    "term": "电机控制器 MCU",
+    "cardId": "nev-motor-controller",
+    "aliases": [
+      "MCU",
+      "逆变器",
+      "电机逆变器",
+      "变频器",
+      "Motor Control Unit"
+    ]
+  },
+  {
+    "term": "试验与验证岗",
+    "cardId": "nev-test-validation-role",
+    "aliases": [
+      "试验工程师",
+      "验证工程师",
+      "测试工程师",
+      "DV",
+      "PV 试验",
+      "DV/PV",
+      "Test & Validation Engineer"
+    ]
+  },
+  {
+    "term": "V2G 与 V2L 车网互动",
+    "cardId": "nev-v2g-v2l",
+    "aliases": [
+      "车网互动",
+      "V2G",
+      "V2L",
+      "V2H",
+      "对外放电",
+      "双向充放电",
+      "车辆到电网",
+      "移动储能"
+    ]
+  },
+  {
+    "term": "整车质量",
+    "cardId": "nev-vehicle-mass",
+    "aliases": [
+      "整备质量",
+      "总质量",
+      "载质量",
+      "车重",
+      "最大允许总质量",
+      "Vehicle Mass"
+    ]
+  },
+  {
+    "term": "线束与连接器",
+    "cardId": "nev-wiring-harness",
+    "aliases": [
+      "整车线束",
+      "汽车线束",
+      "线束总成",
+      "布线系统",
+      "高低压线束",
+      "连接器与线束",
+      "Wiring Harness"
+    ]
+  },
+  {
+    "term": "空气悬架与主动悬架",
+    "cardId": "nev-air-suspension",
+    "aliases": [
+      "空悬",
+      "空气弹簧",
+      "主动悬架",
+      "CDC 悬架",
+      "魔毯悬架",
+      "Air Suspension",
+      "CDC"
+    ]
+  },
+  {
+    "term": "功能安全 ISO 26262",
+    "cardId": "nev-functional-safety",
+    "aliases": [
+      "功能安全",
+      "ISO 26262",
+      "汽车功能安全",
+      "功能安全开发",
+      "ASIL",
+      "Functional Safety",
+      "HARA"
+    ]
+  },
+  {
+    "term": "政策与标准传导",
+    "cardId": "nev-policy-to-spec",
+    "aliases": [
+      "政策传导",
+      "标准传导",
+      "法规传导",
+      "政策到技术指标",
+      "从政策到零件",
+      "Policy-to-Spec Chain"
+    ]
+  },
+  {
+    "term": "整车项目管理岗",
+    "cardId": "nev-project-management-role",
+    "aliases": [
+      "项目经理",
+      "整车 PM",
+      "项目管理工程师",
+      "Vehicle Project Management",
+      "整车项目管理"
+    ]
+  },
+  {
+    "term": "碳化硅",
+    "cardId": "nev-sic-mosfet",
+    "aliases": [
+      "SiC",
+      "碳化硅 MOSFET",
+      "SiC 功率模块",
+      "Silicon Carbide",
+      "SiC MOSFET",
+      "碳化硅功率器件"
+    ]
+  },
+  {
+    "term": "三电的温度窗口",
+    "cardId": "nev-temp-window",
+    "aliases": [
+      "温度窗口",
+      "热窗口",
+      "三电热约束",
+      "工作温度区间",
+      "Thermal Windows"
+    ]
+  },
+  {
+    "term": "整车热管理",
+    "cardId": "nev-thermal-management",
+    "aliases": [
+      "整车热管理",
+      "汽车热管理",
+      "集成式热管理",
+      "整车热管理系统",
+      "热管理回路",
+      "Vehicle Thermal Management"
+    ]
+  },
+  {
+    "term": "热失控",
+    "cardId": "nev-thermal-runaway",
+    "aliases": [
+      "热事件",
+      "热蔓延",
+      "链式放热反应",
+      "电池热失控",
+      "Thermal Runaway"
+    ]
+  },
+  {
+    "term": "整车开发流程",
+    "cardId": "nev-vehicle-development",
+    "aliases": [
+      "开发流程",
+      "整车开发",
+      "车型开发流程",
+      "新车开发流程",
+      "Vehicle Development"
+    ]
+  },
+  {
+    "term": "汽车网络安全",
+    "cardId": "nev-automotive-cybersecurity",
+    "aliases": [
+      "汽车信息安全",
+      "车载网络安全",
+      "车辆信息安全",
+      "智能网联汽车信息安全",
+      "车联网安全",
+      "Automotive Cybersecurity"
+    ]
+  },
+  {
+    "term": "电池寿命与衰减",
+    "cardId": "nev-battery-degradation",
+    "aliases": [
+      "电池衰减",
+      "容量衰减",
+      "电池老化",
+      "电池健康度",
+      "SOH",
+      "循环寿命与日历寿命",
+      "Battery Degradation"
+    ]
+  },
+  {
+    "term": "车身结构",
+    "cardId": "nev-body-structure",
+    "aliases": [
+      "车身构型",
+      "车身形式",
+      "车身骨架",
+      "Body Structure",
+      "白车身",
+      "承载式车身"
+    ]
+  },
+  {
+    "term": "利润率与经营口径",
+    "cardId": "nev-business-metrics",
+    "aliases": [
+      "利润率",
+      "经营口径",
+      "销售利润率",
+      "营业收入利润率",
+      "单车利润",
+      "Business Metrics",
+      "毛利率",
+      "净利率"
+    ]
+  },
+  {
+    "term": "底盘域与底盘控制",
+    "cardId": "nev-chassis-domain",
+    "aliases": [
+      "底盘域控制器",
+      "智能底盘",
+      "底盘协同控制",
+      "运动控制域",
+      "Chassis Domain Control",
+      "底盘域"
+    ]
+  },
+  {
+    "term": "热泵与座舱制热",
+    "cardId": "nev-heat-pump",
+    "aliases": [
+      "热泵空调",
+      "座舱制热",
+      "PTC 加热",
+      "补气增焓",
+      "喷气增焓",
+      "低温热泵",
+      "Heat Pump"
+    ]
+  },
+  {
+    "term": "高低压电气系统",
+    "cardId": "nev-lv-system",
+    "aliases": [
+      "高低压电气系统",
+      "12V 小电瓶",
+      "低压蓄电池",
+      "低压系统",
+      "双电压架构",
+      "HV & LV Electrical Systems"
+    ]
+  },
+  {
+    "term": "质量与供应商管理岗",
+    "cardId": "nev-quality-supplier-role",
+    "aliases": [
+      "质量工程师",
+      "SQE",
+      "供应商质量管理",
+      "Quality & Supplier Management",
+      "APQP",
+      "PPAP"
+    ]
+  },
+  {
+    "term": "减速器",
+    "cardId": "nev-reducer",
+    "aliases": [
+      "减速箱",
+      "单挡减速器",
+      "减速齿轮组",
+      "Reduction Gear"
+    ]
+  },
+  {
+    "term": "后市场",
+    "cardId": "nev-aftermarket",
+    "aliases": [
+      "汽车后市场",
+      "车后市场",
+      "售后市场",
+      "Aftermarket"
+    ]
+  },
+  {
+    "term": "电池与电压平台",
+    "cardId": "nev-battery-voltage",
+    "aliases": [
+      "电池电压",
+      "电池包电压",
+      "串并联成组",
+      "串联数",
+      "Battery & Voltage Platform"
+    ]
+  },
+  {
+    "term": "能力项与自评口径",
+    "cardId": "nev-capability-self-assessment",
+    "aliases": [
+      "能力清单",
+      "技能自评",
+      "能力对照表",
+      "Capability Items & Self-Assessment",
+      "能力项"
+    ]
+  },
+  {
+    "term": "底盘调校与主观评价",
+    "cardId": "nev-chassis-tuning",
+    "aliases": [
+      "底盘标定",
+      "操控调校",
+      "主观评价",
+      "底盘开发",
+      "Chassis Tuning"
+    ]
+  },
+  {
+    "term": "效率 MAP",
+    "cardId": "nev-efficiency-map",
+    "aliases": [
+      "效率图",
+      "效率场",
+      "MAP 图",
+      "Efficiency Map",
+      "等效率线"
+    ]
+  },
+  {
+    "term": "一体化压铸",
+    "cardId": "nev-giga-casting",
+    "aliases": [
+      "一体化大压铸",
+      "一体式压铸",
+      "大型压铸",
+      "超级大压铸",
+      "Giga Casting"
+    ]
+  },
+  {
+    "term": "高压安全",
+    "cardId": "nev-hv-safety",
+    "aliases": [
+      "高压安全体系",
+      "电气安全",
+      "高压防护",
+      "触电防护",
+      "高压电安全",
+      "High-Voltage Safety",
+      "高压互锁",
+      "绝缘监测"
+    ]
+  },
+  {
+    "term": "热管理的耦合与借热",
+    "cardId": "nev-thermal-coupling",
+    "aliases": [
+      "热管理耦合",
+      "余热回收",
+      "余热利用",
+      "借热",
+      "热量调度",
+      "热耦合",
+      "Thermal Coupling"
+    ]
+  },
+  {
+    "term": "扭矩请求与仲裁",
+    "cardId": "nev-torque-request",
+    "aliases": [
+      "扭矩仲裁",
+      "扭矩请求链",
+      "扭矩管理",
+      "驾驶员需求扭矩",
+      "目标扭矩",
+      "限扭逻辑",
+      "Torque Request & Arbitration"
+    ]
+  },
+  {
+    "term": "转岗路径与能力迁移",
+    "cardId": "nev-career-transition",
+    "aliases": [
+      "转行",
+      "跨行",
+      "能力迁移",
+      "Career Transition & Skill Transfer",
+      "转岗",
+      "转岗路径"
+    ]
+  },
+  {
+    "term": "低温与冬季续航",
+    "cardId": "nev-cold-weather-strategy",
+    "aliases": [
+      "冬季续航",
+      "低温续航",
+      "冬季续航打折",
+      "低温能耗",
+      "寒区续航",
+      "冬季用车策略",
+      "Cold Weather & Winter Range"
+    ]
+  },
+  {
+    "term": "车用电机评价指标",
+    "cardId": "nev-motor-evaluation",
+    "aliases": [
+      "电机评价指标",
+      "性能指标体系",
+      "电机考核指标",
+      "Traction Motor Evaluation Metrics",
+      "GB/T 18488-2024"
+    ]
+  },
+  {
+    "term": "整车配电与电路保护",
+    "cardId": "nev-power-distribution",
+    "aliases": [
+      "整车配电",
+      "高压配电盒",
+      "配电单元 PDU",
+      "电池包断路单元 BDU",
+      "电路保护",
+      "PDU",
+      "BDU"
+    ]
+  },
+  {
+    "term": "整车 NVH",
+    "cardId": "nev-vehicle-nvh",
+    "aliases": [
+      "噪声振动与声振粗糙度",
+      "NVH 性能",
+      "整车声品质",
+      "Vehicle NVH",
+      "NVH"
+    ]
+  },
+  {
+    "term": "整车安全",
+    "cardId": "nev-vehicle-safety",
+    "aliases": [
+      "整车安全",
+      "汽车安全",
+      "车辆安全",
+      "汽车主被动安全",
+      "Vehicle Safety",
+      "主动安全",
+      "被动安全"
+    ]
+  },
+  {
+    "term": "碰撞测试与安全评级",
+    "cardId": "nev-crash-testing",
+    "aliases": [
+      "碰撞测试",
+      "安全评级",
+      "碰撞评级",
+      "NCAP 测评",
+      "碰撞星级",
+      "Crash Testing & Ratings",
+      "NCAP",
+      "C-NCAP"
+    ]
+  },
+  {
+    "term": "诊断与 OBD",
+    "cardId": "nev-diagnostics-uds",
+    "aliases": [
+      "车载诊断",
+      "诊断服务",
+      "故障码诊断",
+      "UDS 诊断",
+      "OBD 诊断",
+      "UDS",
+      "OBD",
+      "DTC",
+      "Diagnostics & OBD"
+    ]
+  },
+  {
+    "term": "智能泊车",
+    "cardId": "nev-intelligent-parking",
+    "aliases": [
+      "自动泊车",
+      "APA",
+      "记忆泊车",
+      "代客泊车",
+      "AVP",
+      "智能泊车辅助",
+      "Intelligent Parking"
+    ]
+  },
+  {
+    "term": "整车热安全与热失控防护",
+    "cardId": "nev-thermal-safety",
+    "aliases": [
+      "整车热安全",
+      "热失控防护",
+      "热蔓延阻断",
+      "热扩散防护",
+      "电池包安全防护",
+      "热蔓延",
+      "热扩散"
+    ]
+  }
+]

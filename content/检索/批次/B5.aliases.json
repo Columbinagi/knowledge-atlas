@@ -1,0 +1,1770 @@
+[
+  {
+    "term": "工艺知识图鉴总览",
+    "cardId": "craft-overview",
+    "aliases": [
+      "总览",
+      "导读",
+      "使用指南",
+      "工艺族谱",
+      "使用说明"
+    ]
+  },
+  {
+    "term": "砂型铸造",
+    "cardId": "craft-sand-casting",
+    "aliases": [
+      "砂模铸造",
+      "翻砂",
+      "翻砂铸造",
+      "普通砂型铸造",
+      "粘土砂铸造",
+      "湿型砂铸造"
+    ]
+  },
+  {
+    "term": "树脂砂铸造",
+    "cardId": "craft-resin-sand-casting",
+    "aliases": [
+      "呋喃树脂砂铸造",
+      "自硬砂铸造",
+      "树脂砂"
+    ]
+  },
+  {
+    "term": "金属型铸造",
+    "cardId": "craft-permanent-mold-casting",
+    "aliases": [
+      "硬模铸造",
+      "重力铸造",
+      "钢模铸造",
+      "永久型铸造",
+      "重力金属型铸造"
+    ]
+  },
+  {
+    "term": "高压压铸",
+    "cardId": "craft-high-pressure-die-casting",
+    "aliases": [
+      "压力铸造",
+      "压铸",
+      "高压铸造",
+      "HPDC",
+      "die casting"
+    ]
+  },
+  {
+    "term": "低压铸造",
+    "cardId": "craft-low-pressure-casting",
+    "aliases": [
+      "低压浇注",
+      "低压金属型铸造",
+      "LPDC",
+      "低压浇铸"
+    ]
+  },
+  {
+    "term": "熔模铸造",
+    "cardId": "craft-investment-casting",
+    "aliases": [
+      "失蜡铸造",
+      "失蜡法",
+      "精密铸造",
+      "熔模精密铸造",
+      "lost wax casting"
+    ]
+  },
+  {
+    "term": "消失模铸造",
+    "cardId": "craft-lost-foam-casting",
+    "aliases": [
+      "实型铸造",
+      "气化模铸造",
+      "EPC 铸造",
+      "泡沫模铸造"
+    ]
+  },
+  {
+    "term": "离心铸造",
+    "cardId": "craft-centrifugal-casting",
+    "aliases": [
+      "离心浇注",
+      "离心浇铸",
+      "离心铸造",
+      "Centrifugal Casting"
+    ]
+  },
+  {
+    "term": "连续铸造",
+    "cardId": "craft-continuous-casting",
+    "aliases": [
+      "连铸",
+      "连铸坯生产",
+      "连续浇注"
+    ]
+  },
+  {
+    "term": "壳型铸造",
+    "cardId": "craft-shell-mold-casting",
+    "aliases": [
+      "薄壳铸造",
+      "壳模铸造",
+      "Croning 法",
+      "树脂壳型"
+    ]
+  },
+  {
+    "term": "挤压铸造",
+    "cardId": "craft-squeeze-casting",
+    "aliases": [
+      "液态模锻",
+      "挤压铸造",
+      "压铸锻"
+    ]
+  },
+  {
+    "term": "半固态成形",
+    "cardId": "craft-semi-solid-forming",
+    "aliases": [
+      "半固态压铸",
+      "触变成形",
+      "流变成形",
+      "半固态铸造",
+      "半固态注射成形",
+      "thixoforming"
+    ]
+  },
+  {
+    "term": "差压铸造",
+    "cardId": "craft-counter-pressure-casting",
+    "aliases": [
+      "反压铸造",
+      "压差铸造",
+      "压差法铸造"
+    ]
+  },
+  {
+    "term": "V 法造型",
+    "cardId": "craft-v-process-casting",
+    "aliases": [
+      "真空密封造型",
+      "真空薄膜造型",
+      "负压造型"
+    ]
+  },
+  {
+    "term": "制芯",
+    "cardId": "craft-core-making",
+    "aliases": [
+      "造芯",
+      "砂芯制造",
+      "芯盒制芯"
+    ]
+  },
+  {
+    "term": "石膏型铸造",
+    "cardId": "craft-plaster-mold-casting",
+    "aliases": [
+      "石膏模铸造",
+      "灌浆石膏型",
+      "熟石膏铸造",
+      "石膏型精铸"
+    ]
+  },
+  {
+    "term": "真空吸铸",
+    "cardId": "craft-vacuum-suction-casting",
+    "aliases": [
+      "负压吸铸",
+      "真空铸造",
+      "吸铸",
+      "真空吸铸法",
+      "Vacuum Suction Casting"
+    ]
+  },
+  {
+    "term": "自由锻",
+    "cardId": "craft-free-forging",
+    "aliases": [
+      "自由锻造",
+      "开式模锻",
+      "砧锻",
+      "打铁"
+    ]
+  },
+  {
+    "term": "模锻",
+    "cardId": "craft-die-forging",
+    "aliases": [
+      "模型锻造",
+      "闭式锻造",
+      "热模锻"
+    ]
+  },
+  {
+    "term": "冷镦",
+    "cardId": "craft-cold-upsetting",
+    "aliases": [
+      "冷镦成形",
+      "冷顶锻",
+      "冷镦机加工"
+    ]
+  },
+  {
+    "term": "冷挤压",
+    "cardId": "craft-cold-extrusion",
+    "aliases": [
+      "冷挤压成形",
+      "冷体积成形",
+      "冷锻"
+    ]
+  },
+  {
+    "term": "热挤压",
+    "cardId": "craft-hot-extrusion",
+    "aliases": [
+      "挤压成形",
+      "型材挤压",
+      "铝挤压"
+    ]
+  },
+  {
+    "term": "冲裁",
+    "cardId": "craft-blanking",
+    "aliases": [
+      "冲压下料",
+      "落料与冲孔",
+      "冲切",
+      "板材下料"
+    ]
+  },
+  {
+    "term": "拉深",
+    "cardId": "craft-deep-drawing",
+    "aliases": [
+      "拉延",
+      "引伸",
+      "拉伸成形",
+      "冲杯"
+    ]
+  },
+  {
+    "term": "弯曲",
+    "cardId": "craft-bending",
+    "aliases": [
+      "折弯",
+      "压弯",
+      "滚弯",
+      "拉弯"
+    ]
+  },
+  {
+    "term": "翻边",
+    "cardId": "craft-flanging",
+    "aliases": [
+      "翻孔",
+      "翻缘",
+      "外缘翻边",
+      "拉延翻边"
+    ]
+  },
+  {
+    "term": "旋压",
+    "cardId": "craft-spinning",
+    "aliases": [
+      "金属旋压",
+      "赶形",
+      "旋压成形",
+      "Spin forming"
+    ]
+  },
+  {
+    "term": "轧制",
+    "cardId": "craft-rolling",
+    "aliases": [
+      "轧钢",
+      "轧压",
+      "压延",
+      "Rolling"
+    ]
+  },
+  {
+    "term": "拉拔",
+    "cardId": "craft-drawing",
+    "aliases": [
+      "拉丝",
+      "冷拉",
+      "冷拔",
+      "拔管",
+      "冷拔材",
+      "Drawing"
+    ]
+  },
+  {
+    "term": "精冲",
+    "cardId": "craft-fine-blanking",
+    "aliases": [
+      "精密冲裁",
+      "FB 精冲",
+      "齿圈精冲",
+      "强力压板精冲"
+    ]
+  },
+  {
+    "term": "辊锻",
+    "cardId": "craft-roll-forging",
+    "aliases": [
+      "滚锻",
+      "辊轧",
+      "辊锻",
+      "Roll Forging"
+    ]
+  },
+  {
+    "term": "粉末冶金",
+    "cardId": "craft-powder-metallurgy",
+    "aliases": [
+      "粉末压制烧结",
+      "PM 工艺",
+      "烧结成形",
+      "Powder Metallurgy"
+    ]
+  },
+  {
+    "term": "楔横轧",
+    "cardId": "craft-cross-wedge-rolling",
+    "aliases": [
+      "CWR",
+      "楔形横轧",
+      "回转锻造",
+      "Cross Wedge Rolling"
+    ]
+  },
+  {
+    "term": "液压成形",
+    "cardId": "craft-hydroforming",
+    "aliases": [
+      "内高压成形",
+      "管件液压成形",
+      "THF",
+      "板料液压成形"
+    ]
+  },
+  {
+    "term": "热镦",
+    "cardId": "craft-hot-upsetting",
+    "aliases": [
+      "热顶镦",
+      "热镦粗",
+      "热镦头",
+      "电热镦",
+      "热镦成形",
+      "电镦"
+    ]
+  },
+  {
+    "term": "螺纹滚压",
+    "cardId": "craft-thread-rolling",
+    "aliases": [
+      "搓丝",
+      "滚丝",
+      "螺纹滚轧",
+      "丝杠滚压",
+      "滚牙"
+    ]
+  },
+  {
+    "term": "金属注射成形",
+    "cardId": "craft-metal-injection-molding",
+    "aliases": [
+      "MIM",
+      "金属粉末注射成形",
+      "金属注射成形",
+      "Metal Injection Molding"
+    ]
+  },
+  {
+    "term": "车削",
+    "cardId": "craft-turning",
+    "aliases": [
+      "车削加工",
+      "车床加工",
+      "旋削",
+      "Turning"
+    ]
+  },
+  {
+    "term": "铣削",
+    "cardId": "craft-milling",
+    "aliases": [
+      "铣削加工",
+      "铣床加工",
+      "CNC 加工",
+      "Milling"
+    ]
+  },
+  {
+    "term": "钻孔",
+    "cardId": "craft-drilling",
+    "aliases": [
+      "打孔",
+      "钻削",
+      "钻孔加工",
+      "Drilling"
+    ]
+  },
+  {
+    "term": "镗孔",
+    "cardId": "craft-boring",
+    "aliases": [
+      "镗削",
+      "镗缸",
+      "扩镗",
+      "镗床",
+      "扩孔"
+    ]
+  },
+  {
+    "term": "铰孔",
+    "cardId": "craft-reaming",
+    "aliases": [
+      "绞孔",
+      "铰削",
+      "精铰",
+      "Reaming"
+    ]
+  },
+  {
+    "term": "磨削",
+    "cardId": "craft-grinding",
+    "aliases": [
+      "磨床加工",
+      "磨削加工",
+      "精磨",
+      "光磨",
+      "Grinding"
+    ]
+  },
+  {
+    "term": "珩磨",
+    "cardId": "craft-honing",
+    "aliases": [
+      "镗磨",
+      "内孔珩磨",
+      "平台珩磨",
+      "Honing"
+    ]
+  },
+  {
+    "term": "齿轮滚齿",
+    "cardId": "craft-gear-hobbing",
+    "aliases": [
+      "滚齿",
+      "滚铣",
+      "展成法切齿",
+      "Gear Hobbing"
+    ]
+  },
+  {
+    "term": "插齿",
+    "cardId": "craft-gear-shaping",
+    "aliases": [
+      "插削加工",
+      "立式插齿",
+      "展成插齿",
+      "Gear Shaping"
+    ]
+  },
+  {
+    "term": "拉削",
+    "cardId": "craft-broaching",
+    "aliases": [
+      "拉削加工",
+      "拉键槽",
+      "内拉",
+      "推削"
+    ]
+  },
+  {
+    "term": "刨削与插削",
+    "cardId": "craft-planing-and-slotting",
+    "aliases": [
+      "刨床加工",
+      "龙门刨",
+      "插床加工",
+      "牛头刨"
+    ]
+  },
+  {
+    "term": "攻丝与套丝",
+    "cardId": "craft-tapping-and-threading",
+    "aliases": [
+      "攻牙",
+      "攻螺纹",
+      "套扣",
+      "板牙套丝"
+    ]
+  },
+  {
+    "term": "电火花成形",
+    "cardId": "craft-edm-sinking",
+    "aliases": [
+      "电火花加工",
+      "EDM",
+      "放电加工",
+      "电脉冲"
+    ]
+  },
+  {
+    "term": "线切割",
+    "cardId": "craft-wire-edm",
+    "aliases": [
+      "电火花线切割",
+      "WEDM",
+      "慢走丝",
+      "快走丝"
+    ]
+  },
+  {
+    "term": "激光切割",
+    "cardId": "craft-laser-cutting",
+    "aliases": [
+      "激光下料",
+      "激光切",
+      "光纤激光切割",
+      "CO2 激光切割"
+    ]
+  },
+  {
+    "term": "水刀切割",
+    "cardId": "craft-waterjet-cutting",
+    "aliases": [
+      "水射流切割",
+      "磨料水刀",
+      "AWJ",
+      "加砂水刀",
+      "水切割"
+    ]
+  },
+  {
+    "term": "等离子切割",
+    "cardId": "craft-plasma-cutting",
+    "aliases": [
+      "等离子弧切割",
+      "等离子切割机下料",
+      "数控等离子下料",
+      "Plasma Cutting"
+    ]
+  },
+  {
+    "term": "超声波加工",
+    "cardId": "craft-ultrasonic-machining",
+    "aliases": [
+      "超声加工",
+      "磨料冲击超声加工",
+      "超声波打孔",
+      "超声磨料加工"
+    ]
+  },
+  {
+    "term": "剃齿",
+    "cardId": "craft-gear-shaving",
+    "aliases": [
+      "剃削",
+      "剃齿加工",
+      "软齿面精加工",
+      "Gear Shaving"
+    ]
+  },
+  {
+    "term": "磨齿",
+    "cardId": "craft-gear-grinding",
+    "aliases": [
+      "齿轮磨削",
+      "齿面磨削",
+      "硬齿面磨削",
+      "硬齿面精加工"
+    ]
+  },
+  {
+    "term": "深孔枪钻",
+    "cardId": "craft-gundrilling",
+    "aliases": [
+      "枪钻",
+      "深孔钻",
+      "单刃钻深孔",
+      "BTA 内排屑"
+    ]
+  },
+  {
+    "term": "珩齿",
+    "cardId": "craft-gear-honing",
+    "aliases": [
+      "齿轮珩磨",
+      "珩轮珩齿",
+      "蜗杆式珩齿",
+      "Gear Honing"
+    ]
+  },
+  {
+    "term": "研磨",
+    "cardId": "craft-lapping",
+    "aliases": [
+      "研配",
+      "平面研磨",
+      "嵌砂研磨",
+      "对研",
+      "Lapping"
+    ]
+  },
+  {
+    "term": "抛光",
+    "cardId": "craft-polishing",
+    "aliases": [
+      "镜面抛光",
+      "布轮抛光",
+      "手工抛光",
+      "机械抛光",
+      "滚筒抛光",
+      "Polishing"
+    ]
+  },
+  {
+    "term": "磨料流加工",
+    "cardId": "craft-abrasive-flow-machining",
+    "aliases": [
+      "挤压珩磨",
+      "磨粒流加工",
+      "磨料流抛光",
+      "黏性磨料挤压"
+    ]
+  },
+  {
+    "term": "锯切",
+    "cardId": "craft-sawing",
+    "aliases": [
+      "锯割",
+      "锯床下料",
+      "带锯切割",
+      "弓锯下料"
+    ]
+  },
+  {
+    "term": "手工电弧焊",
+    "cardId": "craft-smaw",
+    "aliases": [
+      "焊条电弧焊",
+      "手弧焊",
+      "MMA",
+      "电焊",
+      "电焊机"
+    ]
+  },
+  {
+    "term": "氩弧焊 TIG",
+    "cardId": "craft-tig-welding",
+    "aliases": [
+      "钨极氩弧焊",
+      "氩弧焊",
+      "TIG 焊",
+      "GTAW",
+      "钨极惰性气体保护焊",
+      "氩焊",
+      "氦弧焊"
+    ]
+  },
+  {
+    "term": "二保焊 MIG/MAG",
+    "cardId": "craft-mig-mag-welding",
+    "aliases": [
+      "熔化极气体保护焊",
+      "GMAW",
+      "CO2 焊",
+      "MAG",
+      "MIG",
+      "气保焊"
+    ]
+  },
+  {
+    "term": "激光焊",
+    "cardId": "craft-laser-welding",
+    "aliases": [
+      "激光焊接",
+      "LBW",
+      "激光束焊",
+      "激光深熔焊"
+    ]
+  },
+  {
+    "term": "电阻点焊",
+    "cardId": "craft-spot-welding",
+    "aliases": [
+      "点焊",
+      "接触点焊",
+      "电阻焊",
+      "Resistance Spot Welding"
+    ]
+  },
+  {
+    "term": "缝焊",
+    "cardId": "craft-seam-welding",
+    "aliases": [
+      "滚焊",
+      "滚盘焊",
+      "电阻缝焊",
+      "Resistance Seam Welding"
+    ]
+  },
+  {
+    "term": "搅拌摩擦焊",
+    "cardId": "craft-friction-stir-welding",
+    "aliases": [
+      "FSW",
+      "摩擦搅拌焊",
+      "固态摩擦焊",
+      "固相焊"
+    ]
+  },
+  {
+    "term": "超声波焊",
+    "cardId": "craft-ultrasonic-welding",
+    "aliases": [
+      "超声焊接",
+      "超声波熔接",
+      "超声金属焊",
+      "超声塑焊"
+    ]
+  },
+  {
+    "term": "电子束焊",
+    "cardId": "craft-electron-beam-welding",
+    "aliases": [
+      "EB 焊",
+      "电子束焊接",
+      "真空电子束焊",
+      "Electron Beam Welding"
+    ]
+  },
+  {
+    "term": "钎焊",
+    "cardId": "craft-brazing",
+    "aliases": [
+      "硬钎焊",
+      "软钎焊",
+      "钎接",
+      "铜焊",
+      "银焊"
+    ]
+  },
+  {
+    "term": "扩散焊",
+    "cardId": "craft-diffusion-welding",
+    "aliases": [
+      "扩散连接",
+      "扩散结合",
+      "固态扩散焊",
+      "超塑成形扩散连接"
+    ]
+  },
+  {
+    "term": "胶接",
+    "cardId": "craft-adhesive-bonding",
+    "aliases": [
+      "粘接",
+      "粘合",
+      "涂胶连接",
+      "结构胶连接",
+      "胶水粘接",
+      "Adhesive Bonding"
+    ]
+  },
+  {
+    "term": "铆接",
+    "cardId": "craft-riveting",
+    "aliases": [
+      "铆钉连接",
+      "铆装",
+      "压铆",
+      "拉铆",
+      "实心铆接"
+    ]
+  },
+  {
+    "term": "螺纹连接与防松",
+    "cardId": "craft-threaded-fasteners",
+    "aliases": [
+      "螺栓连接",
+      "紧固件连接",
+      "螺纹紧固",
+      "可拆连接",
+      "螺栓联接"
+    ]
+  },
+  {
+    "term": "过盈配合",
+    "cardId": "craft-interference-fit",
+    "aliases": [
+      "压配合",
+      "压装",
+      "红套",
+      "热套",
+      "冷缩装配",
+      "静配合"
+    ]
+  },
+  {
+    "term": "卡扣连接",
+    "cardId": "craft-snap-fit",
+    "aliases": [
+      "卡扣装配",
+      "扣合连接",
+      "snap fit",
+      "弹性卡扣",
+      "环形卡扣"
+    ]
+  },
+  {
+    "term": "埋弧焊",
+    "cardId": "craft-submerged-arc-welding",
+    "aliases": [
+      "SAW",
+      "焊剂层下自动焊",
+      "埋弧自动焊",
+      "Submerged Arc Welding"
+    ]
+  },
+  {
+    "term": "药芯焊丝焊",
+    "cardId": "craft-fcaw",
+    "aliases": [
+      "FCAW",
+      "管状焊丝焊",
+      "药芯气保焊",
+      "自保护药芯焊"
+    ]
+  },
+  {
+    "term": "等离子弧焊",
+    "cardId": "craft-plasma-arc-welding",
+    "aliases": [
+      "PAW",
+      "等离子焊接",
+      "等离子弧焊",
+      "微束等离子焊",
+      "变极性等离子弧焊"
+    ]
+  },
+  {
+    "term": "凸焊",
+    "cardId": "craft-projection-welding",
+    "aliases": [
+      "PW",
+      "电阻凸焊",
+      "多点凸焊",
+      "螺母凸焊"
+    ]
+  },
+  {
+    "term": "螺柱焊",
+    "cardId": "craft-stud-welding",
+    "aliases": [
+      "栓钉焊",
+      "植钉焊",
+      "拉弧螺柱焊",
+      "电容放电螺柱焊",
+      "电弧螺柱焊",
+      "短周期螺柱焊",
+      "剪力钉焊"
+    ]
+  },
+  {
+    "term": "堆焊",
+    "cardId": "craft-hardfacing",
+    "aliases": [
+      "表面堆焊",
+      "耐磨堆焊",
+      "熔敷堆焊",
+      "硬面堆焊",
+      "Hardfacing"
+    ]
+  },
+  {
+    "term": "摩擦焊",
+    "cardId": "craft-friction-welding",
+    "aliases": [
+      "旋转摩擦焊",
+      "惯性摩擦焊",
+      "连续驱动摩擦焊",
+      "摩擦对焊"
+    ]
+  },
+  {
+    "term": "激光电弧复合焊",
+    "cardId": "craft-laser-hybrid-welding",
+    "aliases": [
+      "激光复合焊",
+      "激光电弧焊",
+      "复合焊",
+      "HLAW"
+    ]
+  },
+  {
+    "term": "气焊",
+    "cardId": "craft-oxyfuel-welding",
+    "aliases": [
+      "氧乙炔焊",
+      "火焰焊",
+      "氧燃气焊",
+      "气焊气割"
+    ]
+  },
+  {
+    "term": "注塑",
+    "cardId": "craft-injection-molding",
+    "aliases": [
+      "注射成形",
+      "注塑成形",
+      "注射成型",
+      "注塑",
+      "注塑成型",
+      "Injection Molding"
+    ]
+  },
+  {
+    "term": "双色注塑",
+    "cardId": "craft-two-shot-molding",
+    "aliases": [
+      "双料注塑",
+      "双射",
+      "多组分注塑",
+      "2K 注塑",
+      "双色射出",
+      "双料射出"
+    ]
+  },
+  {
+    "term": "气辅注塑",
+    "cardId": "craft-gas-assisted-injection",
+    "aliases": [
+      "气体辅助注塑",
+      "气辅成形",
+      "GAIM",
+      "氮气辅助注塑",
+      "气辅注塑",
+      "Gas-Assisted Injection Molding"
+    ]
+  },
+  {
+    "term": "挤出",
+    "cardId": "craft-extrusion",
+    "aliases": [
+      "挤出成形",
+      "挤出成型",
+      "押出",
+      "挤塑"
+    ]
+  },
+  {
+    "term": "吹塑",
+    "cardId": "craft-blow-molding",
+    "aliases": [
+      "中空吹塑",
+      "吹塑成形",
+      "注吹",
+      "拉吹",
+      "Blow Molding"
+    ]
+  },
+  {
+    "term": "压延",
+    "cardId": "craft-calendering",
+    "aliases": [
+      "压延成形",
+      "压延成膜",
+      "辊压成片",
+      "压延法",
+      "Calendering"
+    ]
+  },
+  {
+    "term": "滚塑",
+    "cardId": "craft-rotomolding",
+    "aliases": [
+      "滚塑成形",
+      "旋转成形",
+      "离心浇注塑料",
+      "Rotomolding",
+      "滚塑成型",
+      "Rotomoulding"
+    ]
+  },
+  {
+    "term": "压塑与传递模塑",
+    "cardId": "craft-compression-and-transfer-molding",
+    "aliases": [
+      "模压成形",
+      "压缩成形",
+      "压制成形",
+      "模压",
+      "传递成形",
+      "传递模压"
+    ]
+  },
+  {
+    "term": "热成型",
+    "cardId": "craft-thermoforming",
+    "aliases": [
+      "吸塑",
+      "真空成形",
+      "热压成形",
+      "气压成型",
+      "泡壳成型",
+      "Thermoforming"
+    ]
+  },
+  {
+    "term": "发泡成形",
+    "cardId": "craft-foaming",
+    "aliases": [
+      "泡沫塑料成形",
+      "EPS 模塑",
+      "微发泡注塑",
+      "珠粒发泡",
+      "反应发泡",
+      "Foam Molding"
+    ]
+  },
+  {
+    "term": "手糊与喷射",
+    "cardId": "craft-hand-layup",
+    "aliases": [
+      "手工铺层",
+      "玻璃钢手糊",
+      "FRP 手糊",
+      "湿法铺层",
+      "喷射成形",
+      "接触成形"
+    ]
+  },
+  {
+    "term": "缠绕成形",
+    "cardId": "craft-filament-winding",
+    "aliases": [
+      "纤维缠绕",
+      "FW 成形",
+      "丝束缠绕",
+      "缠绕成型"
+    ]
+  },
+  {
+    "term": "拉挤成形",
+    "cardId": "craft-pultrusion",
+    "aliases": [
+      "拉挤成形",
+      "拉挤成型",
+      "连续拉挤",
+      "Pultrusion"
+    ]
+  },
+  {
+    "term": "热压罐成形",
+    "cardId": "craft-autoclave",
+    "aliases": [
+      "热压罐固化",
+      "AC 成形",
+      "预浸料热压罐工艺",
+      "Autoclave Molding"
+    ]
+  },
+  {
+    "term": "树脂传递模塑",
+    "cardId": "craft-rtm",
+    "aliases": [
+      "RTM",
+      "树脂注入成形",
+      "树脂传递成型",
+      "Resin Transfer Molding"
+    ]
+  },
+  {
+    "term": "SMC 模压",
+    "cardId": "craft-smc-molding",
+    "aliases": [
+      "SMC 压制",
+      "片状模塑料模压",
+      "片状模塑料压制成形",
+      "玻璃钢模压",
+      "BMC 团状模塑料模压"
+    ]
+  },
+  {
+    "term": "热板焊",
+    "cardId": "craft-hot-plate-welding",
+    "aliases": [
+      "热熔焊",
+      "热板熔接",
+      "加热板焊接",
+      "热工具焊",
+      "对熔"
+    ]
+  },
+  {
+    "term": "真空灌注",
+    "cardId": "craft-vacuum-infusion",
+    "aliases": [
+      "VARTM",
+      "真空辅助树脂灌注",
+      "真空导入",
+      "VIP 工艺"
+    ]
+  },
+  {
+    "term": "激光透射焊",
+    "cardId": "craft-laser-transmission-welding",
+    "aliases": [
+      "LTW",
+      "透射激光焊接",
+      "激光穿透焊",
+      "透过焊",
+      "红外透射焊接"
+    ]
+  },
+  {
+    "term": "模内装饰",
+    "cardId": "craft-in-mold-decoration",
+    "aliases": [
+      "IMD",
+      "模内贴标",
+      "模内转印",
+      "膜片嵌入注塑",
+      "模内装饰成形"
+    ]
+  },
+  {
+    "term": "真空袋成形",
+    "cardId": "craft-vacuum-bagging",
+    "aliases": [
+      "真空袋工艺",
+      "真空袋固化",
+      "袋压成形",
+      "Vacuum Bagging"
+    ]
+  },
+  {
+    "term": "嵌件注塑",
+    "cardId": "craft-insert-molding",
+    "aliases": [
+      "包胶",
+      "嵌件包胶",
+      "嵌入注塑",
+      "镶件注塑",
+      "埋入注塑"
+    ]
+  },
+  {
+    "term": "拉伸吹塑",
+    "cardId": "craft-stretch-blow-molding",
+    "aliases": [
+      "注拉吹",
+      "拉吹成形",
+      "双轴取向吹塑",
+      "双向拉伸吹塑"
+    ]
+  },
+  {
+    "term": "流延成型",
+    "cardId": "craft-cast-film-extrusion",
+    "aliases": [
+      "挤出流延",
+      "流延薄膜",
+      "平膜挤出",
+      "Cast Film Extrusion"
+    ]
+  },
+  {
+    "term": "熔融沉积 FDM",
+    "cardId": "craft-fdm",
+    "aliases": [
+      "FFF",
+      "熔融挤出成形",
+      "丝材 3D 打印",
+      "快速原型",
+      "FDM",
+      "Fused Deposition Modeling"
+    ]
+  },
+  {
+    "term": "光固化 SLA/DLP",
+    "cardId": "craft-sla-dlp",
+    "aliases": [
+      "立体光刻",
+      "数字光处理",
+      "光敏树脂打印",
+      "SLA",
+      "DLP",
+      "光固化"
+    ]
+  },
+  {
+    "term": "选择性激光烧结 SLS",
+    "cardId": "craft-sls",
+    "aliases": [
+      "激光烧结",
+      "SLS",
+      "粉末烧结打印",
+      "激光粉末烧结",
+      "尼龙粉烧结",
+      "Selective Laser Sintering"
+    ]
+  },
+  {
+    "term": "激光熔融 SLM",
+    "cardId": "craft-slm",
+    "aliases": [
+      "SLM",
+      "激光选区熔化",
+      "激光粉末床熔融",
+      "DMLS",
+      "金属 3D 打印",
+      "Selective Laser Melting"
+    ]
+  },
+  {
+    "term": "电子束熔融 EBM",
+    "cardId": "craft-ebm",
+    "aliases": [
+      "电子束选区熔化",
+      "EBM",
+      "真空电子束粉末床熔融",
+      "电子束粉床熔融",
+      "选择性电子束熔融",
+      "Electron Beam Melting"
+    ]
+  },
+  {
+    "term": "粘结剂喷射",
+    "cardId": "craft-binder-jetting",
+    "aliases": [
+      "BJ",
+      "粘结剂喷射成形",
+      "砂型 3D 打印",
+      "喷胶打印",
+      "Binder Jetting"
+    ]
+  },
+  {
+    "term": "定向能量沉积 DED",
+    "cardId": "craft-ded",
+    "aliases": [
+      "激光熔覆增材",
+      "激光沉积成形",
+      "LENS",
+      "电弧增材 WAAM",
+      "直接能量沉积",
+      "DED"
+    ]
+  },
+  {
+    "term": "连续纤维增强打印",
+    "cardId": "craft-continuous-fiber-printing",
+    "aliases": [
+      "连续纤维 3D 打印",
+      "CFRT 打印",
+      "纤维增强 FDM",
+      "Continuous Fiber Reinforced 3D Printing"
+    ]
+  },
+  {
+    "term": "多材料打印",
+    "cardId": "craft-multi-material-printing",
+    "aliases": [
+      "多材料增材",
+      "双喷头",
+      "多喷头打印",
+      "功能梯度材料打印",
+      "多材料增材制造",
+      "多料切换打印"
+    ]
+  },
+  {
+    "term": "电弧增材 WAAM",
+    "cardId": "craft-waam",
+    "aliases": [
+      "电弧增材制造",
+      "WAAM",
+      "电弧熔丝增材",
+      "丝材电弧增材",
+      "电弧送丝堆积",
+      "Wire Arc Additive Manufacturing"
+    ]
+  },
+  {
+    "term": "激光熔覆",
+    "cardId": "craft-laser-cladding",
+    "aliases": [
+      "激光熔敷",
+      "激光堆焊",
+      "激光修复",
+      "激光金属沉积",
+      "Laser Cladding"
+    ]
+  },
+  {
+    "term": "退火",
+    "cardId": "craft-annealing",
+    "aliases": [
+      "退火处理",
+      "软化退火",
+      "完全退火",
+      "再结晶退火",
+      "中间退火",
+      "Annealing"
+    ]
+  },
+  {
+    "term": "正火",
+    "cardId": "craft-normalizing",
+    "aliases": [
+      "常化",
+      "正常化",
+      "空冷热处理",
+      "Normalizing"
+    ]
+  },
+  {
+    "term": "淬火",
+    "cardId": "craft-quenching",
+    "aliases": [
+      "淬硬",
+      "沾火",
+      "急冷硬化",
+      "Quenching"
+    ]
+  },
+  {
+    "term": "回火",
+    "cardId": "craft-tempering",
+    "aliases": [
+      "回火处理",
+      "配火",
+      "回火稳定化",
+      "Tempering"
+    ]
+  },
+  {
+    "term": "调质",
+    "cardId": "craft-quench-and-temper",
+    "aliases": [
+      "淬火高温回火",
+      "QT 处理",
+      "索氏体化处理",
+      "Quenching and High Temperature Tempering"
+    ]
+  },
+  {
+    "term": "渗碳",
+    "cardId": "craft-carburizing",
+    "aliases": [
+      "渗碳淬火",
+      "表面渗碳",
+      "气体渗碳",
+      "固体渗碳",
+      "真空渗碳",
+      "碳氮共渗"
+    ]
+  },
+  {
+    "term": "渗氮",
+    "cardId": "craft-nitriding",
+    "aliases": [
+      "氮化",
+      "气体氮化",
+      "离子氮化",
+      "软氮化",
+      "氮碳共渗"
+    ]
+  },
+  {
+    "term": "感应淬火",
+    "cardId": "craft-induction-hardening",
+    "aliases": [
+      "高频淬火",
+      "感应加热淬火",
+      "表面淬火",
+      "Induction Hardening"
+    ]
+  },
+  {
+    "term": "固溶处理",
+    "cardId": "craft-solution-treatment",
+    "aliases": [
+      "固溶淬火",
+      "固溶退火",
+      "水韧处理",
+      "固溶化处理",
+      "Solution Treatment"
+    ]
+  },
+  {
+    "term": "时效硬化",
+    "cardId": "craft-age-hardening",
+    "aliases": [
+      "沉淀硬化",
+      "析出强化",
+      "时效强化",
+      "T6",
+      "T7 状态处理",
+      "Age Hardening"
+    ]
+  },
+  {
+    "term": "深冷处理",
+    "cardId": "craft-cryogenic-treatment",
+    "aliases": [
+      "冷处理",
+      "冰冷处理",
+      "超深冷",
+      "cryo 处理",
+      "Cryogenic Treatment"
+    ]
+  },
+  {
+    "term": "去应力退火",
+    "cardId": "craft-stress-relief-annealing",
+    "aliases": [
+      "低温退火",
+      "消除应力退火",
+      "SR 处理",
+      "Stress Relief Annealing"
+    ]
+  },
+  {
+    "term": "真空热处理",
+    "cardId": "craft-vacuum-heat-treatment",
+    "aliases": [
+      "真空淬火",
+      "真空炉热处理",
+      "光亮热处理",
+      "负压热处理",
+      "真空光亮处理",
+      "Vacuum Heat Treatment"
+    ]
+  },
+  {
+    "term": "冷作硬化",
+    "cardId": "craft-work-hardening",
+    "aliases": [
+      "加工硬化",
+      "应变硬化",
+      "冷变形强化",
+      "冷加工硬化",
+      "Work Hardening",
+      "Strain Hardening"
+    ]
+  },
+  {
+    "term": "等温淬火",
+    "cardId": "craft-isothermal-quenching",
+    "aliases": [
+      "奥氏体等温淬火",
+      "贝氏体等温淬火",
+      "贝氏体淬火",
+      "ADI 处理",
+      "Austempering"
+    ]
+  },
+  {
+    "term": "激光淬火",
+    "cardId": "craft-laser-hardening",
+    "aliases": [
+      "激光相变硬化",
+      "激光表面淬火",
+      "激光硬化",
+      "激光热处理",
+      "Laser Hardening"
+    ]
+  },
+  {
+    "term": "热等静压",
+    "cardId": "craft-hot-isostatic-pressing",
+    "aliases": [
+      "HIP",
+      "热等静压致密化",
+      "热等静压烧结",
+      "HIP 处理",
+      "Hot Isostatic Pressing"
+    ]
+  },
+  {
+    "term": "球化退火",
+    "cardId": "craft-spheroidizing",
+    "aliases": [
+      "球化处理",
+      "球化退火处理",
+      "粒状珠光体退火",
+      "Spheroidizing Annealing"
+    ]
+  },
+  {
+    "term": "校直",
+    "cardId": "craft-straightening",
+    "aliases": [
+      "矫直",
+      "矫正",
+      "调直",
+      "Straightening"
+    ]
+  },
+  {
+    "term": "分级淬火",
+    "cardId": "craft-martempering",
+    "aliases": [
+      "马氏体分级淬火",
+      "分级冷却淬火",
+      "盐浴分级",
+      "Martempering"
+    ]
+  },
+  {
+    "term": "自然时效",
+    "cardId": "craft-natural-aging",
+    "aliases": [
+      "室温时效",
+      "放置时效",
+      "T4 处理",
+      "Natural Aging"
+    ]
+  },
+  {
+    "term": "去毛刺",
+    "cardId": "craft-deburring",
+    "aliases": [
+      "修边",
+      "清刺",
+      "光整去毛刺",
+      "倒角去毛刺",
+      "去飞边",
+      "边缘精整"
+    ]
+  },
+  {
+    "term": "喷丸强化",
+    "cardId": "craft-shot-peening",
+    "aliases": [
+      "喷丸处理",
+      "丸粒强化",
+      "stress peening",
+      "喷丸",
+      "Shot Peening"
+    ]
+  },
+  {
+    "term": "无损检测总览",
+    "cardId": "craft-ndt-overview",
+    "aliases": [
+      "无损检测",
+      "无损探伤",
+      "探伤",
+      "非破坏检测",
+      "无损评价",
+      "无损检验"
+    ]
+  },
+  {
+    "term": "超声检测",
+    "cardId": "craft-ultrasonic-testing",
+    "aliases": [
+      "UT",
+      "超声波探伤",
+      "超声探伤",
+      "超声测厚"
+    ]
+  },
+  {
+    "term": "射线检测",
+    "cardId": "craft-radiographic-testing",
+    "aliases": [
+      "RT",
+      "X 光探伤",
+      "γ 探伤",
+      "照相探伤",
+      "DR",
+      "CR"
+    ]
+  },
+  {
+    "term": "磁粉检测",
+    "cardId": "craft-magnetic-particle-testing",
+    "aliases": [
+      "MT",
+      "磁粉探伤",
+      "磁探",
+      "荧光磁粉"
+    ]
+  },
+  {
+    "term": "渗透检测",
+    "cardId": "craft-penetrant-testing",
+    "aliases": [
+      "PT",
+      "着色渗透",
+      "荧光渗透",
+      "探伤液检查"
+    ]
+  },
+  {
+    "term": "涡流检测",
+    "cardId": "craft-eddy-current-testing",
+    "aliases": [
+      "ET",
+      "电磁涡流探伤",
+      "涡流探伤",
+      "涡电流检测",
+      "远场涡流"
+    ]
+  },
+  {
+    "term": "金相分析",
+    "cardId": "craft-metallographic-analysis",
+    "aliases": [
+      "金相检验",
+      "显微组织分析",
+      "光镜",
+      "电镜分析",
+      "截面金相"
+    ]
+  },
+  {
+    "term": "三坐标测量",
+    "cardId": "craft-cmm-measurement",
+    "aliases": [
+      "CMM",
+      "三坐标测量机",
+      "三坐标检测",
+      "接触式坐标测量",
+      "坐标测量机",
+      "三次元测量"
+    ]
+  },
+  {
+    "term": "工业CT检测",
+    "cardId": "craft-industrial-ct",
+    "aliases": [
+      "工业计算机断层扫描",
+      "工业CT",
+      "X射线断层成像",
+      "XCT",
+      "工业 XCT"
+    ]
+  },
+  {
+    "term": "清洁度检测",
+    "cardId": "craft-cleanliness-testing",
+    "aliases": [
+      "零部件清洁度检测",
+      "颗粒物清洁度检测",
+      "清洗度检验",
+      "技术清洁度"
+    ]
+  },
+  {
+    "term": "泄漏检测",
+    "cardId": "craft-leak-testing",
+    "aliases": [
+      "气密性试验",
+      "密封性检测",
+      "检漏",
+      "氦质谱检漏",
+      "水压气密试验",
+      "泄漏率测试"
+    ]
+  },
+  {
+    "term": "滚压强化",
+    "cardId": "craft-burnishing",
+    "aliases": [
+      "表面滚压",
+      "滚轮滚压",
+      "滚珠滚压",
+      "深滚压",
+      "滚压光整",
+      "Roller Burnishing"
+    ]
+  },
+  {
+    "term": "硬度检测",
+    "cardId": "craft-hardness-testing",
+    "aliases": [
+      "硬度试验",
+      "压痕硬度测试",
+      "里氏硬度",
+      "布氏硬度",
+      "洛氏硬度",
+      "维氏硬度"
+    ]
+  },
+  {
+    "term": "残余应力检测",
+    "cardId": "craft-residual-stress-testing",
+    "aliases": [
+      "内应力测定",
+      "X射线应力测定",
+      "盲孔法应力测定",
+      "残余应力分析",
+      "Residual Stress Measurement"
+    ]
+  },
+  {
+    "term": "表面粗糙度测量",
+    "cardId": "craft-roughness-measurement",
+    "aliases": [
+      "粗糙度检测",
+      "光洁度测量",
+      "轮廓法表面结构测量",
+      "表面结构测量",
+      "Surface Roughness Measurement"
+    ]
+  },
+  {
+    "term": "光谱成分分析",
+    "cardId": "craft-spectrometric-analysis",
+    "aliases": [
+      "直读光谱",
+      "火花光谱",
+      "发射光谱分析",
+      "PMI",
+      "Spectrometric Analysis"
+    ]
+  },
+  {
+    "term": "力学性能试验",
+    "cardId": "craft-mechanical-testing",
+    "aliases": [
+      "力学试验",
+      "机械性能试验",
+      "拉伸冲击试验",
+      "Mechanical Property Testing"
+    ]
+  },
+  {
+    "term": "酸洗",
+    "cardId": "craft-acid-pickling",
+    "aliases": [
+      "酸浸",
+      "浸酸",
+      "酸洗除鳞",
+      "Acid Pickling"
+    ]
+  },
+  {
+    "term": "振动光饰",
+    "cardId": "craft-vibratory-finishing",
+    "aliases": [
+      "振动研磨",
+      "振动抛光",
+      "涡流光饰",
+      "振动倒圆",
+      "Vibratory Finishing"
+    ]
+  }
+]

@@ -5710,7 +5710,7 @@ function searchPartsOf(x){
     技术要求 techReq 的全卡字段、独立源文件与场景切换见 lib-tech-req.mjs 与 T33 文档。 */
 var SEARCH_SKIP_KEY = /^(?:id|topic|cat|idx|demo|demoCtl|mock|shot|stage|svg|html|href|url|color|icon|glyph|colorKey|mark)$/;
 var searchCache = { key: '', entries: [] };
-var searchRun = { key: '', list: [], map: null, scoreById: {} };
+var searchRun = { key: '', list: [], map: null, scoreById: {}, foreign: null };
 function searchFoldText(s){
   return String(s == null ? '' : s).replace(/<[^>]*>/g, ' ')
     .replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&lt;/g, '<')
@@ -5831,6 +5831,85 @@ function searchLiteralScore(e, tokens, q){
   }
   return total;
 }
+/* ---------- T50（2027-01-02）：构建期别名索引（按图鉴分组） ----------
+   数据源：ATLAS_LIBRARY.aliasIndex（构建时由 content/检索/同义词.json 生成，已剔除「别名=本卡标题」的条目）。
+   口径：
+   ① 先当前图鉴：原文命中（含 T40 同义词变体）的分数原样保留，不做任何加减；只有原文/变体都零命中的卡，
+      才拿别名分（600 + min(别名长度,12) [+25 全等 / +15 拉丁边界]），并且用「取大」而不是相加。
+      别名分最高 637；标题命中至少 950+2（正文/摘要 + 别名分也 < 950 标题下限），保证标题命中不会被别名挤到后面。
+   ② 当前图鉴连同拼音/容错兜底都零结果时，才查其他图鉴的别名索引（跨部只回退别名，不做无条件跨部返回）。
+      其他图鉴的结果单独渲染、带图鉴来源，点击跳到那一部的词条页。 */
+var ALIAS_ATLASES = (ATLAS_LIBRARY && ATLAS_LIBRARY.aliasIndex && ATLAS_LIBRARY.aliasIndex.atlases) ? ATLAS_LIBRARY.aliasIndex.atlases : {};
+function searchAliasMatch(q, key){
+  if (!key || key.length < 2) return -1;
+  var p = 0, at;
+  while ((at = q.indexOf(key, p)) >= 0){
+    var before = at === 0 || !/[a-z0-9]/.test(q.charAt(at - 1));
+    var after = at + key.length >= q.length || !/[a-z0-9]/.test(q.charAt(at + key.length));
+    if (before && after) return at;
+    p = at + key.length;
+  }
+  return -1;
+}
+function searchAliasScoreFor(q, key){
+  var sc = 600 + Math.min(key.length, 12);
+  if (q === key) sc += 25;
+  else if (/^[a-z0-9]/.test(key) || /[a-z0-9]$/.test(key)) sc += 15;
+  return sc;
+}
+/* T50 紧凑形：box.cards = [[id, name, nameEn?], ...]；box.aliases 的键→卡号（单卡为数字，多卡为数字数组）。 */
+var ALIAS_CARD_MAP = {};
+function aliasCardOf(atlasId, local){
+  var box = ALIAS_ATLASES[atlasId], map = ALIAS_CARD_MAP[atlasId], i, row;
+  if (!box || !box.cards) return null;
+  if (!map){
+    map = {};
+    for (i = 0; i < box.cards.length; i++){
+      row = box.cards[i];
+      map[row[0]] = { name: row[1] || row[0], nameEn: row[2] || '' };
+    }
+    ALIAS_CARD_MAP[atlasId] = map;
+  }
+  return map[local] || null;
+}
+function searchAliasScoresFor(atlasId, q){
+  var out = {}, box = ALIAS_ATLASES[atlasId];
+  if (!box || !box.aliases || !box.cards || !q) return out;
+  for (var key in box.aliases){
+    if (!Object.prototype.hasOwnProperty.call(box.aliases, key)) continue;
+    if (searchAliasMatch(q, key) < 0) continue;
+    var sc = searchAliasScoreFor(q, key), val = box.aliases[key], local, row;
+    if (typeof val === 'number'){
+      row = box.cards[val];
+      if (row && (!out[row[0]] || out[row[0]] < sc)) out[row[0]] = sc;
+    } else {
+      for (var i = 0; i < val.length; i++){
+        row = box.cards[val[i]];
+        if (!row) continue;
+        local = row[0];
+        if (!out[local] || out[local] < sc) out[local] = sc;
+      }
+    }
+  }
+  return out;
+}
+function searchForeignAliasFound(q){
+  var out = [], i, aid, box, scores, local, card;
+  if (!activeAtlas) return out;
+  for (i = 0; i < ATLAS_LIBRARY.atlases.length; i++){
+    aid = ATLAS_LIBRARY.atlases[i].id;
+    if (aid === activeAtlas.id) continue;
+    box = ALIAS_ATLASES[aid];
+    if (!box || !box.aliases) continue;
+    scores = searchAliasScoresFor(aid, q);
+    for (local in scores){
+      if (!Object.prototype.hasOwnProperty.call(scores, local)) continue;
+      card = aliasCardOf(aid, local) || {};
+      out.push({ atlasId: aid, t: { id: local, name: card.name || local, nameEn: card.nameEn || '' }, score: scores[local] });
+    }
+  }
+  return out;
+}
 /* 旧版匹配（仅作 split 块尚未备齐时的降级路径，不缓存，不参与正常搜索结果） */
 function searchLegacyHit(t){
   if (!state.q) return true;
@@ -5858,7 +5937,19 @@ function searchSetRun(key, found){
     map[found[i].t.id] = 1;
     scores[found[i].t.id] = found[i].score;
   }
-  searchRun = { key: key, list: list, map: map, scoreById: scores };
+  searchRun = { key: key, list: list, map: map, scoreById: scores, foreign: null };
+  return list;
+}
+function searchSetForeignRun(key, found){
+  var list = [], map = {}, scores = {}, foreign = [], i;
+  for (i = 0; i < found.length; i++){
+    var item = found[i];
+    list.push(item.t);
+    map[item.atlasId + '|' + item.t.id] = 1;
+    scores[item.atlasId + '|' + item.t.id] = item.score;
+    foreign.push(item);
+  }
+  searchRun = { key: key, list: list, map: map, scoreById: scores, foreign: foreign };
   return list;
 }
 /* ---------- T40：搜索同义词/别名（查询侧扩展，2026-12-31） ----------
@@ -5924,6 +6015,7 @@ function searchFind(){
   if (searchRun.key === key) return searchRun.list;
   var tokens = searchTokensOf(q), found = [], i, e, sc;
   var variants = searchQueryVariants(q, tokens);
+  var aliasScores = searchAliasScoresFor(activeAtlas ? activeAtlas.id : '', q);
   for (i = 0; i < entries.length; i++){
     e = entries[i]; sc = searchLiteralScore(e, tokens, q);
     /* T40：原文零命中才看同义词变体；变体命中打折（×0.75）后与原文分数取大者。
@@ -5934,6 +6026,8 @@ function searchFind(){
         if (sv > 0){ sv = Math.round(sv * 0.75); if (sv > sc) sc = sv; }
       }
     }
+    /* T50：原文与变体都零命中才用别名分；原文命中（sc > 0）的分数与排序完全不动。 */
+    if (sc <= 0 && aliasScores[e.id]) sc = aliasScores[e.id];
     if (sc > 0) found.push({ t: e.t, idx: e.idx, score: sc });
   }
   /* 第二层：仅字面零命中、且整串是全拉丁字母/数字查询时，才按姓名/别名的拼音首字母前缀兜底。
@@ -5954,6 +6048,19 @@ function searchFind(){
       e = entries[i];
       var fz = fuzzyContains(e.nameText, q) || fuzzyContains(e.metaText, q);
       if (fz) found.push({ t: e.t, idx: e.idx, score: 30 });
+    }
+  }
+  /* T50 第四层：当前图鉴以上都零结果，才回退到其他图鉴的别名索引。 */
+  if (!found.length){
+    var foreignFound = searchForeignAliasFound(q);
+    if (foreignFound.length){
+      foreignFound.sort(function(a, b){
+        if (b.score !== a.score) return b.score - a.score;
+        if (a.atlasId !== b.atlasId) return a.atlasId < b.atlasId ? -1 : 1;
+        if (a.t.id !== b.t.id) return a.t.id < b.t.id ? -1 : 1;
+        return 0;
+      });
+      return searchSetForeignRun(key, foreignFound);
     }
   }
   found.sort(function(a, b){ return b.score !== a.score ? b.score - a.score : a.idx - b.idx; });
@@ -6065,6 +6172,31 @@ function cardHtml(t, idx){
       (demoHtml ? (state.lang === 'en' ? '<span class="cn-only-tag card-cn-tag">该板块仅中文</span>' : '') + '<div class="dk-canvas">' + demoHtml + '</div>' : '') +
     '</div>' +
   '</article>';
+}
+
+/* T50：其他图鉴的别名回退结果——只用索引里的轻量字段（名称/英文名）出最小卡，
+   带 data-foreign-* 标记，点击由全局委托跳到目标图鉴的词条深链（不借用当前图鉴的 goTerm）。 */
+function foreignCardHtml(item, idx){
+  var t = item.t, aid = item.atlasId;
+  var delay = Math.min((idx || 0) * 35, 420);
+  var entry = atlasEntryById(aid);
+  var aname = entry ? atlasShortOf(entry) : aid;
+  return '<article class="card" data-foreign-atlas="' + esc(aid) + '" data-foreign-card="' + esc(t.id) + '" style="animation-delay:' + delay + 'ms">' +
+    '<div class="card-head">' +
+      '<h3 class="card-title"><a class="card-link" data-foreign-term="' + esc(t.id) + '" data-foreign-atlas="' + esc(aid) + '"' +
+        ' href="' + esc(atlasHref(aid, '#term=' + t.id, state.lang)) + '">' + hlQ(t.name) +
+        (t.nameEn ? '<span>' + hlQ(t.nameEn) + '</span>' : '') + '</a></h3>' +
+    '</div>' +
+    '<div class="card-quote">' + (state.lang === 'en' ? 'From ' + esc(aname) + ' · open in its atlas' : '来自「' + esc(aname) + '」· 点击打开该图鉴词条') + '</div>' +
+  '</article>';
+}
+function foreignResultsHtml(list){
+  var cards = '', i;
+  for (i = 0; i < list.length; i++) cards += foreignCardHtml(list[i], i);
+  var title = state.lang === 'en' ? 'Results from other atlases' : '其他图鉴的相关结果';
+  return '<section class="cat-section"><h2>' + esc(title) +
+    '<span class="cnt">' + ts('termsUnit', list.length + ' 个词条', { n: list.length }) + '</span></h2>' +
+    '<div class="card-grid' + (list.length === 2 ? ' pair' : (list.length === 1 ? ' single' : '')) + '">' + cards + '</div></section>';
 }
 
 /* v4.1：可选英文副题（CATEGORIES[].nameEn）+ data-catsec（供侧栏 scrollspy 定位）
@@ -6394,6 +6526,8 @@ function renderTopicView(){
       html += empBlockHtml('search',
         ts('noMatchH', '没有匹配「' + state.q + '」的词条', { q: state.q }),
         ts('noMatchP', '换个关键词试试，或者清掉搜索词回到列表。'));
+    } else if (searchRun.foreign && searchRun.foreign.length){
+      html += foreignResultsHtml(searchRun.foreign);
     } else {
       var groups = [];
       for (var ti = 0; ti < TOPICS.length; ti++){
@@ -10765,6 +10899,17 @@ function bindEvents(){
         ev.stopPropagation();
         homeStop();                      /* 立刻掐掉首页的定时器与监听，不等下一个 tick（2026-11-21 交互返工） */
         if (window.KBAtlas && window.KBAtlas.select) window.KBAtlas.select(ds.atlasCard, true);
+        return;
+      }
+      if (ds.foreignTerm){               /* T50：跨图鉴别名结果标题链接→目标图鉴词条深链 */
+        ev.stopPropagation();
+        if (ev.preventDefault) ev.preventDefault();
+        if (ds.foreignAtlas) location.hash = atlasHref(ds.foreignAtlas, '#term=' + ds.foreignTerm, state.lang);
+        return;
+      }
+      if (ds.foreignCard){               /* T50：跨图鉴别名结果整卡可点 */
+        ev.stopPropagation();
+        if (ds.foreignAtlas) location.hash = atlasHref(ds.foreignAtlas, '#term=' + ds.foreignCard, state.lang);
         return;
       }
       if (ds.card){                      /* v4 修复 B8：整卡可点（此前只有标题可点） */

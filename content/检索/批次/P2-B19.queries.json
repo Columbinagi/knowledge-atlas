@@ -1,0 +1,1202 @@
+[
+  {
+    "q": "同步电机高速突加负载为什么会失步",
+    "expect": [
+      "motor-position-sensing-and-synchronism"
+    ]
+  },
+  {
+    "q": "车用驱动电机为什么必须做转子位置检测",
+    "expect": [
+      "motor-position-sensing-and-synchronism"
+    ]
+  },
+  {
+    "q": "增量编码器怎样给伺服驱动器提供转子角度",
+    "expect": [
+      "motor-position-sensing-and-synchronism"
+    ]
+  },
+  {
+    "q": "高速电机无感控制在低速段为什么估算不准",
+    "expect": [
+      "motor-position-sensing-and-synchronism"
+    ]
+  },
+  {
+    "q": "示波器看线反电动势是梯形波就能叫BLDC吗",
+    "expect": [
+      "motor-pmsm-vs-bldc-boundary"
+    ]
+  },
+  {
+    "q": "永磁电机反电动势呈正弦波就一定是PMSM吗",
+    "expect": [
+      "motor-pmsm-vs-bldc-boundary"
+    ]
+  },
+  {
+    "q": "电动工具常用的六步换相驱动器为什么归入无刷直流",
+    "expect": [
+      "motor-pmsm-vs-bldc-boundary"
+    ]
+  },
+  {
+    "q": "电机设计里正弦与梯形之争到底争的是什么",
+    "expect": [
+      "motor-pmsm-vs-bldc-boundary"
+    ]
+  },
+  {
+    "q": "定子铁心为什么要用硅钢片叠压而不是整块钢",
+    "expect": [
+      "motor-stator-laminated-core"
+    ]
+  },
+  {
+    "q": "薄硅钢叠片为什么能减少定子里的涡流损耗",
+    "expect": [
+      "motor-stator-laminated-core"
+    ]
+  },
+  {
+    "q": "叠片铁芯叠压不紧会带来什么电磁问题",
+    "expect": [
+      "motor-stator-laminated-core"
+    ]
+  },
+  {
+    "q": "定子槽做成梨形和矩形各有什么优缺点",
+    "expect": [
+      "motor-stator-slots-and-teeth"
+    ]
+  },
+  {
+    "q": "冲片槽形里齿宽和槽深为什么要一起算",
+    "expect": [
+      "motor-stator-slots-and-teeth"
+    ]
+  },
+  {
+    "q": "电机冲片开槽后齿部磁密为什么会升高",
+    "expect": [
+      "motor-stator-slots-and-teeth"
+    ]
+  },
+  {
+    "q": "齿上绕一相的集中绕组为什么端部更短",
+    "expect": [
+      "motor-concentrated-vs-distributed-winding"
+    ]
+  },
+  {
+    "q": "分数槽集中绕组为什么在伺服电机里这么常见",
+    "expect": [
+      "motor-concentrated-vs-distributed-winding"
+    ]
+  },
+  {
+    "q": "齿绕绕组下线时为什么槽利用率更高",
+    "expect": [
+      "motor-concentrated-vs-distributed-winding"
+    ]
+  },
+  {
+    "q": "每极每相槽数为什么会出现零点几的小数",
+    "expect": [
+      "motor-slots-per-pole-per-phase"
+    ]
+  },
+  {
+    "q": "十极十二槽的槽数分配比怎么算",
+    "expect": [
+      "motor-slots-per-pole-per-phase"
+    ]
+  },
+  {
+    "q": "什么时候该选分数槽而不是整数槽",
+    "expect": [
+      "motor-slots-per-pole-per-phase"
+    ]
+  },
+  {
+    "q": "短距绕组为什么不能无限缩短",
+    "expect": [
+      "motor-coil-pitch"
+    ]
+  },
+  {
+    "q": "线圈节距选六分之五槽距为什么能少谐波",
+    "expect": [
+      "motor-coil-pitch"
+    ]
+  },
+  {
+    "q": "整距线圈为什么反电动势最大却谐波多",
+    "expect": [
+      "motor-coil-pitch"
+    ]
+  },
+  {
+    "q": "同一槽内两层绕组之间为什么要垫绝缘",
+    "expect": [
+      "motor-double-layer-winding"
+    ]
+  },
+  {
+    "q": "双层叠绕为什么在大型电机里更常见",
+    "expect": [
+      "motor-double-layer-winding"
+    ]
+  },
+  {
+    "q": "槽内双层布线为什么端部更容易整齐",
+    "expect": [
+      "motor-double-layer-winding"
+    ]
+  },
+  {
+    "q": "单层嵌线为什么每槽只放一个线圈边",
+    "expect": [
+      "motor-single-layer-winding"
+    ]
+  },
+  {
+    "q": "单层链式绕组适合什么极数的小电机",
+    "expect": [
+      "motor-single-layer-winding"
+    ]
+  },
+  {
+    "q": "单层交叉式怎么布置端部更省铜",
+    "expect": [
+      "motor-single-layer-winding"
+    ]
+  },
+  {
+    "q": "叠绕组的端部为什么像一层压一层",
+    "expect": [
+      "motor-lap-and-wave-winding"
+    ]
+  },
+  {
+    "q": "波绕组的并联支路数为什么只能选一或二",
+    "expect": [
+      "motor-lap-and-wave-winding"
+    ]
+  },
+  {
+    "q": "叠绕与波绕连接上最明显的差别是什么",
+    "expect": [
+      "motor-lap-and-wave-winding"
+    ]
+  },
+  {
+    "q": "60度相带为什么能保证三相绕组对称",
+    "expect": [
+      "motor-phase-belts-60"
+    ]
+  },
+  {
+    "q": "槽相属排错会导致电机出现什么问题",
+    "expect": [
+      "motor-phase-belts-60"
+    ]
+  },
+  {
+    "q": "相带划分时每极每相占多少电角度",
+    "expect": [
+      "motor-phase-belts-60"
+    ]
+  },
+  {
+    "q": "槽利用率过高时漆包线为什么嵌不进槽",
+    "expect": [
+      "motor-slot-fill-factor"
+    ]
+  },
+  {
+    "q": "槽内铜占比和裸铜截面积怎么换算",
+    "expect": [
+      "motor-slot-fill-factor"
+    ]
+  },
+  {
+    "q": "嵌线系数低是因为手工下线工艺限制吗",
+    "expect": [
+      "motor-slot-fill-factor"
+    ]
+  },
+  {
+    "q": "多根并绕为什么能解决粗线不好嵌的问题",
+    "expect": [
+      "motor-wire-gauge-and-parallel-paths"
+    ]
+  },
+  {
+    "q": "并联支路数为什么常取二或四",
+    "expect": [
+      "motor-wire-gauge-and-parallel-paths"
+    ]
+  },
+  {
+    "q": "支路对数不相等会引起环流吗",
+    "expect": [
+      "motor-wire-gauge-and-parallel-paths"
+    ]
+  },
+  {
+    "q": "发卡绕组为什么适合做高槽满率的车用定子",
+    "expect": [
+      "motor-hairpin-winding"
+    ]
+  },
+  {
+    "q": "扁线绕组在高速下为什么交流铜耗变大",
+    "expect": [
+      "motor-hairpin-winding"
+    ]
+  },
+  {
+    "q": "Hairpin线圈两端为什么必须激光焊接",
+    "expect": [
+      "motor-hairpin-winding"
+    ]
+  },
+  {
+    "q": "端部绕组整形时为什么要扩成喇叭形状",
+    "expect": [
+      "motor-end-turns-and-forming"
+    ]
+  },
+  {
+    "q": "线圈端部伸出铁芯太长会有什么影响",
+    "expect": [
+      "motor-end-turns-and-forming"
+    ]
+  },
+  {
+    "q": "喇叭口整形不到位为什么会磨伤漆包线",
+    "expect": [
+      "motor-end-turns-and-forming"
+    ]
+  },
+  {
+    "q": "基波绕组系数为什么通常只有零点九几",
+    "expect": [
+      "motor-winding-factor"
+    ]
+  },
+  {
+    "q": "绕组利用系数和匝数怎么一起影响反电动势",
+    "expect": [
+      "motor-winding-factor"
+    ]
+  },
+  {
+    "q": "定子绕组kw的物理意义该怎么理解",
+    "expect": [
+      "motor-winding-factor"
+    ]
+  },
+  {
+    "q": "分布因数总是小于一吗",
+    "expect": [
+      "motor-distribution-factor"
+    ]
+  },
+  {
+    "q": "槽分布系数和每极每相槽数是什么关系",
+    "expect": [
+      "motor-distribution-factor"
+    ]
+  },
+  {
+    "q": "同样的槽数下kd为什么受q值牵连",
+    "expect": [
+      "motor-distribution-factor"
+    ]
+  },
+  {
+    "q": "短距系数零点九六六对应多大的跨距角",
+    "expect": [
+      "motor-pitch-factor"
+    ]
+  },
+  {
+    "q": "节距因数为什么随短距角变化",
+    "expect": [
+      "motor-pitch-factor"
+    ]
+  },
+  {
+    "q": "高次谐波的kp怎么用余弦公式算",
+    "expect": [
+      "motor-pitch-factor"
+    ]
+  },
+  {
+    "q": "绕组磁动势谐波里的五次七次从哪里来",
+    "expect": [
+      "motor-harmonics-and-winding-design"
+    ]
+  },
+  {
+    "q": "电机低次谐波抑制为什么优先改绕组",
+    "expect": [
+      "motor-harmonics-and-winding-design"
+    ]
+  },
+  {
+    "q": "低次谐波削弱到多少才算绕组设计合格",
+    "expect": [
+      "motor-harmonics-and-winding-design"
+    ]
+  },
+  {
+    "q": "电机三级绝缘分别指哪三处薄弱位置",
+    "expect": [
+      "motor-slot-and-phase-insulation"
+    ]
+  },
+  {
+    "q": "槽衬绝缘没放到位会导致什么故障",
+    "expect": [
+      "motor-slot-and-phase-insulation"
+    ]
+  },
+  {
+    "q": "相间绝缘在端部交叉处为什么容易击穿",
+    "expect": [
+      "motor-slot-and-phase-insulation"
+    ]
+  },
+  {
+    "q": "真空浸漆为什么要把工件抽到真空再灌漆",
+    "expect": [
+      "motor-varnish-impregnation"
+    ]
+  },
+  {
+    "q": "VPI处理后的绕组为什么还要烘干固化",
+    "expect": [
+      "motor-varnish-impregnation"
+    ]
+  },
+  {
+    "q": "滴浸工艺适合小批量定子绕组吗",
+    "expect": [
+      "motor-varnish-impregnation"
+    ]
+  },
+  {
+    "q": "F级的绝缘等级允许电机温升到多少",
+    "expect": [
+      "motor-insulation-class"
+    ]
+  },
+  {
+    "q": "耐热等级中的B和H分别对应多少摄氏度",
+    "expect": [
+      "motor-insulation-class"
+    ]
+  },
+  {
+    "q": "温升限值为什么要按冷却介质温度来算",
+    "expect": [
+      "motor-insulation-class"
+    ]
+  },
+  {
+    "q": "三角形接法相电压为什么等于线电压",
+    "expect": [
+      "motor-star-delta-connection"
+    ]
+  },
+  {
+    "q": "Y接时线电流和相电流是什么关系",
+    "expect": [
+      "motor-star-delta-connection"
+    ]
+  },
+  {
+    "q": "星接角接切换时中点要不要引出",
+    "expect": [
+      "motor-star-delta-connection"
+    ]
+  },
+  {
+    "q": "匝间短路不处理会怎样一步步烧毁绕组",
+    "expect": [
+      "motor-winding-failure-modes"
+    ]
+  },
+  {
+    "q": "绕组烧毁前为什么先表现出电流不平衡",
+    "expect": [
+      "motor-winding-failure-modes"
+    ]
+  },
+  {
+    "q": "绝缘失效路径一般从槽口毛刺开始吗",
+    "expect": [
+      "motor-winding-failure-modes"
+    ]
+  },
+  {
+    "q": "转子结构不同为什么磁阻转矩差别很大",
+    "expect": [
+      "motor-rotor-overview"
+    ]
+  },
+  {
+    "q": "电枢转子由哪些部件组合而成",
+    "expect": [
+      "motor-rotor-overview"
+    ]
+  },
+  {
+    "q": "转轴组合件到底包含哪几样零件",
+    "expect": [
+      "motor-rotor-overview"
+    ]
+  },
+  {
+    "q": "转子冲片上的磁钢槽是怎么冲出来的",
+    "expect": [
+      "motor-rotor-laminated-core"
+    ]
+  },
+  {
+    "q": "转子铁心高速旋转时靠什么扛住离心力",
+    "expect": [
+      "motor-rotor-laminated-core"
+    ]
+  },
+  {
+    "q": "转子叠片组叠压不紧会出现什么问题",
+    "expect": [
+      "motor-rotor-laminated-core"
+    ]
+  },
+  {
+    "q": "永磁体材料有哪几大类各自什么脾气",
+    "expect": [
+      "motor-magnet-material-families"
+    ]
+  },
+  {
+    "q": "钕铁硼凭什么成为车用驱动电机主流磁材",
+    "expect": [
+      "motor-magnet-material-families"
+    ]
+  },
+  {
+    "q": "钐钴磁体耐高温但为什么又贵又脆",
+    "expect": [
+      "motor-magnet-material-families"
+    ]
+  },
+  {
+    "q": "磁钢牌号后面跟的SH到底表示什么",
+    "expect": [
+      "motor-magnet-grade-families"
+    ]
+  },
+  {
+    "q": "钕铁硼牌号中的数字越大牌号就越好吗",
+    "expect": [
+      "motor-magnet-grade-families"
+    ]
+  },
+  {
+    "q": "N52磁钢耐温不够时该换成什么牌号",
+    "expect": [
+      "motor-magnet-grade-families"
+    ]
+  },
+  {
+    "q": "剩磁高是不是就代表磁钢性能好",
+    "expect": [
+      "motor-remanence-and-coercivity"
+    ]
+  },
+  {
+    "q": "Hcj高对电机大电流制动有什么好处",
+    "expect": [
+      "motor-remanence-and-coercivity"
+    ]
+  },
+  {
+    "q": "内禀矫顽力这个指标在选磁钢时怎么看",
+    "expect": [
+      "motor-remanence-and-coercivity"
+    ]
+  },
+  {
+    "q": "退磁曲线为什么只画在第二象限",
+    "expect": [
+      "motor-demag-curve-working-point"
+    ]
+  },
+  {
+    "q": "磁钢工作点为什么会随外磁路变化",
+    "expect": [
+      "motor-demag-curve-working-point"
+    ]
+  },
+  {
+    "q": "回复线是不是永磁体拆装后还能沿用的那条线",
+    "expect": [
+      "motor-demag-curve-working-point"
+    ]
+  },
+  {
+    "q": "最大磁能积越高的磁钢体积就能做得越小吗",
+    "expect": [
+      "motor-energy-product-bhmax"
+    ]
+  },
+  {
+    "q": "磁钢的(BH)max单位怎么换算成MGOe",
+    "expect": [
+      "motor-energy-product-bhmax"
+    ]
+  },
+  {
+    "q": "能积高的磁钢是不是一定更耐高温",
+    "expect": [
+      "motor-energy-product-bhmax"
+    ]
+  },
+  {
+    "q": "可逆退磁掉的那点磁性能降温后能回来吗",
+    "expect": [
+      "motor-temperature-effects-on-magnets"
+    ]
+  },
+  {
+    "q": "剩磁温度系数为负为什么夏天动力会变弱",
+    "expect": [
+      "motor-temperature-effects-on-magnets"
+    ]
+  },
+  {
+    "q": "热退磁后的磁钢还能重新充磁恢复吗",
+    "expect": [
+      "motor-temperature-effects-on-magnets"
+    ]
+  },
+  {
+    "q": "表贴式转子的磁钢为什么直接贴在铁芯表面",
+    "expect": [
+      "motor-surface-pm-rotor-structure"
+    ]
+  },
+  {
+    "q": "SPM电机高速旋转时磁钢会不会飞出去",
+    "expect": [
+      "motor-surface-pm-rotor-structure"
+    ]
+  },
+  {
+    "q": "贴片转子常用在什么类型的高速风机上",
+    "expect": [
+      "motor-surface-pm-rotor-structure"
+    ]
+  },
+  {
+    "q": "内嵌式转子为什么比表贴式更耐高速离心",
+    "expect": [
+      "motor-interior-pm-rotor-structure"
+    ]
+  },
+  {
+    "q": "IPM结构怎么兼顾磁阻转矩和抗去磁能力",
+    "expect": [
+      "motor-interior-pm-rotor-structure"
+    ]
+  },
+  {
+    "q": "埋入式转子的磁钢漏磁为什么比表贴小",
+    "expect": [
+      "motor-interior-pm-rotor-structure"
+    ]
+  },
+  {
+    "q": "V形磁钢布置的夹角大小会影响什么",
+    "expect": [
+      "motor-v-shape-magnet-layout"
+    ]
+  },
+  {
+    "q": "双层磁钢为什么能进一步压住转矩脉动",
+    "expect": [
+      "motor-v-shape-magnet-layout"
+    ]
+  },
+  {
+    "q": "人字形磁钢布置为什么能聚拢气隙磁通",
+    "expect": [
+      "motor-v-shape-magnet-layout"
+    ]
+  },
+  {
+    "q": "隔磁桥为什么要设计得又窄又长",
+    "expect": [
+      "motor-flux-barriers-and-bridges"
+    ]
+  },
+  {
+    "q": "隔磁槽里的空气为什么能挡住磁通",
+    "expect": [
+      "motor-flux-barriers-and-bridges"
+    ]
+  },
+  {
+    "q": "磁障开多大才能兼顾漏磁和强度",
+    "expect": [
+      "motor-flux-barriers-and-bridges"
+    ]
+  },
+  {
+    "q": "转子磁密饱和以后电感为什么突然变小",
+    "expect": [
+      "motor-rotor-saturation"
+    ]
+  },
+  {
+    "q": "局部饱和对电机凸极率是好事吗",
+    "expect": [
+      "motor-rotor-saturation"
+    ]
+  },
+  {
+    "q": "磁桥故意做到磁饱和有什么用",
+    "expect": [
+      "motor-rotor-saturation"
+    ]
+  },
+  {
+    "q": "磁钢固定方式中胶水为什么高温会失效",
+    "expect": [
+      "motor-magnet-retention-methods"
+    ]
+  },
+  {
+    "q": "高速电机磁钢外面加护套到底值不值",
+    "expect": [
+      "motor-magnet-retention-methods"
+    ]
+  },
+  {
+    "q": "转子绑扎固定磁钢时预紧力怎么控制",
+    "expect": [
+      "motor-magnet-retention-methods"
+    ]
+  },
+  {
+    "q": "装配后充磁为什么比先充磁再装更安全",
+    "expect": [
+      "motor-magnetization-methods"
+    ]
+  },
+  {
+    "q": "脉冲充磁需要多大的电流才能让磁钢饱和",
+    "expect": [
+      "motor-magnetization-methods"
+    ]
+  },
+  {
+    "q": "辐向充磁适合什么结构的磁环",
+    "expect": [
+      "motor-magnetization-methods"
+    ]
+  },
+  {
+    "q": "转子斜极为什么能削减齿槽转矩又打折基波",
+    "expect": [
+      "motor-rotor-skew-and-segmentation"
+    ]
+  },
+  {
+    "q": "分段斜极的段数和每段角度怎么定",
+    "expect": [
+      "motor-rotor-skew-and-segmentation"
+    ]
+  },
+  {
+    "q": "磁钢斜置时转子冲片槽要怎么跟着扭",
+    "expect": [
+      "motor-rotor-skew-and-segmentation"
+    ]
+  },
+  {
+    "q": "转子动平衡为什么要做双平面校正",
+    "expect": [
+      "motor-rotor-balancing"
+    ]
+  },
+  {
+    "q": "静平衡够用的转子为什么一上高速就抖",
+    "expect": [
+      "motor-rotor-balancing"
+    ]
+  },
+  {
+    "q": "去重平衡时钻孔会不会影响转子强度",
+    "expect": [
+      "motor-rotor-balancing"
+    ]
+  },
+  {
+    "q": "LSPM转子为什么既要有鼠笼条又要有永磁体",
+    "expect": [
+      "motor-line-start-pm-rotor"
+    ]
+  },
+  {
+    "q": "自启动永磁电机牵入同步失败是什么原因",
+    "expect": [
+      "motor-line-start-pm-rotor"
+    ]
+  },
+  {
+    "q": "带笼永磁转子适合风机水泵直驱吗",
+    "expect": [
+      "motor-line-start-pm-rotor"
+    ]
+  },
+  {
+    "q": "转子扫膛后磁钢为什么容易松脱",
+    "expect": [
+      "motor-rotor-failure-modes"
+    ]
+  },
+  {
+    "q": "转子事故链通常是从磁钢松脱开始的吗",
+    "expect": [
+      "motor-rotor-failure-modes"
+    ]
+  },
+  {
+    "q": "反电动势掉得厉害怎么判断转子是退磁还是匝间",
+    "expect": [
+      "motor-rotor-failure-modes"
+    ]
+  },
+  {
+    "q": "转子设计为什么不能先把气隙磁密拉到极限",
+    "expect": [
+      "motor-rotor-design-tradeoffs"
+    ]
+  },
+  {
+    "q": "性能强度成本四角里先定哪一个才不返工",
+    "expect": [
+      "motor-rotor-design-tradeoffs"
+    ]
+  },
+  {
+    "q": "转子权衡时强度和成本冲突该让谁",
+    "expect": [
+      "motor-rotor-design-tradeoffs"
+    ]
+  },
+  {
+    "q": "机座代号中的100L表示什么",
+    "expect": [
+      "motor-frame-size-designation"
+    ]
+  },
+  {
+    "q": "轴中心高是从轴心量到哪个安装面的",
+    "expect": [
+      "motor-frame-size-designation"
+    ]
+  },
+  {
+    "q": "中心高一样但长短号不同功率为什么差很多",
+    "expect": [
+      "motor-frame-size-designation"
+    ]
+  },
+  {
+    "q": "机壳上的散热筋为什么不能随便取消",
+    "expect": [
+      "motor-motor-frame"
+    ]
+  },
+  {
+    "q": "铸铁座体和铝压铸座体的电机差别在哪",
+    "expect": [
+      "motor-motor-frame"
+    ]
+  },
+  {
+    "q": "电机外壳除了保护内部还承担什么任务",
+    "expect": [
+      "motor-motor-frame"
+    ]
+  },
+  {
+    "q": "前端盖上的轴承室加工偏差会怎样",
+    "expect": [
+      "motor-end-bell"
+    ]
+  },
+  {
+    "q": "后端盖磕伤以后为什么转子会偏心",
+    "expect": [
+      "motor-end-bell"
+    ]
+  },
+  {
+    "q": "薄壁端罩为什么在装配时容易被压变形",
+    "expect": [
+      "motor-end-bell"
+    ]
+  },
+  {
+    "q": "轴承固定-浮动布置为什么能消化热伸长",
+    "expect": [
+      "motor-bearing-and-shaft-system"
+    ]
+  },
+  {
+    "q": "固定端为什么要同时锁住轴承内外圈",
+    "expect": [
+      "motor-bearing-and-shaft-system"
+    ]
+  },
+  {
+    "q": "轴承布置选两端固定会带来什么问题",
+    "expect": [
+      "motor-bearing-and-shaft-system"
+    ]
+  },
+  {
+    "q": "电机轴为什么做成阶梯形而不是等截面",
+    "expect": [
+      "motor-motor-shaft"
+    ]
+  },
+  {
+    "q": "转轴的临界转速不够会引发什么共振",
+    "expect": [
+      "motor-motor-shaft"
+    ]
+  },
+  {
+    "q": "主轴刚度不足为什么会让气隙变得不均匀",
+    "expect": [
+      "motor-motor-shaft"
+    ]
+  },
+  {
+    "q": "轴伸直径选大一点对轴承是好是坏",
+    "expect": [
+      "motor-shaft-extension"
+    ]
+  },
+  {
+    "q": "皮带轮装在轴伸出端为什么会压坏轴承",
+    "expect": [
+      "motor-shaft-extension"
+    ]
+  },
+  {
+    "q": "轴伸长度按什么标准确定",
+    "expect": [
+      "motor-shaft-extension"
+    ]
+  },
+  {
+    "q": "平键传扭时靠侧面挤压还是底面受力",
+    "expect": [
+      "motor-shaft-key"
+    ]
+  },
+  {
+    "q": "半圆键为什么适合锥形轴端连接",
+    "expect": [
+      "motor-shaft-key"
+    ]
+  },
+  {
+    "q": "键槽滚键后出现红粉说明什么",
+    "expect": [
+      "motor-shaft-key"
+    ]
+  },
+  {
+    "q": "法兰安装方式螺栓受拉还是受剪",
+    "expect": [
+      "motor-mounting-flange"
+    ]
+  },
+  {
+    "q": "安装法兰端面为什么要加工得那么平整",
+    "expect": [
+      "motor-mounting-flange"
+    ]
+  },
+  {
+    "q": "法兰盘厚度不够会有什么问题",
+    "expect": [
+      "motor-mounting-flange"
+    ]
+  },
+  {
+    "q": "B3安装方式的电机应该怎么摆",
+    "expect": [
+      "motor-mounting-arrangement-codes"
+    ]
+  },
+  {
+    "q": "卧立式编码里的V和B分别指什么",
+    "expect": [
+      "motor-mounting-arrangement-codes"
+    ]
+  },
+  {
+    "q": "安装代号B35比B5多了哪部分",
+    "expect": [
+      "motor-mounting-arrangement-codes"
+    ]
+  },
+  {
+    "q": "卧装电机改成轴伸朝上为什么会异响",
+    "expect": [
+      "motor-horizontal-vs-vertical-mounting"
+    ]
+  },
+  {
+    "q": "立装时转子重力会全部压在推力轴承上吗",
+    "expect": [
+      "motor-horizontal-vs-vertical-mounting"
+    ]
+  },
+  {
+    "q": "垂直安装的电机轴伸朝上为什么容易积水",
+    "expect": [
+      "motor-horizontal-vs-vertical-mounting"
+    ]
+  },
+  {
+    "q": "防护等级里的两位数字分别防什么",
+    "expect": [
+      "motor-ip-ingress-protection"
+    ]
+  },
+  {
+    "q": "IP54的电机能不能用高压水枪冲洗",
+    "expect": [
+      "motor-ip-ingress-protection"
+    ]
+  },
+  {
+    "q": "防尘防水等级越高就一定能长期浸水吗",
+    "expect": [
+      "motor-ip-ingress-protection"
+    ]
+  },
+  {
+    "q": "IC411里的四个数字分别代表什么冷却回路",
+    "expect": [
+      "motor-ic-cooling-codes"
+    ]
+  },
+  {
+    "q": "自扇冷电机低速运行时散热为什么不够",
+    "expect": [
+      "motor-ic-cooling-codes"
+    ]
+  },
+  {
+    "q": "冷却代号里的IC416表示他扇冷还是水冷",
+    "expect": [
+      "motor-ic-cooling-codes"
+    ]
+  },
+  {
+    "q": "轴封没装好为什么会变成轴承进水",
+    "expect": [
+      "motor-motor-sealing"
+    ]
+  },
+  {
+    "q": "防水结构里动密封和静密封哪个更容易漏",
+    "expect": [
+      "motor-motor-sealing"
+    ]
+  },
+  {
+    "q": "油封唇口朝向装反会有什么后果",
+    "expect": [
+      "motor-motor-sealing"
+    ]
+  },
+  {
+    "q": "风扇罩缺一块为什么散热反而更差",
+    "expect": [
+      "motor-fan-cowl-and-fan"
+    ]
+  },
+  {
+    "q": "轴流风扇的旋向装反会吹不出风吗",
+    "expect": [
+      "motor-fan-cowl-and-fan"
+    ]
+  },
+  {
+    "q": "冷却风机变频调速后为什么低速散热还够",
+    "expect": [
+      "motor-fan-cowl-and-fan"
+    ]
+  },
+  {
+    "q": "接线盒里的跨接片是接星形还是三角形",
+    "expect": [
+      "motor-terminal-box-structure"
+    ]
+  },
+  {
+    "q": "出线盒进水的电机为什么容易烧端子",
+    "expect": [
+      "motor-terminal-box-structure"
+    ]
+  },
+  {
+    "q": "端子盒里的爬电距离为什么要留够",
+    "expect": [
+      "motor-terminal-box-structure"
+    ]
+  },
+  {
+    "q": "吊环螺钉为什么只能垂直起吊不能斜拉",
+    "expect": [
+      "motor-lifting-and-feet"
+    ]
+  },
+  {
+    "q": "底脚孔用垫片找平不到位为什么振动大",
+    "expect": [
+      "motor-lifting-and-feet"
+    ]
+  },
+  {
+    "q": "地脚螺栓松动为什么会引起气隙不均",
+    "expect": [
+      "motor-lifting-and-feet"
+    ]
+  },
+  {
+    "q": "电机振动断电瞬间消失说明是电磁原因吗",
+    "expect": [
+      "motor-motor-vibration"
+    ]
+  },
+  {
+    "q": "振动烈度用速度有效值评定有什么道理",
+    "expect": [
+      "motor-motor-vibration"
+    ]
+  },
+  {
+    "q": "振动速度的有效值超过限值算几级",
+    "expect": [
+      "motor-motor-vibration"
+    ]
+  },
+  {
+    "q": "电磁噪声为什么在断电瞬间就跟着消失",
+    "expect": [
+      "motor-motor-noise-nvh"
+    ]
+  },
+  {
+    "q": "NVH测试里声功率级和声压级怎么选",
+    "expect": [
+      "motor-motor-noise-nvh"
+    ]
+  },
+  {
+    "q": "电机噪声超标为什么根源常在轴承和装配",
+    "expect": [
+      "motor-motor-noise-nvh"
+    ]
+  },
+  {
+    "q": "联轴器安装时热膨胀位移要预留吗",
+    "expect": [
+      "motor-alignment-and-coupling"
+    ]
+  },
+  {
+    "q": "轴线对中为什么要用双表法测上下和左右",
+    "expect": [
+      "motor-alignment-and-coupling"
+    ]
+  },
+  {
+    "q": "同轴度校准用激光仪和百分表哪个准",
+    "expect": [
+      "motor-alignment-and-coupling"
+    ]
+  },
+  {
+    "q": "Ra值零点八和一点六的加工成本差多少",
+    "expect": [
+      "motor-surface-roughness-machining"
+    ]
+  },
+  {
+    "q": "微观不平度对油膜密封有什么影响",
+    "expect": [
+      "motor-surface-roughness-machining"
+    ]
+  },
+  {
+    "q": "表面光洁度老叫法对应现在的什么参数",
+    "expect": [
+      "motor-surface-roughness-machining"
+    ]
+  },
+  {
+    "q": "公差配合里H7g6的间隙量怎么查表",
+    "expect": [
+      "motor-fit-tolerance-basics"
+    ]
+  },
+  {
+    "q": "尺寸公差定好了为什么装配还是卡死",
+    "expect": [
+      "motor-fit-tolerance-basics"
+    ]
+  },
+  {
+    "q": "基孔制和基轴制两种配合制该怎么选",
+    "expect": [
+      "motor-fit-tolerance-basics"
+    ]
+  },
+  {
+    "q": "止口公差给紧了为什么端盖反而拆不下来",
+    "expect": [
+      "motor-spigot-fit-frame-end-bell"
+    ]
+  },
+  {
+    "q": "机座端盖配合的止口磕碰后还能用吗",
+    "expect": [
+      "motor-spigot-fit-frame-end-bell"
+    ]
+  },
+  {
+    "q": "定位凸缘配合靠公差带还是靠螺栓定位",
+    "expect": [
+      "motor-spigot-fit-frame-end-bell"
+    ]
+  }
+]

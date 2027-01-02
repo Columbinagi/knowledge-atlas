@@ -1,0 +1,1202 @@
+[
+  {
+    "q": "77G 雷达为什么在大雾天还能测出前车距离",
+    "expect": [
+      "elec-radar-sensor"
+    ]
+  },
+  {
+    "q": "FMCW 雷达怎么用回波多普勒测目标速度",
+    "expect": [
+      "elec-radar-sensor"
+    ]
+  },
+  {
+    "q": "前向雷达在金属护栏路段偶发幽灵刹车",
+    "expect": [
+      "elec-radar-sensor"
+    ]
+  },
+  {
+    "q": "角雷达装在车尾侧面如何发现盲区来车",
+    "expect": [
+      "elec-radar-sensor"
+    ]
+  },
+  {
+    "q": "车载摄像头在夕阳逆光时为什么识别变差",
+    "expect": [
+      "elec-camera-module"
+    ]
+  },
+  {
+    "q": "摄像头模组里的镜头和衬板各自管什么",
+    "expect": [
+      "elec-camera-module"
+    ]
+  },
+  {
+    "q": "视觉传感器为什么既要防LED闪烁又要耐高温",
+    "expect": [
+      "elec-camera-module"
+    ]
+  },
+  {
+    "q": "前视模组输出的图像数据由谁来做处理",
+    "expect": [
+      "elec-camera-module"
+    ]
+  },
+  {
+    "q": "激光测距雷达点云在烈日直射下为什么变稀疏",
+    "expect": [
+      "elec-lidar-sensor"
+    ]
+  },
+  {
+    "q": "点云传感器怎样识别侧翻货车这种异形障碍",
+    "expect": [
+      "elec-lidar-sensor"
+    ]
+  },
+  {
+    "q": "激光扫描仪测三维几何为什么比图像方案更准",
+    "expect": [
+      "elec-lidar-sensor"
+    ]
+  },
+  {
+    "q": "LiDAR 用飞行时间测距和调频连续波有何不同",
+    "expect": [
+      "elec-lidar-sensor"
+    ]
+  },
+  {
+    "q": "VOC 传感器在座舱里如何判断空气质量",
+    "expect": [
+      "elec-gas-sensor"
+    ]
+  },
+  {
+    "q": "CO2 传感器浓度升高时空调为什么切内循环",
+    "expect": [
+      "elec-gas-sensor"
+    ]
+  },
+  {
+    "q": "热失控探测传感器为什么能比烟雾更早报警",
+    "expect": [
+      "elec-gas-sensor"
+    ]
+  },
+  {
+    "q": "气敏元件洗车后误报热失控该怎么治理",
+    "expect": [
+      "elec-gas-sensor"
+    ]
+  },
+  {
+    "q": "SENT 信号帧率下降但读数正常是怎么回事",
+    "expect": [
+      "elec-sent-interface"
+    ]
+  },
+  {
+    "q": "SAE J2716 为什么把脉冲宽度当作数据来传",
+    "expect": [
+      "elec-sent-interface"
+    ]
+  },
+  {
+    "q": "单边沿半字节传输的校验和诊断怎么实现",
+    "expect": [
+      "elec-sent-interface"
+    ]
+  },
+  {
+    "q": "数字传感器接口比模拟电压输出抗干扰强在哪",
+    "expect": [
+      "elec-sent-interface"
+    ]
+  },
+  {
+    "q": "执行机构按行程和出力怎么选型",
+    "expect": [
+      "elec-actuator-overview"
+    ]
+  },
+  {
+    "q": "作动器把电能转成机械动作要付出什么代价",
+    "expect": [
+      "elec-actuator-overview"
+    ]
+  },
+  {
+    "q": "致动器的响应精度出力寿命该看哪些参数",
+    "expect": [
+      "elec-actuator-overview"
+    ]
+  },
+  {
+    "q": "执行元件和驱动电路之间是什么关系",
+    "expect": [
+      "elec-actuator-overview"
+    ]
+  },
+  {
+    "q": "有刷电机靠什么换向又为什么会有火花",
+    "expect": [
+      "elec-dc-motor-actuator"
+    ]
+  },
+  {
+    "q": "无刷电机电子换向为什么寿命更长",
+    "expect": [
+      "elec-dc-motor-actuator"
+    ]
+  },
+  {
+    "q": "微特电机在座椅雨刮泵类里怎么选型",
+    "expect": [
+      "elec-dc-motor-actuator"
+    ]
+  },
+  {
+    "q": "车身电机上升无力时好时坏先查什么",
+    "expect": [
+      "elec-dc-motor-actuator"
+    ]
+  },
+  {
+    "q": "螺线管通电后衔铁吸合行程为什么很短",
+    "expect": [
+      "elec-solenoid-actuator"
+    ]
+  },
+  {
+    "q": "比例阀的阀芯开度如何随电流连续变化",
+    "expect": [
+      "elec-solenoid-actuator"
+    ]
+  },
+  {
+    "q": "比例电磁铁线圈漆包线变色失效是什么原因",
+    "expect": [
+      "elec-solenoid-actuator"
+    ]
+  },
+  {
+    "q": "开关电磁阀和继电器开关电有什么区别",
+    "expect": [
+      "elec-solenoid-actuator"
+    ]
+  },
+  {
+    "q": "PZT 为什么能产生微米级位移",
+    "expect": [
+      "elec-piezo-actuator"
+    ]
+  },
+  {
+    "q": "PZT 叠堆在喷油器里怎么实现快速微位移",
+    "expect": [
+      "elec-piezo-actuator"
+    ]
+  },
+  {
+    "q": "压电叠堆输出力能到千牛级吗",
+    "expect": [
+      "elec-piezo-actuator"
+    ]
+  },
+  {
+    "q": "逆压电器件施加电压后为什么会形变",
+    "expect": [
+      "elec-piezo-actuator"
+    ]
+  },
+  {
+    "q": "智能作动器自己回报位置状态靠哪些集成",
+    "expect": [
+      "elec-smart-actuator"
+    ]
+  },
+  {
+    "q": "集成式执行器把驱动和诊断做进本体图什么",
+    "expect": [
+      "elec-smart-actuator"
+    ]
+  },
+  {
+    "q": "数字执行器接入总线后怎样上报卡滞故障",
+    "expect": [
+      "elec-smart-actuator"
+    ]
+  },
+  {
+    "q": "机电一体化执行器升级后功能失效暴露什么风险",
+    "expect": [
+      "elec-smart-actuator"
+    ]
+  },
+  {
+    "q": "信号调理为什么先放大再滤波",
+    "expect": [
+      "elec-signal-conditioning"
+    ]
+  },
+  {
+    "q": "信号调理电路如何把毫伏桥输出放大",
+    "expect": [
+      "elec-signal-conditioning"
+    ]
+  },
+  {
+    "q": "模拟前端 AFE 怎样抑制长线共模干扰",
+    "expect": [
+      "elec-signal-conditioning"
+    ]
+  },
+  {
+    "q": "放大滤波级怎样避免频谱出现假峰",
+    "expect": [
+      "elec-signal-conditioning"
+    ]
+  },
+  {
+    "q": "车载网络里实时控制与低成本和带宽各用哪类总线",
+    "expect": [
+      "elec-invehicle-network-overview"
+    ]
+  },
+  {
+    "q": "车载数据总线为什么能靠共线复用省下线束",
+    "expect": [
+      "elec-invehicle-network-overview"
+    ]
+  },
+  {
+    "q": "汽车通信网络和车外无线联网是两回事吗",
+    "expect": [
+      "elec-invehicle-network-overview"
+    ]
+  },
+  {
+    "q": "车内总线体系遇到偶发延迟先查负载率吗",
+    "expect": [
+      "elec-invehicle-network-overview"
+    ]
+  },
+  {
+    "q": "控制器局域网靠什么仲裁让重要报文先走",
+    "expect": [
+      "elec-can-bus"
+    ]
+  },
+  {
+    "q": "CAN 2.0 的八字节限制为什么撑不住标定数据",
+    "expect": [
+      "elec-can-bus"
+    ]
+  },
+  {
+    "q": "经典 CAN 错误帧计数一直上涨先查什么",
+    "expect": [
+      "elec-can-bus"
+    ]
+  },
+  {
+    "q": "ISO CAN 标准里差分双绞线为什么抗干扰",
+    "expect": [
+      "elec-can-bus"
+    ]
+  },
+  {
+    "q": "灵活数据速率为什么要把每帧数据加长到64字节",
+    "expect": [
+      "elec-can-fd"
+    ]
+  },
+  {
+    "q": "FD 总线数据段 CRC 出错率偏高该先查什么",
+    "expect": [
+      "elec-can-fd"
+    ]
+  },
+  {
+    "q": "CAN with Flexible Data-rate 为什么兼容经典仲裁机制",
+    "expect": [
+      "elec-can-fd"
+    ]
+  },
+  {
+    "q": "CAN 扩展版的数据段能装下千字节级服务报文吗",
+    "expect": [
+      "elec-can-xl"
+    ]
+  },
+  {
+    "q": "第三代 CAN 速率档瞄准的是哪一段带宽",
+    "expect": [
+      "elec-can-xl"
+    ]
+  },
+  {
+    "q": "XL 总线保留 CAN 仲裁生态和成本优势吗",
+    "expect": [
+      "elec-can-xl"
+    ]
+  },
+  {
+    "q": "扩展长度 CAN 怎么把多个 FD 网段流量汇总",
+    "expect": [
+      "elec-can-xl"
+    ]
+  },
+  {
+    "q": "局域互联网络为什么适合车窗座椅雨刮这类节点",
+    "expect": [
+      "elec-lin-bus"
+    ]
+  },
+  {
+    "q": "低成本总线靠主节点一张调度表怎么省成本",
+    "expect": [
+      "elec-lin-bus"
+    ]
+  },
+  {
+    "q": "主从总线所有从节点同时失联先查哪里",
+    "expect": [
+      "elec-lin-bus"
+    ]
+  },
+  {
+    "q": "车载低速总线为什么不用多主仲裁也能通信",
+    "expect": [
+      "elec-lin-bus"
+    ]
+  },
+  {
+    "q": "时间触发总线怎样用静态时间槽保证最坏延迟",
+    "expect": [
+      "elec-flexray"
+    ]
+  },
+  {
+    "q": "双通道总线为什么适合高安全冗余通信",
+    "expect": [
+      "elec-flexray"
+    ]
+  },
+  {
+    "q": "线控总线为什么必须证明转向指令延迟上限",
+    "expect": [
+      "elec-flexray"
+    ]
+  },
+  {
+    "q": "汽车以太网靠什么架构承载智驾感知数据流",
+    "expect": [
+      "elec-automotive-ethernet"
+    ]
+  },
+  {
+    "q": "单对以太网如何用一对线实现双向全双工",
+    "expect": [
+      "elec-automotive-ethernet"
+    ]
+  },
+  {
+    "q": "交换式车载网络和CAN家族总线定位差在哪",
+    "expect": [
+      "elec-automotive-ethernet"
+    ]
+  },
+  {
+    "q": "PHY 芯片和 MAC 之间各自的职责怎么分",
+    "expect": [
+      "elec-ethernet-phy"
+    ]
+  },
+  {
+    "q": "100BASE-T1 用单对线跑百兆时回声消除怎么做",
+    "expect": [
+      "elec-ethernet-phy"
+    ]
+  },
+  {
+    "q": "T1 物理层为什么比消费级网线更怕连接器数量",
+    "expect": [
+      "elec-ethernet-phy"
+    ]
+  },
+  {
+    "q": "1000BASE-T1 链路协商速率偶尔降档先查什么",
+    "expect": [
+      "elec-ethernet-phy"
+    ]
+  },
+  {
+    "q": "TSN 全网时间同步偏差变大为何关键流延迟反弹",
+    "expect": [
+      "elec-tsn"
+    ]
+  },
+  {
+    "q": "Time-Sensitive Networking 如何给以太网补上确定性",
+    "expect": [
+      "elec-tsn"
+    ]
+  },
+  {
+    "q": "确定性以太网里的流量排班和帧抢占解决什么问题",
+    "expect": [
+      "elec-tsn"
+    ]
+  },
+  {
+    "q": "TSN 标准族包含时间同步调度和冗余哪些能力",
+    "expect": [
+      "elec-tsn"
+    ]
+  },
+  {
+    "q": "UDS 安全访问用固定常量 Key 算不算漏洞",
+    "expect": [
+      "elec-uds-diagnostics"
+    ]
+  },
+  {
+    "q": "ISO 14229 里读故障码和刷固件用什么服务",
+    "expect": [
+      "elec-uds-diagnostics"
+    ]
+  },
+  {
+    "q": "统一诊断服务为什么能让诊断仪读懂不同厂家的车",
+    "expect": [
+      "elec-uds-diagnostics"
+    ]
+  },
+  {
+    "q": "诊断服务如何把读版本和刷固件变成标准语法",
+    "expect": [
+      "elec-uds-diagnostics"
+    ]
+  },
+  {
+    "q": "DoIP 路由激活不做鉴权最直接的风险是什么",
+    "expect": [
+      "elec-doip"
+    ]
+  },
+  {
+    "q": "ISO 13400 如何让诊断数据包走以太网批量刷写",
+    "expect": [
+      "elec-doip"
+    ]
+  },
+  {
+    "q": "基于 IP 的诊断为什么能直连云端做远程诊断",
+    "expect": [
+      "elec-doip"
+    ]
+  },
+  {
+    "q": "以太网诊断批量采集全车数据比传统通道快吗",
+    "expect": [
+      "elec-doip"
+    ]
+  },
+  {
+    "q": "T-Box 与云端 TLS 握手失败为何远程空调全失效",
+    "expect": [
+      "elec-telematics-module"
+    ]
+  },
+  {
+    "q": "车联网终端为什么必须常电还带 SIM 卡",
+    "expect": [
+      "elec-telematics-module"
+    ]
+  },
+  {
+    "q": "Telematics 单元负责车云链路还是座舱近场连接",
+    "expect": [
+      "elec-telematics-module"
+    ]
+  },
+  {
+    "q": "远程通信控制器集成在座舱域控里角色变不变",
+    "expect": [
+      "elec-telematics-module"
+    ]
+  },
+  {
+    "q": "车机蓝牙连手机自动放歌走的是什么协议",
+    "expect": [
+      "elec-bt-wifi"
+    ]
+  },
+  {
+    "q": "蓝牙音频和车载热点抢同一频段为什么会卡顿",
+    "expect": [
+      "elec-bt-wifi"
+    ]
+  },
+  {
+    "q": "车载热点共享给乘客设备时怎么避免影响车机连接",
+    "expect": [
+      "elec-bt-wifi"
+    ]
+  },
+  {
+    "q": "无线投屏在座舱里传大文件为什么比蓝牙音频快",
+    "expect": [
+      "elec-bt-wifi"
+    ]
+  },
+  {
+    "q": "UWB 如何用飞行时间测距防住中继攻击开门",
+    "expect": [
+      "elec-uwb"
+    ]
+  },
+  {
+    "q": "超宽带纳秒级窄脉冲为什么能做到厘米级定位",
+    "expect": [
+      "elec-uwb"
+    ]
+  },
+  {
+    "q": "UWB 测距验证钥匙距离时蓝牙还能起什么作用",
+    "expect": [
+      "elec-uwb"
+    ]
+  },
+  {
+    "q": "数字钥匙底座为什么要同时测距和判方位",
+    "expect": [
+      "elec-uwb"
+    ]
+  },
+  {
+    "q": "车载天线贴金属隔热膜后GNSS定位变差先查什么",
+    "expect": [
+      "elec-vehicle-antenna"
+    ]
+  },
+  {
+    "q": "鲨鱼鳍天线一根里怎么集成5G蓝牙和定位",
+    "expect": [
+      "elec-vehicle-antenna"
+    ]
+  },
+  {
+    "q": "玻璃印刷天线和车顶天线在信号质量上差多少",
+    "expect": [
+      "elec-vehicle-antenna"
+    ]
+  },
+  {
+    "q": "天线共体化设计要兼顾哪些射频性能和布置约束",
+    "expect": [
+      "elec-vehicle-antenna"
+    ]
+  },
+  {
+    "q": "NM 状态机卡在等待状态为什么停放一周亏电",
+    "expect": [
+      "elec-network-management"
+    ]
+  },
+  {
+    "q": "总线休眠唤醒为什么必须全网节点一起睡一起醒",
+    "expect": [
+      "elec-network-management"
+    ]
+  },
+  {
+    "q": "AUTOSAR NM 怎么仲裁多个唤醒源按序上线",
+    "expect": [
+      "elec-network-management"
+    ]
+  },
+  {
+    "q": "NM 协调机制里节点互报我还在是什么意思",
+    "expect": [
+      "elec-network-management"
+    ]
+  },
+  {
+    "q": "Bus-Off 节点为什么会被硬件隔离下线",
+    "expect": [
+      "elec-busoff-handling"
+    ]
+  },
+  {
+    "q": "错误计数机制怎样界定主动错误和被动错误状态",
+    "expect": [
+      "elec-busoff-handling"
+    ]
+  },
+  {
+    "q": "节点隔离策略延迟多久让故障节点重新上线",
+    "expect": [
+      "elec-busoff-handling"
+    ]
+  },
+  {
+    "q": "CAN 容错为什么集体掉线后又同时恢复",
+    "expect": [
+      "elec-busoff-handling"
+    ]
+  },
+  {
+    "q": "SecOC 验签失败导致转向控制器间歇拒收指令",
+    "expect": [
+      "elec-secoc"
+    ]
+  },
+  {
+    "q": "安全车载通信为什么只做认证而不做加密",
+    "expect": [
+      "elec-secoc"
+    ]
+  },
+  {
+    "q": "报文认证里的新鲜度管理如何防重放旧指令",
+    "expect": [
+      "elec-secoc"
+    ]
+  },
+  {
+    "q": "网关白名单过滤和报文认证为什么互补不够替代",
+    "expect": [
+      "elec-secoc"
+    ]
+  },
+  {
+    "q": "LVDS 链路把摄像头图像传到控制器为什么省线",
+    "expect": [
+      "elec-lvds-serdes"
+    ]
+  },
+  {
+    "q": "SerDes 把并行图像数据变成高速串行流有多快",
+    "expect": [
+      "elec-lvds-serdes"
+    ]
+  },
+  {
+    "q": "串行器在摄像头端为什么要把并行数据转成串行",
+    "expect": [
+      "elec-lvds-serdes"
+    ]
+  },
+  {
+    "q": "解串器如何把高速串行流恢复成并行数据",
+    "expect": [
+      "elec-lvds-serdes"
+    ]
+  },
+  {
+    "q": "XCP 写入参数后控制异常是不是 A2L 版本太旧",
+    "expect": [
+      "elec-xcp-calibration"
+    ]
+  },
+  {
+    "q": "标定协议如何让工程师在实车上改扭矩限值 MAP 表",
+    "expect": [
+      "elec-xcp-calibration"
+    ]
+  },
+  {
+    "q": "在线标定和诊断刷写为什么是两套不同的协议",
+    "expect": [
+      "elec-xcp-calibration"
+    ]
+  },
+  {
+    "q": "A2L 数据库过期会先让标定变量地址对不上吗",
+    "expect": [
+      "elec-xcp-calibration"
+    ]
+  },
+  {
+    "q": "ECU 里面除了主控芯片还包含哪些硬件模块",
+    "expect": [
+      "elec-ecu-overview"
+    ]
+  },
+  {
+    "q": "电子控制单元将来会被集中式计算平台取代吗",
+    "expect": [
+      "elec-ecu-overview"
+    ]
+  },
+  {
+    "q": "控制模块晃动线束偶发失效该先查连接器吗",
+    "expect": [
+      "elec-ecu-overview"
+    ]
+  },
+  {
+    "q": "域控温度升高后感知帧率下降规划变慢是什么原因",
+    "expect": [
+      "elec-domain-controller"
+    ]
+  },
+  {
+    "q": "域集中控制器为什么能把多个功能的算力并到一颗芯片",
+    "expect": [
+      "elec-domain-controller"
+    ]
+  },
+  {
+    "q": "智能域控制器升级后多个相关功能同时退化先查什么",
+    "expect": [
+      "elec-domain-controller"
+    ]
+  },
+  {
+    "q": "域控制单元怎么收敛软件版本和升级对象的管理",
+    "expect": [
+      "elec-domain-controller"
+    ]
+  },
+  {
+    "q": "分区控制器为什么按物理位置布置能减少线束重量",
+    "expect": [
+      "elec-zonal-controller"
+    ]
+  },
+  {
+    "q": "区域网关和配电盒是一回事还是两套东西",
+    "expect": [
+      "elec-zonal-controller"
+    ]
+  },
+  {
+    "q": "Zonal 控制器故障会影响哪些跨区功能安全",
+    "expect": [
+      "elec-zonal-controller"
+    ]
+  },
+  {
+    "q": "AUTOSAR CP 的 arxml 更新后 CAN 报文发不出先查哪",
+    "expect": [
+      "elec-autosar-cp"
+    ]
+  },
+  {
+    "q": "经典平台为什么把通信配置和软件组件分开解耦",
+    "expect": [
+      "elec-autosar-cp"
+    ]
+  },
+  {
+    "q": "汽车软件标准架构如何让应用组件跨项目复用",
+    "expect": [
+      "elec-autosar-cp"
+    ]
+  },
+  {
+    "q": "AUTOSAR AP 上某个应用内存持续增长该如何防崩溃",
+    "expect": [
+      "elec-autosar-ap"
+    ]
+  },
+  {
+    "q": "自适应平台为什么适合智驾应用的动态部署与更新",
+    "expect": [
+      "elec-autosar-ap"
+    ]
+  },
+  {
+    "q": "智能汽车软件平台如何让服务化应用按需启停",
+    "expect": [
+      "elec-autosar-ap"
+    ]
+  },
+  {
+    "q": "实时操作系统里关键任务长时间得不到执行是什么原因",
+    "expect": [
+      "elec-automotive-rtos"
+    ]
+  },
+  {
+    "q": "RTOS 的确定性调度为什么比通用系统更适合控制闭环",
+    "expect": [
+      "elec-automotive-rtos"
+    ]
+  },
+  {
+    "q": "AUTOSAR OS 如何划分任务优先级和中断级别",
+    "expect": [
+      "elec-automotive-rtos"
+    ]
+  },
+  {
+    "q": "虚拟化一芯多系统为什么中控崩溃仪表仍正常",
+    "expect": [
+      "elec-hypervisor"
+    ]
+  },
+  {
+    "q": "Hypervisor 怎么保证安全系统和娱乐系统互不干扰",
+    "expect": [
+      "elec-hypervisor"
+    ]
+  },
+  {
+    "q": "虚拟机管理器在域控上管资源分区和调度吗",
+    "expect": [
+      "elec-hypervisor"
+    ]
+  },
+  {
+    "q": "混合关键性底座为什么要把安全任务和娱乐任务分仓",
+    "expect": [
+      "elec-hypervisor"
+    ]
+  },
+  {
+    "q": "SOME/IP 服务接口定义升级后对方应用解析失败怎么治理",
+    "expect": [
+      "elec-someip"
+    ]
+  },
+  {
+    "q": "服务化中间件怎样让跨供应商控制器互相调用服务",
+    "expect": [
+      "elec-someip"
+    ]
+  },
+  {
+    "q": "面向服务的通信相比信号式通信多了哪些接口契约",
+    "expect": [
+      "elec-someip"
+    ]
+  },
+  {
+    "q": "服务发现协议让客户端怎么找到可用的服务实例",
+    "expect": [
+      "elec-someip"
+    ]
+  },
+  {
+    "q": "DDS 订阅配置成尽力而为后融合模块偶发收不到数据",
+    "expect": [
+      "elec-dds-middleware"
+    ]
+  },
+  {
+    "q": "数据分发服务为什么适合多传感器到多消费者的广播",
+    "expect": [
+      "elec-dds-middleware"
+    ]
+  },
+  {
+    "q": "数据中心通信怎样靠主题和 QoS 匹配发布订阅方",
+    "expect": [
+      "elec-dds-middleware"
+    ]
+  },
+  {
+    "q": "OTA 途中断电重启后控制器版本新旧混杂如何防",
+    "expect": [
+      "elec-ota-update"
+    ]
+  },
+  {
+    "q": "空中升级失败回退时怎么保证整车版本一致",
+    "expect": [
+      "elec-ota-update"
+    ]
+  },
+  {
+    "q": "固件 OTA 和诊断仪刷写的区别是什么",
+    "expect": [
+      "elec-ota-update"
+    ]
+  },
+  {
+    "q": "整车升级编排如何让几十个控制器一次到位",
+    "expect": [
+      "elec-ota-update"
+    ]
+  },
+  {
+    "q": "功能安全定级为 D 级后对软硬件约束有多严",
+    "expect": [
+      "elec-asil-functional-safety"
+    ]
+  },
+  {
+    "q": "ASIL 等级里 HARA 把失效场景假设成极罕见该怎么质疑",
+    "expect": [
+      "elec-asil-functional-safety"
+    ]
+  },
+  {
+    "q": "ISO 26262 的 HARA 定级为什么不能只看故障频率",
+    "expect": [
+      "elec-asil-functional-safety"
+    ]
+  },
+  {
+    "q": "安全完整性等级和网络安全的防护目标差在哪",
+    "expect": [
+      "elec-asil-functional-safety"
+    ]
+  },
+  {
+    "q": "降级设计下转向助力消失方向盘变沉该怎么证明安全",
+    "expect": [
+      "elec-safety-mechanisms"
+    ]
+  },
+  {
+    "q": "故障检测与处理怎么把安全目标映射成具体机制",
+    "expect": [
+      "elec-safety-mechanisms"
+    ]
+  },
+  {
+    "q": "监控冗余体系里信号比对和看门狗各防哪类失效",
+    "expect": [
+      "elec-safety-mechanisms"
+    ]
+  },
+  {
+    "q": "安全状态管理如何在失效后进入最小风险策略",
+    "expect": [
+      "elec-safety-mechanisms"
+    ]
+  },
+  {
+    "q": "车联网安全怎么做 TARA 威胁分析定风险等级",
+    "expect": [
+      "elec-automotive-cybersecurity"
+    ]
+  },
+  {
+    "q": "车载信息安全为什么网关白名单之外还要纵深防御",
+    "expect": [
+      "elec-automotive-cybersecurity"
+    ]
+  },
+  {
+    "q": "CSMS 如何覆盖车型全生命周期的漏洞管理",
+    "expect": [
+      "elec-automotive-cybersecurity"
+    ]
+  },
+  {
+    "q": "ISO/SAE 21434 对接口威胁分析和安全评审要求什么",
+    "expect": [
+      "elec-automotive-cybersecurity"
+    ]
+  },
+  {
+    "q": "MISRA C 为什么禁止动态内存分配和递归调用",
+    "expect": [
+      "elec-misra-coding"
+    ]
+  },
+  {
+    "q": "MISRA 规范告警全用 pragma 压制算合规吗",
+    "expect": [
+      "elec-misra-coding"
+    ]
+  },
+  {
+    "q": "静态检查规则集和代码风格检查到底有什么区别",
+    "expect": [
+      "elec-misra-coding"
+    ]
+  },
+  {
+    "q": "安全编码准则里的偏离管理要写清理由和补偿措施吗",
+    "expect": [
+      "elec-misra-coding"
+    ]
+  },
+  {
+    "q": "交叉编译开发时正常量产固件却偶发计算异常为什么",
+    "expect": [
+      "elec-cross-toolchain"
+    ]
+  },
+  {
+    "q": "交叉编译器优化等级不同会导致浮点结果不一致吗",
+    "expect": [
+      "elec-cross-toolchain"
+    ]
+  },
+  {
+    "q": "构建工具链如何保证量产固件和调试版本可复现",
+    "expect": [
+      "elec-cross-toolchain"
+    ]
+  },
+  {
+    "q": "交叉编译套件里编译器链接器和调试器各管什么",
+    "expect": [
+      "elec-cross-toolchain"
+    ]
+  },
+  {
+    "q": "RTE 怎么让应用代码不碰硬件就能收发信号",
+    "expect": [
+      "elec-rte-swc"
+    ]
+  },
+  {
+    "q": "运行时环境在软件组件之间做接口映射时扮演什么角色",
+    "expect": [
+      "elec-rte-swc"
+    ]
+  },
+  {
+    "q": "软件组件改端口定义后部署新旧接口行为混杂先查什么",
+    "expect": [
+      "elec-rte-swc"
+    ]
+  },
+  {
+    "q": "Bootloader 刷写中途断电后启动校验失败怎么恢复",
+    "expect": [
+      "elec-bootloader"
+    ]
+  },
+  {
+    "q": "引导程序上电最初几百毫秒如何决定进应用还是刷写模式",
+    "expect": [
+      "elec-bootloader"
+    ]
+  },
+  {
+    "q": "刷写引导怎么配合安全启动校验固件签名链",
+    "expect": [
+      "elec-bootloader"
+    ]
+  },
+  {
+    "q": "车载操作系统里安全转向功能和娱乐应用该怎么分仓",
+    "expect": [
+      "elec-vehicle-os"
+    ]
+  },
+  {
+    "q": "车载 OS 为什么会有座舱和车控好几套并存",
+    "expect": [
+      "elec-vehicle-os"
+    ]
+  },
+  {
+    "q": "座舱 OS 负责多屏交互和音视频为什么更重生态",
+    "expect": [
+      "elec-vehicle-os"
+    ]
+  },
+  {
+    "q": "车控 OS 为什么强调实时性和启动速度",
+    "expect": [
+      "elec-vehicle-os"
+    ]
+  },
+  {
+    "q": "V 模型里需求变更后测试没更新算不算追溯断了",
+    "expect": [
+      "elec-v-model"
+    ]
+  },
+  {
+    "q": "双向追溯开发为什么要建需求到测试的追溯矩阵",
+    "expect": [
+      "elec-v-model"
+    ]
+  },
+  {
+    "q": "ASPICE 评估为什么把开发过程证据看得和代码一样重",
+    "expect": [
+      "elec-v-model"
+    ]
+  },
+  {
+    "q": "CI/CD 流水线长期红色开发者习惯跳过还能放行吗",
+    "expect": [
+      "elec-automotive-cicd"
+    ]
+  },
+  {
+    "q": "持续集成为什么要在每次合并前自动跑回归和静态检查",
+    "expect": [
+      "elec-automotive-cicd"
+    ]
+  },
+  {
+    "q": "自动化构建流水线如何自动产出追溯证据和测试报告",
+    "expect": [
+      "elec-automotive-cicd"
+    ]
+  },
+  {
+    "q": "汽车 DevOps 在安全约束下怎么平衡速度和质量",
+    "expect": [
+      "elec-automotive-cicd"
+    ]
+  },
+  {
+    "q": "EEA 为什么不是简单画一张线束连接图",
+    "expect": [
+      "elec-eea-overview"
+    ]
+  },
+  {
+    "q": "E/E Architecture 要同时约束算力网络供电和布置吗",
+    "expect": [
+      "elec-eea-overview"
+    ]
+  },
+  {
+    "q": "电子电气架构为什么要先定功能和控制器落点",
+    "expect": [
+      "elec-eea-overview"
+    ]
+  },
+  {
+    "q": "电子电气拓扑里电源地和信号网络怎么协同设计",
+    "expect": [
+      "elec-eea-overview"
+    ]
+  },
+  {
+    "q": "E/E 架构演进从分布式到域集中要跨越哪些代际",
+    "expect": [
+      "elec-architecture-evolution"
+    ]
+  },
+  {
+    "q": "架构代际判断为什么不能只看控制器数量多少",
+    "expect": [
+      "elec-architecture-evolution"
+    ]
+  },
+  {
+    "q": "分布式到集中化最大的工程挑战是软件还是线束",
+    "expect": [
+      "elec-architecture-evolution"
+    ]
+  },
+  {
+    "q": "拓扑演进到区域化以后线束和算力各怎么变",
+    "expect": [
+      "elec-architecture-evolution"
+    ]
+  }
+]

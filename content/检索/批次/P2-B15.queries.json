@@ -1,0 +1,1202 @@
+[
+  {
+    "q": "工艺图鉴的工艺族谱按什么主线分族",
+    "expect": [
+      "craft-overview"
+    ]
+  },
+  {
+    "q": "第一次用工艺图鉴该先看哪篇使用指南",
+    "expect": [
+      "craft-overview"
+    ]
+  },
+  {
+    "q": "刚接触工艺图鉴从哪篇导读开始最省力",
+    "expect": [
+      "craft-overview"
+    ]
+  },
+  {
+    "q": "只做几件大铸铁机架用翻砂划算吗",
+    "expect": [
+      "craft-sand-casting"
+    ]
+  },
+  {
+    "q": "砂模铸造的铸型为什么浇一次就报废",
+    "expect": [
+      "craft-sand-casting"
+    ]
+  },
+  {
+    "q": "粘土砂铸造适合单件小批还是大批量",
+    "expect": [
+      "craft-sand-casting"
+    ]
+  },
+  {
+    "q": "湿型砂铸造水分控制不好容易出什么缺陷",
+    "expect": [
+      "craft-sand-casting"
+    ]
+  },
+  {
+    "q": "床身精度想高一档用呋喃树脂砂铸造值不值",
+    "expect": [
+      "craft-resin-sand-casting"
+    ]
+  },
+  {
+    "q": "自硬砂铸造的型砂为什么不用烘干就能硬化",
+    "expect": [
+      "craft-resin-sand-casting"
+    ]
+  },
+  {
+    "q": "树脂砂造型比普通型砂贵在什么地方",
+    "expect": [
+      "craft-resin-sand-casting"
+    ]
+  },
+  {
+    "q": "铝合金活塞上万件为什么用硬模铸造更摊得平",
+    "expect": [
+      "craft-permanent-mold-casting"
+    ]
+  },
+  {
+    "q": "重力铸造的铝件为什么比砂型冷却快组织细",
+    "expect": [
+      "craft-permanent-mold-casting"
+    ]
+  },
+  {
+    "q": "钢模铸造开一套模具要浇多少件才回本",
+    "expect": [
+      "craft-permanent-mold-casting"
+    ]
+  },
+  {
+    "q": "永久型铸造为什么只适合有色金属简单件",
+    "expect": [
+      "craft-permanent-mold-casting"
+    ]
+  },
+  {
+    "q": "手机壳又薄量又大为什么非压铸不可",
+    "expect": [
+      "craft-high-pressure-die-casting"
+    ]
+  },
+  {
+    "q": "压力铸造件机加工后露气泡还能热处理吗",
+    "expect": [
+      "craft-high-pressure-die-casting"
+    ]
+  },
+  {
+    "q": "高压铸造的薄壁件一般能薄到什么程度",
+    "expect": [
+      "craft-high-pressure-die-casting"
+    ]
+  },
+  {
+    "q": "HPDC 压铸机锁模力怎么按投影面积选",
+    "expect": [
+      "craft-high-pressure-die-casting"
+    ]
+  },
+  {
+    "q": "铝合金轮毂为什么选低压浇注更不容易出气孔",
+    "expect": [
+      "craft-low-pressure-casting"
+    ]
+  },
+  {
+    "q": "低压金属型铸造的充型压力一般要设多大",
+    "expect": [
+      "craft-low-pressure-casting"
+    ]
+  },
+  {
+    "q": "LPDC 为什么适合做气密性要求高的轮毂",
+    "expect": [
+      "craft-low-pressure-casting"
+    ]
+  },
+  {
+    "q": "低压浇铸的浇口补缩为什么能让件更致密",
+    "expect": [
+      "craft-low-pressure-casting"
+    ]
+  },
+  {
+    "q": "古代青铜器用失蜡法铸造为什么没有分型面",
+    "expect": [
+      "craft-investment-casting"
+    ]
+  },
+  {
+    "q": "涡轮叶片形状复杂为什么用失蜡铸造不用砂型",
+    "expect": [
+      "craft-investment-casting"
+    ]
+  },
+  {
+    "q": "精密铸造的蜡模怎么熔失形成无拔模斜度型腔",
+    "expect": [
+      "craft-investment-casting"
+    ]
+  },
+  {
+    "q": "lost wax casting 的不锈钢泵阀件为什么单件成本高",
+    "expect": [
+      "craft-investment-casting"
+    ]
+  },
+  {
+    "q": "缸体排气管用实型铸造为什么能省掉砂芯",
+    "expect": [
+      "craft-lost-foam-casting"
+    ]
+  },
+  {
+    "q": "气化模铸造浇注时泡沫气化会不会让铸件增碳",
+    "expect": [
+      "craft-lost-foam-casting"
+    ]
+  },
+  {
+    "q": "EPC 铸造的干砂怎么振动紧实和回收",
+    "expect": [
+      "craft-lost-foam-casting"
+    ]
+  },
+  {
+    "q": "泡沫模铸造的铸铁件表面为什么有波纹状皱褶",
+    "expect": [
+      "craft-lost-foam-casting"
+    ]
+  },
+  {
+    "q": "管子内腔不用砂芯靠离心浇注行不行",
+    "expect": [
+      "craft-centrifugal-casting"
+    ]
+  },
+  {
+    "q": "离心浇铸的缸套组织为什么比砂型致密",
+    "expect": [
+      "craft-centrifugal-casting"
+    ]
+  },
+  {
+    "q": "Centrifugal Casting 的离心力怎么同时完成补缩排渣",
+    "expect": [
+      "craft-centrifugal-casting"
+    ]
+  },
+  {
+    "q": "钢厂一天几万吨坯靠连铸机怎么不停拉",
+    "expect": [
+      "craft-continuous-casting"
+    ]
+  },
+  {
+    "q": "连铸坯生产的中心缩松和偏析怎么来的",
+    "expect": [
+      "craft-continuous-casting"
+    ]
+  },
+  {
+    "q": "连续浇注为什么产出的是坯料而不是零件",
+    "expect": [
+      "craft-continuous-casting"
+    ]
+  },
+  {
+    "q": "凸轮轴链轮用薄壳铸造为什么比普通砂型省砂",
+    "expect": [
+      "craft-shell-mold-casting"
+    ]
+  },
+  {
+    "q": "壳模铸造的薄壳只用几毫米砂怎么翻出来",
+    "expect": [
+      "craft-shell-mold-casting"
+    ]
+  },
+  {
+    "q": "树脂壳型为什么适合中小件流水线批量生产",
+    "expect": [
+      "craft-shell-mold-casting"
+    ]
+  },
+  {
+    "q": "铝合金活塞要热处理用液态模锻行吗",
+    "expect": [
+      "craft-squeeze-casting"
+    ]
+  },
+  {
+    "q": "压铸锻适合厚壁铸件还是薄壁大批量件",
+    "expect": [
+      "craft-squeeze-casting"
+    ]
+  },
+  {
+    "q": "液态模锻的挤压压力一般设多高",
+    "expect": [
+      "craft-squeeze-casting"
+    ]
+  },
+  {
+    "q": "铝合金转向节要固溶时效为什么选触变成形",
+    "expect": [
+      "craft-semi-solid-forming"
+    ]
+  },
+  {
+    "q": "流变成形为什么不用先把浆料做成锭再重熔",
+    "expect": [
+      "craft-semi-solid-forming"
+    ]
+  },
+  {
+    "q": "半固态铸造的浆料为什么对模具热冲击更小",
+    "expect": [
+      "craft-semi-solid-forming"
+    ]
+  },
+  {
+    "q": "镁合金薄壁件用半固态注射成形为什么更成熟",
+    "expect": [
+      "craft-semi-solid-forming"
+    ]
+  },
+  {
+    "q": "航空镁合金件致密度要顶格为什么用反压铸造",
+    "expect": [
+      "craft-counter-pressure-casting"
+    ]
+  },
+  {
+    "q": "压差铸造的坩埚和铸型为什么都要放进压力罐",
+    "expect": [
+      "craft-counter-pressure-casting"
+    ]
+  },
+  {
+    "q": "压差法铸造靠两端压力差驱动金属液有什么好处",
+    "expect": [
+      "craft-counter-pressure-casting"
+    ]
+  },
+  {
+    "q": "机床床身用真空密封造型为什么可以不做拔模斜度",
+    "expect": [
+      "craft-v-process-casting"
+    ]
+  },
+  {
+    "q": "真空薄膜造型的干砂没有粘结剂靠什么变硬",
+    "expect": [
+      "craft-v-process-casting"
+    ]
+  },
+  {
+    "q": "负压造型落砂时解除真空砂子怎么回收",
+    "expect": [
+      "craft-v-process-casting"
+    ]
+  },
+  {
+    "q": "缸体水套弯弯绕绕的内腔靠造芯怎么做出来",
+    "expect": [
+      "craft-core-making"
+    ]
+  },
+  {
+    "q": "砂芯制造为什么强度排气溃散三项都要兼顾",
+    "expect": [
+      "craft-core-making"
+    ]
+  },
+  {
+    "q": "芯盒制芯的复杂砂芯为什么模具费比外型高",
+    "expect": [
+      "craft-core-making"
+    ]
+  },
+  {
+    "q": "造芯时砂芯里留通气孔道起什么作用",
+    "expect": [
+      "craft-core-making"
+    ]
+  },
+  {
+    "q": "铝制叶轮打样表面要光用石膏模铸造合适吗",
+    "expect": [
+      "craft-plaster-mold-casting"
+    ]
+  },
+  {
+    "q": "灌浆石膏型为什么只能浇铝锌镁这类低熔点合金",
+    "expect": [
+      "craft-plaster-mold-casting"
+    ]
+  },
+  {
+    "q": "熟石膏铸造做首饰母版为什么细节复印清楚",
+    "expect": [
+      "craft-plaster-mold-casting"
+    ]
+  },
+  {
+    "q": "石膏型精铸为什么适合快速打样和小批试制",
+    "expect": [
+      "craft-plaster-mold-casting"
+    ]
+  },
+  {
+    "q": "铜合金套筒用负压吸铸为什么比重力浇注少吸气",
+    "expect": [
+      "craft-vacuum-suction-casting"
+    ]
+  },
+  {
+    "q": "真空铸造从型腔侧抽气把金属液吸上来有什么优势",
+    "expect": [
+      "craft-vacuum-suction-casting"
+    ]
+  },
+  {
+    "q": "吸铸的抽气升液和保压凝固曲线怎么调",
+    "expect": [
+      "craft-vacuum-suction-casting"
+    ]
+  },
+  {
+    "q": "真空吸铸法做铜合金轴瓦为什么比砂型少卷气",
+    "expect": [
+      "craft-vacuum-suction-casting"
+    ]
+  },
+  {
+    "q": "电站转子大轴毛坯为什么用自由锻造不用铸件",
+    "expect": [
+      "craft-free-forging"
+    ]
+  },
+  {
+    "q": "单件大轴不想开模靠砧锻打出来可行吗",
+    "expect": [
+      "craft-free-forging"
+    ]
+  },
+  {
+    "q": "打铁为什么只能做单件小批的大型毛坯",
+    "expect": [
+      "craft-free-forging"
+    ]
+  },
+  {
+    "q": "自由锻造的锻件形状靠什么控制",
+    "expect": [
+      "craft-free-forging"
+    ]
+  },
+  {
+    "q": "曲轴连杆上万件为什么用模型锻造复制形状",
+    "expect": [
+      "craft-die-forging"
+    ]
+  },
+  {
+    "q": "闭式锻造一套模具能复制多少个曲轴连杆",
+    "expect": [
+      "craft-die-forging"
+    ]
+  },
+  {
+    "q": "热模锻的流线为什么能沿零件轮廓分布",
+    "expect": [
+      "craft-die-forging"
+    ]
+  },
+  {
+    "q": "螺栓头部一秒一个用冷镦成形怎么做到",
+    "expect": [
+      "craft-cold-upsetting"
+    ]
+  },
+  {
+    "q": "冷顶锻做螺钉为什么比切削省料强度还高",
+    "expect": [
+      "craft-cold-upsetting"
+    ]
+  },
+  {
+    "q": "冷镦机加工螺栓头部为什么能用到冷作硬化",
+    "expect": [
+      "craft-cold-upsetting"
+    ]
+  },
+  {
+    "q": "冷顶锻适合做多大直径的紧固件头部",
+    "expect": [
+      "craft-cold-upsetting"
+    ]
+  },
+  {
+    "q": "弹壳薄壁深孔一次成用冷挤压成形怎么走反挤压",
+    "expect": [
+      "craft-cold-extrusion"
+    ]
+  },
+  {
+    "q": "冷体积成形是让金属从模口流出还是向四周铺开",
+    "expect": [
+      "craft-cold-extrusion"
+    ]
+  },
+  {
+    "q": "冷锻做火花塞体为什么材料利用率高",
+    "expect": [
+      "craft-cold-extrusion"
+    ]
+  },
+  {
+    "q": "冷挤压成形前坯料为什么要退火和磷化",
+    "expect": [
+      "craft-cold-extrusion"
+    ]
+  },
+  {
+    "q": "铝型材几米长截面不变靠挤压成形怎么出来",
+    "expect": [
+      "craft-hot-extrusion"
+    ]
+  },
+  {
+    "q": "型材挤压的中空多腔截面模具怎么做",
+    "expect": [
+      "craft-hot-extrusion"
+    ]
+  },
+  {
+    "q": "铝挤压为什么换一套模具就能换一种截面",
+    "expect": [
+      "craft-hot-extrusion"
+    ]
+  },
+  {
+    "q": "垫片一万件用冲压下料为什么比激光便宜",
+    "expect": [
+      "craft-blanking"
+    ]
+  },
+  {
+    "q": "落料与冲孔到底哪个是取零件哪个是留板料",
+    "expect": [
+      "craft-blanking"
+    ]
+  },
+  {
+    "q": "冲切后的断面为什么有撕裂带和毛刺",
+    "expect": [
+      "craft-blanking"
+    ]
+  },
+  {
+    "q": "板材下料后毛刺突然变大应该先检查什么",
+    "expect": [
+      "craft-blanking"
+    ]
+  },
+  {
+    "q": "易拉罐杯形用拉延为什么不会把板料冲断",
+    "expect": [
+      "craft-deep-drawing"
+    ]
+  },
+  {
+    "q": "引伸时法兰边缘起皱最直接的对策是什么",
+    "expect": [
+      "craft-deep-drawing"
+    ]
+  },
+  {
+    "q": "拉伸成形能做水槽这种复杂曲面开口件吗",
+    "expect": [
+      "craft-deep-drawing"
+    ]
+  },
+  {
+    "q": "冲杯一次能拉多深的筒形件",
+    "expect": [
+      "craft-deep-drawing"
+    ]
+  },
+  {
+    "q": "折弯机压出来的角度普遍偏大是回弹吗",
+    "expect": [
+      "craft-bending"
+    ]
+  },
+  {
+    "q": "机箱面板压弯后角度回弹怎么补偿",
+    "expect": [
+      "craft-bending"
+    ]
+  },
+  {
+    "q": "三辊滚弯能把板料卷成多大的圆筒",
+    "expect": [
+      "craft-bending"
+    ]
+  },
+  {
+    "q": "车架弯管用拉弯为什么截面不容易塌",
+    "expect": [
+      "craft-bending"
+    ]
+  },
+  {
+    "q": "薄板上螺纹底孔先翻孔为什么能多攻几圈牙",
+    "expect": [
+      "craft-flanging"
+    ]
+  },
+  {
+    "q": "钣金边缘用翻缘立直边有什么加强作用",
+    "expect": [
+      "craft-flanging"
+    ]
+  },
+  {
+    "q": "外缘翻边为什么能一道工序做出竖直装配缘",
+    "expect": [
+      "craft-flanging"
+    ]
+  },
+  {
+    "q": "两米封头没有大压机用金属旋压行吗",
+    "expect": [
+      "craft-spinning"
+    ]
+  },
+  {
+    "q": "赶形做灯罩轮辋为什么单件小批更便宜",
+    "expect": [
+      "craft-spinning"
+    ]
+  },
+  {
+    "q": "旋压成形大直径薄壁回转体为什么适合逐圈减薄",
+    "expect": [
+      "craft-spinning"
+    ]
+  },
+  {
+    "q": "钢卷一秒几十米在轧钢辊缝里怎么压出来",
+    "expect": [
+      "craft-rolling"
+    ]
+  },
+  {
+    "q": "轧压出来的冷轧板为什么比热轧板贵",
+    "expect": [
+      "craft-rolling"
+    ]
+  },
+  {
+    "q": "压延做铝板箔为什么属于材料生产不算零件成形",
+    "expect": [
+      "craft-rolling"
+    ]
+  },
+  {
+    "q": "钢丝要细要直要亮靠拉丝模走一道行吗",
+    "expect": [
+      "craft-drawing"
+    ]
+  },
+  {
+    "q": "精密无缝管收尾用冷拔为什么比切削省料",
+    "expect": [
+      "craft-drawing"
+    ]
+  },
+  {
+    "q": "拔管为什么不能一次把粗坯拉成很细的管",
+    "expect": [
+      "craft-drawing"
+    ]
+  },
+  {
+    "q": "冷拉工艺适合拉多粗的棒材",
+    "expect": [
+      "craft-drawing"
+    ]
+  },
+  {
+    "q": "齿轮片断面要全光亮用精密冲裁能省掉后道加工吗",
+    "expect": [
+      "craft-fine-blanking"
+    ]
+  },
+  {
+    "q": "FB 精冲的齿圈压板起什么作用",
+    "expect": [
+      "craft-fine-blanking"
+    ]
+  },
+  {
+    "q": "齿圈精冲为什么比普通冲压贵一个档",
+    "expect": [
+      "craft-fine-blanking"
+    ]
+  },
+  {
+    "q": "强力压板精冲的三向压应力怎么让断面无撕裂带",
+    "expect": [
+      "craft-fine-blanking"
+    ]
+  },
+  {
+    "q": "连杆毛坯先分料用滚锻为什么材料利用率高",
+    "expect": [
+      "craft-roll-forging"
+    ]
+  },
+  {
+    "q": "辊轧用扇形模逐段成形和整周轧辊差在哪",
+    "expect": [
+      "craft-roll-forging"
+    ]
+  },
+  {
+    "q": "Roll Forging 做扳手和叶片毛坯为什么比整模成形省料",
+    "expect": [
+      "craft-roll-forging"
+    ]
+  },
+  {
+    "q": "含油轴承几十万件用粉末压制烧结为什么能留着孔隙",
+    "expect": [
+      "craft-powder-metallurgy"
+    ]
+  },
+  {
+    "q": "PM 工艺的含油轴承为什么能自己储油",
+    "expect": [
+      "craft-powder-metallurgy"
+    ]
+  },
+  {
+    "q": "烧结成形不熔化金属怎么把粉末颗粒长在一起",
+    "expect": [
+      "craft-powder-metallurgy"
+    ]
+  },
+  {
+    "q": "Powder Metallurgy 的零件密度和韧性为什么不如锻件",
+    "expect": [
+      "craft-powder-metallurgy"
+    ]
+  },
+  {
+    "q": "变速箱阶梯轴毛坯无飞边用楔形横轧怎么轧出来",
+    "expect": [
+      "craft-cross-wedge-rolling"
+    ]
+  },
+  {
+    "q": "CWR 做电机轴和凸轮轴毛坯为什么材料利用率高",
+    "expect": [
+      "craft-cross-wedge-rolling"
+    ]
+  },
+  {
+    "q": "回转锻造只能做阶梯轴类回转体吗",
+    "expect": [
+      "craft-cross-wedge-rolling"
+    ]
+  },
+  {
+    "q": "汽车排气管要一体空心用内高压成形怎么胀出来",
+    "expect": [
+      "craft-hydroforming"
+    ]
+  },
+  {
+    "q": "管件液压成形把副车架两半焊接改成一体的好处",
+    "expect": [
+      "craft-hydroforming"
+    ]
+  },
+  {
+    "q": "THF 做汽车空心结构件为什么比冲压焊接轻",
+    "expect": [
+      "craft-hydroforming"
+    ]
+  },
+  {
+    "q": "几十毫米锚杆端部聚大变形为什么选热顶镦",
+    "expect": [
+      "craft-hot-upsetting"
+    ]
+  },
+  {
+    "q": "热镦粗前下料长度和头部体积怎么算才不亏料",
+    "expect": [
+      "craft-hot-upsetting"
+    ]
+  },
+  {
+    "q": "锚具热镦头为什么杆身要夹住不动只让端头变粗",
+    "expect": [
+      "craft-hot-upsetting"
+    ]
+  },
+  {
+    "q": "电热镦大螺栓头部比整体加热省多少电",
+    "expect": [
+      "craft-hot-upsetting"
+    ]
+  },
+  {
+    "q": "螺栓外螺纹大批量为什么用搓丝板一搓最快",
+    "expect": [
+      "craft-thread-rolling"
+    ]
+  },
+  {
+    "q": "滚丝出来的螺纹为什么牙底流线连续强度高",
+    "expect": [
+      "craft-thread-rolling"
+    ]
+  },
+  {
+    "q": "滚珠丝杠滚压为什么比切削更耐疲劳",
+    "expect": [
+      "craft-thread-rolling"
+    ]
+  },
+  {
+    "q": "滚牙只重新分配表层金属为什么杆径基本不变",
+    "expect": [
+      "craft-thread-rolling"
+    ]
+  },
+  {
+    "q": "手机卡托这么小还带侧孔用 MIM 怎么做",
+    "expect": [
+      "craft-metal-injection-molding"
+    ]
+  },
+  {
+    "q": "金属粉末注射成形为什么能做出三维复杂侧孔",
+    "expect": [
+      "craft-metal-injection-molding"
+    ]
+  },
+  {
+    "q": "Metal Injection Molding 的喂料为什么要先脱脂再烧结",
+    "expect": [
+      "craft-metal-injection-molding"
+    ]
+  },
+  {
+    "q": "轴的外圆和端面用旋削为什么一次装夹就能做好",
+    "expect": [
+      "craft-turning"
+    ]
+  },
+  {
+    "q": "车床加工回转体零件的主运动为什么在工件身上",
+    "expect": [
+      "craft-turning"
+    ]
+  },
+  {
+    "q": "车削加工一批轴越到后面外圆越大是什么原因",
+    "expect": [
+      "craft-turning"
+    ]
+  },
+  {
+    "q": "Turning 适合单件小批还是大批量轴类件",
+    "expect": [
+      "craft-turning"
+    ]
+  },
+  {
+    "q": "箱体平面沟槽和型腔用铣削加工一次装夹能做完吗",
+    "expect": [
+      "craft-milling"
+    ]
+  },
+  {
+    "q": "五轴铣床加工叶轮叶片一次装夹成型贵在哪",
+    "expect": [
+      "craft-milling"
+    ]
+  },
+  {
+    "q": "CNC 加工中心能把铣钻攻一次装夹干完吗",
+    "expect": [
+      "craft-milling"
+    ]
+  },
+  {
+    "q": "Milling 的刀具旋转和工件进给为什么适合做型腔曲面",
+    "expect": [
+      "craft-milling"
+    ]
+  },
+  {
+    "q": "液压阀块深油道用打孔麻花钻为什么容易偏",
+    "expect": [
+      "craft-drilling"
+    ]
+  },
+  {
+    "q": "钻削实体材料开底孔以后为什么尺寸和位置都粗",
+    "expect": [
+      "craft-drilling"
+    ]
+  },
+  {
+    "q": "钻孔加工深径比五十的油道为什么麻花钻不行",
+    "expect": [
+      "craft-drilling"
+    ]
+  },
+  {
+    "q": "Drilling 在实体上开孔只能算第一道粗工序吗",
+    "expect": [
+      "craft-drilling"
+    ]
+  },
+  {
+    "q": "减速箱轴承孔系同轴度要求高用镗床一次装夹镗出两孔行吗",
+    "expect": [
+      "craft-boring"
+    ]
+  },
+  {
+    "q": "现有孔要精修用扩镗为什么孔径比铰刀灵活",
+    "expect": [
+      "craft-boring"
+    ]
+  },
+  {
+    "q": "非标大直径孔没有现成铰刀为什么用扩孔",
+    "expect": [
+      "craft-boring"
+    ]
+  },
+  {
+    "q": "气缸套磨损后镗缸为什么不能直接当最终精加工",
+    "expect": [
+      "craft-boring"
+    ]
+  },
+  {
+    "q": "销孔底孔打好后绞孔为什么位置可能还是偏",
+    "expect": [
+      "craft-reaming"
+    ]
+  },
+  {
+    "q": "铰削用量为什么比钻孔小得多还要勤清屑",
+    "expect": [
+      "craft-reaming"
+    ]
+  },
+  {
+    "q": "定位孔用精铰为什么比可调镗刀更划算",
+    "expect": [
+      "craft-reaming"
+    ]
+  },
+  {
+    "q": "淬硬件车不动了上磨床加工会发黄裂纹吗",
+    "expect": [
+      "craft-grinding"
+    ]
+  },
+  {
+    "q": "磨削加工淬硬轴颈出现网状裂纹是什么原因",
+    "expect": [
+      "craft-grinding"
+    ]
+  },
+  {
+    "q": "轴承滚道要精磨为什么要先留磨量",
+    "expect": [
+      "craft-grinding"
+    ]
+  },
+  {
+    "q": "Grinding 为什么通常安排为最终精加工工序",
+    "expect": [
+      "craft-grinding"
+    ]
+  },
+  {
+    "q": "发动机缸孔要网纹存油用内孔珩磨怎么做",
+    "expect": [
+      "craft-honing"
+    ]
+  },
+  {
+    "q": "液压缸内壁高圆度用镗磨和磨孔有什么不同",
+    "expect": [
+      "craft-honing"
+    ]
+  },
+  {
+    "q": "缸孔平台珩磨为什么能同时做出平台和交叉网纹",
+    "expect": [
+      "craft-honing"
+    ]
+  },
+  {
+    "q": "Honing 的油石条旋转加往复为什么能修圆度",
+    "expect": [
+      "craft-honing"
+    ]
+  },
+  {
+    "q": "斜齿直齿批量切用滚齿为什么几秒一个",
+    "expect": [
+      "craft-gear-hobbing"
+    ]
+  },
+  {
+    "q": "一把滚刀能切同模数任意齿数靠滚铣展成吗",
+    "expect": [
+      "craft-gear-hobbing"
+    ]
+  },
+  {
+    "q": "变速器齿轮用展成法切齿为什么效率最高",
+    "expect": [
+      "craft-gear-hobbing"
+    ]
+  },
+  {
+    "q": "Gear Hobbing 为什么一把滚刀能加工同模数任意齿数",
+    "expect": [
+      "craft-gear-hobbing"
+    ]
+  },
+  {
+    "q": "行星减速器内齿圈滚刀进不去用立式插齿行吗",
+    "expect": [
+      "craft-gear-shaping"
+    ]
+  },
+  {
+    "q": "展成插齿一把刀为什么能覆盖一段齿数范围",
+    "expect": [
+      "craft-gear-shaping"
+    ]
+  },
+  {
+    "q": "双联齿轮退刀空间不够用插削加工能切吗",
+    "expect": [
+      "craft-gear-shaping"
+    ]
+  },
+  {
+    "q": "汽车齿轮花键孔几秒钟成形用内拉为什么划算",
+    "expect": [
+      "craft-broaching"
+    ]
+  },
+  {
+    "q": "键槽用拉键槽一刀过为什么比铣槽尺寸稳定",
+    "expect": [
+      "craft-broaching"
+    ]
+  },
+  {
+    "q": "航空涡轮盘榫槽用拉削加工为什么拉刀那么贵",
+    "expect": [
+      "craft-broaching"
+    ]
+  },
+  {
+    "q": "推削为什么适合细长或不能受拉的工件",
+    "expect": [
+      "craft-broaching"
+    ]
+  },
+  {
+    "q": "机床床身导轨面修复用龙门刨单件加工为什么还划算",
+    "expect": [
+      "craft-planing-and-slotting"
+    ]
+  },
+  {
+    "q": "插床加工键槽和方孔为什么刀具成本近零",
+    "expect": [
+      "craft-planing-and-slotting"
+    ]
+  },
+  {
+    "q": "单件修配牛头刨比铣床省在哪里",
+    "expect": [
+      "craft-planing-and-slotting"
+    ]
+  },
+  {
+    "q": "攻牙时丝锥频繁折断最应该先检查什么",
+    "expect": [
+      "craft-tapping-and-threading"
+    ]
+  },
+  {
+    "q": "单件维修外螺纹用套扣为什么比车螺纹省事",
+    "expect": [
+      "craft-tapping-and-threading"
+    ]
+  },
+  {
+    "q": "板牙套丝切出的外牙为什么牙底容易应力集中",
+    "expect": [
+      "craft-tapping-and-threading"
+    ]
+  },
+  {
+    "q": "注塑模淬硬型腔深窄槽用放电加工怎么蚀出来",
+    "expect": [
+      "craft-edm-sinking"
+    ]
+  },
+  {
+    "q": "电火花加工的电极像冲头沉入工件为什么会复印型腔",
+    "expect": [
+      "craft-edm-sinking"
+    ]
+  },
+  {
+    "q": "EDM 加工淬硬钢能做铣刀够不到的内清角吗",
+    "expect": [
+      "craft-edm-sinking"
+    ]
+  },
+  {
+    "q": "电脉冲加工硬质合金会受材料硬度限制吗",
+    "expect": [
+      "craft-edm-sinking"
+    ]
+  },
+  {
+    "q": "冲裁模刀口淬硬后才用慢走丝割为什么精度高",
+    "expect": [
+      "craft-wire-edm"
+    ]
+  },
+  {
+    "q": "WEDM 割淬硬钢板异形孔为什么不产生切削力",
+    "expect": [
+      "craft-wire-edm"
+    ]
+  },
+  {
+    "q": "快走丝一般适合割什么精度的活儿",
+    "expect": [
+      "craft-wire-edm"
+    ]
+  },
+  {
+    "q": "钣金改图就下单用激光下料为什么不用开模",
+    "expect": [
+      "craft-laser-cutting"
+    ]
+  },
+  {
+    "q": "多品种小批量薄板用激光切为什么比开模具灵活",
+    "expect": [
+      "craft-laser-cutting"
+    ]
+  },
+  {
+    "q": "光纤激光切割薄中板金属为什么切口窄精度高",
+    "expect": [
+      "craft-laser-cutting"
+    ]
+  },
+  {
+    "q": "CO2 激光切割是不是主要留给非金属材料了",
+    "expect": [
+      "craft-laser-cutting"
+    ]
+  },
+  {
+    "q": "碳纤维复合材料板怕热用磨料水刀下料行吗",
+    "expect": [
+      "craft-waterjet-cutting"
+    ]
+  },
+  {
+    "q": "AWJ 切夹层玻璃和石材为什么没有热影响区",
+    "expect": [
+      "craft-waterjet-cutting"
+    ]
+  },
+  {
+    "q": "加砂水刀和纯水刀差在哪硬料为什么必须加砂",
+    "expect": [
+      "craft-waterjet-cutting"
+    ]
+  },
+  {
+    "q": "水射流切割厚钢板速度慢机时贵为什么还选它",
+    "expect": [
+      "craft-waterjet-cutting"
+    ]
+  },
+  {
+    "q": "船厂中厚板碳钢下料用等离子弧切割为什么比激光快",
+    "expect": [
+      "craft-plasma-cutting"
+    ]
+  },
+  {
+    "q": "数控等离子下料切不锈钢铝板为什么火焰切不了",
+    "expect": [
+      "craft-plasma-cutting"
+    ]
+  },
+  {
+    "q": "二十毫米碳钢用等离子切割机下料切口为什么粗糙",
+    "expect": [
+      "craft-plasma-cutting"
+    ]
+  },
+  {
+    "q": "陶瓷基板异形盲孔用超声加工为什么不用电火花",
+    "expect": [
+      "craft-ultrasonic-machining"
+    ]
+  },
+  {
+    "q": "玻璃宝石轴承用超声波打孔为什么不要求导电",
+    "expect": [
+      "craft-ultrasonic-machining"
+    ]
+  },
+  {
+    "q": "硬脆陶瓷用超声磨料加工会有热损伤吗",
+    "expect": [
+      "craft-ultrasonic-machining"
+    ]
+  }
+]

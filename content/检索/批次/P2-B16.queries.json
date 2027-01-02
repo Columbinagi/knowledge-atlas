@@ -1,0 +1,1202 @@
+[
+  {
+    "q": "软齿面精加工为什么常放在热处理之后",
+    "expect": [
+      "craft-gear-shaving"
+    ]
+  },
+  {
+    "q": "大批量齿轮精加工为什么优先用剃齿加工",
+    "expect": [
+      "craft-gear-shaving"
+    ]
+  },
+  {
+    "q": "剃削加工齿轮时齿形修形量能控制吗",
+    "expect": [
+      "craft-gear-shaving"
+    ]
+  },
+  {
+    "q": "齿面磨削为什么通常放在热处理之后",
+    "expect": [
+      "craft-gear-grinding"
+    ]
+  },
+  {
+    "q": "航空齿轮要求精度高为什么用齿轮磨削",
+    "expect": [
+      "craft-gear-grinding"
+    ]
+  },
+  {
+    "q": "硬齿面磨削能修出鼓形齿向吗",
+    "expect": [
+      "craft-gear-grinding"
+    ]
+  },
+  {
+    "q": "液压阀块油道用枪钻为什么不易偏斜",
+    "expect": [
+      "craft-gundrilling"
+    ]
+  },
+  {
+    "q": "深孔钻加工模具冷却水道深径比能到多少",
+    "expect": [
+      "craft-gundrilling"
+    ]
+  },
+  {
+    "q": "单刃钻深孔为什么必须用高压内冷",
+    "expect": [
+      "craft-gundrilling"
+    ]
+  },
+  {
+    "q": "BTA 内排屑适合多大直径的深孔加工",
+    "expect": [
+      "craft-gundrilling"
+    ]
+  },
+  {
+    "q": "变速箱齿轮降噪为什么要齿轮珩磨",
+    "expect": [
+      "craft-gear-honing"
+    ]
+  },
+  {
+    "q": "珩轮珩齿为什么只光整不改变齿形",
+    "expect": [
+      "craft-gear-honing"
+    ]
+  },
+  {
+    "q": "蜗杆式珩齿的珩轮压力怎么控制光整量",
+    "expect": [
+      "craft-gear-honing"
+    ]
+  },
+  {
+    "q": "平面研磨能把阀芯端面平面度做到多少",
+    "expect": [
+      "craft-lapping"
+    ]
+  },
+  {
+    "q": "嵌砂研磨和游离磨料研磨有什么区别",
+    "expect": [
+      "craft-lapping"
+    ]
+  },
+  {
+    "q": "量块最后一道用研配为什么不能省",
+    "expect": [
+      "craft-lapping"
+    ]
+  },
+  {
+    "q": "模具型腔做镜面抛光为什么前道要先粗磨",
+    "expect": [
+      "craft-polishing"
+    ]
+  },
+  {
+    "q": "布轮抛光加什么磨膏能出光亮面",
+    "expect": [
+      "craft-polishing"
+    ]
+  },
+  {
+    "q": "滚筒抛光适合批量小五金去除毛边吗",
+    "expect": [
+      "craft-polishing"
+    ]
+  },
+  {
+    "q": "交叉孔相贯线毛刺怎么用挤压珩磨去掉",
+    "expect": [
+      "craft-abrasive-flow-machining"
+    ]
+  },
+  {
+    "q": "磨粒流加工为什么只能光整表面不能修尺寸",
+    "expect": [
+      "craft-abrasive-flow-machining"
+    ]
+  },
+  {
+    "q": "黏性磨料挤压能进多细长的曲折孔道吗",
+    "expect": [
+      "craft-abrasive-flow-machining"
+    ]
+  },
+  {
+    "q": "棒料定长为什么用锯床下料更合适",
+    "expect": [
+      "craft-sawing"
+    ]
+  },
+  {
+    "q": "带锯切割下料为什么几乎没有热影响区",
+    "expect": [
+      "craft-sawing"
+    ]
+  },
+  {
+    "q": "弓锯下料适合小批量维修切割吗",
+    "expect": [
+      "craft-sawing"
+    ]
+  },
+  {
+    "q": "锯割薄壁型材时怎么防止夹锯",
+    "expect": [
+      "craft-sawing"
+    ]
+  },
+  {
+    "q": "焊条电弧焊在钢结构现场为什么不怕风",
+    "expect": [
+      "craft-smaw"
+    ]
+  },
+  {
+    "q": "手弧焊焊条受潮为什么容易产生气孔",
+    "expect": [
+      "craft-smaw"
+    ]
+  },
+  {
+    "q": "电焊机直流反接和正接为什么熔深不同",
+    "expect": [
+      "craft-smaw"
+    ]
+  },
+  {
+    "q": "不锈钢薄板为什么要用氩弧焊打底",
+    "expect": [
+      "craft-tig-welding"
+    ]
+  },
+  {
+    "q": "钨极氩弧焊和熔化极氩弧焊差在哪里",
+    "expect": [
+      "craft-tig-welding"
+    ]
+  },
+  {
+    "q": "TIG 焊的钨极和填充丝为什么要分开送",
+    "expect": [
+      "craft-tig-welding"
+    ]
+  },
+  {
+    "q": "车间钢板连续焊为什么常用气保焊",
+    "expect": [
+      "craft-mig-mag-welding"
+    ]
+  },
+  {
+    "q": "GMAW的电流电压怎么匹配焊丝直径",
+    "expect": [
+      "craft-mig-mag-welding"
+    ]
+  },
+  {
+    "q": "CO2 焊飞溅大应该调什么参数",
+    "expect": [
+      "craft-mig-mag-welding"
+    ]
+  },
+  {
+    "q": "MAG 焊低碳钢用什么混合气体",
+    "expect": [
+      "craft-mig-mag-welding"
+    ]
+  },
+  {
+    "q": "激光焊接薄板为什么热影响区很小",
+    "expect": [
+      "craft-laser-welding"
+    ]
+  },
+  {
+    "q": "LBW小孔效应为什么焊缝深宽比大",
+    "expect": [
+      "craft-laser-welding"
+    ]
+  },
+  {
+    "q": "激光深熔焊间隙大为什么焊不上",
+    "expect": [
+      "craft-laser-welding"
+    ]
+  },
+  {
+    "q": "汽车车身几千个焊点为什么用电阻点焊",
+    "expect": [
+      "craft-spot-welding"
+    ]
+  },
+  {
+    "q": "点焊焊核太小虚焊应该调哪些参数",
+    "expect": [
+      "craft-spot-welding"
+    ]
+  },
+  {
+    "q": "接触点焊为什么电极必须水冷",
+    "expect": [
+      "craft-spot-welding"
+    ]
+  },
+  {
+    "q": "Resistance Spot Welding的焊核直径怎么定",
+    "expect": [
+      "craft-spot-welding"
+    ]
+  },
+  {
+    "q": "油箱气密缝为什么用滚盘焊连续封边",
+    "expect": [
+      "craft-seam-welding"
+    ]
+  },
+  {
+    "q": "滚焊为什么靠焊点重叠形成气密缝",
+    "expect": [
+      "craft-seam-welding"
+    ]
+  },
+  {
+    "q": "电阻缝焊的滚轮压力和速度怎么匹配",
+    "expect": [
+      "craft-seam-welding"
+    ]
+  },
+  {
+    "q": "Resistance Seam Welding的滚轮电极怎么冷却",
+    "expect": [
+      "craft-seam-welding"
+    ]
+  },
+  {
+    "q": "铝合金电池托盘长缝为什么用FSW",
+    "expect": [
+      "craft-friction-stir-welding"
+    ]
+  },
+  {
+    "q": "摩擦搅拌焊为什么不会产生气孔",
+    "expect": [
+      "craft-friction-stir-welding"
+    ]
+  },
+  {
+    "q": "固相焊没有熔池为什么接头强度高",
+    "expect": [
+      "craft-friction-stir-welding"
+    ]
+  },
+  {
+    "q": "固态摩擦焊铝合金贮箱为什么变形小",
+    "expect": [
+      "craft-friction-stir-welding"
+    ]
+  },
+  {
+    "q": "塑料壳一秒焊一圈为什么用超声波熔接",
+    "expect": [
+      "craft-ultrasonic-welding"
+    ]
+  },
+  {
+    "q": "超声金属焊电池极耳为什么属于固态连接",
+    "expect": [
+      "craft-ultrasonic-welding"
+    ]
+  },
+  {
+    "q": "超声塑焊的焊头振幅和压力怎么调",
+    "expect": [
+      "craft-ultrasonic-welding"
+    ]
+  },
+  {
+    "q": "超声焊接塑料件为什么先要加导熔筋",
+    "expect": [
+      "craft-ultrasonic-welding"
+    ]
+  },
+  {
+    "q": "厚壁件深宽比大为什么选真空电子束焊",
+    "expect": [
+      "craft-electron-beam-welding"
+    ]
+  },
+  {
+    "q": "EB 焊为什么能让铜铝不受反射率影响",
+    "expect": [
+      "craft-electron-beam-welding"
+    ]
+  },
+  {
+    "q": "电子束焊接为什么要整件放进真空室",
+    "expect": [
+      "craft-electron-beam-welding"
+    ]
+  },
+  {
+    "q": "Electron Beam Welding的功率密度为什么高",
+    "expect": [
+      "craft-electron-beam-welding"
+    ]
+  },
+  {
+    "q": "硬钎焊为什么母材不熔化也能连成一体",
+    "expect": [
+      "craft-brazing"
+    ]
+  },
+  {
+    "q": "电子装联为什么常用软钎焊而不是熔焊",
+    "expect": [
+      "craft-brazing"
+    ]
+  },
+  {
+    "q": "铜焊适合连接哪些异种金属接头",
+    "expect": [
+      "craft-brazing"
+    ]
+  },
+  {
+    "q": "银焊钎料为什么能沿缝隙自动爬进去",
+    "expect": [
+      "craft-brazing"
+    ]
+  },
+  {
+    "q": "钛蜂窝面板为什么用扩散连接不留缝",
+    "expect": [
+      "craft-diffusion-welding"
+    ]
+  },
+  {
+    "q": "扩散结合靠高温高压下原子互扩散吗",
+    "expect": [
+      "craft-diffusion-welding"
+    ]
+  },
+  {
+    "q": "固态扩散焊为什么接头性能接近母材",
+    "expect": [
+      "craft-diffusion-welding"
+    ]
+  },
+  {
+    "q": "超塑成形扩散连接为什么适合复杂薄壁结构",
+    "expect": [
+      "craft-diffusion-welding"
+    ]
+  },
+  {
+    "q": "铝板粘钢梁为什么用结构胶连接更抗疲劳",
+    "expect": [
+      "craft-adhesive-bonding"
+    ]
+  },
+  {
+    "q": "涂胶连接前为什么要打磨并控制表面清洁度",
+    "expect": [
+      "craft-adhesive-bonding"
+    ]
+  },
+  {
+    "q": "胶水粘接铝件固化时间受什么影响",
+    "expect": [
+      "craft-adhesive-bonding"
+    ]
+  },
+  {
+    "q": "机身蒙皮为什么用铆钉连接方便逐个检查",
+    "expect": [
+      "craft-riveting"
+    ]
+  },
+  {
+    "q": "拉铆枪为什么适合封闭结构装配",
+    "expect": [
+      "craft-riveting"
+    ]
+  },
+  {
+    "q": "实心铆接的钉杆受剪为什么还能传力",
+    "expect": [
+      "craft-riveting"
+    ]
+  },
+  {
+    "q": "压铆螺母为什么不会跟着螺钉打转",
+    "expect": [
+      "craft-riveting"
+    ]
+  },
+  {
+    "q": "螺栓连接预紧力怎么控制才不松",
+    "expect": [
+      "craft-threaded-fasteners"
+    ]
+  },
+  {
+    "q": "交变载荷下螺纹紧固为什么会自己松脱",
+    "expect": [
+      "craft-threaded-fasteners"
+    ]
+  },
+  {
+    "q": "可拆连接为什么比永久连接更便于检修",
+    "expect": [
+      "craft-threaded-fasteners"
+    ]
+  },
+  {
+    "q": "螺栓联接的拧紧力矩为什么不能只看表",
+    "expect": [
+      "craft-threaded-fasteners"
+    ]
+  },
+  {
+    "q": "轴承座传大扭矩为什么用压配合",
+    "expect": [
+      "craft-interference-fit"
+    ]
+  },
+  {
+    "q": "热套装配加热温度怎么算才不损伤材料",
+    "expect": [
+      "craft-interference-fit"
+    ]
+  },
+  {
+    "q": "红套轴类件加热温度过高会怎样",
+    "expect": [
+      "craft-interference-fit"
+    ]
+  },
+  {
+    "q": "冷缩装配轴承为什么要用液氮冷却",
+    "expect": [
+      "craft-interference-fit"
+    ]
+  },
+  {
+    "q": "塑料壳不用螺丝为什么用卡扣装配",
+    "expect": [
+      "craft-snap-fit"
+    ]
+  },
+  {
+    "q": "弹性卡扣拆了几次为什么保持力下降",
+    "expect": [
+      "craft-snap-fit"
+    ]
+  },
+  {
+    "q": "环形卡扣的保持力为什么靠回弹预紧",
+    "expect": [
+      "craft-snap-fit"
+    ]
+  },
+  {
+    "q": "船板长直缝为什么用埋弧自动焊",
+    "expect": [
+      "craft-submerged-arc-welding"
+    ]
+  },
+  {
+    "q": "焊剂层下自动焊的焊剂怎么回收",
+    "expect": [
+      "craft-submerged-arc-welding"
+    ]
+  },
+  {
+    "q": "SAW为什么只适合平焊位置",
+    "expect": [
+      "craft-submerged-arc-welding"
+    ]
+  },
+  {
+    "q": "Submerged Arc Welding适合多厚钢板",
+    "expect": [
+      "craft-submerged-arc-welding"
+    ]
+  },
+  {
+    "q": "高空风口作业为什么用自保护药芯焊",
+    "expect": [
+      "craft-fcaw"
+    ]
+  },
+  {
+    "q": "管状焊丝焊为什么在户外施工更抗风",
+    "expect": [
+      "craft-fcaw"
+    ]
+  },
+  {
+    "q": "药芯气保焊的焊丝为什么熔敷效率高",
+    "expect": [
+      "craft-fcaw"
+    ]
+  },
+  {
+    "q": "FCAW的渣系和熔滴过渡怎么选",
+    "expect": [
+      "craft-fcaw"
+    ]
+  },
+  {
+    "q": "等离子焊接的小孔穿透模式怎么形成",
+    "expect": [
+      "craft-plasma-arc-welding"
+    ]
+  },
+  {
+    "q": "变极性等离子弧焊的铝合金接头为什么变形小",
+    "expect": [
+      "craft-plasma-arc-welding"
+    ]
+  },
+  {
+    "q": "微束等离子焊适合焊多细的薄板",
+    "expect": [
+      "craft-plasma-arc-welding"
+    ]
+  },
+  {
+    "q": "PAW单面焊双面成形需要什么气体保护",
+    "expect": [
+      "craft-plasma-arc-welding"
+    ]
+  },
+  {
+    "q": "螺母四个凸点一次焊牢为什么用电阻凸焊",
+    "expect": [
+      "craft-projection-welding"
+    ]
+  },
+  {
+    "q": "多点凸焊的电极平整度为什么影响焊核",
+    "expect": [
+      "craft-projection-welding"
+    ]
+  },
+  {
+    "q": "螺母凸焊的凸点高度多少合适",
+    "expect": [
+      "craft-projection-welding"
+    ]
+  },
+  {
+    "q": "楼板剪力钉为什么用栓钉焊一枪一颗",
+    "expect": [
+      "craft-stud-welding"
+    ]
+  },
+  {
+    "q": "植钉焊为什么背面几乎没有凸起",
+    "expect": [
+      "craft-stud-welding"
+    ]
+  },
+  {
+    "q": "电容放电螺柱焊适合焊多粗的螺柱",
+    "expect": [
+      "craft-stud-welding"
+    ]
+  },
+  {
+    "q": "拉弧螺柱焊的引弧稳定性靠什么保证",
+    "expect": [
+      "craft-stud-welding"
+    ]
+  },
+  {
+    "q": "破碎机锤头磨损为什么用耐磨堆焊修复",
+    "expect": [
+      "craft-hardfacing"
+    ]
+  },
+  {
+    "q": "表面堆焊的稀释率为什么影响耐磨性",
+    "expect": [
+      "craft-hardfacing"
+    ]
+  },
+  {
+    "q": "硬面堆焊前预热层温控制不好会怎样",
+    "expect": [
+      "craft-hardfacing"
+    ]
+  },
+  {
+    "q": "钻杆接头批量焊为什么用旋转摩擦焊",
+    "expect": [
+      "craft-friction-welding"
+    ]
+  },
+  {
+    "q": "惯性摩擦焊的飞轮储能怎么控制顶锻",
+    "expect": [
+      "craft-friction-welding"
+    ]
+  },
+  {
+    "q": "摩擦对焊界面为什么能靠塑性流动结合",
+    "expect": [
+      "craft-friction-welding"
+    ]
+  },
+  {
+    "q": "连续驱动摩擦焊的转速和摩擦时间怎么配合",
+    "expect": [
+      "craft-friction-welding"
+    ]
+  },
+  {
+    "q": "船厚板高速焊为什么用激光电弧复合焊",
+    "expect": [
+      "craft-laser-hybrid-welding"
+    ]
+  },
+  {
+    "q": "激光复合焊的激光和电弧怎么协同稳弧",
+    "expect": [
+      "craft-laser-hybrid-welding"
+    ]
+  },
+  {
+    "q": "HLAW为什么能桥接较大的接头间隙",
+    "expect": [
+      "craft-laser-hybrid-welding"
+    ]
+  },
+  {
+    "q": "复合焊的焊丝熔敷量怎么影响熔深",
+    "expect": [
+      "craft-laser-hybrid-welding"
+    ]
+  },
+  {
+    "q": "维修现场没有电源为什么用氧乙炔焊",
+    "expect": [
+      "craft-oxyfuel-welding"
+    ]
+  },
+  {
+    "q": "火焰焊靠什么控制热输入",
+    "expect": [
+      "craft-oxyfuel-welding"
+    ]
+  },
+  {
+    "q": "气焊气割一把火炬为什么都能干",
+    "expect": [
+      "craft-oxyfuel-welding"
+    ]
+  },
+  {
+    "q": "氧燃气焊的火焰温度为什么比乙炔低",
+    "expect": [
+      "craft-oxyfuel-welding"
+    ]
+  },
+  {
+    "q": "塑料件几十万件为什么用注塑成型",
+    "expect": [
+      "craft-injection-molding"
+    ]
+  },
+  {
+    "q": "注射成形的保压压力和时间为什么影响缩痕",
+    "expect": [
+      "craft-injection-molding"
+    ]
+  },
+  {
+    "q": "注射成型为什么靠冷却定型而不是化学反应",
+    "expect": [
+      "craft-injection-molding"
+    ]
+  },
+  {
+    "q": "注塑成形的模具排气槽怎么开",
+    "expect": [
+      "craft-injection-molding"
+    ]
+  },
+  {
+    "q": "手柄软硬两色为什么用双色射出",
+    "expect": [
+      "craft-two-shot-molding"
+    ]
+  },
+  {
+    "q": "双料注塑转一次模为什么两种料不混",
+    "expect": [
+      "craft-two-shot-molding"
+    ]
+  },
+  {
+    "q": "2K 注塑的第二射怎么保证包覆结合",
+    "expect": [
+      "craft-two-shot-molding"
+    ]
+  },
+  {
+    "q": "双射模具为什么需要旋转工位",
+    "expect": [
+      "craft-two-shot-molding"
+    ]
+  },
+  {
+    "q": "厚壁件老缩痕为什么用气体辅助注塑",
+    "expect": [
+      "craft-gas-assisted-injection"
+    ]
+  },
+  {
+    "q": "气辅成形靠什么把厚壁内部掏空",
+    "expect": [
+      "craft-gas-assisted-injection"
+    ]
+  },
+  {
+    "q": "GAIM的气针位置和气量怎么定才不吹穿",
+    "expect": [
+      "craft-gas-assisted-injection"
+    ]
+  },
+  {
+    "q": "氮气辅助注塑的壁厚为什么能做得更薄",
+    "expect": [
+      "craft-gas-assisted-injection"
+    ]
+  },
+  {
+    "q": "塑料管几公里长为什么用挤出成型",
+    "expect": [
+      "craft-extrusion"
+    ]
+  },
+  {
+    "q": "挤出成形的截面由口模决定为什么能连续生产",
+    "expect": [
+      "craft-extrusion"
+    ]
+  },
+  {
+    "q": "押出机螺杆压缩比怎么选",
+    "expect": [
+      "craft-extrusion"
+    ]
+  },
+  {
+    "q": "挤塑片材的厚度均匀性受什么影响",
+    "expect": [
+      "craft-extrusion"
+    ]
+  },
+  {
+    "q": "饮料瓶中空薄壁为什么用中空吹塑",
+    "expect": [
+      "craft-blow-molding"
+    ]
+  },
+  {
+    "q": "吹塑成形是先做型坯再吹胀吗",
+    "expect": [
+      "craft-blow-molding"
+    ]
+  },
+  {
+    "q": "拉吹瓶的双向拉伸为什么能提高瓶壁强度",
+    "expect": [
+      "craft-blow-molding"
+    ]
+  },
+  {
+    "q": "薄膜宽幅生产为什么用压延成膜",
+    "expect": [
+      "craft-calendering"
+    ]
+  },
+  {
+    "q": "辊压成片为什么横向厚度更均匀",
+    "expect": [
+      "craft-calendering"
+    ]
+  },
+  {
+    "q": "压延法的辊筒温度为什么分段控制",
+    "expect": [
+      "craft-calendering"
+    ]
+  },
+  {
+    "q": "大型储罐无内应力为什么用滚塑成形",
+    "expect": [
+      "craft-rotomolding"
+    ]
+  },
+  {
+    "q": "滚塑成型为什么节拍要几十分钟",
+    "expect": [
+      "craft-rotomolding"
+    ]
+  },
+  {
+    "q": "旋转成形模具双轴转速怎么影响壁厚",
+    "expect": [
+      "craft-rotomolding"
+    ]
+  },
+  {
+    "q": "耐高温电器壳为什么用模压成形",
+    "expect": [
+      "craft-compression-and-transfer-molding"
+    ]
+  },
+  {
+    "q": "传递成形为什么先把料熔在加料室",
+    "expect": [
+      "craft-compression-and-transfer-molding"
+    ]
+  },
+  {
+    "q": "热固性塑料压缩成形固化时间怎么定",
+    "expect": [
+      "craft-compression-and-transfer-molding"
+    ]
+  },
+  {
+    "q": "压制成形热固性塑料为什么靠化学反应定型",
+    "expect": [
+      "craft-compression-and-transfer-molding"
+    ]
+  },
+  {
+    "q": "一次性餐盒为什么用吸塑成形",
+    "expect": [
+      "craft-thermoforming"
+    ]
+  },
+  {
+    "q": "真空成形冰箱内胆为什么壁厚会拉伸变薄",
+    "expect": [
+      "craft-thermoforming"
+    ]
+  },
+  {
+    "q": "泡壳成型为什么只需要半副模具",
+    "expect": [
+      "craft-thermoforming"
+    ]
+  },
+  {
+    "q": "气压成型厚片材为什么需要更高压力",
+    "expect": [
+      "craft-thermoforming"
+    ]
+  },
+  {
+    "q": "缓冲包装为什么用珠粒发泡",
+    "expect": [
+      "craft-foaming"
+    ]
+  },
+  {
+    "q": "反应发泡的软泡和硬泡为什么性能差很多",
+    "expect": [
+      "craft-foaming"
+    ]
+  },
+  {
+    "q": "微发泡注塑的泡孔为什么能减少缩痕",
+    "expect": [
+      "craft-foaming"
+    ]
+  },
+  {
+    "q": "EPS 模塑的珠粒预发和熟化为什么不能省",
+    "expect": [
+      "craft-foaming"
+    ]
+  },
+  {
+    "q": "船体单件为什么用玻璃钢手糊",
+    "expect": [
+      "craft-hand-layup"
+    ]
+  },
+  {
+    "q": "喷射成形短切纤维和树脂为什么同时喷出",
+    "expect": [
+      "craft-hand-layup"
+    ]
+  },
+  {
+    "q": "湿法铺层气泡多和树脂含量怎么控制",
+    "expect": [
+      "craft-hand-layup"
+    ]
+  },
+  {
+    "q": "FRP 手糊为什么模具和设备门槛最低",
+    "expect": [
+      "craft-hand-layup"
+    ]
+  },
+  {
+    "q": "储氢瓶承压为什么用纤维缠绕",
+    "expect": [
+      "craft-filament-winding"
+    ]
+  },
+  {
+    "q": "缠绕成型的纤维角度怎么按主应力方向排",
+    "expect": [
+      "craft-filament-winding"
+    ]
+  },
+  {
+    "q": "丝束缠绕为什么强度利用率比铺层高",
+    "expect": [
+      "craft-filament-winding"
+    ]
+  },
+  {
+    "q": "FW 成形芯模怎么设计才方便脱模",
+    "expect": [
+      "craft-filament-winding"
+    ]
+  },
+  {
+    "q": "复材杆槽型材为什么用拉挤成型",
+    "expect": [
+      "craft-pultrusion"
+    ]
+  },
+  {
+    "q": "连续拉挤的纤维浸胶和加热模固化怎么衔接",
+    "expect": [
+      "craft-pultrusion"
+    ]
+  },
+  {
+    "q": "Pultrusion的截面为什么由模具定死",
+    "expect": [
+      "craft-pultrusion"
+    ]
+  },
+  {
+    "q": "航空预浸料孔隙率为什么用热压罐固化",
+    "expect": [
+      "craft-autoclave"
+    ]
+  },
+  {
+    "q": "预浸料热压罐工艺为什么模具只要单面型面",
+    "expect": [
+      "craft-autoclave"
+    ]
+  },
+  {
+    "q": "Autoclave Molding的升温加压曲线怎么定",
+    "expect": [
+      "craft-autoclave"
+    ]
+  },
+  {
+    "q": "汽车复材件双面光为什么用RTM",
+    "expect": [
+      "craft-rtm"
+    ]
+  },
+  {
+    "q": "树脂注入成形为什么在闭模里靠压力浸纤维",
+    "expect": [
+      "craft-rtm"
+    ]
+  },
+  {
+    "q": "树脂传递成型的注胶口和真空口怎么布置",
+    "expect": [
+      "craft-rtm"
+    ]
+  },
+  {
+    "q": "电池上盖分钟一件为什么用SMC 压制",
+    "expect": [
+      "craft-smc-molding"
+    ]
+  },
+  {
+    "q": "片状模塑料模压的纤维流向为什么影响强度",
+    "expect": [
+      "craft-smc-molding"
+    ]
+  },
+  {
+    "q": "玻璃钢模压的片料裁剪和铺层怎么控制",
+    "expect": [
+      "craft-smc-molding"
+    ]
+  },
+  {
+    "q": "BMC 团状模塑料模压适合什么结构件",
+    "expect": [
+      "craft-smc-molding"
+    ]
+  },
+  {
+    "q": "尾灯总成大截面为什么用热板熔接",
+    "expect": [
+      "craft-hot-plate-welding"
+    ]
+  },
+  {
+    "q": "热熔焊撤板后为什么要迅速对压保压",
+    "expect": [
+      "craft-hot-plate-welding"
+    ]
+  },
+  {
+    "q": "加热板焊接的熔深和加热时间怎么控制",
+    "expect": [
+      "craft-hot-plate-welding"
+    ]
+  },
+  {
+    "q": "热工具焊为什么适合管件熔接",
+    "expect": [
+      "craft-hot-plate-welding"
+    ]
+  },
+  {
+    "q": "大尺寸复材叶片为什么用真空辅助树脂灌注",
+    "expect": [
+      "craft-vacuum-infusion"
+    ]
+  },
+  {
+    "q": "真空导入的树脂流动前沿怎么控制",
+    "expect": [
+      "craft-vacuum-infusion"
+    ]
+  },
+  {
+    "q": "VARTM的树脂粘度为什么影响浸润",
+    "expect": [
+      "craft-vacuum-infusion"
+    ]
+  },
+  {
+    "q": "VIP 工艺的真空泄漏为什么会导致干斑",
+    "expect": [
+      "craft-vacuum-infusion"
+    ]
+  },
+  {
+    "q": "外观面不许有焊痕为什么用激光穿透焊",
+    "expect": [
+      "craft-laser-transmission-welding"
+    ]
+  },
+  {
+    "q": "透射激光焊接要求上层透光还是下层吸光",
+    "expect": [
+      "craft-laser-transmission-welding"
+    ]
+  },
+  {
+    "q": "LTW塑料熔接为什么无痕无飞屑",
+    "expect": [
+      "craft-laser-transmission-welding"
+    ]
+  },
+  {
+    "q": "红外透射焊接为什么上层要透过近红外光",
+    "expect": [
+      "craft-laser-transmission-welding"
+    ]
+  },
+  {
+    "q": "外观件图案耐磨免喷涂为什么用模内贴标",
+    "expect": [
+      "craft-in-mold-decoration"
+    ]
+  },
+  {
+    "q": "模内转印的膜片预成型和裁边为什么不能省",
+    "expect": [
+      "craft-in-mold-decoration"
+    ]
+  },
+  {
+    "q": "IMD膜片和塑料基体为什么一次成形",
+    "expect": [
+      "craft-in-mold-decoration"
+    ]
+  },
+  {
+    "q": "模内装饰成形的膜片拉伸为什么会起皱",
+    "expect": [
+      "craft-in-mold-decoration"
+    ]
+  },
+  {
+    "q": "手糊气泡多又用不起热压罐为什么先用真空袋工艺",
+    "expect": [
+      "craft-vacuum-bagging"
+    ]
+  },
+  {
+    "q": "真空袋固化的大气压为什么能均匀压紧铺层",
+    "expect": [
+      "craft-vacuum-bagging"
+    ]
+  },
+  {
+    "q": "袋压成形的真空泄漏怎么检查",
+    "expect": [
+      "craft-vacuum-bagging"
+    ]
+  },
+  {
+    "q": "塑料壳铜螺母老是滑牙为什么用镶件注塑",
+    "expect": [
+      "craft-insert-molding"
+    ]
+  },
+  {
+    "q": "嵌件包胶前为什么要预热金属件",
+    "expect": [
+      "craft-insert-molding"
+    ]
+  },
+  {
+    "q": "包胶成形为什么靠机械互锁和收缩抱紧",
+    "expect": [
+      "craft-insert-molding"
+    ]
+  },
+  {
+    "q": "埋入注塑的嵌件定位为什么决定良率",
+    "expect": [
+      "craft-insert-molding"
+    ]
+  }
+]

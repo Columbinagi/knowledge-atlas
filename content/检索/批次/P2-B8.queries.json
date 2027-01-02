@@ -1,0 +1,1202 @@
+[
+  {
+    "q": "封箱胶带为什么手压一下就粘牢纸箱",
+    "expect": [
+      "mat-packing-tape"
+    ]
+  },
+  {
+    "q": "透明胶带封箱靠初粘力还是持粘力更关键",
+    "expect": [
+      "mat-packing-tape"
+    ]
+  },
+  {
+    "q": "BOPP tape 的压敏胶为什么不用加热固化",
+    "expect": [
+      "mat-packing-tape"
+    ]
+  },
+  {
+    "q": "EPDM 海绵条靠什么结构做到压缩后回弹",
+    "expect": [
+      "mat-epdm-sponge"
+    ]
+  },
+  {
+    "q": "发泡密封条装在车门上怎么挡雨水和风噪",
+    "expect": [
+      "mat-epdm-sponge"
+    ]
+  },
+  {
+    "q": "车门密封条的双硬度断面是怎么做出来的",
+    "expect": [
+      "mat-epdm-sponge"
+    ]
+  },
+  {
+    "q": "EPDM 发泡条耐臭氧和紫外线的优势来自哪里",
+    "expect": [
+      "mat-epdm-sponge"
+    ]
+  },
+  {
+    "q": "氯丁泡棉双面贴布是为了防撕裂吗",
+    "expect": [
+      "mat-neoprene-foam"
+    ]
+  },
+  {
+    "q": "潜水料保暖靠的是闭孔里的空气吗",
+    "expect": [
+      "mat-neoprene-foam"
+    ]
+  },
+  {
+    "q": "neoprene 做的护具为什么比普通海绵耐用",
+    "expect": [
+      "mat-neoprene-foam"
+    ]
+  },
+  {
+    "q": "乳胶床垫睡着为什么透气不闷热",
+    "expect": [
+      "mat-latex-foam"
+    ]
+  },
+  {
+    "q": "天然乳胶海绵的打泡开孔结构是怎么来的",
+    "expect": [
+      "mat-latex-foam"
+    ]
+  },
+  {
+    "q": "latex foam 的开孔和闭孔结构怎么区分",
+    "expect": [
+      "mat-latex-foam"
+    ]
+  },
+  {
+    "q": "O 型圈靠装配压缩量堵住缝隙的原理是什么",
+    "expect": [
+      "mat-oring"
+    ]
+  },
+  {
+    "q": "O形密封圈沟槽粗糙度太差为什么封不住",
+    "expect": [
+      "mat-oring"
+    ]
+  },
+  {
+    "q": "O-ring 在往复运动里该算静密封还是动密封",
+    "expect": [
+      "mat-oring"
+    ]
+  },
+  {
+    "q": "子午胎的软胎侧配硬胎冠为什么更省油耐磨",
+    "expect": [
+      "mat-tire"
+    ]
+  },
+  {
+    "q": "radial tire 的带束层在胎冠下面起什么作用",
+    "expect": [
+      "mat-tire"
+    ]
+  },
+  {
+    "q": "钢丝胎跑高速时胎侧为什么容易鼓包",
+    "expect": [
+      "mat-tire"
+    ]
+  },
+  {
+    "q": "翻新胎为什么贴新胎面前必须做胎体探伤",
+    "expect": [
+      "mat-retread-tire"
+    ]
+  },
+  {
+    "q": "预硫化翻新和热翻工艺哪个花纹一致性更好",
+    "expect": [
+      "mat-retread-tire"
+    ]
+  },
+  {
+    "q": "冷翻工艺为什么适合载重胎的降本翻新",
+    "expect": [
+      "mat-retread-tire"
+    ]
+  },
+  {
+    "q": "三角带靠楔效应传动的原理是什么",
+    "expect": [
+      "mat-v-belt"
+    ]
+  },
+  {
+    "q": "普通 V 带打滑时设备转速会明显下降吗",
+    "expect": [
+      "mat-v-belt"
+    ]
+  },
+  {
+    "q": "v-belt 的骨架层和顶胶各承担什么",
+    "expect": [
+      "mat-v-belt"
+    ]
+  },
+  {
+    "q": "4020 在胶料里是怎么抢在老化前起作用的",
+    "expect": [
+      "mat-rubber-antioxidant"
+    ]
+  },
+  {
+    "q": "抗老化剂用量只有一两份为什么效果这么大",
+    "expect": [
+      "mat-rubber-antioxidant"
+    ]
+  },
+  {
+    "q": "6PPD 轮胎胶料用久了为什么会染成褐色",
+    "expect": [
+      "mat-rubber-antioxidant"
+    ]
+  },
+  {
+    "q": "ZnO 在橡胶硫化里是活性剂还是补强剂",
+    "expect": [
+      "mat-zinc-oxide"
+    ]
+  },
+  {
+    "q": "锌白加到胶料里为什么自己不补强却影响硫化",
+    "expect": [
+      "mat-zinc-oxide"
+    ]
+  },
+  {
+    "q": "活性氧化锌的粒径和比表面对防晒有影响吗",
+    "expect": [
+      "mat-zinc-oxide"
+    ]
+  },
+  {
+    "q": "KH550 在白炭黑表面是怎么搭化学桥的",
+    "expect": [
+      "mat-silane"
+    ]
+  },
+  {
+    "q": "570 系偶联剂更适合哪种树脂和填料体系",
+    "expect": [
+      "mat-silane"
+    ]
+  },
+  {
+    "q": "coupling agent 为什么一头亲无机一头亲有机",
+    "expect": [
+      "mat-silane"
+    ]
+  },
+  {
+    "q": "C5 馏分聚合的增粘树脂为什么颜色偏黄",
+    "expect": [
+      "mat-petroleum-resin"
+    ]
+  },
+  {
+    "q": "C9 树脂的软化点怎么影响热熔胶的粘性",
+    "expect": [
+      "mat-petroleum-resin"
+    ]
+  },
+  {
+    "q": "hydrocarbon resin 用在轮胎胶料里主要是增粘吗",
+    "expect": [
+      "mat-petroleum-resin"
+    ]
+  },
+  {
+    "q": "EPDM 颗粒铺的跑道面层为什么晒久了不掉皮",
+    "expect": [
+      "mat-epdm-granule"
+    ]
+  },
+  {
+    "q": "彩色胶粒为什么比回收黑颗粒更适合幼儿园场地",
+    "expect": [
+      "mat-epdm-granule"
+    ]
+  },
+  {
+    "q": "塑胶跑道颗粒的耐候性为什么比喷涂颜色更持久",
+    "expect": [
+      "mat-epdm-granule"
+    ]
+  },
+  {
+    "q": "橡胶地板踩上去能把冲击声变成闷响吗",
+    "expect": [
+      "mat-rubber-floor"
+    ]
+  },
+  {
+    "q": "健身房地垫为什么要做密实层加发泡层双结构",
+    "expect": [
+      "mat-rubber-floor"
+    ]
+  },
+  {
+    "q": "rubber flooring 的厚度和密度该怎么按场景选",
+    "expect": [
+      "mat-rubber-floor"
+    ]
+  },
+  {
+    "q": "促进剂和活性剂怎么配合把硫化时间缩到几分钟",
+    "expect": [
+      "mat-vulcanization-accelerator"
+    ]
+  },
+  {
+    "q": "硫化促进体系里焦烧安全和交联密度怎么平衡",
+    "expect": [
+      "mat-vulcanization-accelerator"
+    ]
+  },
+  {
+    "q": "次磺酰胺促进剂为什么是轮胎大料的主流选择",
+    "expect": [
+      "mat-vulcanization-accelerator"
+    ]
+  },
+  {
+    "q": "刚玉瓷做耐磨密封环为什么是性价比之选",
+    "expect": [
+      "mat-al2o3"
+    ]
+  },
+  {
+    "q": "高铝瓷的氧化铝含量分档会影响硬度吗",
+    "expect": [
+      "mat-al2o3"
+    ]
+  },
+  {
+    "q": "alumina 陶瓷做喷嘴和衬板为什么工艺容错宽",
+    "expect": [
+      "mat-al2o3"
+    ]
+  },
+  {
+    "q": "氧化锆为什么比氧化铝更耐磨还不容易崩边",
+    "expect": [
+      "mat-zro2"
+    ]
+  },
+  {
+    "q": "锆瓷靠相变增韧把裂纹压住是真的吗",
+    "expect": [
+      "mat-zro2"
+    ]
+  },
+  {
+    "q": "Y-TZP 的四方相和单斜相怎么区分",
+    "expect": [
+      "mat-zro2"
+    ]
+  },
+  {
+    "q": "SiC 化工泵密封环为什么能扛强酸腐蚀",
+    "expect": [
+      "mat-sic"
+    ]
+  },
+  {
+    "q": "碳化硅瓷做脱硫喷嘴为什么耐磨又耐蚀",
+    "expect": [
+      "mat-sic"
+    ]
+  },
+  {
+    "q": "SSiC 无压烧结和反应烧结的致密度差多少",
+    "expect": [
+      "mat-sic"
+    ]
+  },
+  {
+    "q": "氮化硅瓷的自增强柱状晶为什么能提韧性",
+    "expect": [
+      "mat-si3n4"
+    ]
+  },
+  {
+    "q": "氮化硅轴承球材料为什么对内部缺陷零容忍",
+    "expect": [
+      "mat-si3n4"
+    ]
+  },
+  {
+    "q": "Si3N4 电主轴混合轴承为什么选它当滚动体",
+    "expect": [
+      "mat-si3n4"
+    ]
+  },
+  {
+    "q": "赛隆瓷把氮化硅和氧化铝固溶后烧结更容易吗",
+    "expect": [
+      "mat-sialon"
+    ]
+  },
+  {
+    "q": "β-Sialon 靠固溶重元素能把硬度提上去吗",
+    "expect": [
+      "mat-sialon"
+    ]
+  },
+  {
+    "q": "sialon 在铝液压铸模具镶块上耐铝液侵蚀吗",
+    "expect": [
+      "mat-sialon"
+    ]
+  },
+  {
+    "q": "锆钛酸铅是怎么靠人工极化变成压电材料的",
+    "expect": [
+      "mat-pzt"
+    ]
+  },
+  {
+    "q": "压电陶瓷加电场就变形，受力就出电荷吗",
+    "expect": [
+      "mat-pzt"
+    ]
+  },
+  {
+    "q": "PZT 做的蜂鸣片和超声探头为什么能两用",
+    "expect": [
+      "mat-pzt"
+    ]
+  },
+  {
+    "q": "锰锌铁氧体磁芯为什么一撤磁场磁性就没了",
+    "expect": [
+      "mat-mnzn"
+    ]
+  },
+  {
+    "q": "软磁铁氧体在开关电源变压器里承担什么",
+    "expect": [
+      "mat-mnzn"
+    ]
+  },
+  {
+    "q": "磁芯料选 E 型还是环形要看哪些参数",
+    "expect": [
+      "mat-mnzn"
+    ]
+  },
+  {
+    "q": "低温共烧陶瓷为什么能把导体和陶瓷一次烧成",
+    "expect": [
+      "mat-ltcc"
+    ]
+  },
+  {
+    "q": "LTCC 基板在手机射频模块里怎么埋无源元件",
+    "expect": [
+      "mat-ltcc"
+    ]
+  },
+  {
+    "q": "LTCC 为什么必须低于 900 摄氏度烧成",
+    "expect": [
+      "mat-ltcc"
+    ]
+  },
+  {
+    "q": "普通玻璃为什么透明却没有固定熔点",
+    "expect": [
+      "mat-soda-lime-glass"
+    ]
+  },
+  {
+    "q": "窗玻璃原片按什么规格分档供货",
+    "expect": [
+      "mat-soda-lime-glass"
+    ]
+  },
+  {
+    "q": "平板玻璃主要是建筑幕墙和室内隔断用吗",
+    "expect": [
+      "mat-soda-lime-glass"
+    ]
+  },
+  {
+    "q": "硼硅玻璃加三氧化二硼为什么热膨胀变低",
+    "expect": [
+      "mat-borosilicate-glass"
+    ]
+  },
+  {
+    "q": "耐热玻璃烤盘能直接进烤箱急冷急热吗",
+    "expect": [
+      "mat-borosilicate-glass"
+    ]
+  },
+  {
+    "q": "实验室玻璃器皿为什么反复加热清洗不易裂",
+    "expect": [
+      "mat-borosilicate-glass"
+    ]
+  },
+  {
+    "q": "熔融石英没有助熔剂为什么软化点这么高",
+    "expect": [
+      "mat-quartz-glass"
+    ]
+  },
+  {
+    "q": "fused silica 做光刻机紫外透镜为什么 OH 含量要低",
+    "expect": [
+      "mat-quartz-glass"
+    ]
+  },
+  {
+    "q": "石英光学玻璃为什么是无定形而非晶态",
+    "expect": [
+      "mat-quartz-glass"
+    ]
+  },
+  {
+    "q": "淬火玻璃为什么表面受压内部受拉",
+    "expect": [
+      "mat-tempered-glass"
+    ]
+  },
+  {
+    "q": "安全玻璃淋浴房隔断碎了为什么是颗粒状",
+    "expect": [
+      "mat-tempered-glass"
+    ]
+  },
+  {
+    "q": "淋浴房玻璃隔断选安全玻璃看哪些指标",
+    "expect": [
+      "mat-tempered-glass"
+    ]
+  },
+  {
+    "q": "玻璃陶瓷是靠可控核化和晶化热处理做出来的吗",
+    "expect": [
+      "mat-glass-ceramic"
+    ]
+  },
+  {
+    "q": "结晶玻璃做电磁炉面板为什么耐热不裂",
+    "expect": [
+      "mat-glass-ceramic"
+    ]
+  },
+  {
+    "q": "玻璃陶瓷为什么能做成可车削的云母基牌号",
+    "expect": [
+      "mat-glass-ceramic"
+    ]
+  },
+  {
+    "q": "防弹复合玻璃靠逐层消耗动能来挡弹体吗",
+    "expect": [
+      "mat-bulletproof-glass"
+    ]
+  },
+  {
+    "q": "透明装甲的层数和厚度是按防护等级定的吗",
+    "expect": [
+      "mat-bulletproof-glass"
+    ]
+  },
+  {
+    "q": "防弹夹层玻璃背面为什么不能有凸起",
+    "expect": [
+      "mat-bulletproof-glass"
+    ]
+  },
+  {
+    "q": "氮化铝既高导热又电绝缘不矛盾吗",
+    "expect": [
+      "mat-aln"
+    ]
+  },
+  {
+    "q": "氮化铝基板做功率模块和 LED 散热为什么合适",
+    "expect": [
+      "mat-aln"
+    ]
+  },
+  {
+    "q": "AlN 陶瓷在湿热环境里会水解怎么防潮",
+    "expect": [
+      "mat-aln"
+    ]
+  },
+  {
+    "q": "富铝红柱石为什么是铝硅系耐火制品的骨架矿物",
+    "expect": [
+      "mat-mullite"
+    ]
+  },
+  {
+    "q": "莫来石耐火材料做高温窑具棚板为什么抗蠕变",
+    "expect": [
+      "mat-mullite"
+    ]
+  },
+  {
+    "q": "Mullite 的铝硅比往哪儿靠才能多长骨架晶相",
+    "expect": [
+      "mat-mullite"
+    ]
+  },
+  {
+    "q": "堇青石为什么能扛汽车尾气的骤冷骤热",
+    "expect": [
+      "mat-cordierite"
+    ]
+  },
+  {
+    "q": "Cordierite 的低热膨胀是靠晶界微裂纹吃掉应变吗",
+    "expect": [
+      "mat-cordierite"
+    ]
+  },
+  {
+    "q": "Mg2Al4Si5O18 这种镁铝硅酸盐为什么热了不炸",
+    "expect": [
+      "mat-cordierite"
+    ]
+  },
+  {
+    "q": "氧化锆增韧氧化铝靠相变把裂纹捏住的机理是什么",
+    "expect": [
+      "mat-zta"
+    ]
+  },
+  {
+    "q": "锆刚玉复相陶瓷做研磨球和人工关节合适吗",
+    "expect": [
+      "mat-zta"
+    ]
+  },
+  {
+    "q": "ZTA 为什么既硬又韧，比单一材料强在哪",
+    "expect": [
+      "mat-zta"
+    ]
+  },
+  {
+    "q": "碳化硼为什么硬度极高而密度只有钢铁一半",
+    "expect": [
+      "mat-b4c"
+    ]
+  },
+  {
+    "q": "一碳化四硼的烧结性差和韧性低怎么改善",
+    "expect": [
+      "mat-b4c"
+    ]
+  },
+  {
+    "q": "B4C 热压致密板坯为什么适合做轻质防弹面板",
+    "expect": [
+      "mat-b4c"
+    ]
+  },
+  {
+    "q": "钇铝石榴石透明陶瓷怎么把晶界气孔散射压到最低",
+    "expect": [
+      "mat-yag-ceramic"
+    ]
+  },
+  {
+    "q": "多晶 YAG 做激光增益介质为什么比单晶更好做大",
+    "expect": [
+      "mat-yag-ceramic"
+    ]
+  },
+  {
+    "q": "Y3Al5O12 和钕掺杂后为什么能当激光增益介质",
+    "expect": [
+      "mat-yag-ceramic"
+    ]
+  },
+  {
+    "q": "玻璃珠撒在道路标线上为什么夜里会反光",
+    "expect": [
+      "mat-glass-microsphere"
+    ]
+  },
+  {
+    "q": "反光珠的折射率和圆度怎么决定回归反射效果",
+    "expect": [
+      "mat-glass-microsphere"
+    ]
+  },
+  {
+    "q": "空心玻璃微珠做深海浮力材料能轻多少",
+    "expect": [
+      "mat-glass-microsphere"
+    ]
+  },
+  {
+    "q": "墙地砖按吸水率从陶质到瓷质怎么分档",
+    "expect": [
+      "mat-ceramic-tile"
+    ]
+  },
+  {
+    "q": "釉面砖贴在厨卫墙面为什么施工容错高",
+    "expect": [
+      "mat-ceramic-tile"
+    ]
+  },
+  {
+    "q": "瓷质砖吸水率低为什么放在外墙冻融环境更稳",
+    "expect": [
+      "mat-ceramic-tile"
+    ]
+  },
+  {
+    "q": "卫生洁具陶瓷为什么只能用石膏模注浆成型",
+    "expect": [
+      "mat-sanitary-ware"
+    ]
+  },
+  {
+    "q": "釉面洁具的釉面质量和水效等级怎么看",
+    "expect": [
+      "mat-sanitary-ware"
+    ]
+  },
+  {
+    "q": "洁具陶瓷做连体坐便器为什么模具周期特别长",
+    "expect": [
+      "mat-sanitary-ware"
+    ]
+  },
+  {
+    "q": "高铝砖的氧化铝含量 48% 以上怎么分等级",
+    "expect": [
+      "mat-high-alumina-brick"
+    ]
+  },
+  {
+    "q": "高铝质耐火砖用在水泥回转窑高温带为什么抗侵蚀",
+    "expect": [
+      "mat-high-alumina-brick"
+    ]
+  },
+  {
+    "q": "高铝砖的荷重软化温度随氧化铝含量怎么变",
+    "expect": [
+      "mat-high-alumina-brick"
+    ]
+  },
+  {
+    "q": "耐火混凝土现场加水浇注和砌砖有什么根本区别",
+    "expect": [
+      "mat-castable-refractory"
+    ]
+  },
+  {
+    "q": "浇注耐火材料在锅炉异形部位怎么填满模板",
+    "expect": [
+      "mat-castable-refractory"
+    ]
+  },
+  {
+    "q": "不定形耐火材料由骨料粉料和结合剂怎么配",
+    "expect": [
+      "mat-castable-refractory"
+    ]
+  },
+  {
+    "q": "熔融石英坩埚为什么内层透明外层有气泡",
+    "expect": [
+      "mat-quartz-crucible"
+    ]
+  },
+  {
+    "q": "单晶炉石英坩埚的纯度怎么影响单晶硅质量",
+    "expect": [
+      "mat-quartz-crucible"
+    ]
+  },
+  {
+    "q": "直拉法生长单晶硅为什么非用熔融石英坩埚不可",
+    "expect": [
+      "mat-quartz-crucible"
+    ]
+  },
+  {
+    "q": "牙科氧化锆做全瓷冠为什么不怕崩瓷",
+    "expect": [
+      "mat-bio-zro2"
+    ]
+  },
+  {
+    "q": "3Y-TZP 掺氧化钇把四方相冻到室温的原理是什么",
+    "expect": [
+      "mat-bio-zro2"
+    ]
+  },
+  {
+    "q": "全瓷牙材料为什么比带金属底层的修复更通透",
+    "expect": [
+      "mat-bio-zro2"
+    ]
+  },
+  {
+    "q": "钇稳定氧化锆为什么只导氧离子不导电子",
+    "expect": [
+      "mat-ysz"
+    ]
+  },
+  {
+    "q": "氧化锆固体电解质在汽车氧传感器里怎么产生电压",
+    "expect": [
+      "mat-ysz"
+    ]
+  },
+  {
+    "q": "8YSZ 做燃料电池薄膜为什么厚度影响电导",
+    "expect": [
+      "mat-ysz"
+    ]
+  },
+  {
+    "q": "氧化锌压敏电阻在纳秒级泄放过电压的机理是什么",
+    "expect": [
+      "mat-zno-varistor"
+    ]
+  },
+  {
+    "q": "MOV 选型为什么先看电压等级和通流容量",
+    "expect": [
+      "mat-zno-varistor"
+    ]
+  },
+  {
+    "q": "压敏陶瓷的晶界势垒为什么正常电压下漏电流很小",
+    "expect": [
+      "mat-zno-varistor"
+    ]
+  },
+  {
+    "q": "片式多层陶瓷电容器靠叠层并联把容量做大吗",
+    "expect": [
+      "mat-mlcc"
+    ]
+  },
+  {
+    "q": "贴片电容在电源去耦里为什么无极性还耐回流焊",
+    "expect": [
+      "mat-mlcc"
+    ]
+  },
+  {
+    "q": "MLCC 的一类二类介质在温漂和容值上怎么选",
+    "expect": [
+      "mat-mlcc"
+    ]
+  },
+  {
+    "q": "多层陶瓷电容的介质层越薄为什么容量反而越大",
+    "expect": [
+      "mat-mlcc"
+    ]
+  },
+  {
+    "q": "负温度系数热敏电阻温度升高时阻值怎么变",
+    "expect": [
+      "mat-ntc"
+    ]
+  },
+  {
+    "q": "NTC 热敏电阻和铂电阻测温精度差在哪",
+    "expect": [
+      "mat-ntc"
+    ]
+  },
+  {
+    "q": "NTC 做电池包测温为什么比金属热电阻灵敏",
+    "expect": [
+      "mat-ntc"
+    ]
+  },
+  {
+    "q": "正温度系数热敏电阻过了居里点为什么阻值飙升",
+    "expect": [
+      "mat-ptc"
+    ]
+  },
+  {
+    "q": "PTC 加热元件在暖风机里为什么不用温控器",
+    "expect": [
+      "mat-ptc"
+    ]
+  },
+  {
+    "q": "PTC 热敏电阻做自恢复保险丝靠哪段电阻跃变",
+    "expect": [
+      "mat-ptc"
+    ]
+  },
+  {
+    "q": "双玻中空单元的空气层为什么不是越厚越好",
+    "expect": [
+      "mat-insulated-glass"
+    ]
+  },
+  {
+    "q": "三玻两腔充氩气后整窗传热系数能降多少",
+    "expect": [
+      "mat-insulated-glass"
+    ]
+  },
+  {
+    "q": "IGU 的铝隔条和间隔层宽度怎么影响露点",
+    "expect": [
+      "mat-insulated-glass"
+    ]
+  },
+  {
+    "q": "低辐射镀膜玻璃的银基膜为什么能把红外热辐射反射回去",
+    "expect": [
+      "mat-low-e-glass"
+    ]
+  },
+  {
+    "q": "节能镀膜玻璃在严寒地区该选高透还是遮阳型",
+    "expect": [
+      "mat-low-e-glass"
+    ]
+  },
+  {
+    "q": "Low-E 膜层怕氧化为什么通常装进中空腔体内侧",
+    "expect": [
+      "mat-low-e-glass"
+    ]
+  },
+  {
+    "q": "真空玻璃窗为什么必须加微支撑柱阵列",
+    "expect": [
+      "mat-vacuum-glass"
+    ]
+  },
+  {
+    "q": "VIG 把腔体抽到多低真空度才能隔热",
+    "expect": [
+      "mat-vacuum-glass"
+    ]
+  },
+  {
+    "q": "真空玻璃窗适合旧窗改造是因为总厚度薄吗",
+    "expect": [
+      "mat-vacuum-glass"
+    ]
+  },
+  {
+    "q": "六方氮化硼为什么导热又电绝缘还像石墨一样层状",
+    "expect": [
+      "mat-bn"
+    ]
+  },
+  {
+    "q": "白色石墨为什么能用普通机床直接车削",
+    "expect": [
+      "mat-bn"
+    ]
+  },
+  {
+    "q": "HBN 陶瓷做水平连铸分离环为什么耐熔融金属",
+    "expect": [
+      "mat-bn"
+    ]
+  },
+  {
+    "q": "安全夹层玻璃碎了为什么裂而不散掉而不塌",
+    "expect": [
+      "mat-laminated-glass"
+    ]
+  },
+  {
+    "q": "PVB 玻璃用在汽车前风挡怎么靠胶膜吸能",
+    "expect": [
+      "mat-laminated-glass"
+    ]
+  },
+  {
+    "q": "夹胶玻璃受冲击时胶膜拉伸吸能的作用是什么",
+    "expect": [
+      "mat-laminated-glass"
+    ]
+  },
+  {
+    "q": "刚玉耐火砖的氧化铝含量 90% 以上为什么荷重软化点高",
+    "expect": [
+      "mat-corundum-brick"
+    ]
+  },
+  {
+    "q": "电熔刚玉砖用在玻璃窑熔池为什么抗熔体侵蚀强",
+    "expect": [
+      "mat-corundum-brick"
+    ]
+  },
+  {
+    "q": "高纯氧化铝砖和烧结刚玉砖抗热震哪个更好",
+    "expect": [
+      "mat-corundum-brick"
+    ]
+  },
+  {
+    "q": "硅酸铝纤维毯做全纤维炉衬为什么升温快又蓄热少",
+    "expect": [
+      "mat-ceramic-fiber-blanket"
+    ]
+  },
+  {
+    "q": "耐火纤维毯按氧化铝含量分普通型高铝型和含锆型吗",
+    "expect": [
+      "mat-ceramic-fiber-blanket"
+    ]
+  },
+  {
+    "q": "陶瓷纤维毡为什么体积密度低还能隔热",
+    "expect": [
+      "mat-ceramic-fiber-blanket"
+    ]
+  },
+  {
+    "q": "锆珠在砂磨机里为什么密度高磨耗又低",
+    "expect": [
+      "mat-zirconia-bead"
+    ]
+  },
+  {
+    "q": "钇稳定氧化锆球做锂电正极浆料研磨为什么纯度要求高",
+    "expect": [
+      "mat-zirconia-bead"
+    ]
+  },
+  {
+    "q": "氧化锆研磨球珠径从零点几毫米到数毫米怎么选",
+    "expect": [
+      "mat-zirconia-bead"
+    ]
+  },
+  {
+    "q": "泡沫陶瓷过滤器拦截熔融金属夹渣的机制是什么",
+    "expect": [
+      "mat-ceramic-foam"
+    ]
+  },
+  {
+    "q": "多孔陶瓷滤芯的 PPI 孔径和压降怎么权衡",
+    "expect": [
+      "mat-ceramic-foam"
+    ]
+  },
+  {
+    "q": "铝液过滤用泡沫陶瓷过滤器孔越细精度就越高吗",
+    "expect": [
+      "mat-ceramic-foam"
+    ]
+  },
+  {
+    "q": "电工陶瓷绝缘子为什么要在户外扛几十年风雨",
+    "expect": [
+      "mat-electrical-porcelain"
+    ]
+  },
+  {
+    "q": "瓷绝缘子伞裙和金具接口为什么一体设计",
+    "expect": [
+      "mat-electrical-porcelain"
+    ]
+  },
+  {
+    "q": "高压电瓷靠提高氧化铝含量把抗弯强度拉高吗",
+    "expect": [
+      "mat-electrical-porcelain"
+    ]
+  },
+  {
+    "q": "琉璃屋瓦的陶胎加低温铅釉为什么能防水隔热",
+    "expect": [
+      "mat-glazed-tile"
+    ]
+  },
+  {
+    "q": "彩釉瓦在北方严寒地区为什么釉层容易开裂剥落",
+    "expect": [
+      "mat-glazed-tile"
+    ]
+  },
+  {
+    "q": "琉璃构件里的勾头滴水和吻兽怎么配套",
+    "expect": [
+      "mat-glazed-tile"
+    ]
+  },
+  {
+    "q": "沸石分子筛为什么能按孔径筛分子",
+    "expect": [
+      "mat-molecular-sieve"
+    ]
+  },
+  {
+    "q": "13X 分子筛在变压吸附制氧里吸附什么",
+    "expect": [
+      "mat-molecular-sieve"
+    ]
+  },
+  {
+    "q": "人工沸石把钠换成钙后孔径能挪半档吗",
+    "expect": [
+      "mat-molecular-sieve"
+    ]
+  },
+  {
+    "q": "电控调光玻璃通电透明断电雾面是什么原理",
+    "expect": [
+      "mat-smart-glass"
+    ]
+  },
+  {
+    "q": "雾化玻璃用在办公室隔断为什么秒级切换私密",
+    "expect": [
+      "mat-smart-glass"
+    ]
+  },
+  {
+    "q": "智能变色玻璃靠吸收透过连续调暗怎么选型",
+    "expect": [
+      "mat-smart-glass"
+    ]
+  },
+  {
+    "q": "半导体气敏陶瓷为什么工作时必须加热到 200 度以上",
+    "expect": [
+      "mat-gas-sensor-ceramic"
+    ]
+  },
+  {
+    "q": "金属氧化物气体传感器对多种气体广谱响应怎么选",
+    "expect": [
+      "mat-gas-sensor-ceramic"
+    ]
+  },
+  {
+    "q": "SnO2 气敏元件遇到还原性气体电阻为什么下降",
+    "expect": [
+      "mat-gas-sensor-ceramic"
+    ]
+  },
+  {
+    "q": "45S5 生物玻璃植入骨缺损后怎么形成磷灰石层",
+    "expect": [
+      "mat-bioactive-glass"
+    ]
+  },
+  {
+    "q": "骨修复玻璃的颗粒和涂层形态各用在什么部位",
+    "expect": [
+      "mat-bioactive-glass"
+    ]
+  },
+  {
+    "q": "Bioglass 钠钙磷硅比例一改降解速率就变吗",
+    "expect": [
+      "mat-bioactive-glass"
+    ]
+  },
+  {
+    "q": "离子交换强化玻璃用钾离子置换钠离子为什么更扛打",
+    "expect": [
+      "mat-chem-strengthened-glass"
+    ]
+  },
+  {
+    "q": "化学增强玻璃的应力层薄为什么薄板手机盖板爱用",
+    "expect": [
+      "mat-chem-strengthened-glass"
+    ]
+  },
+  {
+    "q": "盖板玻璃强化层的压应力比物理钢化高吗",
+    "expect": [
+      "mat-chem-strengthened-glass"
+    ]
+  },
+  {
+    "q": "UHTC 的硼化物熔点为什么能超过 3000 度",
+    "expect": [
+      "mat-uhtc"
+    ]
+  },
+  {
+    "q": "硼化锆陶瓷太脆怎么靠加碳化硅复相来增韧",
+    "expect": [
+      "mat-uhtc"
+    ]
+  },
+  {
+    "q": "难熔金属陶瓷做极高温电极和熔体坩埚可行吗",
+    "expect": [
+      "mat-uhtc"
+    ]
+  },
+  {
+    "q": "BaTiO3 的钛离子偏心为什么会有自发极化",
+    "expect": [
+      "mat-batio3"
+    ]
+  },
+  {
+    "q": "钛酸钡的介电常数为什么能做到几千",
+    "expect": [
+      "mat-batio3"
+    ]
+  },
+  {
+    "q": "钙钛矿铁电陶瓷的温度电场和掺杂怎么改性能",
+    "expect": [
+      "mat-batio3"
+    ]
+  },
+  {
+    "q": "尖晶石砖在水泥回转窑过渡带为什么抗侵蚀又抗热震",
+    "expect": [
+      "mat-spinel"
+    ]
+  },
+  {
+    "q": "MA 尖晶石复相为什么能同时抗侵蚀和抗热震",
+    "expect": [
+      "mat-spinel"
+    ]
+  },
+  {
+    "q": "镁铝尖晶石耐火材料以合成骨料形态流通时怎么分级",
+    "expect": [
+      "mat-spinel"
+    ]
+  }
+]

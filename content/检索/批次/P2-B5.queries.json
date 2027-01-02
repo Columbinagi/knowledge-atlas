@@ -1,0 +1,1202 @@
+[
+  {
+    "q": "聚醚嵌段酰胺为什么比普通橡胶回弹更高",
+    "expect": [
+      "mat-peba"
+    ]
+  },
+  {
+    "q": "尼龙弹性体做竞速跑鞋中底真的很弹吗",
+    "expect": [
+      "mat-peba"
+    ]
+  },
+  {
+    "q": "PEBA的软硬段比例是怎么调出不同硬度的",
+    "expect": [
+      "mat-peba"
+    ]
+  },
+  {
+    "q": "聚烯烃弹性体为什么不需要硫化就能回弹",
+    "expect": [
+      "mat-poe"
+    ]
+  },
+  {
+    "q": "乙烯-辛烯共聚物做光伏封装膜抗水汽好吗",
+    "expect": [
+      "mat-poe"
+    ]
+  },
+  {
+    "q": "茂金属 POE的辛烯含量对密度影响有多大",
+    "expect": [
+      "mat-poe"
+    ]
+  },
+  {
+    "q": "POE增韧聚丙烯时为什么比普通弹性体更耐老化",
+    "expect": [
+      "mat-poe"
+    ]
+  },
+  {
+    "q": "无规共聚聚丙烯做冷热水管为什么耐压",
+    "expect": [
+      "mat-pp-r"
+    ]
+  },
+  {
+    "q": "三型聚丙烯水管长期耐温只能到多少度",
+    "expect": [
+      "mat-pp-r"
+    ]
+  },
+  {
+    "q": "PP-R水管为什么更适合家装冷热水支管",
+    "expect": [
+      "mat-pp-r"
+    ]
+  },
+  {
+    "q": "交联聚乙烯为什么受热后不再熔融流动",
+    "expect": [
+      "mat-pe-x"
+    ]
+  },
+  {
+    "q": "PEX 管盘成卷铺地暖为什么比热熔管省事",
+    "expect": [
+      "mat-pe-x"
+    ]
+  },
+  {
+    "q": "PE-X 管做暖气片支管需要注意什么接头",
+    "expect": [
+      "mat-pe-x"
+    ]
+  },
+  {
+    "q": "聚醋酸乙烯酯乳液成膜后为什么遇水会发胀",
+    "expect": [
+      "mat-pvac"
+    ]
+  },
+  {
+    "q": "白乳胶粘木板为什么不适合户外淋雨环境",
+    "expect": [
+      "mat-pvac"
+    ]
+  },
+  {
+    "q": "PVAc乳液固含量高低会怎样影响粘接强度",
+    "expect": [
+      "mat-pvac"
+    ]
+  },
+  {
+    "q": "聚乙烯醇为什么不是由乙烯醇单体直接聚合的",
+    "expect": [
+      "mat-pva"
+    ]
+  },
+  {
+    "q": "维纶原料在纺织浆料里起什么作用",
+    "expect": [
+      "mat-pva"
+    ]
+  },
+  {
+    "q": "PVA醇解度越高为什么水溶性反而越差",
+    "expect": [
+      "mat-pva"
+    ]
+  },
+  {
+    "q": "聚乳酸是由玉米淀粉发酵成乳酸再聚合的吗",
+    "expect": [
+      "mat-pla"
+    ]
+  },
+  {
+    "q": "玉米塑料做一次性杯盖为什么要进工业堆肥",
+    "expect": [
+      "mat-pla"
+    ]
+  },
+  {
+    "q": "PLA 生物降解塑料做的餐盒能进微波炉吗",
+    "expect": [
+      "mat-pla"
+    ]
+  },
+  {
+    "q": "脂肪芳香共聚酯为什么既柔软又容易水解",
+    "expect": [
+      "mat-pbat"
+    ]
+  },
+  {
+    "q": "PBAT 生物降解塑料吹膜做购物袋需要改设备吗",
+    "expect": [
+      "mat-pbat"
+    ]
+  },
+  {
+    "q": "聚己二酸对苯二甲酸丁二醇酯的降解速度由什么决定",
+    "expect": [
+      "mat-pbat"
+    ]
+  },
+  {
+    "q": "聚丁二酸丁二醇酯为什么是半结晶耐热聚酯",
+    "expect": [
+      "mat-pbs"
+    ]
+  },
+  {
+    "q": "PBS 生物降解塑料餐盒能耐一百度热灌装吗",
+    "expect": [
+      "mat-pbs"
+    ]
+  },
+  {
+    "q": "PBS吹膜时为什么容易发粘",
+    "expect": [
+      "mat-pbs"
+    ]
+  },
+  {
+    "q": "浇铸尼龙为什么能把几十公斤大件一次成型",
+    "expect": [
+      "mat-mc-nylon"
+    ]
+  },
+  {
+    "q": "MC 尼龙做大齿轮和轴套为什么耐磨",
+    "expect": [
+      "mat-mc-nylon"
+    ]
+  },
+  {
+    "q": "单体浇注尼龙 6和普通注塑尼龙6结晶度差在哪",
+    "expect": [
+      "mat-mc-nylon"
+    ]
+  },
+  {
+    "q": "乙烯-四氟乙烯共聚物为什么能热塑挤出成膜",
+    "expect": [
+      "mat-etfe"
+    ]
+  },
+  {
+    "q": "ETFE 气枕膜做体育场屋顶能用多少年",
+    "expect": [
+      "mat-etfe"
+    ]
+  },
+  {
+    "q": "F-40膜材为什么比普通氟膜更适合做建筑屋顶",
+    "expect": [
+      "mat-etfe"
+    ]
+  },
+  {
+    "q": "环氧乙烯基酯的分子两头为什么各留一个双键",
+    "expect": [
+      "mat-vinyl-ester"
+    ]
+  },
+  {
+    "q": "防腐玻璃钢基体为什么适合做化工储罐内衬",
+    "expect": [
+      "mat-vinyl-ester"
+    ]
+  },
+  {
+    "q": "VE 树脂做防腐玻璃钢为什么比环氧更省工",
+    "expect": [
+      "mat-vinyl-ester"
+    ]
+  },
+  {
+    "q": "油改性聚酯树脂为什么靠空气氧就能自干成膜",
+    "expect": [
+      "mat-alkyd-resin"
+    ]
+  },
+  {
+    "q": "醇酸漆基料做钢结构面漆为什么施工宽容度高",
+    "expect": [
+      "mat-alkyd-resin"
+    ]
+  },
+  {
+    "q": "Alkyd resin油漆按油度长短怎么影响干燥速度",
+    "expect": [
+      "mat-alkyd-resin"
+    ]
+  },
+  {
+    "q": "阴阳离子交换剂是怎么把水里的钙镁换掉的",
+    "expect": [
+      "mat-ion-exchange-resin"
+    ]
+  },
+  {
+    "q": "软水树脂用盐水再生后为什么还能继续用",
+    "expect": [
+      "mat-ion-exchange-resin"
+    ]
+  },
+  {
+    "q": "交换树脂用久了交换容量下降要怎么恢复",
+    "expect": [
+      "mat-ion-exchange-resin"
+    ]
+  },
+  {
+    "q": "嵌段共聚聚丙烯为什么不怕低温摔裂",
+    "expect": [
+      "mat-pp-b"
+    ]
+  },
+  {
+    "q": "抗冲 PP做周转箱和蓄电池壳为什么更耐摔",
+    "expect": [
+      "mat-pp-b"
+    ]
+  },
+  {
+    "q": "PP-B做蓄电池壳为什么比均聚PP更抗冲击",
+    "expect": [
+      "mat-pp-b"
+    ]
+  },
+  {
+    "q": "PE100 管材料名字里的100代表强度还是密度",
+    "expect": [
+      "mat-pe100"
+    ]
+  },
+  {
+    "q": "燃气管聚乙烯为什么能在地底下用五十年",
+    "expect": [
+      "mat-pe100"
+    ]
+  },
+  {
+    "q": "PE100给水管按什么等级来选壁厚",
+    "expect": [
+      "mat-pe100"
+    ]
+  },
+  {
+    "q": "茂金属 LLDPE为什么比普通线性聚乙烯热封温度低",
+    "expect": [
+      "mat-mpe"
+    ]
+  },
+  {
+    "q": "mLLDPE做重包装膜的热封窗口有多宽",
+    "expect": [
+      "mat-mpe"
+    ]
+  },
+  {
+    "q": "mPE用茂金属催化剂把分子量分布收窄到多少",
+    "expect": [
+      "mat-mpe"
+    ]
+  },
+  {
+    "q": "热塑性聚烯烃为什么能反复熔融回收不像橡胶",
+    "expect": [
+      "mat-tpo"
+    ]
+  },
+  {
+    "q": "TPO做汽车保险杠蒙皮为什么低温不怕撞裂",
+    "expect": [
+      "mat-tpo"
+    ]
+  },
+  {
+    "q": "聚烯烃合金里橡胶相越多会越软吗怎么选硬度",
+    "expect": [
+      "mat-tpo"
+    ]
+  },
+  {
+    "q": "熔喷布为什么能靠超细纤维拦住细小颗粒",
+    "expect": [
+      "mat-pp-nonwoven"
+    ]
+  },
+  {
+    "q": "纺粘布做防护服外层为什么强度高耐磨",
+    "expect": [
+      "mat-pp-nonwoven"
+    ]
+  },
+  {
+    "q": "SMS 材料里熔喷层夹在中间是为了过滤吗",
+    "expect": [
+      "mat-pp-nonwoven"
+    ]
+  },
+  {
+    "q": "聚丁烯-1放十几天后结晶为什么会变硬",
+    "expect": [
+      "mat-pb-1"
+    ]
+  },
+  {
+    "q": "PB 管做地暖盘管为什么长期承压蠕变小",
+    "expect": [
+      "mat-pb-1"
+    ]
+  },
+  {
+    "q": "聚丁烯管壁厚为什么能比普通热水管更薄",
+    "expect": [
+      "mat-pb-1"
+    ]
+  },
+  {
+    "q": "双壁波纹管外壁压成波纹为什么反而更抗压",
+    "expect": [
+      "mat-hdpe-corrugated"
+    ]
+  },
+  {
+    "q": "HDPE 排水管在市政埋地用为什么不怕不均匀沉降",
+    "expect": [
+      "mat-hdpe-corrugated"
+    ]
+  },
+  {
+    "q": "环刚度管按SN等级选型时口径越大越要注意什么",
+    "expect": [
+      "mat-hdpe-corrugated"
+    ]
+  },
+  {
+    "q": "XLPE 电缆料为什么挤出后还要用热氮气交联",
+    "expect": [
+      "mat-xlpe-cable"
+    ]
+  },
+  {
+    "q": "干法交联料对洁净度要求为什么比中压严",
+    "expect": [
+      "mat-xlpe-cable"
+    ]
+  },
+  {
+    "q": "XLPE 绝缘挂上铜芯后为什么还要防微孔杂质",
+    "expect": [
+      "mat-xlpe-cable"
+    ]
+  },
+  {
+    "q": "软 PVC 电缆料护套增塑剂加多了为什么会变软",
+    "expect": [
+      "mat-pvc-cable"
+    ]
+  },
+  {
+    "q": "电线粒做家装电线护套为什么耐磨耐弯",
+    "expect": [
+      "mat-pvc-cable"
+    ]
+  },
+  {
+    "q": "PVC cable compound做低压电缆料为什么天然阻燃",
+    "expect": [
+      "mat-pvc-cable"
+    ]
+  },
+  {
+    "q": "塑溶胶涂布后为什么要加热到一百六十度",
+    "expect": [
+      "mat-pvc-paste"
+    ]
+  },
+  {
+    "q": "糊树脂做医用一次性手套为什么能蘸浸成型",
+    "expect": [
+      "mat-pvc-paste"
+    ]
+  },
+  {
+    "q": "增塑糊 PVC里掺混树脂是用来调流变吗",
+    "expect": [
+      "mat-pvc-paste"
+    ]
+  },
+  {
+    "q": "雪弗板为什么能像木头一样锯刨雕刻",
+    "expect": [
+      "mat-pvc-foam-board"
+    ]
+  },
+  {
+    "q": "安迪板做浴室柜门板为什么不怕水防霉",
+    "expect": [
+      "mat-pvc-foam-board"
+    ]
+  },
+  {
+    "q": "结皮发泡板表层硬皮是怎么在冷模壁形成的",
+    "expect": [
+      "mat-pvc-foam-board"
+    ]
+  },
+  {
+    "q": "发泡聚乙烯卷材的闭孔结构为什么能多次回弹",
+    "expect": [
+      "mat-epe"
+    ]
+  },
+  {
+    "q": "珍珠棉做家电缓冲衬垫为什么比泡沫珠粒耐摔",
+    "expect": [
+      "mat-epe"
+    ]
+  },
+  {
+    "q": "EPE 泡棉复合背胶以后为什么适合包装线直接用",
+    "expect": [
+      "mat-epe"
+    ]
+  },
+  {
+    "q": "万通板中间加竖筋为什么比实心板更抗弯",
+    "expect": [
+      "mat-pp-honeycomb-board"
+    ]
+  },
+  {
+    "q": "PP 中空板做物流周转箱为什么能展平回运",
+    "expect": [
+      "mat-pp-honeycomb-board"
+    ]
+  },
+  {
+    "q": "瓦楞板做短期广告牌为什么比纸板更耐水",
+    "expect": [
+      "mat-pp-honeycomb-board"
+    ]
+  },
+  {
+    "q": "甲基丙烯酸酯丁二烯苯乙烯为什么做成核壳粉料",
+    "expect": [
+      "mat-mbs"
+    ]
+  },
+  {
+    "q": "MBS 改性剂掺进透明PVC瓶片为什么能增韧",
+    "expect": [
+      "mat-mbs"
+    ]
+  },
+  {
+    "q": "透明 ABS做化妆品包装为什么比普通ABS贵",
+    "expect": [
+      "mat-mbs"
+    ]
+  },
+  {
+    "q": "改性聚苯醚合金为什么两相不相容要靠相容剂",
+    "expect": [
+      "mat-ppo-pa"
+    ]
+  },
+  {
+    "q": "PPO/PA做汽车翼子板为什么能进喷漆房烘烤",
+    "expect": [
+      "mat-ppo-pa"
+    ]
+  },
+  {
+    "q": "Noryl GTX 类体系为什么适合做可在线涂装的车身外板",
+    "expect": [
+      "mat-ppo-pa"
+    ]
+  },
+  {
+    "q": "聚碳酸酯聚酯合金熔融共混时为什么不分层",
+    "expect": [
+      "mat-pc-pbt"
+    ]
+  },
+  {
+    "q": "PC/PBT做保险杠蒙皮为什么耐油污又抗石子冲击",
+    "expect": [
+      "mat-pc-pbt"
+    ]
+  },
+  {
+    "q": "Xenoy 类体系做户外电动工具外壳为什么比纯塑料耐化学",
+    "expect": [
+      "mat-pc-pbt"
+    ]
+  },
+  {
+    "q": "聚己二酰戊二胺的戊二胺为什么来自赖氨酸发酵",
+    "expect": [
+      "mat-pa56"
+    ]
+  },
+  {
+    "q": "生物基尼龙 56做汽车内饰件为什么碳足迹更低",
+    "expect": [
+      "mat-pa56"
+    ]
+  },
+  {
+    "q": "PA56吸水率略高会影响电子接插件的尺寸稳定吗",
+    "expect": [
+      "mat-pa56"
+    ]
+  },
+  {
+    "q": "聚对苯二甲酸环己二醇酯的六元环为什么让耐热变高",
+    "expect": [
+      "mat-pct"
+    ]
+  },
+  {
+    "q": "PCT做LED支架反光杯为什么能扛高温不黄变",
+    "expect": [
+      "mat-pct"
+    ]
+  },
+  {
+    "q": "PCTG 家族做透明化妆品瓶为什么耐热比普通瓶好",
+    "expect": [
+      "mat-pct"
+    ]
+  },
+  {
+    "q": "聚萘二甲酸乙二醇酯把苯环换成萘环后阻隔高在哪",
+    "expect": [
+      "mat-pen"
+    ]
+  },
+  {
+    "q": "萘环聚酯做耐热标签膜和啤酒瓶为什么更耐杀菌",
+    "expect": [
+      "mat-pen"
+    ]
+  },
+  {
+    "q": "PEN做薄膜电容为什么玻璃化温度高还能耐水解",
+    "expect": [
+      "mat-pen"
+    ]
+  },
+  {
+    "q": "双向拉伸聚酯薄膜纵横拉伸后为什么又薄又强",
+    "expect": [
+      "mat-bopet"
+    ]
+  },
+  {
+    "q": "涤纶膜做电容介质为什么尺寸稳定又耐压",
+    "expect": [
+      "mat-bopet"
+    ]
+  },
+  {
+    "q": "聚酯薄膜印刷复合前为什么要做电晕处理",
+    "expect": [
+      "mat-bopet"
+    ]
+  },
+  {
+    "q": "双向拉伸聚丙烯薄膜为什么比普通吹塑膜更挺括",
+    "expect": [
+      "mat-bopp"
+    ]
+  },
+  {
+    "q": "胶带膜做封箱基材为什么又挺括又抗撕",
+    "expect": [
+      "mat-bopp"
+    ]
+  },
+  {
+    "q": "印刷膜做食品包装外层为什么容易套印精准",
+    "expect": [
+      "mat-bopp"
+    ]
+  },
+  {
+    "q": "聚偏二氯乙烯每个碳挂两个氯为什么阻隔这么强",
+    "expect": [
+      "mat-pvdc"
+    ]
+  },
+  {
+    "q": "肠衣膜包火腿肠为什么能高温杀菌还不透氧",
+    "expect": [
+      "mat-pvdc"
+    ]
+  },
+  {
+    "q": "Saran 类体系做复合膜阻隔涂层为什么干湿都稳",
+    "expect": [
+      "mat-pvdc"
+    ]
+  },
+  {
+    "q": "聚氟乙烯为什么户外暴晒三十年也不粉化",
+    "expect": [
+      "mat-pvf"
+    ]
+  },
+  {
+    "q": "PVF做光伏背板外层为什么比普通膜更耐紫外",
+    "expect": [
+      "mat-pvf"
+    ]
+  },
+  {
+    "q": "Tedlar 类体系贴膜用在建筑幕墙铝板上值不值",
+    "expect": [
+      "mat-pvf"
+    ]
+  },
+  {
+    "q": "膨体聚四氟乙烯经过双向拉伸为什么形成微孔",
+    "expect": [
+      "mat-eptfe"
+    ]
+  },
+  {
+    "q": "微孔防水透气膜做冲锋衣为什么透湿又挡雨",
+    "expect": [
+      "mat-eptfe"
+    ]
+  },
+  {
+    "q": "ePTFE 膜做防水透气阀为什么能挡水又不憋气",
+    "expect": [
+      "mat-eptfe"
+    ]
+  },
+  {
+    "q": "聚苯硫醚纤维在燃煤电厂烟气里为什么耐水解",
+    "expect": [
+      "mat-pps-fiber"
+    ]
+  },
+  {
+    "q": "PPS 滤袋用在垃圾焚烧尾气为什么怕高氧",
+    "expect": [
+      "mat-pps-fiber"
+    ]
+  },
+  {
+    "q": "耐高温滤料在含硫烟气里怎么按温度选材",
+    "expect": [
+      "mat-pps-fiber"
+    ]
+  },
+  {
+    "q": "绝缘导热料加了陶瓷粉为什么还能绝缘散热",
+    "expect": [
+      "mat-thermal-plastic"
+    ]
+  },
+  {
+    "q": "导热工程塑料做电机绝缘端盖为什么能同时散热",
+    "expect": [
+      "mat-thermal-plastic"
+    ]
+  },
+  {
+    "q": "填充导热塑料的填料比例越高导热一定越好吗",
+    "expect": [
+      "mat-thermal-plastic"
+    ]
+  },
+  {
+    "q": "光固化树脂为什么照一下紫外光几秒就变硬",
+    "expect": [
+      "mat-sla-resin"
+    ]
+  },
+  {
+    "q": "SLA做高精度手板为什么后处理比注塑麻烦",
+    "expect": [
+      "mat-sla-resin"
+    ]
+  },
+  {
+    "q": "DLP 树脂打印耳模时为什么层厚会影响精度",
+    "expect": [
+      "mat-sla-resin"
+    ]
+  },
+  {
+    "q": "聚异氰脲酸酯泡沫为什么比普通硬泡耐温高",
+    "expect": [
+      "mat-pir"
+    ]
+  },
+  {
+    "q": "PIR 保温板做高层外墙防火保温为什么离火自熄",
+    "expect": [
+      "mat-pir"
+    ]
+  },
+  {
+    "q": "三聚硬泡环含量越高为什么越硬也越脆",
+    "expect": [
+      "mat-pir"
+    ]
+  },
+  {
+    "q": "酚醛泡棉遇火就地结炭为什么氧指数能到三十五",
+    "expect": [
+      "mat-phenolic-foam"
+    ]
+  },
+  {
+    "q": "防火保温板做地铁复合风管芯材为什么烟毒低",
+    "expect": [
+      "mat-phenolic-foam"
+    ]
+  },
+  {
+    "q": "PF 泡沫为什么必须复合铝箔彩钢板才能上工程",
+    "expect": [
+      "mat-phenolic-foam"
+    ]
+  },
+  {
+    "q": "聚羟基脂肪酸酯为什么是微生物在体内合成储存的",
+    "expect": [
+      "mat-pha"
+    ]
+  },
+  {
+    "q": "海洋降解塑料丢进海水里真能几十天分解吗",
+    "expect": [
+      "mat-pha"
+    ]
+  },
+  {
+    "q": "细菌塑料做可吸收植入件为什么降解产物安全",
+    "expect": [
+      "mat-pha"
+    ]
+  },
+  {
+    "q": "聚己内酯常温下为什么像蜡一样柔韧",
+    "expect": [
+      "mat-pcl"
+    ]
+  },
+  {
+    "q": "低温打印丝为什么适合做可塑形康复教具",
+    "expect": [
+      "mat-pcl"
+    ]
+  },
+  {
+    "q": "PCL做药物缓释微球为什么降解过程很温和",
+    "expect": [
+      "mat-pcl"
+    ]
+  },
+  {
+    "q": "生物降解聚酯做可吸收缝合线为什么降解产物偏中性",
+    "expect": [
+      "mat-pcl"
+    ]
+  },
+  {
+    "q": "无定形尼龙为什么透光率能到九成还耐油",
+    "expect": [
+      "mat-transparent-pa"
+    ]
+  },
+  {
+    "q": "透明 PA做水表油表镜片为什么比普通尼龙耐介质",
+    "expect": [
+      "mat-transparent-pa"
+    ]
+  },
+  {
+    "q": "PA MACM12 类做液位观察窗为什么比普通塑料耐刮",
+    "expect": [
+      "mat-transparent-pa"
+    ]
+  },
+  {
+    "q": "PVDF 膜丝壁上的微孔是怎么筛掉细菌的",
+    "expect": [
+      "mat-pvdf-uf"
+    ]
+  },
+  {
+    "q": "中空纤维膜做净水器滤芯为什么比平板膜通量高",
+    "expect": [
+      "mat-pvdf-uf"
+    ]
+  },
+  {
+    "q": "超滤膜用次氯酸钠化学清洗为什么不会断丝",
+    "expect": [
+      "mat-pvdf-uf"
+    ]
+  },
+  {
+    "q": "玻纤增强聚丙烯的三十份玻纤是怎么把模量撑起来的",
+    "expect": [
+      "mat-pp-gf30"
+    ]
+  },
+  {
+    "q": "PP-GF30做洗衣机结构骨架为什么能减重",
+    "expect": [
+      "mat-pp-gf30"
+    ]
+  },
+  {
+    "q": "玻纤增强 PP注塑件表面浮纤要怎么调工艺",
+    "expect": [
+      "mat-pp-gf30"
+    ]
+  },
+  {
+    "q": "扁丝布为什么纱向抗拉强还撕不烂",
+    "expect": [
+      "mat-pp-woven"
+    ]
+  },
+  {
+    "q": "吨袋基布为什么选编织布不用无纺布",
+    "expect": [
+      "mat-pp-woven"
+    ]
+  },
+  {
+    "q": "编织袋布覆膜后为什么能防水做化肥包装",
+    "expect": [
+      "mat-pp-woven"
+    ]
+  },
+  {
+    "q": "长寿流滴膜为什么能让棚内冷凝水铺成水膜",
+    "expect": [
+      "mat-pe-greenhouse"
+    ]
+  },
+  {
+    "q": "大棚膜种蔬菜为什么透光保温还要防雾",
+    "expect": [
+      "mat-pe-greenhouse"
+    ]
+  },
+  {
+    "q": "农膜按使用期一年和三年档差价到底差在哪",
+    "expect": [
+      "mat-pe-greenhouse"
+    ]
+  },
+  {
+    "q": "聚氨酯弹性膜为什么既有橡胶弹性又能热合",
+    "expect": [
+      "mat-tpu-film"
+    ]
+  },
+  {
+    "q": "充气膜材做充气艇和气垫为什么能耐低温",
+    "expect": [
+      "mat-tpu-film"
+    ]
+  },
+  {
+    "q": "TPU 膜做防水透湿服装为什么能直接裁贴不用涂布",
+    "expect": [
+      "mat-tpu-film"
+    ]
+  },
+  {
+    "q": "凝珠膜干的时候阻气为什么遇水就迅速溶解",
+    "expect": [
+      "mat-pva-film"
+    ]
+  },
+  {
+    "q": "水溶膜包农药小袋为什么能整袋丢进水里",
+    "expect": [
+      "mat-pva-film"
+    ]
+  },
+  {
+    "q": "PVOH 膜冷水溶和热水溶牌号怎么按水温选",
+    "expect": [
+      "mat-pva-film"
+    ]
+  },
+  {
+    "q": "拉伸缠绕膜先把膜预拉两倍再缠托盘为什么更省料",
+    "expect": [
+      "mat-stretch-wrap"
+    ]
+  },
+  {
+    "q": "托盘膜缠货靠的是回缩力还是粘性",
+    "expect": [
+      "mat-stretch-wrap"
+    ]
+  },
+  {
+    "q": "PE 拉伸膜手用和机用到底怎么按拉伸率选",
+    "expect": [
+      "mat-stretch-wrap"
+    ]
+  },
+  {
+    "q": "气泡纸缓冲靠的是塑料膜还是泡里的空气",
+    "expect": [
+      "mat-bubble-wrap"
+    ]
+  },
+  {
+    "q": "泡泡膜包玻璃器皿为什么小泡比大泡更贴合",
+    "expect": [
+      "mat-bubble-wrap"
+    ]
+  },
+  {
+    "q": "气垫膜泡径越大是不是能护越重的件",
+    "expect": [
+      "mat-bubble-wrap"
+    ]
+  },
+  {
+    "q": "玻纤增强聚酯加三成玻纤后热变形温度上移多少",
+    "expect": [
+      "mat-pbt-gf30"
+    ]
+  },
+  {
+    "q": "PBT-GF30做线圈骨架为什么尺寸稳定又耐焊",
+    "expect": [
+      "mat-pbt-gf30"
+    ]
+  },
+  {
+    "q": "增强 PBT做车灯外壳为什么比普通PBT尺寸稳",
+    "expect": [
+      "mat-pbt-gf30"
+    ]
+  },
+  {
+    "q": "耐热聚乙烯管靠辛烯共聚把耐温拉高是什么原理",
+    "expect": [
+      "mat-pe-rt"
+    ]
+  },
+  {
+    "q": "PERT 地暖管为什么住宅盘管施工能热熔连接",
+    "expect": [
+      "mat-pe-rt"
+    ]
+  },
+  {
+    "q": "PE-RT II 型为什么适合做散热器连接高温水管",
+    "expect": [
+      "mat-pe-rt"
+    ]
+  },
+  {
+    "q": "气吹管为什么能靠压缩空气把光缆吹进地埋管道",
+    "expect": [
+      "mat-silicone-core-pipe"
+    ]
+  },
+  {
+    "q": "光缆护套管走高速铁路长途通信为什么耐磨埋",
+    "expect": [
+      "mat-silicone-core-pipe"
+    ]
+  },
+  {
+    "q": "硅芯管内壁摩擦系数零点二五到底怎么选口径",
+    "expect": [
+      "mat-silicone-core-pipe"
+    ]
+  },
+  {
+    "q": "电工绝缘板为什么玻纤布和环氧树脂缺一不可",
+    "expect": [
+      "mat-epoxy-laminate"
+    ]
+  },
+  {
+    "q": "3240 环氧板做电机槽楔为什么既要绝缘又要受力",
+    "expect": [
+      "mat-epoxy-laminate"
+    ]
+  },
+  {
+    "q": "环氧玻纤板在湿热带配电柜为什么比普通绝缘板耐湿",
+    "expect": [
+      "mat-epoxy-laminate"
+    ]
+  },
+  {
+    "q": "电木粉加木粉填料模压后为什么不会熔滴",
+    "expect": [
+      "mat-pf-molding"
+    ]
+  },
+  {
+    "q": "胶木粉做插座面板和锅具把手为什么耐热不软化",
+    "expect": [
+      "mat-pf-molding"
+    ]
+  },
+  {
+    "q": "PF 模塑料为什么只能做深色件",
+    "expect": [
+      "mat-pf-molding"
+    ]
+  },
+  {
+    "q": "仿瓷餐具料固化后为什么像陶瓷却比陶瓷轻",
+    "expect": [
+      "mat-melamine-ware"
+    ]
+  },
+  {
+    "q": "密胺树脂餐具料做儿童餐具为什么重点盯游离甲醛",
+    "expect": [
+      "mat-melamine-ware"
+    ]
+  },
+  {
+    "q": "MF 模塑料做食品接触餐具和装饰板贴面差在哪",
+    "expect": [
+      "mat-melamine-ware"
+    ]
+  },
+  {
+    "q": "PVC 共混料借氯阻燃为什么加工窗口变窄",
+    "expect": [
+      "mat-abspvc"
+    ]
+  },
+  {
+    "q": "电视机壳料为什么离火自熄还耐热",
+    "expect": [
+      "mat-abspvc"
+    ]
+  },
+  {
+    "q": "阻燃 ABS做插线板外壳为什么比加溴阻燃剂便宜",
+    "expect": [
+      "mat-abspvc"
+    ]
+  },
+  {
+    "q": "醋酸纤维是天然纤维素乙酰化后变成热塑性的吗",
+    "expect": [
+      "mat-ca"
+    ]
+  },
+  {
+    "q": "CA做眼镜框板材为什么比普通塑料更有光泽",
+    "expect": [
+      "mat-ca"
+    ]
+  },
+  {
+    "q": "cellulose acetate取代度二点二到二点五为什么能溶于丙酮",
+    "expect": [
+      "mat-ca"
+    ]
+  },
+  {
+    "q": "纤维素胶为什么能同时增稠保水还成膜",
+    "expect": [
+      "mat-cellulose-ether"
+    ]
+  },
+  {
+    "q": "HPMC在水泥基胶粘剂里只加千分之几为什么就能保水",
+    "expect": [
+      "mat-cellulose-ether"
+    ]
+  },
+  {
+    "q": "建筑胶粉按黏度从几百到十万怎么选牌号",
+    "expect": [
+      "mat-cellulose-ether"
+    ]
+  },
+  {
+    "q": "全氟烷氧基管为什么侧链醚基一改就能挤出焊接",
+    "expect": [
+      "mat-pfa-pipe"
+    ]
+  },
+  {
+    "q": "高纯氟管做晶圆厂湿法清洗管路为什么不怕酸碱",
+    "expect": [
+      "mat-pfa-pipe"
+    ]
+  },
+  {
+    "q": "可熔性 PTFE 管做超纯水末端为什么还要连焊接工艺一起验收",
+    "expect": [
+      "mat-pfa-pipe"
+    ]
+  },
+  {
+    "q": "聚对苯二甲酸丙二醇酯的奇数碳链为什么自带弹簧",
+    "expect": [
+      "mat-ptt"
+    ]
+  },
+  {
+    "q": "PTT 纤维做酒店地毯为什么回弹好还容易染色",
+    "expect": [
+      "mat-ptt"
+    ]
+  },
+  {
+    "q": "弹性聚酯做泳衣针织面料为什么回弹和色牢度兼顾",
+    "expect": [
+      "mat-ptt"
+    ]
+  },
+  {
+    "q": "防渗膜为什么不是普通防水膜而是渗透系数近零",
+    "expect": [
+      "mat-hdpe-geomembrane"
+    ]
+  },
+  {
+    "q": "垃圾场衬垫铺膜以后为什么最怕焊缝开裂和破损",
+    "expect": [
+      "mat-hdpe-geomembrane"
+    ]
+  },
+  {
+    "q": "土工膜配方里加什么助剂才能扛住五十年户外老化",
+    "expect": [
+      "mat-hdpe-geomembrane"
+    ]
+  }
+]

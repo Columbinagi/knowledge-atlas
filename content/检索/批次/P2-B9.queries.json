@@ -1,0 +1,1202 @@
+[
+  {
+    "q": "转炉炉衬为什么大量使用MgO-C 砖",
+    "expect": [
+      "mat-mgo-c-brick"
+    ]
+  },
+  {
+    "q": "镁碳质耐火材料里的石墨起什么作用",
+    "expect": [
+      "mat-mgo-c-brick"
+    ]
+  },
+  {
+    "q": "转炉衬砖为什么靠树脂固化而不是烧结",
+    "expect": [
+      "mat-mgo-c-brick"
+    ]
+  },
+  {
+    "q": "窑炉低温区为什么偏爱黏土砖",
+    "expect": [
+      "mat-fireclay-brick"
+    ]
+  },
+  {
+    "q": "火泥砖适合砌在锅炉的哪些部位",
+    "expect": [
+      "mat-fireclay-brick"
+    ]
+  },
+  {
+    "q": "耐火黏土砖能耐碱性炉渣侵蚀吗",
+    "expect": [
+      "mat-fireclay-brick"
+    ]
+  },
+  {
+    "q": "焦炉炭化室为什么必须用硅质耐火砖砌筑",
+    "expect": [
+      "mat-silica-brick"
+    ]
+  },
+  {
+    "q": "SiO₂ 砖高温下为什么强度反而上升",
+    "expect": [
+      "mat-silica-brick"
+    ]
+  },
+  {
+    "q": "焦炉硅砖残余膨胀偏大会引起什么后果",
+    "expect": [
+      "mat-silica-brick"
+    ]
+  },
+  {
+    "q": "玻璃窑池壁为什么选用AZS 砖",
+    "expect": [
+      "mat-azs-brick"
+    ]
+  },
+  {
+    "q": "电熔锆刚玉砖和烧结耐火砖的组织差别在哪",
+    "expect": [
+      "mat-azs-brick"
+    ]
+  },
+  {
+    "q": "白铁砖在玻璃液长期冲刷下靠什么抗侵蚀",
+    "expect": [
+      "mat-azs-brick"
+    ]
+  },
+  {
+    "q": "AZS牌号33和41是按什么指标划分的",
+    "expect": [
+      "mat-azs-brick"
+    ]
+  },
+  {
+    "q": "高频软磁为什么选NiZn而不是锰锌",
+    "expect": [
+      "mat-nizn-ferrite"
+    ]
+  },
+  {
+    "q": "USB线端套的NiZn 铁氧体磁芯有什么用",
+    "expect": [
+      "mat-nizn-ferrite"
+    ]
+  },
+  {
+    "q": "抗干扰磁环套在电源线上真能抑制干扰吗",
+    "expect": [
+      "mat-nizn-ferrite"
+    ]
+  },
+  {
+    "q": "钢板表面烧上一层珐琅是怎么结合牢的",
+    "expect": [
+      "mat-enamel"
+    ]
+  },
+  {
+    "q": "化工反应釜为什么常用搪玻璃",
+    "expect": [
+      "mat-enamel"
+    ]
+  },
+  {
+    "q": "瓷釉涂层在浴缸和厨具上起什么作用",
+    "expect": [
+      "mat-enamel"
+    ]
+  },
+  {
+    "q": "哪种可加工陶瓷能像金属一样车螺纹",
+    "expect": [
+      "mat-machinable-glass-ceramic"
+    ]
+  },
+  {
+    "q": "云母玻璃陶瓷为什么用硬质合金刀具就能切削",
+    "expect": [
+      "mat-machinable-glass-ceramic"
+    ]
+  },
+  {
+    "q": "真空设备绝缘件常用MACOR 类体系的原因",
+    "expect": [
+      "mat-machinable-glass-ceramic"
+    ]
+  },
+  {
+    "q": "耐火浇注料为什么用高铝水泥做结合剂",
+    "expect": [
+      "mat-calcium-aluminate-cement"
+    ]
+  },
+  {
+    "q": "CA 水泥八小时就能达到高强是什么机理",
+    "expect": [
+      "mat-calcium-aluminate-cement"
+    ]
+  },
+  {
+    "q": "铝酸盐水泥为什么不能拿来盖房子",
+    "expect": [
+      "mat-calcium-aluminate-cement"
+    ]
+  },
+  {
+    "q": "涂料砂磨机里常用的65 锆珠密度多少",
+    "expect": [
+      "mat-zircon-silicate-bead"
+    ]
+  },
+  {
+    "q": "硅酸锆研磨珠为什么磨损后不会污染电子浆料",
+    "expect": [
+      "mat-zircon-silicate-bead"
+    ]
+  },
+  {
+    "q": "锆英砂珠主要用在哪些湿法研磨工况",
+    "expect": [
+      "mat-zircon-silicate-bead"
+    ]
+  },
+  {
+    "q": "中间包水口为什么用石英陶瓷",
+    "expect": [
+      "mat-fused-silica-ceramic"
+    ]
+  },
+  {
+    "q": "熔融石英制品急冷急热为什么不容易开裂",
+    "expect": [
+      "mat-fused-silica-ceramic"
+    ]
+  },
+  {
+    "q": "用硅微粉陶瓷做玻璃窑闸板有什么优势",
+    "expect": [
+      "mat-fused-silica-ceramic"
+    ]
+  },
+  {
+    "q": "瓷砖坯料干法球磨为什么选高铝球",
+    "expect": [
+      "mat-alumina-grinding-ball"
+    ]
+  },
+  {
+    "q": "92 瓷球的氧化铝含量和磨耗有什么关系",
+    "expect": [
+      "mat-alumina-grinding-ball"
+    ]
+  },
+  {
+    "q": "白色物料球磨用研磨瓷球有什么好处",
+    "expect": [
+      "mat-alumina-grinding-ball"
+    ]
+  },
+  {
+    "q": "尾气净化用的蜂窝陶瓷为什么做成方孔阵列",
+    "expect": [
+      "mat-honeycomb-substrate"
+    ]
+  },
+  {
+    "q": "催化剂载体为什么要求热膨胀系数低",
+    "expect": [
+      "mat-honeycomb-substrate"
+    ]
+  },
+  {
+    "q": "三元催化载体孔壁做得越薄越好吗",
+    "expect": [
+      "mat-honeycomb-substrate"
+    ]
+  },
+  {
+    "q": "相机镜头用的光学镜片玻璃看哪些折射率指标",
+    "expect": [
+      "mat-optical-glass"
+    ]
+  },
+  {
+    "q": "冕牌玻璃的折射率和阿贝数有什么特点",
+    "expect": [
+      "mat-optical-glass"
+    ]
+  },
+  {
+    "q": "火石玻璃为什么常和低折射材料配成消色差镜组",
+    "expect": [
+      "mat-optical-glass"
+    ]
+  },
+  {
+    "q": "高档餐具用的骨质瓷为什么透光像纸一样白",
+    "expect": [
+      "mat-bone-china"
+    ]
+  },
+  {
+    "q": "骨灰瓷里磷酸钙含量要达到多少才算合格",
+    "expect": [
+      "mat-bone-china"
+    ]
+  },
+  {
+    "q": "Bone China薄胎瓷为什么烧成温度反而低",
+    "expect": [
+      "mat-bone-china"
+    ]
+  },
+  {
+    "q": "矿山溜槽衬里为什么铺铸石板",
+    "expect": [
+      "mat-cast-basalt"
+    ]
+  },
+  {
+    "q": "玄武岩铸石是怎么熔融浇铸出微晶结构的",
+    "expect": [
+      "mat-cast-basalt"
+    ]
+  },
+  {
+    "q": "耐磨铸石抗压很强为什么不能用来做承力结构",
+    "expect": [
+      "mat-cast-basalt"
+    ]
+  },
+  {
+    "q": "砂轮粗磨为什么首选棕刚玉这种通用磨料",
+    "expect": [
+      "mat-brown-alundum"
+    ]
+  },
+  {
+    "q": "A 磨料在喷砂除锈时和粒度号怎么对应",
+    "expect": [
+      "mat-brown-alundum"
+    ]
+  },
+  {
+    "q": "电熔氧化铝磨料炼出来为什么要分粗粒细粒",
+    "expect": [
+      "mat-brown-alundum"
+    ]
+  },
+  {
+    "q": "水刀切割为什么离不开石榴石砂",
+    "expect": [
+      "mat-garnet-abrasive"
+    ]
+  },
+  {
+    "q": "水刀砂硬度只有莫氏七级为什么还能切钢板",
+    "expect": [
+      "mat-garnet-abrasive"
+    ]
+  },
+  {
+    "q": "天然磨料喷砂除锈比钢砂环保在哪",
+    "expect": [
+      "mat-garnet-abrasive"
+    ]
+  },
+  {
+    "q": "光纤连接器里的光纤插芯内孔精度要求多少",
+    "expect": [
+      "mat-ferrule-ceramic"
+    ]
+  },
+  {
+    "q": "氧化锆插芯为什么能经受十万次插拔磨损",
+    "expect": [
+      "mat-ferrule-ceramic"
+    ]
+  },
+  {
+    "q": "LC 插芯和SC插芯的外径有什么区别",
+    "expect": [
+      "mat-ferrule-ceramic"
+    ]
+  },
+  {
+    "q": "混合轴承为什么用氮化硅球代替钢球",
+    "expect": [
+      "mat-si3n4-ball"
+    ]
+  },
+  {
+    "q": "陶瓷球能切断轴电流这是真的吗",
+    "expect": [
+      "mat-si3n4-ball"
+    ]
+  },
+  {
+    "q": "Si3N4 ball密度只有轴承钢四成为什么还更硬",
+    "expect": [
+      "mat-si3n4-ball"
+    ]
+  },
+  {
+    "q": "单兵防弹衣的碳化硼插板为什么价格这么贵",
+    "expect": [
+      "mat-b4c-armor"
+    ]
+  },
+  {
+    "q": "防弹陶瓷只靠陶瓷面板就能挡住子弹吗",
+    "expect": [
+      "mat-b4c-armor"
+    ]
+  },
+  {
+    "q": "B4C armor插板怎样靠背板吸收残余动能",
+    "expect": [
+      "mat-b4c-armor"
+    ]
+  },
+  {
+    "q": "光伏组件盖板为什么必须用低铁玻璃",
+    "expect": [
+      "mat-ultra-clear"
+    ]
+  },
+  {
+    "q": "low-iron glass铁含量压低后边部还会发绿吗",
+    "expect": [
+      "mat-ultra-clear"
+    ]
+  },
+  {
+    "q": "低铁玻璃除了光伏盖板还能用在哪些高端幕墙",
+    "expect": [
+      "mat-ultra-clear"
+    ]
+  },
+  {
+    "q": "单片防火玻璃为什么用铯钾玻璃化学钢化",
+    "expect": [
+      "mat-fire-glass"
+    ]
+  },
+  {
+    "q": "灌浆防火玻璃受火后夹层会发泡隔热吗",
+    "expect": [
+      "mat-fire-glass"
+    ]
+  },
+  {
+    "q": "铯钾玻璃只能挡火不能隔热是真的吗",
+    "expect": [
+      "mat-fire-glass"
+    ]
+  },
+  {
+    "q": "5G基站滤波器为什么用微波陶瓷做谐振器",
+    "expect": [
+      "mat-microwave-dielectric"
+    ]
+  },
+  {
+    "q": "介质谐振器材料为什么既要有高Q值又要频率稳",
+    "expect": [
+      "mat-microwave-dielectric"
+    ]
+  },
+  {
+    "q": "dielectric ceramic在微波频段怎么降低信号损耗",
+    "expect": [
+      "mat-microwave-dielectric"
+    ]
+  },
+  {
+    "q": "切水果不串味的陶瓷刀为什么比钢刀锋利持久",
+    "expect": [
+      "mat-ceramic-knife"
+    ]
+  },
+  {
+    "q": "氧化锆刀遇到砍骨头为什么容易崩刃",
+    "expect": [
+      "mat-ceramic-knife"
+    ]
+  },
+  {
+    "q": "zirconia knife刃口硬度高为什么还怕摔",
+    "expect": [
+      "mat-ceramic-knife"
+    ]
+  },
+  {
+    "q": "厚膜电路为什么常用氧化铝基板",
+    "expect": [
+      "mat-alumina-substrate"
+    ]
+  },
+  {
+    "q": "96 瓷基片的纯度对线路平整度影响多大",
+    "expect": [
+      "mat-alumina-substrate"
+    ]
+  },
+  {
+    "q": "alumina substrate做功率器件载板导热够用吗",
+    "expect": [
+      "mat-alumina-substrate"
+    ]
+  },
+  {
+    "q": "电子烟发热芯里的MCH为什么升温特别快",
+    "expect": [
+      "mat-mch"
+    ]
+  },
+  {
+    "q": "陶瓷发热片是恒功率器件还是自己会控温",
+    "expect": [
+      "mat-mch"
+    ]
+  },
+  {
+    "q": "金属陶瓷加热器把电热丝埋在氧化铝里有什么好处",
+    "expect": [
+      "mat-mch"
+    ]
+  },
+  {
+    "q": "水泥窑烧成带为什么用烧结镁砖抵抗碱性渣",
+    "expect": [
+      "mat-mg-brick"
+    ]
+  },
+  {
+    "q": "magnesite brick为什么抗热震差又容易水化",
+    "expect": [
+      "mat-mg-brick"
+    ]
+  },
+  {
+    "q": "烧结镁砖和镁碳砖到底该怎么按部位选",
+    "expect": [
+      "mat-mg-brick"
+    ]
+  },
+  {
+    "q": "窑炉背衬为什么用轻质砖做保温层",
+    "expect": [
+      "mat-insulating-brick"
+    ]
+  },
+  {
+    "q": "隔热耐火砖的导热系数为何只有致密砖的三分之一",
+    "expect": [
+      "mat-insulating-brick"
+    ]
+  },
+  {
+    "q": "insulating firebrick能直接接触火焰吗怎么选档",
+    "expect": [
+      "mat-insulating-brick"
+    ]
+  },
+  {
+    "q": "隧道窑棚板为什么用NSIC抵抗急冷急热",
+    "expect": [
+      "mat-nsic"
+    ]
+  },
+  {
+    "q": "窑具材料里的骨架颗粒靠什么原位结合",
+    "expect": [
+      "mat-nsic"
+    ]
+  },
+  {
+    "q": "窑具材料用在炼铝电解槽侧壁为什么耐碱",
+    "expect": [
+      "mat-nsic"
+    ]
+  },
+  {
+    "q": "辊道窑里的辊棒为什么高温下不能弯",
+    "expect": [
+      "mat-ceramic-roller"
+    ]
+  },
+  {
+    "q": "窑用辊空心和实心在承托瓷砖时怎么选",
+    "expect": [
+      "mat-ceramic-roller"
+    ]
+  },
+  {
+    "q": "陶瓷辊道棒在玻璃退火炉里为什么怕直度不够",
+    "expect": [
+      "mat-ceramic-roller"
+    ]
+  },
+  {
+    "q": "高速钢刀具最后抛光为什么选白刚玉",
+    "expect": [
+      "mat-white-alundum"
+    ]
+  },
+  {
+    "q": "白色熔融氧化铝为什么磨钝后会自己露出新刃口",
+    "expect": [
+      "mat-white-alundum"
+    ]
+  },
+  {
+    "q": "white alumina适合淬火钢精磨还是粗磨",
+    "expect": [
+      "mat-white-alundum"
+    ]
+  },
+  {
+    "q": "钢坯修磨砂轮为什么用锆刚玉颗粒",
+    "expect": [
+      "mat-zirconia-alundum"
+    ]
+  },
+  {
+    "q": "AZ 磨料抗破碎性为什么适合重负荷切割",
+    "expect": [
+      "mat-zirconia-alundum"
+    ]
+  },
+  {
+    "q": "锆铝系磨料和刚玉比韧性提升来自哪里",
+    "expect": [
+      "mat-zirconia-alundum"
+    ]
+  },
+  {
+    "q": "光伏组件盖板用AR 玻璃能把反射率降到多少",
+    "expect": [
+      "mat-ar-glass"
+    ]
+  },
+  {
+    "q": "减反射镀膜玻璃靠多层膜干涉增透是真的吗",
+    "expect": [
+      "mat-ar-glass"
+    ]
+  },
+  {
+    "q": "anti-reflective glass做展柜橱窗为什么控制膜厚",
+    "expect": [
+      "mat-ar-glass"
+    ]
+  },
+  {
+    "q": "柴油车DPF为什么出口孔道堵死让气流穿壁",
+    "expect": [
+      "mat-dpf"
+    ]
+  },
+  {
+    "q": "柴油颗粒捕集器堵了靠什么再生烧掉碳烟",
+    "expect": [
+      "mat-dpf"
+    ]
+  },
+  {
+    "q": "wall-flow filter选材料时为什么要兼顾导热和热膨胀",
+    "expect": [
+      "mat-dpf"
+    ]
+  },
+  {
+    "q": "做瓷器的瓷土为什么有滑而不散的可塑性",
+    "expect": [
+      "mat-kaolin"
+    ]
+  },
+  {
+    "q": "造纸涂布用的kaolin clay看重白度和粒度吗",
+    "expect": [
+      "mat-kaolin"
+    ]
+  },
+  {
+    "q": "高岭石遇水不膨胀为什么还能提供可塑性",
+    "expect": [
+      "mat-kaolin"
+    ]
+  },
+  {
+    "q": "海绵城市人行道为什么要铺透水砖",
+    "expect": [
+      "mat-ceramic-pervious-brick"
+    ]
+  },
+  {
+    "q": "permeable brick烧结出的连通孔隙怎么让雨水下渗",
+    "expect": [
+      "mat-ceramic-pervious-brick"
+    ]
+  },
+  {
+    "q": "透水砖表面为什么不像水泥砖那样泛碱长青苔",
+    "expect": [
+      "mat-ceramic-pervious-brick"
+    ]
+  },
+  {
+    "q": "宜兴紫砂壶泡茶为什么不馊还透气",
+    "expect": [
+      "mat-zisha"
+    ]
+  },
+  {
+    "q": "紫砂泥的双气孔结构为什么能透气不漏水",
+    "expect": [
+      "mat-zisha"
+    ]
+  },
+  {
+    "q": "紫砂陶不施釉靠什么形成温润包浆",
+    "expect": [
+      "mat-zisha"
+    ]
+  },
+  {
+    "q": "水龙头阀芯为什么靠陶瓷镜面贴合就能止水",
+    "expect": [
+      "mat-ceramic-cartridge"
+    ]
+  },
+  {
+    "q": "ceramic disc cartridge怕冻怕水锤是什么原因",
+    "expect": [
+      "mat-ceramic-cartridge"
+    ]
+  },
+  {
+    "q": "水龙头阀芯开关几十万次不滴漏靠什么耐磨",
+    "expect": [
+      "mat-ceramic-cartridge"
+    ]
+  },
+  {
+    "q": "强酸料液过滤为什么选陶瓷膜",
+    "expect": [
+      "mat-ceramic-membrane"
+    ]
+  },
+  {
+    "q": "无机膜耐高温能到三百度还能蒸汽灭菌吗",
+    "expect": [
+      "mat-ceramic-membrane"
+    ]
+  },
+  {
+    "q": "ceramic membrane的多孔支撑体为什么不做成单层",
+    "expect": [
+      "mat-ceramic-membrane"
+    ]
+  },
+  {
+    "q": "吸收塔酸洗为什么还在用拉西环",
+    "expect": [
+      "mat-ceramic-random-packing"
+    ]
+  },
+  {
+    "q": "鲍尔环开窗后气液接触面积比老式填料大多少",
+    "expect": [
+      "mat-ceramic-random-packing"
+    ]
+  },
+  {
+    "q": "陶瓷填料在高温气体洗涤塔里为什么不怕酸碱",
+    "expect": [
+      "mat-ceramic-random-packing"
+    ]
+  },
+  {
+    "q": "RTO蓄热室为什么堆满蓄热球来回吸热放热",
+    "expect": [
+      "mat-heat-storage-ball"
+    ]
+  },
+  {
+    "q": "RTO 陶瓷球为什么要选高铝莫来石耐冷热交变",
+    "expect": [
+      "mat-heat-storage-ball"
+    ]
+  },
+  {
+    "q": "蓄热体除了圆球还能做成短环或鞍形吗",
+    "expect": [
+      "mat-heat-storage-ball"
+    ]
+  },
+  {
+    "q": "IGBT功率模块为什么改用AMB 基板散热",
+    "expect": [
+      "mat-amb-substrate"
+    ]
+  },
+  {
+    "q": "活性金属钎焊基板靠钛和陶瓷表面反应结合吗",
+    "expect": [
+      "mat-amb-substrate"
+    ]
+  },
+  {
+    "q": "Si3N4 覆铜基板为什么不用先氧化陶瓷表面",
+    "expect": [
+      "mat-amb-substrate"
+    ]
+  },
+  {
+    "q": "AI芯片大封装为什么看中TGV 基板的低翘曲",
+    "expect": [
+      "mat-tgv-substrate"
+    ]
+  },
+  {
+    "q": "玻璃芯基板用激光成孔再填铜是怎么互连的",
+    "expect": [
+      "mat-tgv-substrate"
+    ]
+  },
+  {
+    "q": "玻璃载板替代有机芯板后高频损耗能降多少",
+    "expect": [
+      "mat-tgv-substrate"
+    ]
+  },
+  {
+    "q": "玻璃通孔基板的热膨胀为什么能和硅匹配",
+    "expect": [
+      "mat-tgv-substrate"
+    ]
+  },
+  {
+    "q": "自行车架为什么用碳纤维复材还要按铺层方向设计",
+    "expect": [
+      "mat-cfrp"
+    ]
+  },
+  {
+    "q": "碳纤增强件换方向测性能为什么数据差很多",
+    "expect": [
+      "mat-cfrp"
+    ]
+  },
+  {
+    "q": "CFRP做无人机机臂为什么比铝材轻还刚",
+    "expect": [
+      "mat-cfrp"
+    ]
+  },
+  {
+    "q": "纺织机械的碳纤维辊为什么转速可以拉得更高",
+    "expect": [
+      "mat-cfrp-roller"
+    ]
+  },
+  {
+    "q": "薄膜产线的CFRP 辊比铝合金辊轻多少",
+    "expect": [
+      "mat-cfrp-roller"
+    ]
+  },
+  {
+    "q": "锂电池涂布线为什么用碳纤维导辊防静电",
+    "expect": [
+      "mat-cfrp-roller"
+    ]
+  },
+  {
+    "q": "船艇外壳为什么要铺玻璃钢还要加表面毡",
+    "expect": [
+      "mat-gfrp"
+    ]
+  },
+  {
+    "q": "冷却塔的玻纤复材为什么比钢制风扇更耐酸碱",
+    "expect": [
+      "mat-gfrp"
+    ]
+  },
+  {
+    "q": "GFRP做化工储罐怎么防止树脂层被有机溶剂溶胀",
+    "expect": [
+      "mat-gfrp"
+    ]
+  },
+  {
+    "q": "高频导弹的天线罩为什么既要透波又不能太厚",
+    "expect": [
+      "mat-radome-composite"
+    ]
+  },
+  {
+    "q": "机载雷达罩复材为什么雨天电性能会下降",
+    "expect": [
+      "mat-radome-composite"
+    ]
+  },
+  {
+    "q": "透波结构件为什么要在蜂窝夹芯中间加一层泡沫",
+    "expect": [
+      "mat-radome-composite"
+    ]
+  },
+  {
+    "q": "防刺服为什么用芳纶而不是普通涤纶",
+    "expect": [
+      "mat-aramid"
+    ]
+  },
+  {
+    "q": "轮胎帘子线里aramid为什么比钢丝帘线轻还抗疲劳",
+    "expect": [
+      "mat-aramid"
+    ]
+  },
+  {
+    "q": "芳香族聚酰胺纤维的耐热性来自分子链哪里",
+    "expect": [
+      "mat-aramid"
+    ]
+  },
+  {
+    "q": "混凝土里掺玄武岩纤维为什么能抗裂",
+    "expect": [
+      "mat-basalt-fiber"
+    ]
+  },
+  {
+    "q": "BF筋做防锈替代钢筋有什么短板",
+    "expect": [
+      "mat-basalt-fiber"
+    ]
+  },
+  {
+    "q": "岩石纤维拉丝前为什么要把矿石熔到一千五百度",
+    "expect": [
+      "mat-basalt-fiber"
+    ]
+  },
+  {
+    "q": "航空发动机涡轮外环为什么研究陶瓷基复材",
+    "expect": [
+      "mat-cmc"
+    ]
+  },
+  {
+    "q": "SiC/SiC比高温合金轻还耐高温是真的吗",
+    "expect": [
+      "mat-cmc"
+    ]
+  },
+  {
+    "q": "CMC用于高温构件时为什么必须先做界面层",
+    "expect": [
+      "mat-cmc"
+    ]
+  },
+  {
+    "q": "飞机地板用的蜂窝板为什么抗压还特别轻",
+    "expect": [
+      "mat-honeycomb"
+    ]
+  },
+  {
+    "q": "芳纶纸蜂窝板的芯格孔为什么做成六边形",
+    "expect": [
+      "mat-honeycomb"
+    ]
+  },
+  {
+    "q": "Honeycomb sandwich structure芯材受潮为何强度掉得快",
+    "expect": [
+      "mat-honeycomb"
+    ]
+  },
+  {
+    "q": "水上滑板为什么用泡沫三明治结构做轻量内芯",
+    "expect": [
+      "mat-foam-sandwich"
+    ]
+  },
+  {
+    "q": "泡沫芯复合板的夹层为什么会吸水增重怎么封闭",
+    "expect": [
+      "mat-foam-sandwich"
+    ]
+  },
+  {
+    "q": "风电叶片芯材选轻木还是硬质泡沫怎么比强度",
+    "expect": [
+      "mat-foam-sandwich"
+    ]
+  },
+  {
+    "q": "刹车盘用金属基复材为什么散热比铸铁快",
+    "expect": [
+      "mat-mmc"
+    ]
+  },
+  {
+    "q": "铝基复合材料做电子封装外壳为什么能减重又均温",
+    "expect": [
+      "mat-mmc"
+    ]
+  },
+  {
+    "q": "MMC的界面反应为什么会让增强颗粒周围变脆",
+    "expect": [
+      "mat-mmc"
+    ]
+  },
+  {
+    "q": "单晶炉热场里为什么用碳碳复材做保温筒",
+    "expect": [
+      "mat-cfc"
+    ]
+  },
+  {
+    "q": "C/C刹车盘为什么高温摩擦系数反而稳",
+    "expect": [
+      "mat-cfc"
+    ]
+  },
+  {
+    "q": "碳/碳坩埚涂层为什么怕高温下氧化",
+    "expect": [
+      "mat-cfc"
+    ]
+  },
+  {
+    "q": "公园栈道为什么用木塑地板也不怕雨淋",
+    "expect": [
+      "mat-wpc"
+    ]
+  },
+  {
+    "q": "塑木露台在暴晒后为什么会比实木软",
+    "expect": [
+      "mat-wpc"
+    ]
+  },
+  {
+    "q": "WPC做户外护栏为什么加碳酸钙后还是容易蠕变",
+    "expect": [
+      "mat-wpc"
+    ]
+  },
+  {
+    "q": "碳纤维预浸料为什么要冷藏保存还关注贮存期",
+    "expect": [
+      "mat-prepreg"
+    ]
+  },
+  {
+    "q": "手工铺贴的预浸布为什么摸起来发黏还怕手汗",
+    "expect": [
+      "mat-prepreg"
+    ]
+  },
+  {
+    "q": "碳纤维预浸料用在热压罐工艺时真空袋为什么不能漏气",
+    "expect": [
+      "mat-prepreg"
+    ]
+  },
+  {
+    "q": "叶片大梁铺层为什么用多轴向布减少富树脂",
+    "expect": [
+      "mat-multiaxial-fabric"
+    ]
+  },
+  {
+    "q": "缝编织物比普通机织布为什么更抗层间开裂",
+    "expect": [
+      "mat-multiaxial-fabric"
+    ]
+  },
+  {
+    "q": "多轴向缝编毡的四层面内为什么能按受力方向铺",
+    "expect": [
+      "mat-multiaxial-fabric"
+    ]
+  },
+  {
+    "q": "卫浴外壳为什么用片状模塑料一次压出复杂曲面",
+    "expect": [
+      "mat-smc"
+    ]
+  },
+  {
+    "q": "SMC 片材增稠后为什么不能久放还会变硬",
+    "expect": [
+      "mat-smc"
+    ]
+  },
+  {
+    "q": "SMC模压为什么会产生缩痕和流痕怎么调工艺",
+    "expect": [
+      "mat-smc"
+    ]
+  },
+  {
+    "q": "断路器绝缘外壳为什么常用团状模塑料",
+    "expect": [
+      "mat-bmc"
+    ]
+  },
+  {
+    "q": "DMC用在固封极柱里为什么绝缘和爬电性能好",
+    "expect": [
+      "mat-bmc"
+    ]
+  },
+  {
+    "q": "BMC做电机端盖为什么适合低压力模压成型",
+    "expect": [
+      "mat-bmc"
+    ]
+  },
+  {
+    "q": "连续纤维热塑复材为什么能在模具里快速成型",
+    "expect": [
+      "mat-cfrtp"
+    ]
+  },
+  {
+    "q": "热塑碳纤板冲压件为什么比热固板材更怕长期高温",
+    "expect": [
+      "mat-cfrtp"
+    ]
+  },
+  {
+    "q": "CFRTP加工时为什么不需要后固化还怕纤维浸渍不良",
+    "expect": [
+      "mat-cfrtp"
+    ]
+  },
+  {
+    "q": "汽车门板为什么用亚麻复材做轻量化内衬",
+    "expect": [
+      "mat-flax-composite"
+    ]
+  },
+  {
+    "q": "天然纤维复合材料吸湿后为什么强度会下降怎么防护",
+    "expect": [
+      "mat-flax-composite"
+    ]
+  },
+  {
+    "q": "亚麻纤维做织物为什么比化纤更怕潮",
+    "expect": [
+      "mat-flax-composite"
+    ]
+  },
+  {
+    "q": "超跑刹车盘为什么用碳陶还怕冷车制动异响",
+    "expect": [
+      "mat-csic"
+    ]
+  },
+  {
+    "q": "碳纤维增强碳化硅的界面层为什么决定脆不断裂",
+    "expect": [
+      "mat-csic"
+    ]
+  },
+  {
+    "q": "C/SiC航空刹车为什么抗氧化涂层必须耐高温",
+    "expect": [
+      "mat-csic"
+    ]
+  },
+  {
+    "q": "火箭喷管为什么用3D 编织复材做整体预制体",
+    "expect": [
+      "mat-braided-composite"
+    ]
+  },
+  {
+    "q": "整体编织结构为什么节点处不容易分叉开裂",
+    "expect": [
+      "mat-braided-composite"
+    ]
+  },
+  {
+    "q": "三维编织的厚壁件为什么能用近净成形省加工",
+    "expect": [
+      "mat-braided-composite"
+    ]
+  },
+  {
+    "q": "储氢用车载的纤维缠绕气瓶为什么怕碰撞和火烧",
+    "expect": [
+      "mat-copv"
+    ]
+  },
+  {
+    "q": "缠绕气瓶的塑料内胆为什么比铝内胆轻还不疲劳",
+    "expect": [
+      "mat-copv"
+    ]
+  },
+  {
+    "q": "COPV在快充放氢时为什么瓶体会忽冷忽热",
+    "expect": [
+      "mat-copv"
+    ]
+  },
+  {
+    "q": "海上风机叶片越做越长为什么还要加碳纤维主梁",
+    "expect": [
+      "mat-wind-blade"
+    ]
+  },
+  {
+    "q": "风轮叶片模具的腹板位置为什么决定抗弯刚度",
+    "expect": [
+      "mat-wind-blade"
+    ]
+  },
+  {
+    "q": "风力发电机叶片的雷击接闪器为什么布在叶尖",
+    "expect": [
+      "mat-wind-blade"
+    ]
+  },
+  {
+    "q": "老旧线路扩容为什么换复合芯导线不用加铁塔",
+    "expect": [
+      "mat-accc"
+    ]
+  },
+  {
+    "q": "碳纤维导线为什么能比钢芯铝绞线载流更大",
+    "expect": [
+      "mat-accc"
+    ]
+  },
+  {
+    "q": "ACCC在高温弧垂上为什么比普通导线小很多",
+    "expect": [
+      "mat-accc"
+    ]
+  }
+]

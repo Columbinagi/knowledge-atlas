@@ -1,0 +1,1845 @@
+[
+  {
+    "term": "汽车电子知识图鉴总览",
+    "cardId": "elec-elec-overview",
+    "aliases": [
+      "汽车电子导读",
+      "图鉴导读",
+      "车电知识地图",
+      "EE 图鉴首页",
+      "EE Atlas 入口"
+    ]
+  },
+  {
+    "term": "车规级半导体",
+    "cardId": "elec-automotive-semiconductor",
+    "aliases": [
+      "车规芯片",
+      "汽车级半导体",
+      "车用半导体",
+      "车规级器件",
+      "AEC 认证器件"
+    ]
+  },
+  {
+    "term": "车规 MCU",
+    "cardId": "elec-automotive-mcu",
+    "aliases": [
+      "MCU",
+      "微控制器",
+      "单片机",
+      "车规微控制器",
+      "嵌入式控制器"
+    ]
+  },
+  {
+    "term": "车规 SoC",
+    "cardId": "elec-automotive-soc",
+    "aliases": [
+      "SoC",
+      "系统级芯片",
+      "智能座舱芯片",
+      "智驾芯片",
+      "大算力芯片",
+      "车载计算芯片"
+    ]
+  },
+  {
+    "term": "车载 AI 加速器",
+    "cardId": "elec-automotive-ai-accelerator",
+    "aliases": [
+      "NPU",
+      "神经网络加速器",
+      "AI 算力单元",
+      "推理加速器",
+      "矩阵加速器",
+      "张量单元"
+    ]
+  },
+  {
+    "term": "数字信号处理器",
+    "cardId": "elec-dsp",
+    "aliases": [
+      "DSP",
+      "DSP 芯片",
+      "数字信号处理芯片",
+      "信号处理器",
+      "Digital Signal Processor"
+    ]
+  },
+  {
+    "term": "车载 FPGA",
+    "cardId": "elec-automotive-fpga",
+    "aliases": [
+      "FPGA",
+      "可编程逻辑器件",
+      "门阵列",
+      "FPGA 芯片",
+      "现场可编程门阵列"
+    ]
+  },
+  {
+    "term": "定制芯片",
+    "cardId": "elec-custom-asic",
+    "aliases": [
+      "ASIC",
+      "专用集成电路",
+      "自研芯片",
+      "定制 SoC",
+      "专用芯片"
+    ]
+  },
+  {
+    "term": "车规模拟芯片",
+    "cardId": "elec-analog-ic",
+    "aliases": [
+      "模拟器件",
+      "模拟前端芯片",
+      "信号链芯片",
+      "线性 IC",
+      "模拟与混合信号器件"
+    ]
+  },
+  {
+    "term": "电源管理芯片",
+    "cardId": "elec-pmic",
+    "aliases": [
+      "PMIC",
+      "PMIC 芯片",
+      "电源管理 IC",
+      "多路稳压器",
+      "供电管理芯片"
+    ]
+  },
+  {
+    "term": "车规存储器",
+    "cardId": "elec-automotive-memory",
+    "aliases": [
+      "车规内存",
+      "车载存储芯片",
+      "汽车级存储器",
+      "Automotive Memory"
+    ]
+  },
+  {
+    "term": "非易失存储",
+    "cardId": "elec-eeprom-nvram",
+    "aliases": [
+      "EEPROM",
+      "EEPROM 存储器",
+      "电擦除存储器",
+      "NVRAM",
+      "铁电存储器",
+      "参数存储"
+    ]
+  },
+  {
+    "term": "芯片封装",
+    "cardId": "elec-ic-packaging",
+    "aliases": [
+      "芯片封装形式",
+      "集成电路封装",
+      "IC 封装",
+      "封测",
+      "IC Packaging"
+    ]
+  },
+  {
+    "term": "先进封装",
+    "cardId": "elec-advanced-packaging",
+    "aliases": [
+      "芯粒集成",
+      "Chiplet",
+      "2.5D",
+      "3D 封装",
+      "异构集成"
+    ]
+  },
+  {
+    "term": "制程节点",
+    "cardId": "elec-chip-process-nodes",
+    "aliases": [
+      "工艺节点",
+      "纳米制程",
+      "制程工艺",
+      "技术节点",
+      "制造工艺代际"
+    ]
+  },
+  {
+    "term": "半导体材料",
+    "cardId": "elec-semiconductor-materials",
+    "aliases": [
+      "宽禁带半导体",
+      "第三代半导体",
+      "SiC",
+      "GaN 材料",
+      "功率半导体材料",
+      "半导体材料体系"
+    ]
+  },
+  {
+    "term": "车规可靠性认证",
+    "cardId": "elec-aec-q100",
+    "aliases": [
+      "AEC-Q100",
+      "AEC-Q",
+      "AEC-Q 认证",
+      "Q100 认证",
+      "车规认证",
+      "车规器件考核"
+    ]
+  },
+  {
+    "term": "芯片失效机理",
+    "cardId": "elec-chip-failure-mechanisms",
+    "aliases": [
+      "失效物理",
+      "芯片老化机理",
+      "可靠性物理",
+      "TDDB",
+      "NBTI",
+      "电迁移"
+    ]
+  },
+  {
+    "term": "芯片级 ESD 防护",
+    "cardId": "elec-esd-protection-chip",
+    "aliases": [
+      "ESD",
+      "静电防护电路",
+      "ESD 保护结构",
+      "静电放电防护",
+      "片上防护",
+      "IO 防护电路"
+    ]
+  },
+  {
+    "term": "低功耗设计",
+    "cardId": "elec-low-power-design",
+    "aliases": [
+      "功耗管理",
+      "休眠设计",
+      "静态电流控制",
+      "低功耗电路设计",
+      "休眠唤醒设计",
+      "暗电流管理"
+    ]
+  },
+  {
+    "term": "芯片级安全机制",
+    "cardId": "elec-chip-level-safety",
+    "aliases": [
+      "硬件安全机制",
+      "锁步架构",
+      "安全岛",
+      "硬件监控单元",
+      "片上诊断机制",
+      "硬件诊断单元"
+    ]
+  },
+  {
+    "term": "芯片供应链",
+    "cardId": "elec-chip-supply-chain",
+    "aliases": [
+      "芯片供货链",
+      "半导体供应链",
+      "缺芯",
+      "缺芯潮",
+      "缺芯风险管理",
+      "器件供应管理"
+    ]
+  },
+  {
+    "term": "芯片设计流程",
+    "cardId": "elec-chip-design-flow",
+    "aliases": [
+      "集成电路设计流程",
+      "芯片开发流程",
+      "从 RTL 到流片",
+      "芯片研发周期",
+      "流片",
+      "RTL"
+    ]
+  },
+  {
+    "term": "功率电子总览",
+    "cardId": "elec-power-electronics-overview",
+    "aliases": [
+      "功率电子",
+      "电力电子",
+      "电能变换",
+      "功率变换器",
+      "开关变换技术",
+      "Power Electronics"
+    ]
+  },
+  {
+    "term": "IGBT",
+    "cardId": "elec-igbt",
+    "aliases": [
+      "绝缘栅双极晶体管",
+      "IGBT 单管",
+      "IGBT 模块",
+      "功率开关管"
+    ]
+  },
+  {
+    "term": "碳化硅 MOSFET",
+    "cardId": "elec-sic-mosfet",
+    "aliases": [
+      "SiC MOSFET",
+      "碳化硅场效应管",
+      "SiC 开关管",
+      "宽禁带 MOSFET",
+      "4H-SiC MOSFET",
+      "SiC 功率开关管"
+    ]
+  },
+  {
+    "term": "氮化镓器件",
+    "cardId": "elec-gan-device",
+    "aliases": [
+      "GaN",
+      "氮化镓晶体管",
+      "GaN HEMT",
+      "横向功率器件",
+      "增强型 GaN",
+      "常关断 GaN"
+    ]
+  },
+  {
+    "term": "功率二极管",
+    "cardId": "elec-power-diode",
+    "aliases": [
+      "整流二极管",
+      "续流二极管",
+      "快恢复二极管",
+      "功率整流器",
+      "整流管",
+      "续流管"
+    ]
+  },
+  {
+    "term": "栅极驱动器",
+    "cardId": "elec-gate-driver-ic",
+    "aliases": [
+      "栅极驱动",
+      "栅极驱动芯片",
+      "门极驱动器",
+      "隔离驱动器",
+      "驱动 IC",
+      "Gate Driver"
+    ]
+  },
+  {
+    "term": "隔离电源与隔离通信",
+    "cardId": "elec-isolated-supply",
+    "aliases": [
+      "隔离供电",
+      "隔离电源",
+      "数字隔离器",
+      "隔离变压器",
+      "磁隔离",
+      "光耦隔离"
+    ]
+  },
+  {
+    "term": "牵引逆变器",
+    "cardId": "elec-traction-inverter",
+    "aliases": [
+      "逆变器",
+      "电机控制器",
+      "电驱控制器",
+      "驱动逆变器",
+      "逆变级",
+      "功率级"
+    ]
+  },
+  {
+    "term": "矢量控制",
+    "cardId": "elec-foc-control",
+    "aliases": [
+      "FOC",
+      "磁场定向控制",
+      "FOC 算法",
+      "交流电机矢量控制",
+      "转子磁场控制",
+      "Field-Oriented Control"
+    ]
+  },
+  {
+    "term": "PWM 调制",
+    "cardId": "elec-pwm-modulation",
+    "aliases": [
+      "PWM",
+      "脉冲宽度调制",
+      "载波调制",
+      "PWM 控制",
+      "SPWM",
+      "SVPWM"
+    ]
+  },
+  {
+    "term": "DC-DC 变换器",
+    "cardId": "elec-dc-dc-converter",
+    "aliases": [
+      "DC/DC",
+      "DC-DC",
+      "DC/DC 变换器",
+      "高低压变换器",
+      "车载直流变换器",
+      "辅助电源变换器"
+    ]
+  },
+  {
+    "term": "功率因数校正",
+    "cardId": "elec-pfc-circuit",
+    "aliases": [
+      "PFC",
+      "功率因数校正器",
+      "PFC 级",
+      "有源功率因数校正",
+      "主动式 PFC",
+      "升压 PFC"
+    ]
+  },
+  {
+    "term": "LLC 谐振变换器",
+    "cardId": "elec-llc-resonant-converter",
+    "aliases": [
+      "LLC",
+      "LLC 谐振电路",
+      "LLC 拓扑",
+      "软开关变换器",
+      "谐振型 DC-DC",
+      "ZVS"
+    ]
+  },
+  {
+    "term": "车载充电机",
+    "cardId": "elec-onboard-charger",
+    "aliases": [
+      "OBC",
+      "On-Board Charger",
+      "车载 AC-DC",
+      "慢充充电机",
+      "车载充电器",
+      "交流充电模块"
+    ]
+  },
+  {
+    "term": "功率模块封装",
+    "cardId": "elec-power-module-packaging",
+    "aliases": [
+      "功率模块",
+      "SiC 模块",
+      "DBC",
+      "DBC 封装",
+      "DBC 陶瓷基板",
+      "功率封装体系"
+    ]
+  },
+  {
+    "term": "功率热设计",
+    "cardId": "elec-power-thermal-design",
+    "aliases": [
+      "结温",
+      "热阻",
+      "功率器件散热设计",
+      "结温管理",
+      "热阻设计",
+      "液冷设计"
+    ]
+  },
+  {
+    "term": "电流检测",
+    "cardId": "elec-current-sensing",
+    "aliases": [
+      "分流电阻",
+      "电流采样",
+      "电流传感器",
+      "相电流检测",
+      "电流测量"
+    ]
+  },
+  {
+    "term": "预充电路与接触器",
+    "cardId": "elec-precharge-circuit",
+    "aliases": [
+      "预充电路",
+      "预充电阻",
+      "预充继电器",
+      "预充回路",
+      "主接触器",
+      "高压上电时序电路"
+    ]
+  },
+  {
+    "term": "功率故障保护",
+    "cardId": "elec-power-fault-protection",
+    "aliases": [
+      "功率保护",
+      "过流保护",
+      "退饱和保护",
+      "退饱和检测",
+      "短路保护",
+      "短路保护链"
+    ]
+  },
+  {
+    "term": "电池采样芯片",
+    "cardId": "elec-battery-afe",
+    "aliases": [
+      "AFE",
+      "AFE 芯片",
+      "电池 AFE",
+      "电池管理前端芯片",
+      "电池监控芯片",
+      "BMS 前端"
+    ]
+  },
+  {
+    "term": "电驱集成",
+    "cardId": "elec-edrive-integration",
+    "aliases": [
+      "三合一电驱",
+      "多合一电驱总成",
+      "电驱动桥",
+      "集成化电驱",
+      "集成式电驱总成"
+    ]
+  },
+  {
+    "term": "高压安全与放电",
+    "cardId": "elec-hv-safety-discharge",
+    "aliases": [
+      "主动放电电路",
+      "泄放电阻",
+      "绝缘监测",
+      "高压安全回路",
+      "被动放电电阻",
+      "IMD"
+    ]
+  },
+  {
+    "term": "车用传感器总览",
+    "cardId": "elec-sensor-overview",
+    "aliases": [
+      "车规传感器",
+      "汽车传感器",
+      "感知器件",
+      "传感器家族",
+      "车用传感器"
+    ]
+  },
+  {
+    "term": "旋转变压器",
+    "cardId": "elec-resolver",
+    "aliases": [
+      "旋变",
+      "无刷旋转变压器",
+      "角度解算器",
+      "电磁式角度传感器",
+      "Resolver"
+    ]
+  },
+  {
+    "term": "磁编码器",
+    "cardId": "elec-magnetic-encoder",
+    "aliases": [
+      "磁性编码器",
+      "磁角度传感器",
+      "霍尔角度传感器",
+      "磁阻编码器",
+      "AMR",
+      "GMR"
+    ]
+  },
+  {
+    "term": "霍尔电流传感器",
+    "cardId": "elec-hall-current-sensor",
+    "aliases": [
+      "霍尔电流互感器",
+      "磁通门电流传感器",
+      "闭环霍尔",
+      "电流互感器",
+      "霍尔电流变送器",
+      "零磁通电流传感器"
+    ]
+  },
+  {
+    "term": "温度传感器",
+    "cardId": "elec-temperature-sensor",
+    "aliases": [
+      "NTC 热敏电阻",
+      "铂电阻",
+      "热敏电阻",
+      "热电阻 RTD",
+      "温度探头",
+      "NTC"
+    ]
+  },
+  {
+    "term": "压力传感器",
+    "cardId": "elec-pressure-sensor",
+    "aliases": [
+      "压阻式压力传感器",
+      "MEMS 压力传感器",
+      "压力变送器",
+      "油压",
+      "气压传感器"
+    ]
+  },
+  {
+    "term": "MEMS 传感器",
+    "cardId": "elec-mems-sensor",
+    "aliases": [
+      "MEMS",
+      "微机电系统",
+      "硅微机械传感器",
+      "微机械器件",
+      "微传感器"
+    ]
+  },
+  {
+    "term": "惯性传感器",
+    "cardId": "elec-inertial-sensor",
+    "aliases": [
+      "加速度计",
+      "陀螺仪",
+      "IMU",
+      "六轴",
+      "九轴传感器",
+      "运动传感器"
+    ]
+  },
+  {
+    "term": "超声波传感器",
+    "cardId": "elec-ultrasonic-sensor",
+    "aliases": [
+      "超声波雷达",
+      "倒车雷达",
+      "AK 类传感器",
+      "声呐探头",
+      "超声波探头"
+    ]
+  },
+  {
+    "term": "毫米波雷达",
+    "cardId": "elec-radar-sensor",
+    "aliases": [
+      "77G 雷达",
+      "FMCW 雷达",
+      "车用雷达",
+      "前向雷达",
+      "角雷达",
+      "mmWave Radar"
+    ]
+  },
+  {
+    "term": "车载摄像头模组",
+    "cardId": "elec-camera-module",
+    "aliases": [
+      "车载摄像头",
+      "摄像头模组",
+      "CIS",
+      "CIS 模组",
+      "视觉传感器",
+      "前视模组"
+    ]
+  },
+  {
+    "term": "激光雷达",
+    "cardId": "elec-lidar-sensor",
+    "aliases": [
+      "激光测距雷达",
+      "点云传感器",
+      "激光扫描仪",
+      "LiDAR"
+    ]
+  },
+  {
+    "term": "气体传感器",
+    "cardId": "elec-gas-sensor",
+    "aliases": [
+      "气体探测器",
+      "VOC 传感器",
+      "CO2 传感器",
+      "热失控探测传感器",
+      "气敏元件",
+      "可燃气体传感器"
+    ]
+  },
+  {
+    "term": "SENT 接口",
+    "cardId": "elec-sent-interface",
+    "aliases": [
+      "SENT",
+      "SENT 协议",
+      "SAE J2716",
+      "J2716",
+      "单边沿半字节传输",
+      "数字传感器接口"
+    ]
+  },
+  {
+    "term": "执行器总览",
+    "cardId": "elec-actuator-overview",
+    "aliases": [
+      "执行器",
+      "执行机构",
+      "作动器",
+      "致动器",
+      "驱动器件",
+      "执行元件"
+    ]
+  },
+  {
+    "term": "直流电机执行器",
+    "cardId": "elec-dc-motor-actuator",
+    "aliases": [
+      "直流电机",
+      "有刷电机",
+      "无刷电机",
+      "微特电机",
+      "车身电机",
+      "马达"
+    ]
+  },
+  {
+    "term": "电磁阀执行器",
+    "cardId": "elec-solenoid-actuator",
+    "aliases": [
+      "电磁阀",
+      "螺线管",
+      "比例阀",
+      "比例电磁铁",
+      "开关电磁阀",
+      "电磁换向阀"
+    ]
+  },
+  {
+    "term": "压电执行器",
+    "cardId": "elec-piezo-actuator",
+    "aliases": [
+      "压电陶瓷执行器",
+      "PZT 执行器",
+      "PZT 叠堆",
+      "压电叠堆",
+      "逆压电器件",
+      "PZT"
+    ]
+  },
+  {
+    "term": "智能执行器",
+    "cardId": "elec-smart-actuator",
+    "aliases": [
+      "机电一体化执行器",
+      "智能作动器",
+      "集成驱动执行器",
+      "数字执行器",
+      "集成式执行器"
+    ]
+  },
+  {
+    "term": "信号调理前端",
+    "cardId": "elec-signal-conditioning",
+    "aliases": [
+      "信号调理",
+      "信号调理电路",
+      "模拟前端 AFE",
+      "AFE",
+      "放大滤波级",
+      "传感器接口电路"
+    ]
+  },
+  {
+    "term": "车载网络总览",
+    "cardId": "elec-invehicle-network-overview",
+    "aliases": [
+      "车载网络",
+      "车载数据总线",
+      "汽车通信网络",
+      "车内总线体系",
+      "车内通信网络",
+      "整车通信网络"
+    ]
+  },
+  {
+    "term": "CAN 总线",
+    "cardId": "elec-can-bus",
+    "aliases": [
+      "控制器局域网",
+      "CAN 2.0",
+      "CAN 2.0A",
+      "CAN 2.0B",
+      "经典 CAN",
+      "ISO CAN"
+    ]
+  },
+  {
+    "term": "CAN FD",
+    "cardId": "elec-can-fd",
+    "aliases": [
+      "灵活数据速率",
+      "FD 总线",
+      "CAN with Flexible Data-rate"
+    ]
+  },
+  {
+    "term": "CAN XL",
+    "cardId": "elec-can-xl",
+    "aliases": [
+      "CAN 扩展版",
+      "第三代 CAN",
+      "XL 总线",
+      "扩展长度 CAN"
+    ]
+  },
+  {
+    "term": "LIN 总线",
+    "cardId": "elec-lin-bus",
+    "aliases": [
+      "局域互联网络",
+      "低成本总线",
+      "主从总线",
+      "LIN 2.x",
+      "单线总线",
+      "车载低速总线"
+    ]
+  },
+  {
+    "term": "FlexRay",
+    "cardId": "elec-flexray",
+    "aliases": [
+      "FlexRay 总线",
+      "时间触发总线",
+      "双通道总线",
+      "线控总线"
+    ]
+  },
+  {
+    "term": "车载以太网",
+    "cardId": "elec-automotive-ethernet",
+    "aliases": [
+      "汽车以太网",
+      "单对以太网",
+      "交换式车载网络",
+      "Automotive Ethernet"
+    ]
+  },
+  {
+    "term": "车载以太网物理层",
+    "cardId": "elec-ethernet-phy",
+    "aliases": [
+      "PHY",
+      "100BASE-T1",
+      "1000BASE-T1",
+      "单对以太网 SPE",
+      "T1 物理层",
+      "车载以太网收发器"
+    ]
+  },
+  {
+    "term": "时间敏感网络",
+    "cardId": "elec-tsn",
+    "aliases": [
+      "TSN",
+      "Time-Sensitive Networking",
+      "确定性以太网",
+      "TSN 标准族",
+      "802.1 系"
+    ]
+  },
+  {
+    "term": "诊断协议 UDS",
+    "cardId": "elec-uds-diagnostics",
+    "aliases": [
+      "UDS",
+      "ISO 14229",
+      "14229",
+      "UDS 诊断",
+      "统一诊断服务",
+      "诊断服务"
+    ]
+  },
+  {
+    "term": "诊断通信 over IP",
+    "cardId": "elec-doip",
+    "aliases": [
+      "DoIP",
+      "ISO 13400",
+      "13400",
+      "基于 IP 的诊断",
+      "以太网诊断",
+      "IP 诊断"
+    ]
+  },
+  {
+    "term": "车载通信模组",
+    "cardId": "elec-telematics-module",
+    "aliases": [
+      "T-Box",
+      "车联网终端",
+      "Telematics 单元",
+      "远程通信控制器",
+      "Telematics"
+    ]
+  },
+  {
+    "term": "蓝牙与车载 Wi-Fi",
+    "cardId": "elec-bt-wifi",
+    "aliases": [
+      "车载 Wi-Fi",
+      "车机蓝牙",
+      "蓝牙音频",
+      "车载热点",
+      "BLE",
+      "无线投屏"
+    ]
+  },
+  {
+    "term": "超宽带 UWB",
+    "cardId": "elec-uwb",
+    "aliases": [
+      "UWB",
+      "超宽带",
+      "UWB 测距",
+      "数字钥匙底座",
+      "精确定位锚点",
+      "UWB 钥匙"
+    ]
+  },
+  {
+    "term": "车载天线系统",
+    "cardId": "elec-vehicle-antenna",
+    "aliases": [
+      "车载天线",
+      "鲨鱼鳍天线",
+      "玻璃印刷天线",
+      "天线共体",
+      "多频天线",
+      "组合天线"
+    ]
+  },
+  {
+    "term": "网络管理",
+    "cardId": "elec-network-management",
+    "aliases": [
+      "NM",
+      "网络管理 NM",
+      "总线休眠唤醒",
+      "AUTOSAR NM",
+      "NM 协调机制",
+      "NM 报文"
+    ]
+  },
+  {
+    "term": "总线故障处理",
+    "cardId": "elec-busoff-handling",
+    "aliases": [
+      "Bus-Off",
+      "Bus-Off 恢复",
+      "错误计数机制",
+      "节点隔离策略",
+      "CAN 容错",
+      "错误状态机"
+    ]
+  },
+  {
+    "term": "通信安全 SecOC",
+    "cardId": "elec-secoc",
+    "aliases": [
+      "SecOC",
+      "安全车载通信",
+      "报文认证",
+      "新鲜度管理",
+      "SecOC 机制",
+      "Secure Onboard Communication"
+    ]
+  },
+  {
+    "term": "LVDS 与串行器",
+    "cardId": "elec-lvds-serdes",
+    "aliases": [
+      "LVDS",
+      "SerDes",
+      "串行器",
+      "解串器",
+      "LVDS 链路",
+      "GMSL 类链路"
+    ]
+  },
+  {
+    "term": "XCP 与标定",
+    "cardId": "elec-xcp-calibration",
+    "aliases": [
+      "XCP",
+      "标定协议",
+      "在线标定",
+      "通用测量与标定协议",
+      "A2L 数据库",
+      "XCP 协议"
+    ]
+  },
+  {
+    "term": "ECU 总览",
+    "cardId": "elec-ecu-overview",
+    "aliases": [
+      "ECU",
+      "电子控制单元",
+      "控制模块",
+      "车载计算单元"
+    ]
+  },
+  {
+    "term": "域控制器",
+    "cardId": "elec-domain-controller",
+    "aliases": [
+      "域控",
+      "域集中控制器",
+      "智能域控制器",
+      "域控制单元",
+      "Domain ECU"
+    ]
+  },
+  {
+    "term": "区域控制器",
+    "cardId": "elec-zonal-controller",
+    "aliases": [
+      "分区控制器",
+      "区域网关",
+      "区域控制单元",
+      "Zonal 控制器"
+    ]
+  },
+  {
+    "term": "AUTOSAR 经典平台",
+    "cardId": "elec-autosar-cp",
+    "aliases": [
+      "AUTOSAR CP",
+      "AUTOSAR Classic",
+      "经典 AUTOSAR",
+      "经典平台",
+      "汽车软件标准架构"
+    ]
+  },
+  {
+    "term": "AUTOSAR 自适应平台",
+    "cardId": "elec-autosar-ap",
+    "aliases": [
+      "AUTOSAR AP",
+      "AUTOSAR Adaptive",
+      "自适应平台",
+      "自适应 AUTOSAR",
+      "智能汽车软件平台"
+    ]
+  },
+  {
+    "term": "车载实时操作系统",
+    "cardId": "elec-automotive-rtos",
+    "aliases": [
+      "实时操作系统",
+      "RTOS",
+      "AUTOSAR OS",
+      "确定性调度内核",
+      "实时内核"
+    ]
+  },
+  {
+    "term": "虚拟化与混合部署",
+    "cardId": "elec-hypervisor",
+    "aliases": [
+      "虚拟化",
+      "Hypervisor",
+      "虚拟机管理器",
+      "虚拟机监视器",
+      "系统隔离层",
+      "混合关键性底座"
+    ]
+  },
+  {
+    "term": "SOME/IP 服务中间件",
+    "cardId": "elec-someip",
+    "aliases": [
+      "SOME/IP",
+      "SOMEIP",
+      "服务化中间件",
+      "面向服务的通信",
+      "SD 协议",
+      "服务发现"
+    ]
+  },
+  {
+    "term": "DDS 中间件",
+    "cardId": "elec-dds-middleware",
+    "aliases": [
+      "DDS",
+      "数据分发服务",
+      "数据中心通信",
+      "ROS2 底层",
+      "Data Distribution Service"
+    ]
+  },
+  {
+    "term": "OTA 升级",
+    "cardId": "elec-ota-update",
+    "aliases": [
+      "OTA",
+      "空中升级",
+      "远程升级",
+      "固件 OTA",
+      "整车升级编排",
+      "软件在线升级"
+    ]
+  },
+  {
+    "term": "功能安全与 ASIL",
+    "cardId": "elec-asil-functional-safety",
+    "aliases": [
+      "功能安全",
+      "ASIL",
+      "ASIL 分级",
+      "ISO 26262",
+      "安全完整性等级",
+      "Automotive Safety Integrity Level"
+    ]
+  },
+  {
+    "term": "安全机制",
+    "cardId": "elec-safety-mechanisms",
+    "aliases": [
+      "故障检测与处理",
+      "监控冗余体系",
+      "降级设计",
+      "失效检测与反应",
+      "安全状态管理",
+      "Safety Mechanisms"
+    ]
+  },
+  {
+    "term": "汽车网络安全",
+    "cardId": "elec-automotive-cybersecurity",
+    "aliases": [
+      "车联网安全",
+      "车载信息安全",
+      "Cybersecurity",
+      "CSMS",
+      "ISO/SAE 21434",
+      "Cybersecurity 工程"
+    ]
+  },
+  {
+    "term": "嵌入式编码规范",
+    "cardId": "elec-misra-coding",
+    "aliases": [
+      "MISRA C",
+      "MISRA 规范",
+      "MISRA",
+      "C 语言安全子集",
+      "静态检查规则集",
+      "安全编码准则"
+    ]
+  },
+  {
+    "term": "交叉编译工具链",
+    "cardId": "elec-cross-toolchain",
+    "aliases": [
+      "交叉编译",
+      "交叉编译器",
+      "编译链接工具",
+      "构建工具链",
+      "交叉编译套件",
+      "Cross-Compilation Toolchain"
+    ]
+  },
+  {
+    "term": "RTE 与软件组件",
+    "cardId": "elec-rte-swc",
+    "aliases": [
+      "RTE",
+      "运行时环境",
+      "软件组件",
+      "SWC",
+      "端口-运行实体模型"
+    ]
+  },
+  {
+    "term": "引导程序 Bootloader",
+    "cardId": "elec-bootloader",
+    "aliases": [
+      "引导程序",
+      "Bootloader",
+      "刷写引导",
+      "二级引导",
+      "引导加载程序"
+    ]
+  },
+  {
+    "term": "车载操作系统谱系",
+    "cardId": "elec-vehicle-os",
+    "aliases": [
+      "车载操作系统",
+      "车载 OS",
+      "Vehicle OS",
+      "座舱 OS",
+      "车控 OS",
+      "多 OS 共存"
+    ]
+  },
+  {
+    "term": "软件 V 模型",
+    "cardId": "elec-v-model",
+    "aliases": [
+      "V 模型",
+      "V-Model",
+      "双向追溯开发",
+      "需求-验证对账模型",
+      "ASPICE"
+    ]
+  },
+  {
+    "term": "汽车软件持续集成",
+    "cardId": "elec-automotive-cicd",
+    "aliases": [
+      "CI/CD",
+      "持续集成",
+      "持续集成持续交付",
+      "自动化构建流水线",
+      "汽车 DevOps",
+      "持续交付"
+    ]
+  },
+  {
+    "term": "电子电气架构总览",
+    "cardId": "elec-eea-overview",
+    "aliases": [
+      "EEA",
+      "E/E 架构",
+      "E/E Architecture",
+      "电子电气架构",
+      "整车电子电气架构",
+      "电子电气拓扑"
+    ]
+  },
+  {
+    "term": "架构演进",
+    "cardId": "elec-architecture-evolution",
+    "aliases": [
+      "E/E 架构",
+      "E/E 架构演进",
+      "架构代际",
+      "分布式到集中化",
+      "拓扑演进",
+      "架构集中化"
+    ]
+  },
+  {
+    "term": "域集中架构",
+    "cardId": "elec-domain-centralized-arch",
+    "aliases": [
+      "域集中",
+      "域集中式架构",
+      "五域架构",
+      "功能域架构",
+      "域控架构"
+    ]
+  },
+  {
+    "term": "区域控制架构",
+    "cardId": "elec-zonal-architecture",
+    "aliases": [
+      "区域架构",
+      "Zonal 架构",
+      "分区架构",
+      "区域 + 中央架构"
+    ]
+  },
+  {
+    "term": "线束",
+    "cardId": "elec-wiring-harness",
+    "aliases": [
+      "整车线束",
+      "电线束",
+      "线束总成",
+      "Harness",
+      "线束系统"
+    ]
+  },
+  {
+    "term": "连接器",
+    "cardId": "elec-connector-technology",
+    "aliases": [
+      "车载连接器",
+      "插接件",
+      "接插件",
+      "端子连接器",
+      "线对板连接器",
+      "插头插座"
+    ]
+  },
+  {
+    "term": "电源分配",
+    "cardId": "elec-power-distribution",
+    "aliases": [
+      "电源分配系统",
+      "配电盒 PDU",
+      "熔丝盒",
+      "智能配电",
+      "配电网络",
+      "PDU"
+    ]
+  },
+  {
+    "term": "搭铁与回流设计",
+    "cardId": "elec-grounding-design",
+    "aliases": [
+      "搭铁",
+      "搭铁设计",
+      "接地设计",
+      "接地系统",
+      "回流路径规划",
+      "GND 网络"
+    ]
+  },
+  {
+    "term": "功耗预算",
+    "cardId": "elec-power-budget",
+    "aliases": [
+      "电气负载管理",
+      "功率收支",
+      "电压降预算",
+      "功率预算",
+      "电气负荷计算"
+    ]
+  },
+  {
+    "term": "网络拓扑设计",
+    "cardId": "elec-network-topology-design",
+    "aliases": [
+      "网络拓扑",
+      "网络拓扑规划",
+      "拓扑设计",
+      "网段划分",
+      "总线拓扑",
+      "网段规划"
+    ]
+  },
+  {
+    "term": "网关与路由",
+    "cardId": "elec-gateway",
+    "aliases": [
+      "网关",
+      "中央网关",
+      "路由网关",
+      "协议转换器",
+      "车载网关"
+    ]
+  },
+  {
+    "term": "信号矩阵与 DBC",
+    "cardId": "elec-dbc-signal-matrix",
+    "aliases": [
+      "信号矩阵",
+      "通信矩阵",
+      "DBC",
+      "DBC 文件",
+      "信号数据库",
+      "报文目录"
+    ]
+  },
+  {
+    "term": "电子部件布置",
+    "cardId": "elec-ee-packaging",
+    "aliases": [
+      "电子布置",
+      "EE 布置",
+      "部件布置",
+      "EE Packaging"
+    ]
+  },
+  {
+    "term": "面向服务的架构",
+    "cardId": "elec-soa",
+    "aliases": [
+      "服务化架构",
+      "SOA",
+      "功能服务化",
+      "服务导向架构"
+    ]
+  },
+  {
+    "term": "失效可运行设计",
+    "cardId": "elec-fail-operational",
+    "aliases": [
+      "失效可运行",
+      "故障可运行",
+      "失效可操作",
+      "降级运行设计",
+      "Fail-Operational"
+    ]
+  },
+  {
+    "term": "冗余架构",
+    "cardId": "elec-redundancy-architecture",
+    "aliases": [
+      "冗余设计",
+      "备份架构",
+      "双通道设计",
+      "容错架构",
+      "双备份设计"
+    ]
+  },
+  {
+    "term": "软件定义汽车",
+    "cardId": "elec-sdv-architecture",
+    "aliases": [
+      "SDV",
+      "Software-Defined Vehicle",
+      "中央计算架构愿景",
+      "持续演进车辆"
+    ]
+  },
+  {
+    "term": "高速信号完整性",
+    "cardId": "elec-signal-integrity",
+    "aliases": [
+      "信号完整性",
+      "SI",
+      "高速走线设计",
+      "眼图工程",
+      "高速互连设计",
+      "Signal Integrity"
+    ]
+  },
+  {
+    "term": "电磁兼容总览",
+    "cardId": "elec-emc-overview",
+    "aliases": [
+      "电磁兼容",
+      "EMC",
+      "电磁兼容性",
+      "电磁干扰管理",
+      "EMI 与 EMS 管理"
+    ]
+  },
+  {
+    "term": "电磁发射",
+    "cardId": "elec-emi-emissions",
+    "aliases": [
+      "电磁干扰发射",
+      "传导发射",
+      "辐射发射",
+      "EMI",
+      "电磁噪声发射",
+      "EMI Emissions"
+    ]
+  },
+  {
+    "term": "电磁抗扰",
+    "cardId": "elec-immunity-ems",
+    "aliases": [
+      "电磁抗扰度",
+      "EMS",
+      "抗扰试验",
+      "抗扰度",
+      "EMS Immunity"
+    ]
+  },
+  {
+    "term": "共模与差模噪声",
+    "cardId": "elec-common-differential-mode",
+    "aliases": [
+      "共模",
+      "差模",
+      "共模噪声",
+      "差模噪声",
+      "共模噪声与差模噪声",
+      "差模干扰"
+    ]
+  },
+  {
+    "term": "滤波设计",
+    "cardId": "elec-emi-filtering",
+    "aliases": [
+      "EMI 滤波器",
+      "EMC 滤波器",
+      "电源滤波",
+      "端口滤波",
+      "输入滤波",
+      "馈通滤波"
+    ]
+  },
+  {
+    "term": "屏蔽设计",
+    "cardId": "elec-shielding-design",
+    "aliases": [
+      "电磁屏蔽",
+      "屏蔽罩",
+      "法拉第笼",
+      "屏蔽效能",
+      "屏蔽完整性",
+      "辐射抑制"
+    ]
+  },
+  {
+    "term": "PCB 布局 EMC",
+    "cardId": "elec-pcb-layout-emc",
+    "aliases": [
+      "PCB 布局",
+      "PCB 布局设计",
+      "回流管理",
+      "叠层设计",
+      "板级 EMC",
+      "PCB EMC 设计"
+    ]
+  },
+  {
+    "term": "汽车瞬态干扰",
+    "cardId": "elec-automotive-transients",
+    "aliases": [
+      "电源瞬态",
+      "抛负载",
+      "Load Dump",
+      "瞬态抗扰",
+      "电压瞬变"
+    ]
+  },
+  {
+    "term": "系统级静电抗扰",
+    "cardId": "elec-esd-immunity",
+    "aliases": [
+      "整车静电抗扰",
+      "ESD 试验",
+      "放电抗扰",
+      "系统级 ESD",
+      "静电放电抗扰",
+      "ESD Immunity"
+    ]
+  },
+  {
+    "term": "可靠性工程总览",
+    "cardId": "elec-reliability-overview",
+    "aliases": [
+      "可靠性工程",
+      "寿命数据分析",
+      "失效率管理",
+      "浴盆曲线",
+      "Reliability Engineering"
+    ]
+  },
+  {
+    "term": "可靠性试验",
+    "cardId": "elec-reliability-testing",
+    "aliases": [
+      "加速试验",
+      "环境试验",
+      "寿命试验",
+      "耐久试验",
+      "加速寿命试验",
+      "Reliability Testing"
+    ]
+  },
+  {
+    "term": "FMEA 与故障树",
+    "cardId": "elec-fmea-fta",
+    "aliases": [
+      "FMEA",
+      "FTA",
+      "失效模式与影响分析",
+      "故障树分析",
+      "失效树分析",
+      "风险分析方法"
+    ]
+  },
+  {
+    "term": "降额设计",
+    "cardId": "elec-derating-design",
+    "aliases": [
+      "降额",
+      "余量设计",
+      "应力裕量",
+      "Derating",
+      "降额准则"
+    ]
+  },
+  {
+    "term": "任务剖面",
+    "cardId": "elec-mission-profile",
+    "aliases": [
+      "Mission Profile",
+      "寿命剖面",
+      "载荷谱",
+      "使用条件清单"
+    ]
+  },
+  {
+    "term": "腐蚀防护",
+    "cardId": "elec-corrosion-protection",
+    "aliases": [
+      "三防设计",
+      "防腐设计",
+      "湿热防护",
+      "盐雾防护",
+      "防潮设计",
+      "Corrosion Protection"
+    ]
+  },
+  {
+    "term": "振动疲劳",
+    "cardId": "elec-vibration-fatigue",
+    "aliases": [
+      "焊点疲劳",
+      "机械可靠性",
+      "共振管理",
+      "抗振设计",
+      "振动耐久"
+    ]
+  },
+  {
+    "term": "现场失效分析",
+    "cardId": "elec-field-failure-analysis",
+    "aliases": [
+      "失效分析",
+      "FA",
+      "8D",
+      "现场失效",
+      "售后失效解剖"
+    ]
+  },
+  {
+    "term": "质量闭环",
+    "cardId": "elec-quality-loop",
+    "aliases": [
+      "保修数据运营",
+      "问题管理循环",
+      "IPTV",
+      "每千车故障数"
+    ]
+  },
+  {
+    "term": "电子制造总览",
+    "cardId": "elec-pcba-flow",
+    "aliases": [
+      "PCBA",
+      "PCBA 流程",
+      "电子组装",
+      "EMS",
+      "板级制造",
+      "电子制造链"
+    ]
+  },
+  {
+    "term": "PCB 制造",
+    "cardId": "elec-pcb-fabrication",
+    "aliases": [
+      "PCB 制板",
+      "印制电路板制造",
+      "印制板生产",
+      "基板生产",
+      "多层板压合",
+      "线路板制造"
+    ]
+  },
+  {
+    "term": "表面贴装",
+    "cardId": "elec-smt-assembly",
+    "aliases": [
+      "SMT",
+      "贴片工艺",
+      "贴片",
+      "表面组装技术",
+      "贴装线",
+      "Surface Mount Technology"
+    ]
+  },
+  {
+    "term": "回流焊",
+    "cardId": "elec-reflow-soldering",
+    "aliases": [
+      "再流焊",
+      "回流炉焊接",
+      "热风回流",
+      "SMT 焊接",
+      "热风回流焊",
+      "Reflow"
+    ]
+  },
+  {
+    "term": "波峰焊与选择性焊接",
+    "cardId": "elec-wave-selective-soldering",
+    "aliases": [
+      "波峰焊",
+      "波峰焊接",
+      "选择性波峰焊",
+      "选择焊",
+      "通孔焊接",
+      "THT 焊接"
+    ]
+  },
+  {
+    "term": "SPI 与 AOI",
+    "cardId": "elec-spi-aoi",
+    "aliases": [
+      "SPI",
+      "AOI",
+      "锡膏检查",
+      "锡膏测厚",
+      "自动光学检测",
+      "视觉检查"
+    ]
+  },
+  {
+    "term": "ICT 测试",
+    "cardId": "elec-ict-testing",
+    "aliases": [
+      "ICT",
+      "在线测试",
+      "针床测试",
+      "电路内测",
+      "在线电气测试"
+    ]
+  },
+  {
+    "term": "功能测试与下线检测",
+    "cardId": "elec-functional-eol-test",
+    "aliases": [
+      "EOL",
+      "EOL 测试",
+      "整机功能测试",
+      "下线测试",
+      "下线检测",
+      "出厂功能检测"
+    ]
+  },
+  {
+    "term": "硬件在环测试",
+    "cardId": "elec-hil-testing",
+    "aliases": [
+      "HIL",
+      "HIL 台架",
+      "硬件在环",
+      "硬件在环仿真",
+      "实时仿真测试",
+      "闭环台架"
+    ]
+  },
+  {
+    "term": "EMC 测试实施",
+    "cardId": "elec-emc-test-execution",
+    "aliases": [
+      "EMC 试验",
+      "EMC 测试",
+      "电波暗室",
+      "暗室测试",
+      "抗扰测试",
+      "零部件 EMC 测试"
+    ]
+  },
+  {
+    "term": "老化与应力筛选",
+    "cardId": "elec-burn-in-ess",
+    "aliases": [
+      "ESS",
+      "环境应力筛选",
+      "老化筛选",
+      "烧机",
+      "加电老化",
+      "Burn-in"
+    ]
+  },
+  {
+    "term": "三防涂覆",
+    "cardId": "elec-conformal-coating",
+    "aliases": [
+      "敷形涂覆",
+      "保护漆喷涂",
+      "三防漆",
+      "覆形涂料",
+      "Conformal Coating"
+    ]
+  },
+  {
+    "term": "压接与通孔工艺",
+    "cardId": "elec-press-fit-and-tht",
+    "aliases": [
+      "压接工艺",
+      "免焊压接",
+      "顺应针压接",
+      "鱼眼针压接",
+      "THT",
+      "通孔插装"
+    ]
+  },
+  {
+    "term": "X 射线检测",
+    "cardId": "elec-xray-inspection",
+    "aliases": [
+      "X-ray",
+      "X-ray 检测",
+      "X 光检测",
+      "AXI",
+      "X 射线无损检测",
+      "透视检测"
+    ]
+  },
+  {
+    "term": "制造静电控制",
+    "cardId": "elec-esd-manufacturing-control",
+    "aliases": [
+      "ESD",
+      "静电控制",
+      "静电防护",
+      "防静电管理",
+      "ESD 防护体系",
+      "静电防护区"
+    ]
+  },
+  {
+    "term": "追溯与制造执行",
+    "cardId": "elec-traceability-mes",
+    "aliases": [
+      "MES",
+      "MES 系统",
+      "生产追溯",
+      "批次追溯",
+      "制造数据管理",
+      "生产记录"
+    ]
+  },
+  {
+    "term": "来料质量",
+    "cardId": "elec-incoming-quality",
+    "aliases": [
+      "IQC",
+      "来料检验",
+      "进料质量控制",
+      "入厂检验",
+      "来料质量控制"
+    ]
+  },
+  {
+    "term": "良率与返修",
+    "cardId": "elec-yield-rework",
+    "aliases": [
+      "直通率",
+      "FPY",
+      "直通率管理",
+      "返修工艺",
+      "返修管理",
+      "良率分析"
+    ]
+  },
+  {
+    "term": "新产品导入",
+    "cardId": "elec-npi-ramp",
+    "aliases": [
+      "NPI",
+      "新产品导入流程",
+      "试产爬坡",
+      "量产导入",
+      "爬坡验证"
+    ]
+  }
+]
