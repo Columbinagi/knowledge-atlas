@@ -166,6 +166,57 @@ export function loadSynonyms(contentDir) {
   return groups;
 }
 
+/* T50（2027-01-02）：构建期生成按图鉴分组的别名索引（源：content/检索/同义词.json）。
+   规则：别名去首尾空白后与本卡标题完全相同的条目跳过（任务书 307 条）；其余别名按
+   「去首尾空白 + 合并空白 + 小写」归一为查询键，映射到该图鉴内的本地卡片 id（去掉图鉴前缀）。
+   索引只含轻量展示字段（name / nameEn），供「本部无结果 → 其他图鉴别名回退」渲染最小卡片；
+   缺文件（派生项目/测试夹具）时返回空索引，不影响构建。 */
+export const ALIAS_FILE = '同义词.json';
+export function loadAliasIndex(contentDir, atlases) {
+  const empty = { version: 1, skippedTitleCount: 0, atlases: {} };
+  const file = path.join(contentDir, '检索', ALIAS_FILE);
+  if (!fs.existsSync(file)) return empty;
+  let raw;
+  try { raw = JSON.parse(fs.readFileSync(file, 'utf8')); }
+  catch (e) { throw new Error(ALIAS_FILE + ' 解析失败：' + e.message); }
+  if (!Array.isArray(raw)) throw new Error(ALIAS_FILE + ' 格式必须为数组');
+  const index = { version: 1, skippedTitleCount: 0, atlases: {} };
+  const owners = {}, cards = {}, atlasIds = [];
+  for (const atlas of atlases || []) {
+    atlasIds.push(atlas.id);
+    owners[atlas.id] = {}; cards[atlas.id] = {};
+    for (const term of atlas.KB_TERMS || []) {
+      owners[atlas.id][term.id] = term;
+      cards[atlas.id][term.id] = { name: term.name || '', nameEn: term.nameEn || '' };
+    }
+    index.atlases[atlas.id] = { cards: cards[atlas.id], aliases: {} };
+  }
+  /* 图鉴 id 可能带连字符：按最长 id 前缀匹配 cardId，剩余部分才是本地卡 id。 */
+  const byLength = atlasIds.slice().sort((a, b) => b.length - a.length);
+  const normAlias = s => String(s == null ? '' : s).replace(/^\s+|\s+$/g, '').replace(/\s+/g, ' ').toLowerCase();
+  for (const row of raw) {
+    if (!row || typeof row !== 'object') continue;
+    const cardId = String(row.cardId || '');
+    let aid = '';
+    for (const id of byLength){ if (cardId.indexOf(id + '-') === 0){ aid = id; break; } }
+    if (!aid) continue;
+    const local = cardId.slice(aid.length + 1);
+    const owner = owners[aid][local];
+    if (!owner) continue;
+    const box = index.atlases[aid], title = String(owner.name || row.term || '').replace(/^\s+|\s+$/g, '');
+    for (const rawAlias of (Array.isArray(row.aliases) ? row.aliases : [])) {
+      const alias = String(rawAlias == null ? '' : rawAlias).replace(/^\s+|\s+$/g, '');
+      if (!alias) continue;
+      if (alias === title){ index.skippedTitleCount++; continue; }
+      const key = normAlias(alias);
+      if (key.length < 2) continue;
+      const list = box.aliases[key] || (box.aliases[key] = []);
+      if (list.indexOf(local) < 0) list.push(local);
+    }
+  }
+  return index;
+}
+
 export function loadAtlasLibrary(contentDir, { templatePath, changelog } = {}) {
   const registry = readAtlasRegistry(contentDir);
   const mergeRules = loadMergeRules(templatePath);
@@ -208,12 +259,15 @@ export function loadAtlasLibrary(contentDir, { templatePath, changelog } = {}) {
       CHANGELOG_EN: null
     };
   });
+  /* T50：别名索引由内容源构建期生成，随合集库（v1 全量 / v2 壳顶层）一起下发；模板只读此索引。 */
+  const aliasIndex = loadAliasIndex(contentDir, atlases);
   return {
     schemaVersion: registry.schemaVersion, collectionId: registry.collectionId,
     defaultAtlas: registry.defaultAtlas, maxAtlases: registry.maxAtlases,
     maxBytes: registry.maxBytes,
     /* T40：搜索同义词/别名表（查询侧扩展；缺文件时为空数组）。 */
     synonyms,
+    aliasIndex,
     /* 2026-11-14：合集层信息（标题 / 产物名）。多部共用一个文件时，产物名与分享卡属于合集，不属于默认图鉴。 */
     title: registry.title || '', outFile: registry.outFile || '',
     atlases
@@ -293,6 +347,7 @@ export function compactAtlasLibrary(library){
       maxAtlases: library.maxAtlases, maxBytes: library.maxBytes, title: library.title || '', outFile: library.outFile || '',
       /* T40：同义词表随合集走（线上拆包版也留在壳里，不进清单/数据块）。 */
       synonyms: library.synonyms || [],
+      aliasIndex: library.aliasIndex || { version: 1, skippedTitleCount: 0, atlases: {} },
       ...(sameLog ? { CHANGELOG: first.CHANGELOG, CHANGELOG_EN: first.CHANGELOG_EN } : {}),
       atlases
     }
