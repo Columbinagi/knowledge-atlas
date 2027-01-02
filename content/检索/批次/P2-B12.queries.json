@@ -1,0 +1,1202 @@
+[
+  {
+    "q": "悬浮地板铺室外篮球场怎么排水",
+    "expect": [
+      "mat-pp-sport-floor"
+    ]
+  },
+  {
+    "q": "拼装地板能直接铺在水泥基础上吗",
+    "expect": [
+      "mat-pp-sport-floor"
+    ]
+  },
+  {
+    "q": "PP 运动地板单块边长一般多少厘米",
+    "expect": [
+      "mat-pp-sport-floor"
+    ]
+  },
+  {
+    "q": "轻质陶粒为什么适合做卫生间回填",
+    "expect": [
+      "mat-ceramsite"
+    ]
+  },
+  {
+    "q": "页岩陶粒是怎么烧胀成多孔颗粒的",
+    "expect": [
+      "mat-ceramsite"
+    ]
+  },
+  {
+    "q": "回填陶粒和建筑渣土比优势在哪里",
+    "expect": [
+      "mat-ceramsite"
+    ]
+  },
+  {
+    "q": "压裂支撑剂在页岩气井里起什么作用",
+    "expect": [
+      "mat-proppant"
+    ]
+  },
+  {
+    "q": "压裂陶粒为什么要做得又圆又硬",
+    "expect": [
+      "mat-proppant"
+    ]
+  },
+  {
+    "q": "高铝陶瓷球耐酸蚀和抗压怎么选",
+    "expect": [
+      "mat-proppant"
+    ]
+  },
+  {
+    "q": "蒸压加气混凝土板做室内隔墙怎么样",
+    "expect": [
+      "mat-alc-panel"
+    ]
+  },
+  {
+    "q": "ALC 板安装后为什么容易开裂",
+    "expect": [
+      "mat-alc-panel"
+    ]
+  },
+  {
+    "q": "加气条板能直接吊装上楼吗",
+    "expect": [
+      "mat-alc-panel"
+    ]
+  },
+  {
+    "q": "C 型龙骨一般用在隔墙还是吊顶",
+    "expect": [
+      "mat-light-steel-keel"
+    ]
+  },
+  {
+    "q": "U 型龙骨做吊顶骨架怎么固定",
+    "expect": [
+      "mat-light-steel-keel"
+    ]
+  },
+  {
+    "q": "light steel keel 隔墙骨架镀锌层有什么用",
+    "expect": [
+      "mat-light-steel-keel"
+    ]
+  },
+  {
+    "q": "超高性能混凝土为什么能做出三厘米薄板",
+    "expect": [
+      "mat-uhpc"
+    ]
+  },
+  {
+    "q": "活性粉末混凝土为什么抗压能超过120兆帕",
+    "expect": [
+      "mat-uhpc"
+    ]
+  },
+  {
+    "q": "RPC 用在桥梁湿接缝有什么优势",
+    "expect": [
+      "mat-uhpc"
+    ]
+  },
+  {
+    "q": "UHPC 幕墙挂板为什么可以做得更薄",
+    "expect": [
+      "mat-uhpc"
+    ]
+  },
+  {
+    "q": "混凝土砌块孔洞率一般在什么范围",
+    "expect": [
+      "mat-hollow-block"
+    ]
+  },
+  {
+    "q": "CMU 砌体怎么插筋灌芯做承重墙",
+    "expect": [
+      "mat-hollow-block"
+    ]
+  },
+  {
+    "q": "空心砌块承重墙的配筋灌芯怎么做",
+    "expect": [
+      "mat-hollow-block"
+    ]
+  },
+  {
+    "q": "浸渍纸层压木质地板真的有四层结构吗",
+    "expect": [
+      "mat-laminate-flooring"
+    ]
+  },
+  {
+    "q": "强化木地板表层耐磨纸起什么作用",
+    "expect": [
+      "mat-laminate-flooring"
+    ]
+  },
+  {
+    "q": "laminate flooring 的 AC4 等级是什么意思",
+    "expect": [
+      "mat-laminate-flooring"
+    ]
+  },
+  {
+    "q": "矿棉吸音板吊顶为什么能降低混响",
+    "expect": [
+      "mat-mineral-fiber-board"
+    ]
+  },
+  {
+    "q": "吊顶矿棉板 600×600 怎么换一块",
+    "expect": [
+      "mat-mineral-fiber-board"
+    ]
+  },
+  {
+    "q": "mineral wool ceiling 适合潮湿的卫生间吗",
+    "expect": [
+      "mat-mineral-fiber-board"
+    ]
+  },
+  {
+    "q": "集成吊顶装在厨房卫生间为什么不怕潮",
+    "expect": [
+      "mat-aluminum-ceiling"
+    ]
+  },
+  {
+    "q": "铝天花面板厚度一般选零点几毫米",
+    "expect": [
+      "mat-aluminum-ceiling"
+    ]
+  },
+  {
+    "q": "aluminum ceiling panel 为什么适合厨卫",
+    "expect": [
+      "mat-aluminum-ceiling"
+    ]
+  },
+  {
+    "q": "硅藻土墙面为什么能调节室内湿度",
+    "expect": [
+      "mat-diatom-mud"
+    ]
+  },
+  {
+    "q": "墙面硅藻泥耐擦洗吗容易脏吗",
+    "expect": [
+      "mat-diatom-mud"
+    ]
+  },
+  {
+    "q": "diatom mud 墙面施工完能擦洗吗",
+    "expect": [
+      "mat-diatom-mud"
+    ]
+  },
+  {
+    "q": "人造石块贴电视背景墙会掉吗",
+    "expect": [
+      "mat-culture-stone"
+    ]
+  },
+  {
+    "q": "文化石贴在外墙会不会褪色",
+    "expect": [
+      "mat-culture-stone"
+    ]
+  },
+  {
+    "q": "仿石装饰块厚度一般是多少毫米",
+    "expect": [
+      "mat-culture-stone"
+    ]
+  },
+  {
+    "q": "软瓷贴旧外墙翻新需要铲墙吗",
+    "expect": [
+      "mat-mcm"
+    ]
+  },
+  {
+    "q": "MCM 柔性面材为什么能贴在曲面上",
+    "expect": [
+      "mat-mcm"
+    ]
+  },
+  {
+    "q": "改性无机粉复合饰面片防火等级怎么样",
+    "expect": [
+      "mat-mcm"
+    ]
+  },
+  {
+    "q": "发泡混凝土屋面找坡怎么做",
+    "expect": [
+      "mat-foam-concrete"
+    ]
+  },
+  {
+    "q": "泡沫砼回填基坑为什么比碎石轻",
+    "expect": [
+      "mat-foam-concrete"
+    ]
+  },
+  {
+    "q": "foam concrete 密度一般是多少",
+    "expect": [
+      "mat-foam-concrete"
+    ]
+  },
+  {
+    "q": "断桥铝合金门窗的隔热条起什么作用",
+    "expect": [
+      "mat-thermal-break-alu"
+    ]
+  },
+  {
+    "q": "隔热铝型材的腔体越多越保温吗",
+    "expect": [
+      "mat-thermal-break-alu"
+    ]
+  },
+  {
+    "q": "断桥铝的隔热条宽度对节能影响多大",
+    "expect": [
+      "mat-thermal-break-alu"
+    ]
+  },
+  {
+    "q": "玻纤瓦铺坡屋面能用多少年",
+    "expect": [
+      "mat-asphalt-shingle"
+    ]
+  },
+  {
+    "q": "油毡瓦在木结构屋顶怎么固定",
+    "expect": [
+      "mat-asphalt-shingle"
+    ]
+  },
+  {
+    "q": "asphalt shingle 适合轻钢屋顶吗",
+    "expect": [
+      "mat-asphalt-shingle"
+    ]
+  },
+  {
+    "q": "彩涂钢板压成波形后为什么能跨几米",
+    "expect": [
+      "mat-color-steel-tile"
+    ]
+  },
+  {
+    "q": "压型钢板屋面搭接处怎么防漏水",
+    "expect": [
+      "mat-color-steel-tile"
+    ]
+  },
+  {
+    "q": "color steel tile 厂房顶要另做保温吗",
+    "expect": [
+      "mat-color-steel-tile"
+    ]
+  },
+  {
+    "q": "陶板幕墙为什么采用开放式挂装",
+    "expect": [
+      "mat-terra-cotta-panel"
+    ]
+  },
+  {
+    "q": "陶土板幕墙的背栓怎么固定",
+    "expect": [
+      "mat-terra-cotta-panel"
+    ]
+  },
+  {
+    "q": "terracotta panel 能做历史街区立面吗",
+    "expect": [
+      "mat-terra-cotta-panel"
+    ]
+  },
+  {
+    "q": "自粘卷材地下室施工为什么不用动火",
+    "expect": [
+      "mat-self-adhered-membrane"
+    ]
+  },
+  {
+    "q": "预铺反粘工艺底板防水怎么做",
+    "expect": [
+      "mat-self-adhered-membrane"
+    ]
+  },
+  {
+    "q": "self-adhered membrane 在潮湿基层能贴吗",
+    "expect": [
+      "mat-self-adhered-membrane"
+    ]
+  },
+  {
+    "q": "911 防水涂料刷在卫生间要刷几遍",
+    "expect": [
+      "mat-pu-waterproof"
+    ]
+  },
+  {
+    "q": "单组分聚氨酯开桶后靠什么固化",
+    "expect": [
+      "mat-pu-waterproof"
+    ]
+  },
+  {
+    "q": "PU 防水涂料双组分怎么配比",
+    "expect": [
+      "mat-pu-waterproof"
+    ]
+  },
+  {
+    "q": "PCE 掺量一般占胶凝材料多少",
+    "expect": [
+      "mat-pce-superplasticizer"
+    ]
+  },
+  {
+    "q": "聚羧酸系减水剂为什么能减少拌合水",
+    "expect": [
+      "mat-pce-superplasticizer"
+    ]
+  },
+  {
+    "q": "高性能减水剂保坍性不好怎么调整",
+    "expect": [
+      "mat-pce-superplasticizer"
+    ]
+  },
+  {
+    "q": "水泥自流平做完多久能铺木地板",
+    "expect": [
+      "mat-self-leveling"
+    ]
+  },
+  {
+    "q": "self-leveling compound 加水多了会怎样",
+    "expect": [
+      "mat-self-leveling"
+    ]
+  },
+  {
+    "q": "自流平为什么不能做坡面找平",
+    "expect": [
+      "mat-self-leveling"
+    ]
+  },
+  {
+    "q": "耐水腻子泡水不散的原因是什么",
+    "expect": [
+      "mat-wall-putty"
+    ]
+  },
+  {
+    "q": "腻子刮几遍才能达到细腻表面",
+    "expect": [
+      "mat-wall-putty"
+    ]
+  },
+  {
+    "q": "wall putty 外墙腻子要选什么类型",
+    "expect": [
+      "mat-wall-putty"
+    ]
+  },
+  {
+    "q": "环氧地坪漆做完为什么怕晒太阳",
+    "expect": [
+      "mat-epoxy-flooring"
+    ]
+  },
+  {
+    "q": "工业地坪面层做到多厚才耐磨承重",
+    "expect": [
+      "mat-epoxy-flooring"
+    ]
+  },
+  {
+    "q": "epoxy flooring 能在潮湿地面施工吗",
+    "expect": [
+      "mat-epoxy-flooring"
+    ]
+  },
+  {
+    "q": "重防腐体系的干膜厚度怎么验收",
+    "expect": [
+      "mat-heavy-duty-coating"
+    ]
+  },
+  {
+    "q": "钢结构防腐涂装底中面三道各管什么",
+    "expect": [
+      "mat-heavy-duty-coating"
+    ]
+  },
+  {
+    "q": "富锌底漆对钢材阴极保护有用吗",
+    "expect": [
+      "mat-heavy-duty-coating"
+    ]
+  },
+  {
+    "q": "防腐木材做露台前含水率高怎么办",
+    "expect": [
+      "mat-preserved-wood"
+    ]
+  },
+  {
+    "q": "ACQ 防腐木切口需要补药水吗",
+    "expect": [
+      "mat-preserved-wood"
+    ]
+  },
+  {
+    "q": "preserved wood 只防虫还是也防变形",
+    "expect": [
+      "mat-preserved-wood"
+    ]
+  },
+  {
+    "q": "生态板做衣柜柜体会不会释放甲醛",
+    "expect": [
+      "mat-melamine-faced-board"
+    ]
+  },
+  {
+    "q": "免漆板表面耐磨和封边哪个更重要",
+    "expect": [
+      "mat-melamine-faced-board"
+    ]
+  },
+  {
+    "q": "三聚氰胺板柜体怎么挑环保等级",
+    "expect": [
+      "mat-melamine-faced-board"
+    ]
+  },
+  {
+    "q": "幕墙铝单板为什么能做成弧形",
+    "expect": [
+      "mat-aluminum-panel"
+    ]
+  },
+  {
+    "q": "氟碳铝板在室外二十年会褪色吗",
+    "expect": [
+      "mat-aluminum-panel"
+    ]
+  },
+  {
+    "q": "aluminum cladding 安装用什么挂件",
+    "expect": [
+      "mat-aluminum-panel"
+    ]
+  },
+  {
+    "q": "仿石涂料喷完多久要上罩面",
+    "expect": [
+      "mat-stone-paint"
+    ]
+  },
+  {
+    "q": "stone paint 的彩砂级配怎么看",
+    "expect": [
+      "mat-stone-paint"
+    ]
+  },
+  {
+    "q": "硅丙乳液为什么比普通乳液耐候",
+    "expect": [
+      "mat-stone-paint"
+    ]
+  },
+  {
+    "q": "内墙涂料刷完有气味多久能散",
+    "expect": [
+      "mat-latex-paint"
+    ]
+  },
+  {
+    "q": "latex paint 的耐擦洗次数怎么看",
+    "expect": [
+      "mat-latex-paint"
+    ]
+  },
+  {
+    "q": "丙烯酸乳液涂料干燥成膜的机理是什么",
+    "expect": [
+      "mat-latex-paint"
+    ]
+  },
+  {
+    "q": "矿物涂料为什么能跟水泥墙长在一起",
+    "expect": [
+      "mat-mineral-paint"
+    ]
+  },
+  {
+    "q": "无机涂料刷外墙为什么不容易褪色",
+    "expect": [
+      "mat-mineral-paint"
+    ]
+  },
+  {
+    "q": "硅酸盐涂料适合碱性基层吗",
+    "expect": [
+      "mat-mineral-paint"
+    ]
+  },
+  {
+    "q": "膨胀型防火涂料遇火能膨胀多少倍",
+    "expect": [
+      "mat-intumescent-paint"
+    ]
+  },
+  {
+    "q": "钢结构防火漆涂太厚会更耐火吗",
+    "expect": [
+      "mat-intumescent-paint"
+    ]
+  },
+  {
+    "q": "intumescent paint 膜厚怎么按检测报告控",
+    "expect": [
+      "mat-intumescent-paint"
+    ]
+  },
+  {
+    "q": "防火泥封电缆穿墙孔洞能撑多久",
+    "expect": [
+      "mat-firestop"
+    ]
+  },
+  {
+    "q": "阻火圈装在塑料排水管上有什么用",
+    "expect": [
+      "mat-firestop"
+    ]
+  },
+  {
+    "q": "防火密封胶打在桥架穿孔处会膨胀吗",
+    "expect": [
+      "mat-firestop"
+    ]
+  },
+  {
+    "q": "飞灰掺进混凝土为什么能减少用水",
+    "expect": [
+      "mat-fly-ash"
+    ]
+  },
+  {
+    "q": "fly ash 的烧失量高会影响混凝土吗",
+    "expect": [
+      "mat-fly-ash"
+    ]
+  },
+  {
+    "q": "飞灰在混凝土里为什么能起滚珠润滑作用",
+    "expect": [
+      "mat-fly-ash"
+    ]
+  },
+  {
+    "q": "无收缩灌浆料为什么能顶紧设备底座",
+    "expect": [
+      "mat-grouting-material"
+    ]
+  },
+  {
+    "q": "CGM 灌浆料现场加水比例怎么控制",
+    "expect": [
+      "mat-grouting-material"
+    ]
+  },
+  {
+    "q": "cementitious grout 套筒灌浆怎么检验流动度",
+    "expect": [
+      "mat-grouting-material"
+    ]
+  },
+  {
+    "q": "直埋保温管三层结构分别是什么",
+    "expect": [
+      "mat-preinsulated-pipe"
+    ]
+  },
+  {
+    "q": "管中管接头补口怎么做才不漏水",
+    "expect": [
+      "mat-preinsulated-pipe"
+    ]
+  },
+  {
+    "q": "预制保温管直埋比管沟敷设省多少",
+    "expect": [
+      "mat-preinsulated-pipe"
+    ]
+  },
+  {
+    "q": "镍钛记忆合金为什么有超弹性",
+    "expect": [
+      "mat-niti-sma"
+    ]
+  },
+  {
+    "q": "Nitinol 血管支架靠什么持续施力",
+    "expect": [
+      "mat-niti-sma"
+    ]
+  },
+  {
+    "q": "NiTi 丝在多少温度下恢复原形",
+    "expect": [
+      "mat-niti-sma"
+    ]
+  },
+  {
+    "q": "非晶合金为什么没有晶界和位错",
+    "expect": [
+      "mat-amorphous-alloy"
+    ]
+  },
+  {
+    "q": "块体金属玻璃能做手机铰链吗",
+    "expect": [
+      "mat-amorphous-alloy"
+    ]
+  },
+  {
+    "q": "metallic glass 做变压器铁芯省电吗",
+    "expect": [
+      "mat-amorphous-alloy"
+    ]
+  },
+  {
+    "q": "纳米孔保温材料为什么保温层能薄一半",
+    "expect": [
+      "mat-aerogel"
+    ]
+  },
+  {
+    "q": "silica aerogel 毡能包异形管道吗",
+    "expect": [
+      "mat-aerogel"
+    ]
+  },
+  {
+    "q": "Aerogel 保温毡被扎破会失效吗",
+    "expect": [
+      "mat-aerogel"
+    ]
+  },
+  {
+    "q": "磁性流体为什么放几年也不分层",
+    "expect": [
+      "mat-ferrofluid"
+    ]
+  },
+  {
+    "q": "ferrofluid 用在扬声器里能散热吗",
+    "expect": [
+      "mat-ferrofluid"
+    ]
+  },
+  {
+    "q": "磁液密封为什么不会像磁粉一样沉降",
+    "expect": [
+      "mat-ferrofluid"
+    ]
+  },
+  {
+    "q": "相变蓄热材料为什么能恒温放热",
+    "expect": [
+      "mat-pcm"
+    ]
+  },
+  {
+    "q": "PCM 材料在电芯之间怎么起热缓冲作用",
+    "expect": [
+      "mat-pcm"
+    ]
+  },
+  {
+    "q": "石蜡类相变材料会腐蚀封装吗",
+    "expect": [
+      "mat-pcm"
+    ]
+  },
+  {
+    "q": "温差电材料为什么能通电制冷",
+    "expect": [
+      "mat-thermoelectric"
+    ]
+  },
+  {
+    "q": "Bi2Te3 系材料适合做激光器温控吗",
+    "expect": [
+      "mat-thermoelectric"
+    ]
+  },
+  {
+    "q": "制冷片材料的转换效率为什么只有个位数",
+    "expect": [
+      "mat-thermoelectric"
+    ]
+  },
+  {
+    "q": "超导体在临界温度以下电阻真的为零吗",
+    "expect": [
+      "mat-superconductor"
+    ]
+  },
+  {
+    "q": "低温超导 NbTi 为什么要用液氦冷却",
+    "expect": [
+      "mat-superconductor"
+    ]
+  },
+  {
+    "q": "REBCO 超导带材为什么能用液氮冷却",
+    "expect": [
+      "mat-superconductor"
+    ]
+  },
+  {
+    "q": "单层石墨的电子迁移率为什么这么高",
+    "expect": [
+      "mat-graphene"
+    ]
+  },
+  {
+    "q": "graphene 粉体和薄膜性能差多少",
+    "expect": [
+      "mat-graphene"
+    ]
+  },
+  {
+    "q": "氧化石墨烯为什么容易分散但导电差",
+    "expect": [
+      "mat-graphene"
+    ]
+  },
+  {
+    "q": "碳管加到硅负极里为什么能导电",
+    "expect": [
+      "mat-cnt"
+    ]
+  },
+  {
+    "q": "CNT 导电浆料为什么加一点就够",
+    "expect": [
+      "mat-cnt"
+    ]
+  },
+  {
+    "q": "单壁碳纳米管的量产难点在哪",
+    "expect": [
+      "mat-cnt"
+    ]
+  },
+  {
+    "q": "镓铟锡合金为什么常温下是液体",
+    "expect": [
+      "mat-liquid-metal"
+    ]
+  },
+  {
+    "q": "Galinstan 导热膏会腐蚀铝散热器吗",
+    "expect": [
+      "mat-liquid-metal"
+    ]
+  },
+  {
+    "q": "液态金属导热膏比硅脂导热强多少",
+    "expect": [
+      "mat-liquid-metal"
+    ]
+  },
+  {
+    "q": "UHMWPE 纤维做防弹衣为什么能浮在水上",
+    "expect": [
+      "mat-uhmwpe-fiber"
+    ]
+  },
+  {
+    "q": "高强PE纤维缆绳为什么耐疲劳",
+    "expect": [
+      "mat-uhmwpe-fiber"
+    ]
+  },
+  {
+    "q": "UHMWPE fiber 为什么不适合高温环境",
+    "expect": [
+      "mat-uhmwpe-fiber"
+    ]
+  },
+  {
+    "q": "闭孔泡沫铝做汽车防撞吸能效果好吗",
+    "expect": [
+      "mat-aluminum-foam"
+    ]
+  },
+  {
+    "q": "发泡铝开孔和闭孔用途怎么区分",
+    "expect": [
+      "mat-aluminum-foam"
+    ]
+  },
+  {
+    "q": "Aluminum foam 芯材夹层板能用在幕墙吗",
+    "expect": [
+      "mat-aluminum-foam"
+    ]
+  },
+  {
+    "q": "合成金刚石为什么既能磨削又能做热沉",
+    "expect": [
+      "mat-synthetic-diamond"
+    ]
+  },
+  {
+    "q": "培育钻石一般用什么仪器鉴定",
+    "expect": [
+      "mat-synthetic-diamond"
+    ]
+  },
+  {
+    "q": "CVD 金刚石做光学窗口透光范围多宽",
+    "expect": [
+      "mat-synthetic-diamond"
+    ]
+  },
+  {
+    "q": "HPHT 金刚石适合做刀具涂层吗",
+    "expect": [
+      "mat-synthetic-diamond"
+    ]
+  },
+  {
+    "q": "石英晶片做时钟基准为什么精度高",
+    "expect": [
+      "mat-quartz-crystal"
+    ]
+  },
+  {
+    "q": "AT 切晶体的频率由什么决定",
+    "expect": [
+      "mat-quartz-crystal"
+    ]
+  },
+  {
+    "q": "晶振用石英在车载宽温环境怎么稳频",
+    "expect": [
+      "mat-quartz-crystal"
+    ]
+  },
+  {
+    "q": "吸氢合金为什么被称为固体氢瓶",
+    "expect": [
+      "mat-hydrogen-alloy"
+    ]
+  },
+  {
+    "q": "LaNi5 合金做镍氢电池负极有什么特点",
+    "expect": [
+      "mat-hydrogen-alloy"
+    ]
+  },
+  {
+    "q": "Mg2Ni 合金的放氢温度为什么偏高",
+    "expect": [
+      "mat-hydrogen-alloy"
+    ]
+  },
+  {
+    "q": "SMP 为什么加热后能恢复原来的形状",
+    "expect": [
+      "mat-smp"
+    ]
+  },
+  {
+    "q": "热致形状记忆高分子靠什么冻结临时形状",
+    "expect": [
+      "mat-smp"
+    ]
+  },
+  {
+    "q": "形状记忆高分子能做可展开支架吗",
+    "expect": [
+      "mat-smp"
+    ]
+  },
+  {
+    "q": "铽镝铁为什么通电就会伸长",
+    "expect": [
+      "mat-terfenol-d"
+    ]
+  },
+  {
+    "q": "超磁致伸缩材料做声呐换能器有什么优势",
+    "expect": [
+      "mat-terfenol-d"
+    ]
+  },
+  {
+    "q": "Tb-Dy-Fe 为什么要加预压应力和偏置磁场",
+    "expect": [
+      "mat-terfenol-d"
+    ]
+  },
+  {
+    "q": "单晶硅棒是怎么从石英坩埚里拉出来的",
+    "expect": [
+      "mat-mono-si"
+    ]
+  },
+  {
+    "q": "硅片电阻率对器件设计有什么影响",
+    "expect": [
+      "mat-mono-si"
+    ]
+  },
+  {
+    "q": "CZ 硅和区熔硅的纯度差多少",
+    "expect": [
+      "mat-mono-si"
+    ]
+  },
+  {
+    "q": "绝缘体上硅的埋氧层起什么作用",
+    "expect": [
+      "mat-soi-wafer"
+    ]
+  },
+  {
+    "q": "SOI 晶圆为什么适合做硅光波导",
+    "expect": [
+      "mat-soi-wafer"
+    ]
+  },
+  {
+    "q": "硅光晶圆和体硅相比优势在哪",
+    "expect": [
+      "mat-soi-wafer"
+    ]
+  },
+  {
+    "q": "GaAs 电子迁移率比硅高多少倍",
+    "expect": [
+      "mat-gaas"
+    ]
+  },
+  {
+    "q": "砷化镓衬底为什么适合做射频前端",
+    "expect": [
+      "mat-gaas"
+    ]
+  },
+  {
+    "q": "gallium arsenide 用来做红外发光器件吗",
+    "expect": [
+      "mat-gaas"
+    ]
+  },
+  {
+    "q": "4H-SiC 为什么是功率器件的主流晶型",
+    "expect": [
+      "mat-sic-substrate"
+    ]
+  },
+  {
+    "q": "SiC 单晶衬底 8 英寸什么时候普及",
+    "expect": [
+      "mat-sic-substrate"
+    ]
+  },
+  {
+    "q": "第三代半导体衬底导电型和半绝缘型怎么选",
+    "expect": [
+      "mat-sic-substrate"
+    ]
+  },
+  {
+    "q": "刚玉单晶做手机镜头盖为什么怕摔",
+    "expect": [
+      "mat-sapphire"
+    ]
+  },
+  {
+    "q": "Al2O3 单晶为什么能做 LED 衬底",
+    "expect": [
+      "mat-sapphire"
+    ]
+  },
+  {
+    "q": "Sapphire 窗口片能透过中红外吗",
+    "expect": [
+      "mat-sapphire"
+    ]
+  },
+  {
+    "q": "氧化铟锡为什么既透明又导电",
+    "expect": [
+      "mat-ito"
+    ]
+  },
+  {
+    "q": "透明导电氧化物膜方阻和透过率怎么平衡",
+    "expect": [
+      "mat-ito"
+    ]
+  },
+  {
+    "q": "ITO 电极为什么载流子多了反而不透光",
+    "expect": [
+      "mat-ito"
+    ]
+  },
+  {
+    "q": "MR 流体加磁场为什么几毫秒就变硬",
+    "expect": [
+      "mat-mr-fluid"
+    ]
+  },
+  {
+    "q": "磁流变阻尼介质做汽车半主动悬架靠谱吗",
+    "expect": [
+      "mat-mr-fluid"
+    ]
+  },
+  {
+    "q": "Magnetorheological fluid 颗粒尺寸有多大",
+    "expect": [
+      "mat-mr-fluid"
+    ]
+  },
+  {
+    "q": "铜铝镍记忆合金适合做低循环管接头吗",
+    "expect": [
+      "mat-cu-sma"
+    ]
+  },
+  {
+    "q": "铜锌铝记忆合金的相变温度对成分敏感吗",
+    "expect": [
+      "mat-cu-sma"
+    ]
+  },
+  {
+    "q": "Cu-Al-Ni 合金的疲劳寿命为什么短",
+    "expect": [
+      "mat-cu-sma"
+    ]
+  },
+  {
+    "q": "高阻尼合金为什么敲起来余音短",
+    "expect": [
+      "mat-damping-alloy"
+    ]
+  },
+  {
+    "q": "减振合金做潜艇螺旋桨能降噪吗",
+    "expect": [
+      "mat-damping-alloy"
+    ]
+  },
+  {
+    "q": "High damping alloy 和橡胶减振怎么选",
+    "expect": [
+      "mat-damping-alloy"
+    ]
+  },
+  {
+    "q": "EMI 屏蔽材料的 dB 数值越高越好吗",
+    "expect": [
+      "mat-emi-shielding"
+    ]
+  },
+  {
+    "q": "电磁兼容（EMC）防护材料怎么选频段",
+    "expect": [
+      "mat-emi-shielding"
+    ]
+  },
+  {
+    "q": "EMC 屏蔽为什么更依赖接地和滤波",
+    "expect": [
+      "mat-emi-shielding"
+    ]
+  },
+  {
+    "q": "银浆丝网印刷后要低温固化还是高温烧结",
+    "expect": [
+      "mat-silver-paste"
+    ]
+  },
+  {
+    "q": "光伏银浆为什么不能用铜浆完全替代",
+    "expect": [
+      "mat-silver-paste"
+    ]
+  },
+  {
+    "q": "导电油墨印在柔性电路上附着力够吗",
+    "expect": [
+      "mat-silver-paste"
+    ]
+  },
+  {
+    "q": "覆银铜粉的含银量降到一成还导电吗",
+    "expect": [
+      "mat-silver-coated-copper"
+    ]
+  },
+  {
+    "q": "银包铜浆料在异质结光伏里为什么能降本",
+    "expect": [
+      "mat-silver-coated-copper"
+    ]
+  },
+  {
+    "q": "silver-coated copper 粉的壳层厚度怎么控制",
+    "expect": [
+      "mat-silver-coated-copper"
+    ]
+  },
+  {
+    "q": "SAC305 焊料的熔点为什么比锡铅高",
+    "expect": [
+      "mat-sac305"
+    ]
+  },
+  {
+    "q": "锡银铜焊料的焊点为什么比锡铅更硬",
+    "expect": [
+      "mat-sac305"
+    ]
+  },
+  {
+    "q": "Sn-3.0Ag-0.5Cu 回流焊峰值温度设多少",
+    "expect": [
+      "mat-sac305"
+    ]
+  }
+]
