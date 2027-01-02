@@ -1,0 +1,1202 @@
+[
+  {
+    "q": "阔叶材按树种分类为什么不能只看硬度",
+    "expect": [
+      "mat-hardwood-softwood"
+    ]
+  },
+  {
+    "q": "针叶材为什么常用于门窗和木结构承重",
+    "expect": [
+      "mat-hardwood-softwood"
+    ]
+  },
+  {
+    "q": "hardwood 做实木地板为什么先看含水率",
+    "expect": [
+      "mat-hardwood-softwood"
+    ]
+  },
+  {
+    "q": "softwood 为什么更适合做乐器音板和球棒",
+    "expect": [
+      "mat-hardwood-softwood"
+    ]
+  },
+  {
+    "q": "夹板为什么要把相邻单板纹理交叉铺放",
+    "expect": [
+      "mat-plywood"
+    ]
+  },
+  {
+    "q": "多层板做承重搁板为什么不容易下垂",
+    "expect": [
+      "mat-plywood"
+    ]
+  },
+  {
+    "q": "海洋板做车船内饰为什么比室内板耐潮",
+    "expect": [
+      "mat-plywood"
+    ]
+  },
+  {
+    "q": "密度板为什么没有木纹方向可以随便铣型",
+    "expect": [
+      "mat-mdf"
+    ]
+  },
+  {
+    "q": "烤漆门板基材为什么常用纤维板来铣型",
+    "expect": [
+      "mat-mdf"
+    ]
+  },
+  {
+    "q": "MDF 握钉力弱为什么不适合做柜体承重",
+    "expect": [
+      "mat-mdf"
+    ]
+  },
+  {
+    "q": "刨花板表层细芯层粗的结构是为了什么",
+    "expect": [
+      "mat-particleboard"
+    ]
+  },
+  {
+    "q": "定制衣柜柜身为什么大量使用颗粒板",
+    "expect": [
+      "mat-particleboard"
+    ]
+  },
+  {
+    "q": "均质刨花板握钉力弱为什么不适合承重搁板",
+    "expect": [
+      "mat-particleboard"
+    ]
+  },
+  {
+    "q": "毛竹为什么三五年就能成材砍伐利用",
+    "expect": [
+      "mat-bamboo"
+    ]
+  },
+  {
+    "q": "清水混凝土模板为什么偏爱竹胶合板",
+    "expect": [
+      "mat-bamboo"
+    ]
+  },
+  {
+    "q": "竹集成材做地板为什么比原竹更稳定",
+    "expect": [
+      "mat-bamboo"
+    ]
+  },
+  {
+    "q": "全粒面皮为什么保留了动物毛孔和生长纹",
+    "expect": [
+      "mat-full-grain-leather"
+    ]
+  },
+  {
+    "q": "头层皮沙发用几年为什么越用越润不爆皮",
+    "expect": [
+      "mat-full-grain-leather"
+    ]
+  },
+  {
+    "q": "粒面皮为什么比覆膜皮更耐弯折不爆皮",
+    "expect": [
+      "mat-full-grain-leather"
+    ]
+  },
+  {
+    "q": "剖层皮为什么表面必须覆膜或磨绒才能用",
+    "expect": [
+      "mat-split-leather"
+    ]
+  },
+  {
+    "q": "沙发侧面和背面为什么常用覆膜二层皮省钱",
+    "expect": [
+      "mat-split-leather"
+    ]
+  },
+  {
+    "q": "磨砂二层皮做成鞋内里为什么穿久会掉绒",
+    "expect": [
+      "mat-split-leather"
+    ]
+  },
+  {
+    "q": "再生皮是用制革边角料重新压成的吗",
+    "expect": [
+      "mat-bonded-leather"
+    ]
+  },
+  {
+    "q": "笔记本封面为什么常用重组皮来控制成本",
+    "expect": [
+      "mat-bonded-leather"
+    ]
+  },
+  {
+    "q": "皮纤维板做的沙发为什么两三年就显旧",
+    "expect": [
+      "mat-bonded-leather"
+    ]
+  },
+  {
+    "q": "棉和麻为什么都属于天然纤维素纤维",
+    "expect": [
+      "mat-cotton-hemp"
+    ]
+  },
+  {
+    "q": "麻类衬衫夏天穿为什么比纯棉更凉快",
+    "expect": [
+      "mat-cotton-hemp"
+    ]
+  },
+  {
+    "q": "linen 面料洗后为什么容易起皱发硬",
+    "expect": [
+      "mat-cotton-hemp"
+    ]
+  },
+  {
+    "q": "蛋白质纤维为什么不能用碱性洗衣液清洗",
+    "expect": [
+      "mat-wool-silk"
+    ]
+  },
+  {
+    "q": "真丝衬衫为什么穿着垂感好但怕暴晒",
+    "expect": [
+      "mat-wool-silk"
+    ]
+  },
+  {
+    "q": "桑蚕丝织成的领带为什么不能用热水洗",
+    "expect": [
+      "mat-wool-silk"
+    ]
+  },
+  {
+    "q": "花岗石为什么硬度高又几乎不吸水",
+    "expect": [
+      "mat-granite"
+    ]
+  },
+  {
+    "q": "火成岩石材适合做厨房台面还是外墙干挂",
+    "expect": [
+      "mat-granite"
+    ]
+  },
+  {
+    "q": "麻石铺室外台阶为什么要选烧毛面防滑",
+    "expect": [
+      "mat-granite"
+    ]
+  },
+  {
+    "q": "云石为什么遇柠檬汁和醋会起雾失光",
+    "expect": [
+      "mat-marble"
+    ]
+  },
+  {
+    "q": "酒店大堂地面为什么偏爱汉白玉铺出纹理",
+    "expect": [
+      "mat-marble"
+    ]
+  },
+  {
+    "q": "变质岩石材为什么硬度低却适合做雕塑",
+    "expect": [
+      "mat-marble"
+    ]
+  },
+  {
+    "q": "热处理木为什么不用化学药剂也能防腐",
+    "expect": [
+      "mat-thermowood"
+    ]
+  },
+  {
+    "q": "户外地板用炭化木为什么尺寸更稳定",
+    "expect": [
+      "mat-thermowood"
+    ]
+  },
+  {
+    "q": "热处理木材的平衡含水率为什么比素材低",
+    "expect": [
+      "mat-thermowood"
+    ]
+  },
+  {
+    "q": "层板胶合木为什么能把次料放在受压区",
+    "expect": [
+      "mat-glulam"
+    ]
+  },
+  {
+    "q": "木结构场馆的弧形大梁为什么用集成材一次成型",
+    "expect": [
+      "mat-glulam"
+    ]
+  },
+  {
+    "q": "GluLam 大梁和同尺寸原木比为什么更可靠",
+    "expect": [
+      "mat-glulam"
+    ]
+  },
+  {
+    "q": "单板层积材为什么全部单板都要顺纹铺",
+    "expect": [
+      "mat-lvl"
+    ]
+  },
+  {
+    "q": "脚手架踏板为什么常用层积材而不是普通锯材",
+    "expect": [
+      "mat-lvl"
+    ]
+  },
+  {
+    "q": "LVL 做梁缘为什么比普通板材更均匀",
+    "expect": [
+      "mat-lvl"
+    ]
+  },
+  {
+    "q": "欧松板为什么表层和芯层刨花方向不同",
+    "expect": [
+      "mat-osb"
+    ]
+  },
+  {
+    "q": "OSB 做木屋墙面板为什么能抗剪",
+    "expect": [
+      "mat-osb"
+    ]
+  },
+  {
+    "q": "定向刨花板用作结构板时为什么比家具板贵",
+    "expect": [
+      "mat-osb"
+    ]
+  },
+  {
+    "q": "大芯板为什么握钉力接近实木还更轻",
+    "expect": [
+      "mat-blockboard"
+    ]
+  },
+  {
+    "q": "现场木工打柜为什么偏爱木工板",
+    "expect": [
+      "mat-blockboard"
+    ]
+  },
+  {
+    "q": "大芯板做柜体为什么怕芯条含水率不均",
+    "expect": [
+      "mat-blockboard"
+    ]
+  },
+  {
+    "q": "石膏板隔墙遇火为什么能自己释放结晶水",
+    "expect": [
+      "mat-gypsum-board"
+    ]
+  },
+  {
+    "q": "Gypsum board 用在地下室为什么容易受潮变软",
+    "expect": [
+      "mat-gypsum-board"
+    ]
+  },
+  {
+    "q": "吊顶隔墙为什么普遍用石膏板",
+    "expect": [
+      "mat-gypsum-board"
+    ]
+  },
+  {
+    "q": "纤维增强硅酸钙板为什么蒸压养护后不燃又防潮",
+    "expect": [
+      "mat-calcium-silicate-board"
+    ]
+  },
+  {
+    "q": "厨卫吊顶为什么更适合用硅钙板",
+    "expect": [
+      "mat-calcium-silicate-board"
+    ]
+  },
+  {
+    "q": "防火板包钢构为什么既防火又不怕受潮",
+    "expect": [
+      "mat-calcium-silicate-board"
+    ]
+  },
+  {
+    "q": "水泥纤维板为什么本质是纤维补强的水泥薄板",
+    "expect": [
+      "mat-fiber-cement-board"
+    ]
+  },
+  {
+    "q": "外墙挂板为什么常用纤维水泥板耐候抗冲击",
+    "expect": [
+      "mat-fiber-cement-board"
+    ]
+  },
+  {
+    "q": "水泥板做吊顶和楼板基层该怎么按密度选",
+    "expect": [
+      "mat-fiber-cement-board"
+    ]
+  },
+  {
+    "q": "蒸压加气混凝土为什么用铝粉发气形成气孔",
+    "expect": [
+      "mat-aac-block"
+    ]
+  },
+  {
+    "q": "框架结构填充墙为什么首选加气块",
+    "expect": [
+      "mat-aac-block"
+    ]
+  },
+  {
+    "q": "AAC 砌块为什么只适合自承重填充墙",
+    "expect": [
+      "mat-aac-block"
+    ]
+  },
+  {
+    "q": "素混凝土为什么抗压强度高但抗拉很弱",
+    "expect": [
+      "mat-concrete"
+    ]
+  },
+  {
+    "q": "钢筋混凝土里的钢筋主要承担什么力",
+    "expect": [
+      "mat-concrete"
+    ]
+  },
+  {
+    "q": "砼 的 短板 是 抗拉弱 自重大",
+    "expect": [
+      "mat-concrete"
+    ]
+  },
+  {
+    "q": "三级钢为什么表面要轧出月牙形横肋",
+    "expect": [
+      "mat-hrb400"
+    ]
+  },
+  {
+    "q": "抗震设防地区为什么必须选用HRB400E",
+    "expect": [
+      "mat-hrb400"
+    ]
+  },
+  {
+    "q": "热轧带肋钢筋为什么比光圆钢筋握裹力强",
+    "expect": [
+      "mat-hrb400"
+    ]
+  },
+  {
+    "q": "钢绞线为什么靠千斤顶张拉后锚固传力",
+    "expect": [
+      "mat-pc-strand"
+    ]
+  },
+  {
+    "q": "大跨桥梁主梁为什么离不开预应力筋",
+    "expect": [
+      "mat-pc-strand"
+    ]
+  },
+  {
+    "q": "7 丝钢绞线为什么大多做成低松弛级别",
+    "expect": [
+      "mat-pc-strand"
+    ]
+  },
+  {
+    "q": "多孔砖孔洞率超过百分之四十为什么就不承重",
+    "expect": [
+      "mat-porous-brick"
+    ]
+  },
+  {
+    "q": "砖混住宅承重墙为什么用承重多孔砖砌筑",
+    "expect": [
+      "mat-porous-brick"
+    ]
+  },
+  {
+    "q": "多孔砖砌墙为什么必须孔洞竖直朝上",
+    "expect": [
+      "mat-porous-brick"
+    ]
+  },
+  {
+    "q": "离心玻璃棉为什么纤维细到手感柔软",
+    "expect": [
+      "mat-glass-wool"
+    ]
+  },
+  {
+    "q": "风管和设备保温为什么常用玻璃纤维棉",
+    "expect": [
+      "mat-glass-wool"
+    ]
+  },
+  {
+    "q": "离心玻璃棉遇水吸湿后为什么保温性能下降",
+    "expect": [
+      "mat-glass-wool"
+    ]
+  },
+  {
+    "q": "矿物棉为什么用玄武岩一千四百多度熔融甩丝",
+    "expect": [
+      "mat-rock-wool"
+    ]
+  },
+  {
+    "q": "高层外墙防火隔离带为什么用岩棉板",
+    "expect": [
+      "mat-rock-wool"
+    ]
+  },
+  {
+    "q": "岩棉条用于外墙保温时为什么更抗压实",
+    "expect": [
+      "mat-rock-wool"
+    ]
+  },
+  {
+    "q": "橡塑海绵为什么闭孔结构能自带防潮",
+    "expect": [
+      "mat-rubber-insulation"
+    ]
+  },
+  {
+    "q": "空调冷冻水管道为什么包橡塑管壳",
+    "expect": [
+      "mat-rubber-insulation"
+    ]
+  },
+  {
+    "q": "NBR/PVC 保温管为什么能贴住弯头和三通",
+    "expect": [
+      "mat-rubber-insulation"
+    ]
+  },
+  {
+    "q": "XPS 保温板为什么闭孔率高又几乎不吸水",
+    "expect": [
+      "mat-xps"
+    ]
+  },
+  {
+    "q": "地暖保温层为什么指定用挤塑板",
+    "expect": [
+      "mat-xps"
+    ]
+  },
+  {
+    "q": "挤塑聚苯板用在屋面为什么必须看压缩强度",
+    "expect": [
+      "mat-xps"
+    ]
+  },
+  {
+    "q": "真空绝热板为什么抽掉气体后导热系数骤降",
+    "expect": [
+      "mat-vip"
+    ]
+  },
+  {
+    "q": "高端冰箱壁厚为什么用真空保温板腾空间",
+    "expect": [
+      "mat-vip"
+    ]
+  },
+  {
+    "q": "VIP 板封装膜被刺破后为什么保温立刻失效",
+    "expect": [
+      "mat-vip"
+    ]
+  },
+  {
+    "q": "烧结石为什么用万吨压机压制才能切孔不崩边",
+    "expect": [
+      "mat-sintered-slab"
+    ]
+  },
+  {
+    "q": "整体墙面为什么用大规格陶瓷薄板减少接缝",
+    "expect": [
+      "mat-sintered-slab"
+    ]
+  },
+  {
+    "q": "超大规格瓷质板材做厨房台面为什么耐明火",
+    "expect": [
+      "mat-sintered-slab"
+    ]
+  },
+  {
+    "q": "石英石为什么耐磨耐刮还几乎不渗污",
+    "expect": [
+      "mat-engineered-quartz"
+    ]
+  },
+  {
+    "q": "石英石台面被热锅烫出焦痕是树脂坏了么",
+    "expect": [
+      "mat-engineered-quartz"
+    ]
+  },
+  {
+    "q": "石英石做窗台洗手台为什么比天然石稳定",
+    "expect": [
+      "mat-engineered-quartz"
+    ]
+  },
+  {
+    "q": "弹性体改性沥青防水卷材为什么用聚酯胎做胎基",
+    "expect": [
+      "mat-sbs-membrane"
+    ]
+  },
+  {
+    "q": "北方屋面防水为什么偏爱 SBS 卷材",
+    "expect": [
+      "mat-sbs-membrane"
+    ]
+  },
+  {
+    "q": "改性沥青防水卷材热熔搭接要注意哪些部位",
+    "expect": [
+      "mat-sbs-membrane"
+    ]
+  },
+  {
+    "q": "硅酮胶为什么靠吸收空气水分就能固化",
+    "expect": [
+      "mat-silicone-sealant"
+    ]
+  },
+  {
+    "q": "卫生间玻璃隔断收边为什么用玻璃胶",
+    "expect": [
+      "mat-silicone-sealant"
+    ]
+  },
+  {
+    "q": "幕墙伸缩缝为什么必须选耐候胶",
+    "expect": [
+      "mat-silicone-sealant"
+    ]
+  },
+  {
+    "q": "HPC 为什么把低水胶比和矿物掺合料放第一位",
+    "expect": [
+      "mat-hpc"
+    ]
+  },
+  {
+    "q": "海洋工程和跨海大桥为什么常用 high performance concrete",
+    "expect": [
+      "mat-hpc"
+    ]
+  },
+  {
+    "q": "HPC 用在海洋结构为什么更看重耐久而不是强度",
+    "expect": [
+      "mat-hpc"
+    ]
+  },
+  {
+    "q": "弹性地板为什么踩上去有回弹还能静音",
+    "expect": [
+      "mat-pvc-floor"
+    ]
+  },
+  {
+    "q": "医院病房走廊为什么铺卷材地板做无缝面层",
+    "expect": [
+      "mat-pvc-floor"
+    ]
+  },
+  {
+    "q": "PVC 地胶耐磨层厚度为什么直接决定价格",
+    "expect": [
+      "mat-pvc-floor"
+    ]
+  },
+  {
+    "q": "铝塑板为什么两层铝皮夹聚乙烯芯才能又薄又平",
+    "expect": [
+      "mat-acp"
+    ]
+  },
+  {
+    "q": "高层幕墙为什么逐步禁用 ACP 铝塑板",
+    "expect": [
+      "mat-acp"
+    ]
+  },
+  {
+    "q": "门头招牌为什么常用 ACP 板材做灯箱基板",
+    "expect": [
+      "mat-acp"
+    ]
+  },
+  {
+    "q": "无砂混凝土为什么只包裹粗骨料不留细砂",
+    "expect": [
+      "mat-pervious-concrete"
+    ]
+  },
+  {
+    "q": "人行道和生态停车场为什么用透水铺装",
+    "expect": [
+      "mat-pervious-concrete"
+    ]
+  },
+  {
+    "q": "Pervious concrete 为什么不适合重载车行道",
+    "expect": [
+      "mat-pervious-concrete"
+    ]
+  },
+  {
+    "q": "砂基透水砖为什么靠微米砂粒骨架就能透水",
+    "expect": [
+      "mat-sand-pervious-brick"
+    ]
+  },
+  {
+    "q": "海绵城市广场为什么用透水砂基砖追求速渗",
+    "expect": [
+      "mat-sand-pervious-brick"
+    ]
+  },
+  {
+    "q": "生态砂砖为什么靠砂粒接触点粘结而不是烧结",
+    "expect": [
+      "mat-sand-pervious-brick"
+    ]
+  },
+  {
+    "q": "改性硅烷密封胶为什么固化后表面能刷漆",
+    "expect": [
+      "mat-ms-sealant"
+    ]
+  },
+  {
+    "q": "硅烷改性聚醚胶为什么无溶剂气味还环保",
+    "expect": [
+      "mat-ms-sealant"
+    ]
+  },
+  {
+    "q": "门窗接缝改用 MS密封胶为什么更利于后道刷漆",
+    "expect": [
+      "mat-ms-sealant"
+    ]
+  },
+  {
+    "q": "硅酸盐水泥加水为什么能在水里硬化成石",
+    "expect": [
+      "mat-cement"
+    ]
+  },
+  {
+    "q": "大体积混凝土为什么慎用波特兰水泥",
+    "expect": [
+      "mat-cement"
+    ]
+  },
+  {
+    "q": "P·O 42.5R 早强水泥为什么适合抢修工程",
+    "expect": [
+      "mat-cement"
+    ]
+  },
+  {
+    "q": "水泥砂浆为什么只能薄层施工不能浇大构件",
+    "expect": [
+      "mat-mortar"
+    ]
+  },
+  {
+    "q": "室内墙面抹灰为什么常用混合砂浆而不是纯水泥",
+    "expect": [
+      "mat-mortar"
+    ]
+  },
+  {
+    "q": "抹灰砂浆保水性差为什么会粉化脱落",
+    "expect": [
+      "mat-mortar"
+    ]
+  },
+  {
+    "q": "生石灰加水消化时为什么要陈伏一段时间",
+    "expect": [
+      "mat-lime"
+    ]
+  },
+  {
+    "q": "古建筑修复为什么偏爱熟石灰而不是水泥",
+    "expect": [
+      "mat-lime"
+    ]
+  },
+  {
+    "q": "石灰膏在砌筑砂浆里为什么能起塑化作用",
+    "expect": [
+      "mat-lime"
+    ]
+  },
+  {
+    "q": "半水石膏加水几分钟就凝结成二水石膏吗",
+    "expect": [
+      "mat-gypsum-plaster"
+    ]
+  },
+  {
+    "q": "室内墙面找平为什么常用抹灰石膏",
+    "expect": [
+      "mat-gypsum-plaster"
+    ]
+  },
+  {
+    "q": "熟石膏做模具为什么凝结微膨胀还不开裂",
+    "expect": [
+      "mat-gypsum-plaster"
+    ]
+  },
+  {
+    "q": "珍珠岩颗粒为什么遇高温会像爆米花一样膨胀",
+    "expect": [
+      "mat-expanded-perlite"
+    ]
+  },
+  {
+    "q": "屋面找坡保温为什么用膨胀珠光砂填充",
+    "expect": [
+      "mat-expanded-perlite"
+    ]
+  },
+  {
+    "q": "轻质保温砂受潮后为什么保温性能明显下降",
+    "expect": [
+      "mat-expanded-perlite"
+    ]
+  },
+  {
+    "q": "多孔玻璃为什么全是互不相通的闭孔",
+    "expect": [
+      "mat-foam-glass"
+    ]
+  },
+  {
+    "q": "冷库地坪为什么选泡沫玻璃板承压防潮",
+    "expect": [
+      "mat-foam-glass"
+    ]
+  },
+  {
+    "q": "保温泡沫玻璃为什么适合用在受潮受压的低温部位",
+    "expect": [
+      "mat-foam-glass"
+    ]
+  },
+  {
+    "q": "磨石子地面为什么靠打磨露出骨料断面",
+    "expect": [
+      "mat-terrazzo"
+    ]
+  },
+  {
+    "q": "车站大厅为什么用水磨石地面耐磨还能翻新",
+    "expect": [
+      "mat-terrazzo"
+    ]
+  },
+  {
+    "q": "预制水磨石板做楼梯踏步为什么比现浇省工",
+    "expect": [
+      "mat-terrazzo"
+    ]
+  },
+  {
+    "q": "陶瓷砖粘结剂为什么掺聚合物就能粘牢玻化砖",
+    "expect": [
+      "mat-tile-adhesive"
+    ]
+  },
+  {
+    "q": "玻化砖上墙为什么必须用干混瓷砖胶薄贴",
+    "expect": [
+      "mat-tile-adhesive"
+    ]
+  },
+  {
+    "q": "薄贴砂浆贴大板为什么要双面上浆揉压",
+    "expect": [
+      "mat-tile-adhesive"
+    ]
+  },
+  {
+    "q": "栓皮栎树皮为什么天生拒水又有弹性",
+    "expect": [
+      "mat-cork"
+    ]
+  },
+  {
+    "q": "葡萄酒瓶塞为什么偏爱用软木塞料",
+    "expect": [
+      "mat-cork"
+    ]
+  },
+  {
+    "q": "木栓为什么不像木材那样有年轮和管胞",
+    "expect": [
+      "mat-cork"
+    ]
+  },
+  {
+    "q": "道路石油沥青为什么高温变软低温变脆",
+    "expect": [
+      "mat-road-asphalt"
+    ]
+  },
+  {
+    "q": "夏季高温重载路段为什么要用改性石油沥青",
+    "expect": [
+      "mat-road-asphalt"
+    ]
+  },
+  {
+    "q": "bitumen 针入度越大为什么沥青越软",
+    "expect": [
+      "mat-road-asphalt"
+    ]
+  },
+  {
+    "q": "胶粉改性沥青为什么要把废轮胎粉溶胀进沥青",
+    "expect": [
+      "mat-rubber-asphalt"
+    ]
+  },
+  {
+    "q": "公交专用道和重载干线为什么铺橡胶改性沥青",
+    "expect": [
+      "mat-rubber-asphalt"
+    ]
+  },
+  {
+    "q": "AR 沥青为什么黏度大必须高温就近拌制",
+    "expect": [
+      "mat-rubber-asphalt"
+    ]
+  },
+  {
+    "q": "聚合物水泥基防水涂料为什么水泥和乳液要现场混",
+    "expect": [
+      "mat-js-waterproof"
+    ]
+  },
+  {
+    "q": "卫生间管根阴阳角为什么刷 JS 复合防水涂料",
+    "expect": [
+      "mat-js-waterproof"
+    ]
+  },
+  {
+    "q": "JS涂料一型和二型在延伸率上怎么选",
+    "expect": [
+      "mat-js-waterproof"
+    ]
+  },
+  {
+    "q": "聚酯纤维为什么抗皱快干还不易变形",
+    "expect": [
+      "mat-polyester-fiber"
+    ]
+  },
+  {
+    "q": "的确良衬衫为什么夏天凉快但贴身闷汗",
+    "expect": [
+      "mat-polyester-fiber"
+    ]
+  },
+  {
+    "q": "PET 纤维和棉混纺为什么能让衣服更挺括",
+    "expect": [
+      "mat-polyester-fiber"
+    ]
+  },
+  {
+    "q": "聚酰胺纤维为什么弹性好又特别耐磨",
+    "expect": [
+      "mat-nylon-fiber"
+    ]
+  },
+  {
+    "q": "羽绒服面料为什么选尼龙纤维防绒又轻薄",
+    "expect": [
+      "mat-nylon-fiber"
+    ]
+  },
+  {
+    "q": "Nylon 做丝袜为什么比普通化纤更贴肤耐磨",
+    "expect": [
+      "mat-nylon-fiber"
+    ]
+  },
+  {
+    "q": "聚氨酯弹性纤维为什么能拉伸五倍还弹回原状",
+    "expect": [
+      "mat-spandex"
+    ]
+  },
+  {
+    "q": "弹力牛仔裤只加少量莱卡类为什么整块布都弹",
+    "expect": [
+      "mat-spandex"
+    ]
+  },
+  {
+    "q": "Spandex 为什么只做芯丝不能单独织成面料",
+    "expect": [
+      "mat-spandex"
+    ]
+  },
+  {
+    "q": "再生纤维素纤维为什么吸湿好但湿强低",
+    "expect": [
+      "mat-viscose"
+    ]
+  },
+  {
+    "q": "人造棉连衣裙为什么垂感好却洗后容易变形",
+    "expect": [
+      "mat-viscose"
+    ]
+  },
+  {
+    "q": "Rayon 为什么用木浆溶解再纺丝而成",
+    "expect": [
+      "mat-viscose"
+    ]
+  },
+  {
+    "q": "聚丙烯腈纤维为什么卷曲蓬松能锁住空气保暖",
+    "expect": [
+      "mat-acrylic-fiber"
+    ]
+  },
+  {
+    "q": "户外遮阳篷为什么用亚克力纤维耐晒不褪色",
+    "expect": [
+      "mat-acrylic-fiber"
+    ]
+  },
+  {
+    "q": "人造羊毛手感像羊毛为什么贴身穿着偏闷",
+    "expect": [
+      "mat-acrylic-fiber"
+    ]
+  },
+  {
+    "q": "聚丙烯纤维为什么密度低于水面能浮起来",
+    "expect": [
+      "mat-pp-fiber"
+    ]
+  },
+  {
+    "q": "混凝土抗裂纤维为什么常用丙纶丝",
+    "expect": [
+      "mat-pp-fiber"
+    ]
+  },
+  {
+    "q": "PP 纤维做过滤材料为什么耐酸碱还不吸水",
+    "expect": [
+      "mat-pp-fiber"
+    ]
+  },
+  {
+    "q": "正交胶合木为什么相邻层木板要旋转九十度",
+    "expect": [
+      "mat-clt"
+    ]
+  },
+  {
+    "q": "高层木结构为什么用 CLT 板做楼板墙板",
+    "expect": [
+      "mat-clt"
+    ]
+  },
+  {
+    "q": "交叉层积材为什么既能做墙板又能做楼板",
+    "expect": [
+      "mat-clt"
+    ]
+  },
+  {
+    "q": "CLT 为什么在工厂预制后现场能像搭积木一样吊装",
+    "expect": [
+      "mat-clt"
+    ]
+  },
+  {
+    "q": "重组成竹为什么密度和硬度能超过橡木",
+    "expect": [
+      "mat-recombined-bamboo"
+    ]
+  },
+  {
+    "q": "户外栈道用竹重组材为什么泡水后也不易腐烂",
+    "expect": [
+      "mat-recombined-bamboo"
+    ]
+  },
+  {
+    "q": "高耐温竹材做重型梁柱为什么适合替代硬木",
+    "expect": [
+      "mat-recombined-bamboo"
+    ]
+  },
+  {
+    "q": "MgO 板为什么靠氯氧镁胶凝相做到不燃又耐水",
+    "expect": [
+      "mat-mgo-board"
+    ]
+  },
+  {
+    "q": "防火门芯和风管板为什么用氯氧镁水泥板",
+    "expect": [
+      "mat-mgo-board"
+    ]
+  },
+  {
+    "q": "magnesium oxide board 为什么会返卤锈蚀金属连接件",
+    "expect": [
+      "mat-mgo-board"
+    ]
+  },
+  {
+    "q": "彩钢夹芯板为什么能同时当围护保温和部分承力",
+    "expect": [
+      "mat-sandwich-panel"
+    ]
+  },
+  {
+    "q": "冷库保温围护为什么选 EPS 夹芯板",
+    "expect": [
+      "mat-sandwich-panel"
+    ]
+  },
+  {
+    "q": "岩棉夹芯板用在冷库为什么防火好但更重",
+    "expect": [
+      "mat-sandwich-panel"
+    ]
+  },
+  {
+    "q": "仿古树脂瓦为什么自重只有陶瓷瓦六分之一",
+    "expect": [
+      "mat-resin-tile"
+    ]
+  },
+  {
+    "q": "农村平改坡工程为什么用塑料琉璃瓦轻量替代",
+    "expect": [
+      "mat-resin-tile"
+    ]
+  },
+  {
+    "q": "ASA 树脂瓦为什么耐候不褪色但怕烟囱热源",
+    "expect": [
+      "mat-resin-tile"
+    ]
+  },
+  {
+    "q": "热塑性聚烯烃卷材为什么耐候好还容易搭接",
+    "expect": [
+      "mat-tpo-membrane"
+    ]
+  },
+  {
+    "q": "单层屋面防水为什么选 TPO 防水膜",
+    "expect": [
+      "mat-tpo-membrane"
+    ]
+  },
+  {
+    "q": "屋面 TPO 为什么长期使用后还能保持弹性",
+    "expect": [
+      "mat-tpo-membrane"
+    ]
+  },
+  {
+    "q": "三元乙丙卷材为什么主链没有双键特别耐老化",
+    "expect": [
+      "mat-epdm-membrane"
+    ]
+  },
+  {
+    "q": "屋面防水为什么用 EPDM 防水膜冷粘施工",
+    "expect": [
+      "mat-epdm-membrane"
+    ]
+  },
+  {
+    "q": "橡胶防水卷材用于地下侧墙为什么只能冷粘",
+    "expect": [
+      "mat-epdm-membrane"
+    ]
+  },
+  {
+    "q": "石塑地板为什么掺大量石灰石粉后完全不怕水",
+    "expect": [
+      "mat-spc-floor"
+    ]
+  },
+  {
+    "q": "厨房卫生间和地暖为什么可以用 SPC 锁扣地板",
+    "expect": [
+      "mat-spc-floor"
+    ]
+  },
+  {
+    "q": "石晶地板为什么脚感偏硬还要求基层特别平整",
+    "expect": [
+      "mat-spc-floor"
+    ]
+  }
+]
