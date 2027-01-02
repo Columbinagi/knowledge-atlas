@@ -1,8 +1,9 @@
 #!/usr/bin/env node
-// T49 检索数据自校验与批次辅助脚本（仅依赖 Node 内置模块）
+// T49/T50 检索数据自校验与批次辅助脚本（仅依赖 Node 内置模块）
 // 用法：
-//   node content/检索/校验.mjs                      # 全量自检 V1-V5 + 覆盖/一致性/done/合并
+//   node content/检索/校验.mjs                      # 全量自检 T49（V1-V5）+ T50 P2 25 批与合并/一致性/done
 //   node content/检索/校验.mjs --batch B1           # 单批内容自检（done 未写也可）
+//   node content/检索/校验.mjs --batch P2-B1        # T50 P2 单批自检（需 done 已写）
 //   node content/检索/校验.mjs --mark-done B1       # 单批自检通过后原子写 done 标记（.tmp 再改名）
 //   node content/检索/校验.mjs --digest B1 [--from 1 --to 80]  # 输出批次卡片摘要（JSON）
 import fs from 'node:fs';
@@ -34,10 +35,42 @@ const BATCH_META = {
   B8: { atlas: 'nev', index: 1, cards: 110, positiveMin: 150, negativeMin: 20 }
 };
 const BATCH_ORDER = ['B1', 'B2', 'B3', 'B4', 'B5', 'B6', 'B7', 'B8'];
+const P2_BATCH_META = {
+  'P2-B1': { atlas: 'mat', cards: 66, positiveMin: 200, hardnegMin: 12 },
+  'P2-B2': { atlas: 'mat', cards: 66, positiveMin: 200, hardnegMin: 12 },
+  'P2-B3': { atlas: 'mat', cards: 66, positiveMin: 200, hardnegMin: 12 },
+  'P2-B4': { atlas: 'mat', cards: 66, positiveMin: 200, hardnegMin: 12 },
+  'P2-B5': { atlas: 'mat', cards: 66, positiveMin: 200, hardnegMin: 12 },
+  'P2-B6': { atlas: 'mat', cards: 66, positiveMin: 200, hardnegMin: 12 },
+  'P2-B7': { atlas: 'mat', cards: 66, positiveMin: 200, hardnegMin: 12 },
+  'P2-B8': { atlas: 'mat', cards: 66, positiveMin: 200, hardnegMin: 12 },
+  'P2-B9': { atlas: 'mat', cards: 66, positiveMin: 200, hardnegMin: 12 },
+  'P2-B10': { atlas: 'mat', cards: 66, positiveMin: 200, hardnegMin: 12 },
+  'P2-B11': { atlas: 'mat', cards: 66, positiveMin: 200, hardnegMin: 12 },
+  'P2-B12': { atlas: 'mat', cards: 66, positiveMin: 200, hardnegMin: 12 },
+  'P2-B13': { atlas: 'mat', cards: 66, positiveMin: 200, hardnegMin: 12 },
+  'P2-B14': { atlas: 'mat', cards: 66, positiveMin: 200, hardnegMin: 12 },
+  'P2-B15': { atlas: 'craft', cards: 56, positiveMin: 200, hardnegMin: 12 },
+  'P2-B16': { atlas: 'craft', cards: 55, positiveMin: 200, hardnegMin: 12 },
+  'P2-B17': { atlas: 'craft', cards: 55, positiveMin: 200, hardnegMin: 12 },
+  'P2-B18': { atlas: 'motor', cards: 67, positiveMin: 200, hardnegMin: 12 },
+  'P2-B19': { atlas: 'motor', cards: 66, positiveMin: 200, hardnegMin: 12 },
+  'P2-B20': { atlas: 'motor', cards: 66, positiveMin: 200, hardnegMin: 12 },
+  'P2-B21': { atlas: 'elec', cards: 54, positiveMin: 200, hardnegMin: 12 },
+  'P2-B22': { atlas: 'elec', cards: 53, positiveMin: 200, hardnegMin: 12 },
+  'P2-B23': { atlas: 'elec', cards: 53, positiveMin: 200, hardnegMin: 12 },
+  'P2-B24': { atlas: 'nev', cards: 55, positiveMin: 200, hardnegMin: 12 },
+  'P2-B25': { atlas: 'nev', cards: 55, positiveMin: 200, hardnegMin: 12 }
+};
+const P2_BATCH_ORDER = Object.keys(P2_BATCH_META);
 const TOTAL_CARDS = 1559;
 const MIN_TOTAL_UNIQUE_ALIASES = 4000;
 const MIN_TOTAL_QUERIES = 2200;
 const MIN_TOTAL_NEGATIVES = 200;
+const T50_MIN_POSITIVES = 6000;
+const T50_MIN_NEGATIVES = 500;
+const T50_MIN_P2_HARDNEG = 300;
+const T50_MIN_POS_PER_CARD = 3;
 
 function norm(s) {
   return String(s).toLowerCase().replace(/\s+/g, '');
@@ -571,6 +604,172 @@ function writeDone(batchId, cardsData) {
   fs.renameSync(tmp, files.done);
   return { ok: true, done, stats: result.stats };
 }
+function p2BatchFiles(b) {
+  return {
+    queries: path.join(BATCH_DIR, b + '.queries.json'),
+    hardneg: path.join(BATCH_DIR, b + '.hardneg.json'),
+    done: path.join(BATCH_DIR, b + '.done.json')
+  };
+}
+function buildP2SiteInfo(cardsData, synData) {
+  const titles = new Set();
+  const aliases = new Set();
+  const byCard = new Map();
+  for (const c of cardsData.all) {
+    const t = normQuery(c.term);
+    if (t) titles.add(t);
+    for (const p of c.rawParts) {
+      const n = normQuery(p.clean);
+      if (n.length >= 2) aliases.add(n);
+    }
+    for (const s of supplementSeed(c)) {
+      const n = normQuery(s);
+      if (n.length >= 2) aliases.add(n);
+    }
+  }
+  for (const rec of (Array.isArray(synData) ? synData : [])) {
+    if (!rec || typeof rec.cardId !== 'string') continue;
+    const card = cardsData.byId.get(rec.cardId);
+    let list = null;
+    for (const raw of (Array.isArray(rec.aliases) ? rec.aliases : [])) {
+      const al = String(raw).trim();
+      const n = normQuery(al);
+      if (!n) continue;
+      if (n.length >= 2) aliases.add(n);
+      if (card && al !== card.term) {
+        if (!list) list = [];
+        list.push({ raw: al, norm: n });
+      }
+    }
+    if (card) byCard.set(rec.cardId, list || []);
+  }
+  return { titles, aliases, byCard };
+}
+function validateP2Batch(batchId, cardsData, siteInfo, opts = {}) {
+  const meta = P2_BATCH_META[batchId];
+  if (!meta) throw new Error('未知批次：' + batchId);
+  const errors = opts.errors || [];
+  const blacklist = opts.blacklist || collectBlacklist(cardsData);
+  const stats = { batch: batchId, atlas: meta.atlas, cards: 0, positive: 0, negative: 0, hardneg: 0, unique: 0, coveredCards: 0, cardIds: [], doneExists: false, minPosPerCard: 0 };
+  const files = p2BatchFiles(batchId);
+  const qGot = readJson(files.queries);
+  const hGot = readJson(files.hardneg);
+  if (qGot.error) errors.push(qGot.error);
+  if (hGot.error) errors.push(hGot.error);
+  if (qGot.error || hGot.error) return stats;
+  const queries = qGot.data;
+  const hardneg = hGot.data;
+  if (!Array.isArray(queries)) { errors.push(batchId + '.queries.json：不是 JSON 数组'); return stats; }
+  if (!Array.isArray(hardneg)) { errors.push(batchId + '.hardneg.json：不是 JSON 数组'); return stats; }
+  stats.positive = queries.length;
+  stats.negative = hardneg.length;
+  stats.hardneg = hardneg.length;
+  const localSeen = new Map();
+  const cardPos = new Map();
+  const cardAlias = new Map();
+  const qLabel = batchId + '.queries.json';
+  for (let idx = 0; idx < queries.length; idx += 1) {
+    const rec = queries[idx];
+    const where = qLabel + '[' + idx + ']';
+    if (!rec || typeof rec !== 'object' || Array.isArray(rec)) { errors.push(where + '：记录不是对象'); continue; }
+    const keys = Object.keys(rec);
+    if (keys.some((k) => k !== 'q' && k !== 'expect')) errors.push(where + '：只允许 q/expect 字段（保持评测字段结构）');
+    const q = rec.q;
+    if (typeof q !== 'string' || !q.trim()) { errors.push(where + '：q 必须是非空字符串'); continue; }
+    if (q !== q.trim()) errors.push(where + '：q 首尾有多余空白');
+    const qTrim = q.trim();
+    if (qTrim.length < 4 || qTrim.length > 40) errors.push(where + '：P2 q 长度应在 4-40 字符（实际 ' + qTrim.length + '）：「' + qTrim + '」');
+    if (!/[\u3400-\u9fff]/.test(qTrim)) errors.push(where + '：P2 q 必须是含中文的自然说法：「' + qTrim + '」');
+    if (/[\r\n]/.test(qTrim)) errors.push(where + '：q 不得含换行');
+    if (!Array.isArray(rec.expect) || rec.expect.length !== 1 || typeof rec.expect[0] !== 'string' || !rec.expect[0].trim()) {
+      errors.push(where + '：P2 正样本 expect 须为单卡数组 [cardId]：「' + qTrim + '」');
+      continue;
+    }
+    const cid = rec.expect[0].trim();
+    const card = cardsData.byId.get(cid);
+    if (!card) { errors.push(where + '：expect 卡片全站不存在：' + cid + '：「' + qTrim + '」'); continue; }
+    if (card.atlas !== meta.atlas) errors.push(where + '：expect 卡片不属于本批图鉴 ' + meta.atlas + '：' + cid + '：「' + qTrim + '」');
+    const k = normQuery(qTrim);
+    if (!k) { errors.push(where + '：q 规范化后为空'); continue; }
+    if (localSeen.has(k)) errors.push(where + '：q 与 ' + localSeen.get(k) + ' 重复：「' + qTrim + '」');
+    else localSeen.set(k, where);
+    if (siteInfo.titles.has(k)) errors.push(where + '：P2 正样本 q 直接等于站内卡片标题：「' + qTrim + '」');
+    if (siteInfo.aliases.has(k)) errors.push(where + '：P2 正样本 q 直接照抄站内别名：「' + qTrim + '」');
+    cardPos.set(cid, (cardPos.get(cid) || 0) + 1);
+    if (!cardAlias.has(cid)) cardAlias.set(cid, new Set());
+    for (const al of (siteInfo.byCard.get(cid) || [])) {
+      if (al.norm.length >= 2 && k.includes(al.norm)) cardAlias.get(cid).add(al.norm);
+    }
+  }
+  if (queries.length < meta.positiveMin) errors.push(qLabel + '：正样本 ' + queries.length + ' 条，低于批次配额 ' + meta.positiveMin);
+  if (queries.length < 150 || queries.length + hardneg.length > 250) errors.push(qLabel + '：本批条数不合规（正 ' + queries.length + ' + 硬负 ' + hardneg.length + '，要求批次 150-250 条）');
+  let minPos = null;
+  for (const [cid, cnt] of cardPos) {
+    if (cnt < 3) errors.push(qLabel + '：卡片 ' + cid + ' 正样本不足 3 条（实际 ' + cnt + '）');
+    const c = cardsData.byId.get(cid);
+    const usable = new Set((siteInfo.byCard.get(cid) || []).map((a) => a.norm).filter((n) => n.length >= 2));
+    const need = Math.min(3, usable.size);
+    const got = cardAlias.get(cid) ? cardAlias.get(cid).size : 0;
+    if (got < need) errors.push(qLabel + '：卡片 ' + cid + '（' + (c ? c.term : '?') + '）新查询只覆盖 ' + got + ' 个不同可用别名，要求至少 ' + need + ' 个');
+    if (minPos === null || cnt < minPos) minPos = cnt;
+  }
+  stats.cards = cardPos.size;
+  stats.coveredCards = cardPos.size;
+  stats.cardIds = Array.from(cardPos.keys());
+  stats.minPosPerCard = minPos === null ? 0 : minPos;
+  if (cardPos.size !== meta.cards) errors.push(qLabel + '：覆盖卡片 ' + cardPos.size + ' 张，与批次计划 ' + meta.cards + ' 张不一致');
+  const hLabel = batchId + '.hardneg.json';
+  if (hardneg.length < meta.hardnegMin) errors.push(hLabel + '：硬负样本 ' + hardneg.length + ' 条，低于批次配额 ' + meta.hardnegMin);
+  for (let idx = 0; idx < hardneg.length; idx += 1) {
+    const rec = hardneg[idx];
+    const where = hLabel + '[' + idx + ']';
+    if (!rec || typeof rec !== 'object' || Array.isArray(rec)) { errors.push(where + '：记录不是对象'); continue; }
+    const keys = Object.keys(rec);
+    if (keys.some((k) => k !== 'q' && k !== 'expect')) errors.push(where + '：只允许 q/expect 字段');
+    if (!Array.isArray(rec.expect) || rec.expect.length !== 0) { errors.push(where + '：硬负样本 expect 必须为空数组 []'); continue; }
+    const q = rec.q;
+    if (typeof q !== 'string' || !q.trim()) { errors.push(where + '：q 必须是非空字符串'); continue; }
+    if (q !== q.trim()) errors.push(where + '：q 首尾有多余空白');
+    const qTrim = q.trim();
+    if (qTrim.length < 2 || qTrim.length > 40) errors.push(where + '：q 长度应在 2-40 字符（实际 ' + qTrim.length + '）：「' + qTrim + '」');
+    if (!/[\u3400-\u9fff]/.test(qTrim)) errors.push(where + '：硬负 q 必须是含中文的自然说法：「' + qTrim + '」');
+    if (/[\r\n]/.test(qTrim)) errors.push(where + '：q 不得含换行');
+    const k = normQuery(qTrim);
+    if (!k) { errors.push(where + '：q 规范化后为空'); continue; }
+    if (localSeen.has(k)) errors.push(where + '：q 与 ' + localSeen.get(k) + ' 重复：「' + qTrim + '」');
+    else localSeen.set(k, where);
+    for (const t of blacklist) {
+      if (k.includes(t)) { errors.push(where + '：硬负样本疑似命中站内词条/别名关键词「' + t + '」：「' + qTrim + '」'); break; }
+    }
+  }
+  stats.unique = localSeen.size;
+  const doneExists = fs.existsSync(files.done);
+  stats.doneExists = doneExists;
+  if (!doneExists) {
+    errors.push('缺少 ' + batchId + '.done.json');
+  } else {
+    const got = readJson(files.done);
+    if (got.error) errors.push(got.error);
+    else {
+      const d = got.data;
+      if (!d || typeof d !== 'object' || Array.isArray(d)) errors.push(batchId + '.done.json：不是对象');
+      else {
+        for (const k of ['batch', 'cards', 'queries', 'hardneg', 'total', 'selfCheck', 'at', 'notes']) {
+          if (!(k in d)) errors.push(batchId + '.done.json：缺少字段 ' + k);
+        }
+        if (d.batch !== batchId) errors.push(batchId + '.done.json：batch 应为 ' + batchId);
+        if (d.cards !== cardPos.size || d.cards !== meta.cards) errors.push(batchId + '.done.json：cards=' + d.cards + '，实际 ' + cardPos.size + '，计划 ' + meta.cards);
+        if (d.queries !== queries.length) errors.push(batchId + '.done.json：queries=' + d.queries + '，实际 ' + queries.length);
+        if (d.hardneg !== hardneg.length) errors.push(batchId + '.done.json：hardneg=' + d.hardneg + '，实际 ' + hardneg.length);
+        if (d.total !== queries.length + hardneg.length) errors.push(batchId + '.done.json：total=' + d.total + '，实际 ' + (queries.length + hardneg.length));
+        if (d.selfCheck !== 'pass') errors.push(batchId + '.done.json：selfCheck 必须为 "pass"');
+        if (typeof d.at !== 'string' || Number.isNaN(Date.parse(d.at))) errors.push(batchId + '.done.json：at 应为可解析的 ISO 时间字符串');
+        if (typeof d.notes !== 'string' || d.notes.trim().length < 20) errors.push(batchId + '.done.json：notes 应写本批小结（≥20 字，含取舍与风险）');
+      }
+    }
+  }
+  return stats;
+}
 function validateAll(cardsData) {
   const errors = [];
   const batchResults = {};
@@ -589,6 +788,28 @@ function validateAll(cardsData) {
   if (mq.error) errors.push(mq.error);
   if (!fs.existsSync(ledgerFile)) errors.push('缺少文件：content/检索/总账.md');
   else if (fs.statSync(ledgerFile).size < 100) errors.push('总账.md 内容过短');
+  // T50 P2：25 批逐批校验 + 全站卡集合划分校验（保留上面 T49 八批全部检查不动）
+  const synData = ma.error ? [] : ma.data;
+  const siteInfo = buildP2SiteInfo(cardsData, synData);
+  const blacklist = collectBlacklist(cardsData);
+  const p2Results = {};
+  for (const b of P2_BATCH_ORDER) {
+    p2Results[b] = validateP2Batch(b, cardsData, siteInfo, { errors, blacklist });
+  }
+  for (const a of ATLASES) {
+    const expected = new Set(cardsData.all.filter((c) => c.atlas === a.id).map((c) => c.cardId));
+    const where = new Map();
+    for (const b of P2_BATCH_ORDER) {
+      if (P2_BATCH_META[b].atlas !== a.id) continue;
+      for (const cid of p2Results[b].cardIds) {
+        if (where.has(cid)) errors.push('P2 批次：卡片 ' + cid + ' 同时出现在 ' + where.get(cid) + ' 与 ' + b + '（批次卡集合应互不相交）');
+        else where.set(cid, b);
+      }
+    }
+    for (const cid of expected) {
+      if (!where.has(cid)) errors.push('P2 批次：' + a.id + ' 卡片 ' + cid + ' 未被任何 P2 批次覆盖');
+    }
+  }
   let mergedAliasStats = null;
   let mergedQueryStats = null;
   if (!ma.error && !mq.error) {
@@ -603,8 +824,26 @@ function validateAll(cardsData) {
     if (JSON.stringify(ma.data) !== JSON.stringify(concatAliases)) {
       errors.push('同义词.json 与八批 aliases 顺序拼接结果不一致（合并应保持八批顺序与内容）');
     }
-    if (JSON.stringify(mq.data) !== JSON.stringify(concatQueries)) {
-      errors.push('评测.json 与八批 queries 顺序拼接结果不一致（合并应保持八批顺序与内容）');
+    if (!Array.isArray(mq.data)) {
+      errors.push('评测.json：不是 JSON 数组');
+    } else {
+      if (mq.data.length < concatQueries.length || JSON.stringify(mq.data.slice(0, concatQueries.length)) !== JSON.stringify(concatQueries)) {
+        errors.push('评测.json 前 ' + concatQueries.length + ' 条与八批 queries 顺序拼接结果不一致（原 2351 条不得删改，应保持八批顺序与内容）');
+      }
+      const concatMerged = concatQueries.slice();
+      for (const b of P2_BATCH_ORDER) {
+        for (const fn of ['queries', 'hardneg']) {
+          const file = p2BatchFiles(b)[fn];
+          if (!fs.existsSync(file)) { errors.push('缺少文件：' + path.relative(ROOT, file)); continue; }
+          try {
+            const arr = JSON.parse(fs.readFileSync(file, 'utf8'));
+            if (Array.isArray(arr)) concatMerged.push(...arr);
+          } catch { /* 批次自身校验已报解析错误 */ }
+        }
+      }
+      if (JSON.stringify(mq.data) !== JSON.stringify(concatMerged)) {
+        errors.push('评测.json 与「旧八批 queries + P2-B1..B25 每批 queries/hardneg」顺序拼接结果不一致（合并只允许按序追加新条目）');
+      }
     }
     mergedAliasStats = validateAliasRecords(ma.data, { label: '同义词.json', cardsData, errors, requireBatchMembership: false });
     const blacklist = collectBlacklist(cardsData);
@@ -622,10 +861,17 @@ function validateAll(cardsData) {
         }
       }
     }
+    let minPosPerCard = null;
     for (const c of cardsData.all) {
       if (!covered.has(c.cardId)) errors.push('评测.json：卡片 ' + c.cardId + ' 没有正样本查询');
+      const cnt = cardPos.get(c.cardId) || 0;
+      if (minPosPerCard === null || cnt < minPosPerCard) minPosPerCard = cnt;
+      if (cnt < T50_MIN_POS_PER_CARD) errors.push('V3：评测.json 卡片 ' + c.cardId + ' 正样本仅 ' + cnt + ' 条，低于每卡 ≥' + T50_MIN_POS_PER_CARD + ' 条');
     }
     mergedQueryStats.coveredCards = covered.size;
+    mergedQueryStats.minPosPerCard = minPosPerCard === null ? 0 : minPosPerCard;
+    mergedQueryStats.p2Positive = P2_BATCH_ORDER.reduce((s, b) => s + p2Results[b].positive, 0);
+    mergedQueryStats.p2Hardneg = P2_BATCH_ORDER.reduce((s, b) => s + p2Results[b].hardneg, 0);
     // per-card alias coverage & min 3 on merged
     const aliasCovered = new Set();
     for (const rec of (Array.isArray(ma.data) ? ma.data : [])) {
@@ -638,6 +884,10 @@ function validateAll(cardsData) {
     if (mergedAliasStats.aliasUnique < MIN_TOTAL_UNIQUE_ALIASES) errors.push('V4：全站去重后别名 ' + mergedAliasStats.aliasUnique + ' 条，低于 ' + MIN_TOTAL_UNIQUE_ALIASES);
     if (mergedQueryStats.unique < MIN_TOTAL_QUERIES) errors.push('V4：全站去重后查询 ' + mergedQueryStats.unique + ' 条，低于 ' + MIN_TOTAL_QUERIES);
     if (mergedQueryStats.negative < MIN_TOTAL_NEGATIVES) errors.push('V4：负样本 ' + mergedQueryStats.negative + ' 条，低于 ' + MIN_TOTAL_NEGATIVES);
+    // T50 验收：正样本 ≥6000、每卡 ≥3、硬负 ≥500（其中 P2 新增硬负 ≥300）
+    if (mergedQueryStats.positive < T50_MIN_POSITIVES) errors.push('V3：评测.json 正样本 ' + mergedQueryStats.positive + ' 条，低于 ' + T50_MIN_POSITIVES);
+    if (mergedQueryStats.negative < T50_MIN_NEGATIVES) errors.push('V3：评测.json 负样本 ' + mergedQueryStats.negative + ' 条，低于 ' + T50_MIN_NEGATIVES);
+    if (mergedQueryStats.p2Hardneg < T50_MIN_P2_HARDNEG) errors.push('V3：P2 新增硬负样本 ' + mergedQueryStats.p2Hardneg + ' 条，低于 ' + T50_MIN_P2_HARDNEG);
     // 还须按原始条数也满足（去重后达标即可；原始一般更高）
     // V5
     for (const a of ATLASES) {
@@ -645,12 +895,15 @@ function validateAll(cardsData) {
       if (n < a.minAliases) errors.push('V5：' + a.id + ' 别名去重后 ' + n + ' 条，低于 ' + a.minAliases);
     }
   }
-  return { errors, batchResults, mergedAliasStats, mergedQueryStats };
+  return { errors, batchResults, p2Results, mergedAliasStats, mergedQueryStats };
 }
 function printBatchStats(batchId, stats) {
   const a = stats.aliasStats;
   const q = stats.queryStats;
   return batchId + '：cards=' + a.entries + ' aliases=' + a.aliasEntries + '（去重 ' + a.aliasUnique + '，源候选 ' + a.rawAliasParts + '，筛掉 ' + a.droppedSource + '，新增 ' + a.addedAliases + '） queries=' + q.entries + '（正 ' + q.positive + ' / 负 ' + q.negative + '，去重 ' + q.unique + '，覆盖 ' + q.coveredCards + ' 卡）';
+}
+function printP2BatchStats(batchId, stats) {
+  return batchId + '：cards=' + stats.cards + ' queries=' + stats.positive + '（正，每卡最少 ' + stats.minPosPerCard + ' 条，覆盖 ' + stats.coveredCards + ' 卡） hardneg=' + stats.hardneg + '（负，去重 ' + stats.unique + '，done ' + (stats.doneExists ? '已核对' : '缺失') + '）';
 }
 function main() {
   const argv = process.argv.slice(2);
@@ -742,6 +995,21 @@ function main() {
   }
   if (hasFlag('--batch')) {
     const b = optVal('--batch');
+    if (P2_BATCH_META[b]) {
+      const synGot = readJson(path.join(SEARCH_DIR, '同义词.json'));
+      const siteInfo = buildP2SiteInfo(cardsData, synGot.error ? [] : synGot.data);
+      const p2Errors = [];
+      const st = validateP2Batch(b, cardsData, siteInfo, { errors: p2Errors });
+      if (p2Errors.length) {
+        for (const e of p2Errors.slice(0, 60)) process.stderr.write('[FAIL] ' + e + '\n');
+        if (p2Errors.length > 60) process.stderr.write('… 共 ' + p2Errors.length + ' 条错误\n');
+        process.stderr.write('P2 批次 ' + b + ' 自检失败：' + p2Errors.length + ' 个错误\n');
+        process.exit(1);
+      }
+      process.stdout.write(printP2BatchStats(b, st) + '\n');
+      process.stdout.write('P2 批次 ' + b + ' 自检通过（done ' + (st.doneExists ? '已存在且已核对' : '尚未写') + '）\n');
+      return;
+    }
     const res = validateSingleBatch(b, cardsData);
     if (res.errors.length) {
       for (const e of res.errors.slice(0, 60)) process.stderr.write('[FAIL] ' + e + '\n');
@@ -764,6 +1032,8 @@ function main() {
   const lines = [];
   lines.push('【批次】');
   for (const b of BATCH_ORDER) lines.push(printBatchStats(b, res.batchResults[b].stats));
+  lines.push('【T50 P2 批次】');
+  for (const b of P2_BATCH_ORDER) lines.push(printP2BatchStats(b, res.p2Results[b]));
   const ms = res.mergedAliasStats;
   const qs = res.mergedQueryStats;
   lines.push('【五部分布（别名全站去重前按部/部内去重后）】');
@@ -774,7 +1044,9 @@ function main() {
   lines.push('【合并总数】');
   lines.push('同义词.json：' + ms.entries + ' 卡，别名条目 ' + ms.aliasEntries + ' 条，全站去重 ' + ms.aliasUnique + ' 条；源别名候选 ' + ms.rawAliasParts + '，筛掉 ' + ms.droppedSource + '，新增 ' + ms.addedAliases);
   lines.push('评测.json：' + qs.entries + ' 条查询，去重 ' + qs.unique + ' 条（正样本 ' + qs.positive + '，负样本 ' + qs.negative + '），覆盖卡片 ' + qs.coveredCards + '/' + TOTAL_CARDS);
-  const finalLine = '校验通过：V1-V5 全部通过；卡片 ' + TOTAL_CARDS + '/' + TOTAL_CARDS + '，别名去重 ' + ms.aliasUnique + ' 条（≥' + MIN_TOTAL_UNIQUE_ALIASES + '），查询 ' + qs.unique + ' 条（正 ' + qs.positive + ' / 负 ' + qs.negative + '，≥' + MIN_TOTAL_QUERIES + '/负≥' + MIN_TOTAL_NEGATIVES + '），八批 done 齐全。';
+  lines.push('【T50 合并规模】');
+  lines.push('评测.json：原 2351 条保留（B1–B8 queries 零删改）；P2 新增正样本 ' + qs.p2Positive + ' 条、硬负 ' + qs.p2Hardneg + ' 条；合并后 ' + qs.entries + ' 条（正 ' + qs.positive + ' / 负 ' + qs.negative + '）；覆盖卡片 ' + qs.coveredCards + '/' + TOTAL_CARDS + '；每卡正样本最少 ' + qs.minPosPerCard + ' 条；P2 25 批 done 齐全。');
+  const finalLine = '校验通过：V1-V5 全部通过；卡片 ' + TOTAL_CARDS + '/' + TOTAL_CARDS + '，别名去重 ' + ms.aliasUnique + ' 条（≥' + MIN_TOTAL_UNIQUE_ALIASES + '），查询 ' + qs.unique + ' 条（正 ' + qs.positive + ' / 负 ' + qs.negative + '，≥' + MIN_TOTAL_QUERIES + '/负≥' + MIN_TOTAL_NEGATIVES + '），八批 done 齐全；T50：正≥' + T50_MIN_POSITIVES + ' / 每卡≥' + T50_MIN_POS_PER_CARD + ' / 负≥' + T50_MIN_NEGATIVES + '，P2 25 批 done 齐全且合并顺序/原条目零删改检查通过。';
   lines.push(finalLine);
   process.stdout.write(lines.join('\n') + '\n');
 }
