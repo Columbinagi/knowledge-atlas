@@ -5857,15 +5857,38 @@ function searchAliasScoreFor(q, key){
   else if (/^[a-z0-9]/.test(key) || /[a-z0-9]$/.test(key)) sc += 15;
   return sc;
 }
+/* T50 紧凑形：box.cards = [[id, name, nameEn?], ...]；box.aliases 的键→卡号（单卡为数字，多卡为数字数组）。 */
+var ALIAS_CARD_MAP = {};
+function aliasCardOf(atlasId, local){
+  var box = ALIAS_ATLASES[atlasId], map = ALIAS_CARD_MAP[atlasId], i, row;
+  if (!box || !box.cards) return null;
+  if (!map){
+    map = {};
+    for (i = 0; i < box.cards.length; i++){
+      row = box.cards[i];
+      map[row[0]] = { name: row[1] || row[0], nameEn: row[2] || '' };
+    }
+    ALIAS_CARD_MAP[atlasId] = map;
+  }
+  return map[local] || null;
+}
 function searchAliasScoresFor(atlasId, q){
   var out = {}, box = ALIAS_ATLASES[atlasId];
-  if (!box || !box.aliases || !q) return out;
+  if (!box || !box.aliases || !box.cards || !q) return out;
   for (var key in box.aliases){
     if (!Object.prototype.hasOwnProperty.call(box.aliases, key)) continue;
     if (searchAliasMatch(q, key) < 0) continue;
-    var sc = searchAliasScoreFor(q, key), list = box.aliases[key];
-    for (var i = 0; i < list.length; i++){
-      if (!out[list[i]] || out[list[i]] < sc) out[list[i]] = sc;
+    var sc = searchAliasScoreFor(q, key), val = box.aliases[key], local, row;
+    if (typeof val === 'number'){
+      row = box.cards[val];
+      if (row && (!out[row[0]] || out[row[0]] < sc)) out[row[0]] = sc;
+    } else {
+      for (var i = 0; i < val.length; i++){
+        row = box.cards[val[i]];
+        if (!row) continue;
+        local = row[0];
+        if (!out[local] || out[local] < sc) out[local] = sc;
+      }
     }
   }
   return out;
@@ -5881,7 +5904,7 @@ function searchForeignAliasFound(q){
     scores = searchAliasScoresFor(aid, q);
     for (local in scores){
       if (!Object.prototype.hasOwnProperty.call(scores, local)) continue;
-      card = (box.cards && box.cards[local]) || {};
+      card = aliasCardOf(aid, local) || {};
       out.push({ atlasId: aid, t: { id: local, name: card.name || local, nameEn: card.nameEn || '' }, score: scores[local] });
     }
   }

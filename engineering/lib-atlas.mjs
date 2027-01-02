@@ -181,15 +181,22 @@ export function loadAliasIndex(contentDir, atlases) {
   catch (e) { throw new Error(ALIAS_FILE + ' 解析失败：' + e.message); }
   if (!Array.isArray(raw)) throw new Error(ALIAS_FILE + ' 格式必须为数组');
   const index = { version: 1, skippedTitleCount: 0, atlases: {} };
-  const owners = {}, cards = {}, atlasIds = [];
+  const owners = {}, pos = {}, aliasCards = {}, atlasIds = [];
+  /* T50 紧凑形（首屏 ≤1 MB 硬线）：cards 用数组 [[id, name, nameEn?], ...]，下标即卡号；
+     aliases 的键映射卡号：单卡存数字，多卡存数字数组。相比对象写法省下约 12 万字节。 */
   for (const atlas of atlases || []) {
     atlasIds.push(atlas.id);
-    owners[atlas.id] = {}; cards[atlas.id] = {};
-    for (const term of atlas.KB_TERMS || []) {
+    owners[atlas.id] = {}; pos[atlas.id] = {}; aliasCards[atlas.id] = [];
+    const terms = atlas.KB_TERMS || [];
+    for (let i = 0; i < terms.length; i++) {
+      const term = terms[i];
       owners[atlas.id][term.id] = term;
-      cards[atlas.id][term.id] = { name: term.name || '', nameEn: term.nameEn || '' };
+      pos[atlas.id][term.id] = i;
+      const row = [term.id, term.name || ''];
+      if (term.nameEn) row.push(term.nameEn);
+      aliasCards[atlas.id].push(row);
     }
-    index.atlases[atlas.id] = { cards: cards[atlas.id], aliases: {} };
+    index.atlases[atlas.id] = { cards: aliasCards[atlas.id], aliases: {} };
   }
   /* 图鉴 id 可能带连字符：按最长 id 前缀匹配 cardId，剩余部分才是本地卡 id。 */
   const byLength = atlasIds.slice().sort((a, b) => b.length - a.length);
@@ -210,8 +217,11 @@ export function loadAliasIndex(contentDir, atlases) {
       if (alias === title){ index.skippedTitleCount++; continue; }
       const key = normAlias(alias);
       if (key.length < 2) continue;
-      const list = box.aliases[key] || (box.aliases[key] = []);
-      if (list.indexOf(local) < 0) list.push(local);
+      const num = pos[aid][local];
+      const cur = box.aliases[key];
+      if (cur === undefined) box.aliases[key] = num;
+      else if (typeof cur === 'number'){ if (cur !== num) box.aliases[key] = [cur, num]; }
+      else if (cur.indexOf(num) < 0) cur.push(num);
     }
   }
   return index;
