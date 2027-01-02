@@ -1,0 +1,1202 @@
+[
+  {
+    "q": "电机端盖轴承室的位置公差该给多少",
+    "expect": [
+      "motor-bearing-fits-inner-outer"
+    ]
+  },
+  {
+    "q": "轴承内外圈公差带为什么和普通轴孔不一样",
+    "expect": [
+      "motor-bearing-fits-inner-outer"
+    ]
+  },
+  {
+    "q": "旋转的圈要紧静止的圈要松，轴承座圈配合怎么定",
+    "expect": [
+      "motor-bearing-fits-inner-outer"
+    ]
+  },
+  {
+    "q": "联轴器装在轴伸公差选h6还是js6",
+    "expect": [
+      "motor-shaft-extension-key-fits"
+    ]
+  },
+  {
+    "q": "键在轴槽里紧毂槽里松，键槽配合怎么选",
+    "expect": [
+      "motor-shaft-extension-key-fits"
+    ]
+  },
+  {
+    "q": "电机传动端配合面拆装太紧要留多少间隙",
+    "expect": [
+      "motor-shaft-extension-key-fits"
+    ]
+  },
+  {
+    "q": "图纸上标GD&T的时候同轴度和圆跳动怎么分",
+    "expect": [
+      "motor-geometric-tolerance-datums"
+    ]
+  },
+  {
+    "q": "基准 A 和基准 B 的顺序能随便调换吗",
+    "expect": [
+      "motor-geometric-tolerance-datums"
+    ]
+  },
+  {
+    "q": "几何公差框格里的公差过严会不会让合格件装不上",
+    "expect": [
+      "motor-geometric-tolerance-datums"
+    ]
+  },
+  {
+    "q": "零件公差都合格，装配后轴承却被压死，尺寸链哪里算漏了",
+    "expect": [
+      "motor-tolerance-chain-axial-clearance"
+    ]
+  },
+  {
+    "q": "端盖垫片厚度怎么定，轴向链从哪头开始算",
+    "expect": [
+      "motor-tolerance-chain-axial-clearance"
+    ]
+  },
+  {
+    "q": "累积公差最容易在哪一环把轴承游隙吃掉",
+    "expect": [
+      "motor-tolerance-chain-axial-clearance"
+    ]
+  },
+  {
+    "q": "为什么电机铁芯大多用电机钢而不是普通钢板",
+    "expect": [
+      "motor-electrical-steel-overview"
+    ]
+  },
+  {
+    "q": "薄薄的叠片钢叠起来后为什么还要做层间绝缘",
+    "expect": [
+      "motor-electrical-steel-overview"
+    ]
+  },
+  {
+    "q": "硅钢片中的硅含量提高能降低多少铁损",
+    "expect": [
+      "motor-electrical-steel-overview"
+    ]
+  },
+  {
+    "q": "电机铁芯为什么选中各向同性硅钢而不是变压器那种",
+    "expect": [
+      "motor-non-oriented-vs-oriented"
+    ]
+  },
+  {
+    "q": "GO 硅钢的易磁化轴为什么只沿轧制方向",
+    "expect": [
+      "motor-non-oriented-vs-oriented"
+    ]
+  },
+  {
+    "q": "电机磁路常用的NGO为什么不适合做变压器铁芯",
+    "expect": [
+      "motor-non-oriented-vs-oriented"
+    ]
+  },
+  {
+    "q": "材料牌号50W470里的470到底表示什么",
+    "expect": [
+      "motor-iron-loss-grade-naming"
+    ]
+  },
+  {
+    "q": "选电工钢牌号时厚度和损耗怎么从代号读出来",
+    "expect": [
+      "motor-iron-loss-grade-naming"
+    ]
+  },
+  {
+    "q": "铁损等级差一档时每公斤损耗究竟差多少",
+    "expect": [
+      "motor-iron-loss-grade-naming"
+    ]
+  },
+  {
+    "q": "高速电机为什么把硅钢厚度减到0.2毫米还要更薄",
+    "expect": [
+      "motor-lamination-thickness"
+    ]
+  },
+  {
+    "q": "硅钢片厚0.35mm比0.5mm能降多少涡流损耗",
+    "expect": [
+      "motor-lamination-thickness"
+    ]
+  },
+  {
+    "q": "同样牌号下片厚减半为什么冲压层数翻倍",
+    "expect": [
+      "motor-lamination-thickness"
+    ]
+  },
+  {
+    "q": "量产电机铁芯为什么都用级进冲压一次出片",
+    "expect": [
+      "motor-stamping-process"
+    ]
+  },
+  {
+    "q": "冲片模具的毛刺和冲裁应力对电机损耗影响多大",
+    "expect": [
+      "motor-stamping-process"
+    ]
+  },
+  {
+    "q": "落料冲槽工序里怎么控制毛刺不超标",
+    "expect": [
+      "motor-stamping-process"
+    ]
+  },
+  {
+    "q": "样机铁芯用激光切割后效率偏低还要不要和冲压件对比",
+    "expect": [
+      "motor-laser-cutting-prototypes"
+    ]
+  },
+  {
+    "q": "小批量试制用无模切割省了模具费但热影响区怎么办",
+    "expect": [
+      "motor-laser-cutting-prototypes"
+    ]
+  },
+  {
+    "q": "光纤激光切出来的叠片预热会影响磁性能吗",
+    "expect": [
+      "motor-laser-cutting-prototypes"
+    ]
+  },
+  {
+    "q": "冲片叠起来之后叠压方式有哪几种",
+    "expect": [
+      "motor-lamination-stacking-methods"
+    ]
+  },
+  {
+    "q": "为什么不能给整个铁芯直接打个螺栓做铁芯紧固",
+    "expect": [
+      "motor-lamination-stacking-methods"
+    ]
+  },
+  {
+    "q": "叠片紧固为什么不能靠穿螺栓一刀切",
+    "expect": [
+      "motor-lamination-stacking-methods"
+    ]
+  },
+  {
+    "q": "铁芯截面算磁密时填充系数到底扣掉了什么",
+    "expect": [
+      "motor-stacking-factor-annealing"
+    ]
+  },
+  {
+    "q": "冲压后的叠片退火能挽回多少磁性能损失",
+    "expect": [
+      "motor-stacking-factor-annealing"
+    ]
+  },
+  {
+    "q": "设计时铁芯叠压系数取0.96还是0.94更保险",
+    "expect": [
+      "motor-stacking-factor-annealing"
+    ]
+  },
+  {
+    "q": "叠片表面那层绝缘膜到底起什么作用",
+    "expect": [
+      "motor-lamination-insulation-coating"
+    ]
+  },
+  {
+    "q": "铁芯里的片间绝缘破损后为什么会出现局部烧红",
+    "expect": [
+      "motor-lamination-insulation-coating"
+    ]
+  },
+  {
+    "q": "冲片涂的绝缘涂层太厚会不会吃掉槽满率",
+    "expect": [
+      "motor-lamination-insulation-coating"
+    ]
+  },
+  {
+    "q": "绕组用的电磁线漆膜厚度一级和二级怎么选",
+    "expect": [
+      "motor-magnet-wire-overview"
+    ]
+  },
+  {
+    "q": "漆包铜线的耐温等级B级F级H级差在哪",
+    "expect": [
+      "motor-magnet-wire-overview"
+    ]
+  },
+  {
+    "q": "槽满率紧张时能不能改用更薄的绝缘铜线漆膜",
+    "expect": [
+      "motor-magnet-wire-overview"
+    ]
+  },
+  {
+    "q": "扁铜线四个角的漆膜为什么最容易出问题",
+    "expect": [
+      "motor-flat-wire-manufacturing"
+    ]
+  },
+  {
+    "q": "把圆铜杆轧成矩形导线要经过哪几道拉拔",
+    "expect": [
+      "motor-flat-wire-manufacturing"
+    ]
+  },
+  {
+    "q": "hairpin 线材的尺寸公差为什么比圆线更紧",
+    "expect": [
+      "motor-flat-wire-manufacturing"
+    ]
+  },
+  {
+    "q": "磁钢制造为什么不能像铸钢那样直接浇铸成形",
+    "expect": [
+      "motor-magnet-manufacturing-overview"
+    ]
+  },
+  {
+    "q": "永磁体制备流程里磁场取向压制在哪一步",
+    "expect": [
+      "motor-magnet-manufacturing-overview"
+    ]
+  },
+  {
+    "q": "烧结磁钢工艺中回火和机加工的顺序能换吗",
+    "expect": [
+      "motor-magnet-manufacturing-overview"
+    ]
+  },
+  {
+    "q": "磁化工艺里夹具形状为什么会影响表磁分布",
+    "expect": [
+      "motor-magnetizing-process"
+    ]
+  },
+  {
+    "q": "到底该单件磁化处理还是装好整机再磁化",
+    "expect": [
+      "motor-magnetizing-process"
+    ]
+  },
+  {
+    "q": "充磁工序为什么要在磁钢装进转子之后才做",
+    "expect": [
+      "motor-magnetizing-process"
+    ]
+  },
+  {
+    "q": "同一批磁钢做Br 分档配对能压住剩磁差异吗",
+    "expect": [
+      "motor-magnet-measurement-sorting"
+    ]
+  },
+  {
+    "q": "产线上每块磁钢都要做磁通测量还是只抽检",
+    "expect": [
+      "motor-magnet-measurement-sorting"
+    ]
+  },
+  {
+    "q": "磁钢分档切得太细会不会把配对成本推高",
+    "expect": [
+      "motor-magnet-measurement-sorting"
+    ]
+  },
+  {
+    "q": "重型电机为什么偏爱铸铁机座而不是铝压铸",
+    "expect": [
+      "motor-frame-casting-processes"
+    ]
+  },
+  {
+    "q": "中小型电机的铝压铸机座散热翅一次成型省在哪",
+    "expect": [
+      "motor-frame-casting-processes"
+    ]
+  },
+  {
+    "q": "单件小批量时机加工机座为什么比开模具划算",
+    "expect": [
+      "motor-frame-casting-processes"
+    ]
+  },
+  {
+    "q": "端盖铸造后止口面冒气孔，整批零件还有救吗",
+    "expect": [
+      "motor-aluminum-end-bell-casting"
+    ]
+  },
+  {
+    "q": "压铸端盖的气孔为什么总在机加工之后才暴露",
+    "expect": [
+      "motor-aluminum-end-bell-casting"
+    ]
+  },
+  {
+    "q": "铝合金端盖的轴承室为什么常常要留二次加工余量",
+    "expect": [
+      "motor-aluminum-end-bell-casting"
+    ]
+  },
+  {
+    "q": "鼠笼压铸时熔融铝没充满槽孔会留下什么隐患",
+    "expect": [
+      "motor-rotor-cage-casting"
+    ]
+  },
+  {
+    "q": "转子压铝后断条为什么会整只转子报废",
+    "expect": [
+      "motor-rotor-cage-casting"
+    ]
+  },
+  {
+    "q": "端环一体成型相比穿条后焊端环强在哪里",
+    "expect": [
+      "motor-rotor-cage-casting"
+    ]
+  },
+  {
+    "q": "总装工艺里端盖螺栓为什么要对角分次拧紧",
+    "expect": [
+      "motor-motor-assembly-process"
+    ]
+  },
+  {
+    "q": "电机装配的顺序如果先合端盖再压轴承会怎样",
+    "expect": [
+      "motor-motor-assembly-process"
+    ]
+  },
+  {
+    "q": "整机装配线上转子入定子前还要做哪些尺寸确认",
+    "expect": [
+      "motor-motor-assembly-process"
+    ]
+  },
+  {
+    "q": "客户只丢来一句配个电机，需求翻译第一步要问什么",
+    "expect": [
+      "motor-requirements-and-specs"
+    ]
+  },
+  {
+    "q": "写规格书时哪些输入条件没给清楚就不能开始设计",
+    "expect": [
+      "motor-requirements-and-specs"
+    ]
+  },
+  {
+    "q": "采购合同里的技术协议和设计输入指标是同一份吗",
+    "expect": [
+      "motor-requirements-and-specs"
+    ]
+  },
+  {
+    "q": "电机允许短时过载的倍数和时长按什么负载谱定",
+    "expect": [
+      "motor-rated-point-and-overload"
+    ]
+  },
+  {
+    "q": "额定点长期连续运行不超标，温升约束怎么落到铭牌",
+    "expect": [
+      "motor-rated-point-and-overload"
+    ]
+  },
+  {
+    "q": "按负载谱定的过载倍数和允许持续时间怎么对账",
+    "expect": [
+      "motor-rated-point-and-overload"
+    ]
+  },
+  {
+    "q": "扩速比翻倍以后弱磁电流和逆变器容量要多付多少",
+    "expect": [
+      "motor-speed-range-design"
+    ]
+  },
+  {
+    "q": "高速区设计里电压不够时为什么要靠弱磁扩速",
+    "expect": [
+      "motor-speed-range-design"
+    ]
+  },
+  {
+    "q": "调速范围拉大以后极对数和控制器电压为什么必须一起定",
+    "expect": [
+      "motor-speed-range-design"
+    ]
+  },
+  {
+    "q": "12槽10极为什么齿槽转矩小却更容易引出振动",
+    "expect": [
+      "motor-slot-pole-combination"
+    ]
+  },
+  {
+    "q": "极数槽数选择时为什么要先看最大公约数",
+    "expect": [
+      "motor-slot-pole-combination"
+    ]
+  },
+  {
+    "q": "槽极比越大转矩脉动就一定越小吗",
+    "expect": [
+      "motor-slot-pole-combination"
+    ]
+  },
+  {
+    "q": "绕组参数设计里先定匝数还是先定线径",
+    "expect": [
+      "motor-turns-and-wire-sizing"
+    ]
+  },
+  {
+    "q": "匝数线规选错后槽满率为什么会被直接顶爆",
+    "expect": [
+      "motor-turns-and-wire-sizing"
+    ]
+  },
+  {
+    "q": "绕组主参数里把铜线改粗后铜损和温升怎么变",
+    "expect": [
+      "motor-turns-and-wire-sizing"
+    ]
+  },
+  {
+    "q": "磁钢选型时按最坏工况的高温大电流怎么留退磁裕度",
+    "expect": [
+      "motor-magnet-selection-in-design"
+    ]
+  },
+  {
+    "q": "永磁体选材是先看剩磁还是先看矫顽力耐温族",
+    "expect": [
+      "motor-magnet-selection-in-design"
+    ]
+  },
+  {
+    "q": "耐温等级选择留多少余量才不会一次过载就退磁",
+    "expect": [
+      "motor-magnet-selection-in-design"
+    ]
+  },
+  {
+    "q": "磁路计算里气隙齿部轭部的磁密要逐点核对吗",
+    "expect": [
+      "motor-magnetic-circuit-check"
+    ]
+  },
+  {
+    "q": "饱和检查不过关时应该先回头改绕组还是改磁钢",
+    "expect": [
+      "motor-magnetic-circuit-check"
+    ]
+  },
+  {
+    "q": "齿部磁密核算超过饱和拐点以后还能靠控制补偿吗",
+    "expect": [
+      "motor-magnetic-circuit-check"
+    ]
+  },
+  {
+    "q": "效率目标95%怎么拆成铜铁杂散机械四家的损耗预算",
+    "expect": [
+      "motor-loss-efficiency-design"
+    ]
+  },
+  {
+    "q": "损耗分解做不细时样机效率差一个点该从哪查起",
+    "expect": [
+      "motor-loss-efficiency-design"
+    ]
+  },
+  {
+    "q": "损耗与效率这本账为什么要在画图前就先立起来",
+    "expect": [
+      "motor-loss-efficiency-design"
+    ]
+  },
+  {
+    "q": "损耗算完以后怎么做温升核算才落到绕组上",
+    "expect": [
+      "motor-thermal-check-design"
+    ]
+  },
+  {
+    "q": "图纸阶段做热设计校核发现温度超标先调哪个旋钮",
+    "expect": [
+      "motor-thermal-check-design"
+    ]
+  },
+  {
+    "q": "磁钢和绝缘的温度裕度检查分别该按什么限值判",
+    "expect": [
+      "motor-thermal-check-design"
+    ]
+  },
+  {
+    "q": "电磁热都过了转子机械校核主要算磁钢和磁桥哪些应力",
+    "expect": [
+      "motor-mechanical-check-design"
+    ]
+  },
+  {
+    "q": "转速拉高以后高速强度检查为什么难度按平方涨",
+    "expect": [
+      "motor-mechanical-check-design"
+    ]
+  },
+  {
+    "q": "热态过盈下转子强度为什么还要再留余量",
+    "expect": [
+      "motor-mechanical-check-design"
+    ]
+  },
+  {
+    "q": "载荷谱里混着峰值工况时轴承 L10 寿命该怎么算",
+    "expect": [
+      "motor-bearing-life-design"
+    ]
+  },
+  {
+    "q": "变载荷怎么当量载荷折算成轴承寿命小时数",
+    "expect": [
+      "motor-bearing-life-design"
+    ]
+  },
+  {
+    "q": "B10 寿命说的是九成轴承能撑到还是全都撑到",
+    "expect": [
+      "motor-bearing-life-design"
+    ]
+  },
+  {
+    "q": "一阶临界转速离工作转速该留出多少安全余量",
+    "expect": [
+      "motor-critical-speed-check"
+    ]
+  },
+  {
+    "q": "细长高速轴为什么一定要做转子动力学校核",
+    "expect": [
+      "motor-critical-speed-check"
+    ]
+  },
+  {
+    "q": "升降速过程中突然抖一下共振转速该怎么找出来",
+    "expect": [
+      "motor-critical-speed-check"
+    ]
+  },
+  {
+    "q": "轴承装进去被压死时怎么用尺寸链计算找出是哪一环",
+    "expect": [
+      "motor-tolerance-chain-design"
+    ]
+  },
+  {
+    "q": "图纸上每个公差都合格为何还要按敏感度做公差分配",
+    "expect": [
+      "motor-tolerance-chain-design"
+    ]
+  },
+  {
+    "q": "轴向链设计里轴承游隙和预紧应该留多少余量",
+    "expect": [
+      "motor-tolerance-chain-design"
+    ]
+  },
+  {
+    "q": "车间说这个槽形做不出来时可制造性设计该审哪些点",
+    "expect": [
+      "motor-dfm-motor-design"
+    ]
+  },
+  {
+    "q": "工艺前置审查为什么要放在方案冻结之前做",
+    "expect": [
+      "motor-dfm-motor-design"
+    ]
+  },
+  {
+    "q": "方案冻结前的 DFM 检查通常会卡住哪些电机结构",
+    "expect": [
+      "motor-dfm-motor-design"
+    ]
+  },
+  {
+    "q": "母线电压和相电流怎么一起框成电压电流窗口",
+    "expect": [
+      "motor-inverter-matching"
+    ]
+  },
+  {
+    "q": "电压不够时是改电机匝数还是先看逆变器适配",
+    "expect": [
+      "motor-inverter-matching"
+    ]
+  },
+  {
+    "q": "定电压平台时控制器匹配为什么要在匝数上留余量",
+    "expect": [
+      "motor-inverter-matching"
+    ]
+  },
+  {
+    "q": "整车需求定下来以后减速比匹配先定速比还是先选电机",
+    "expect": [
+      "motor-reducer-matching"
+    ]
+  },
+  {
+    "q": "高速小电机配大速比时齿轮箱匹配要核对哪些载荷",
+    "expect": [
+      "motor-reducer-matching"
+    ]
+  },
+  {
+    "q": "单级减速和多档变速在机电匹配上差在哪",
+    "expect": [
+      "motor-reducer-matching"
+    ]
+  },
+  {
+    "q": "出图阶段除了计算书还要准备哪些设计交付物才算齐套",
+    "expect": [
+      "motor-design-output-bom-drawings"
+    ]
+  },
+  {
+    "q": "图纸包里的冲片图和绕组规范为什么要跟 BOM 对版次",
+    "expect": [
+      "motor-design-output-bom-drawings"
+    ]
+  },
+  {
+    "q": "电机量产前的物料清单里磁钢和绝缘件怎么标规格",
+    "expect": [
+      "motor-design-output-bom-drawings"
+    ]
+  },
+  {
+    "q": "方案评审时为什么只看校核证据不听信心和口才",
+    "expect": [
+      "motor-design-review-process"
+    ]
+  },
+  {
+    "q": "阶段评审该带齐哪些输入和证据才能放行进下一步",
+    "expect": [
+      "motor-design-review-process"
+    ]
+  },
+  {
+    "q": "评审检查表里磁热机寿命和工艺签核哪一项不能漏",
+    "expect": [
+      "motor-design-review-process"
+    ]
+  },
+  {
+    "q": "只改一张图的倒角为什么也要走工程变更评估",
+    "expect": [
+      "motor-change-management-design"
+    ]
+  },
+  {
+    "q": "磁钢规格回流时设计变更流程先评估哪些在制库存",
+    "expect": [
+      "motor-change-management-design"
+    ]
+  },
+  {
+    "q": "图纸改版之后采购和车间手上的旧版为什么必须一并收回",
+    "expect": [
+      "motor-change-management-design"
+    ]
+  },
+  {
+    "q": "同一机座做多种功率档时系列化设计该共享什么",
+    "expect": [
+      "motor-platform-design-motors"
+    ]
+  },
+  {
+    "q": "模块化平台里哪些接口必须一样哪些性能可以变",
+    "expect": [
+      "motor-platform-design-motors"
+    ]
+  },
+  {
+    "q": "产品族设计最怕把共享件冗余压到最差档位吗",
+    "expect": [
+      "motor-platform-design-motors"
+    ]
+  },
+  {
+    "q": "整机寿命目标定下来以后各部件怎么分摊失效率",
+    "expect": [
+      "motor-reliability-targets"
+    ]
+  },
+  {
+    "q": "可靠性分配为什么说可靠性是分配出来的不是测出来的",
+    "expect": [
+      "motor-reliability-targets"
+    ]
+  },
+  {
+    "q": "失效预算怎么把整机目标拆到磁钢轴承和绝缘上",
+    "expect": [
+      "motor-reliability-targets"
+    ]
+  },
+  {
+    "q": "声学指标只写总声级为什么验收还会被窄带尖峰坑",
+    "expect": [
+      "motor-nvh-targets-design"
+    ]
+  },
+  {
+    "q": "NVH 规格里为什么要把电磁阶次和机械频段分开限",
+    "expect": [
+      "motor-nvh-targets-design"
+    ]
+  },
+  {
+    "q": "噪声振动目标为什么要在方案早期就写成可测条款",
+    "expect": [
+      "motor-nvh-targets-design"
+    ]
+  },
+  {
+    "q": "成本设计里材料档位和公差等级哪一项最容易被高估",
+    "expect": [
+      "motor-cost-awareness-design"
+    ]
+  },
+  {
+    "q": "目标成本为什么说图纸阶段就决定了大部分成本",
+    "expect": [
+      "motor-cost-awareness-design"
+    ]
+  },
+  {
+    "q": "选型时多留性能富余到底划不划算看设计经济性",
+    "expect": [
+      "motor-cost-awareness-design"
+    ]
+  },
+  {
+    "q": "拿一台工业永磁电机需求练手从需求到绕组怎么走",
+    "expect": [
+      "motor-case-a-requirement-to-winding"
+    ]
+  },
+  {
+    "q": "案例 A 里从一句话需求推到槽极和绕组分几步",
+    "expect": [
+      "motor-case-a-requirement-to-winding"
+    ]
+  },
+  {
+    "q": "从需求到参数的四步里最容易拍脑袋的是哪一步",
+    "expect": [
+      "motor-case-a-requirement-to-winding"
+    ]
+  },
+  {
+    "q": "绕组初值有了以后校核链为什么按磁热机顺序走",
+    "expect": [
+      "motor-case-b-em-thermal-mechanical"
+    ]
+  },
+  {
+    "q": "磁热机三关里哪一关不过要回头改绕组初值",
+    "expect": [
+      "motor-case-b-em-thermal-mechanical"
+    ]
+  },
+  {
+    "q": "教学案例 B 的假想电机为什么先校磁路再看机械",
+    "expect": [
+      "motor-case-b-em-thermal-mechanical"
+    ]
+  },
+  {
+    "q": "样机做出来测出偏差以后样机迭代每次要回答哪三个问题",
+    "expect": [
+      "motor-case-c-prototype-iteration"
+    ]
+  },
+  {
+    "q": "设计闭环案例里改了什么为什么验证了吗怎么用数据说清",
+    "expect": [
+      "motor-case-c-prototype-iteration"
+    ]
+  },
+  {
+    "q": "案例 C 里从测试偏差追到设计原因要拿哪些证据",
+    "expect": [
+      "motor-case-c-prototype-iteration"
+    ]
+  },
+  {
+    "q": "新电机项目里电机试验体系为什么分两张清单",
+    "expect": [
+      "motor-test-overview"
+    ]
+  },
+  {
+    "q": "每台都做的出厂检验和抽一台做的型式试验差在哪",
+    "expect": [
+      "motor-test-overview"
+    ]
+  },
+  {
+    "q": "例行试验和型式试验哪个是筛不良哪个是验证设计",
+    "expect": [
+      "motor-test-overview"
+    ]
+  },
+  {
+    "q": "兆欧表测试打出来的绝缘电阻多少兆欧才算合格",
+    "expect": [
+      "motor-insulation-resistance-hipot"
+    ]
+  },
+  {
+    "q": "耐压试验会不会把本来合格的好绕组打坏",
+    "expect": [
+      "motor-insulation-resistance-hipot"
+    ]
+  },
+  {
+    "q": "绝缘电阻和介电强度试验一个看干不干净一个看扛不扛得住",
+    "expect": [
+      "motor-insulation-resistance-hipot"
+    ]
+  },
+  {
+    "q": "量每相绕组电阻为什么必须用四线法才准",
+    "expect": [
+      "motor-winding-resistance-measurement"
+    ]
+  },
+  {
+    "q": "三相直流电阻测试差多少才算不平衡",
+    "expect": [
+      "motor-winding-resistance-measurement"
+    ]
+  },
+  {
+    "q": "测冷态电阻时相电阻测量为什么要先静置到温度稳定",
+    "expect": [
+      "motor-winding-resistance-measurement"
+    ]
+  },
+  {
+    "q": "拖动被测电机空转测空载反电动势看哪三项",
+    "expect": [
+      "motor-back-emf-test"
+    ]
+  },
+  {
+    "q": "不通电用发电机法测试判三相幅值波形平衡行不行",
+    "expect": [
+      "motor-back-emf-test"
+    ]
+  },
+  {
+    "q": "另一台电机拖动测 EMF 时三相差一点要紧吗",
+    "expect": [
+      "motor-back-emf-test"
+    ]
+  },
+  {
+    "q": "台架测试上拉一条转矩转速曲线要同步采哪些量",
+    "expect": [
+      "motor-torque-speed-curve-test"
+    ]
+  },
+  {
+    "q": "测功机测试逐工况采数据为什么能验证峰值能力",
+    "expect": [
+      "motor-torque-speed-curve-test"
+    ]
+  },
+  {
+    "q": "T-n 曲线为什么是一维走廊而云图是二维网格",
+    "expect": [
+      "motor-torque-speed-curve-test"
+    ]
+  },
+  {
+    "q": "全工况效率测试为什么要在转矩转速网格上逐点测",
+    "expect": [
+      "motor-efficiency-map-test"
+    ]
+  },
+  {
+    "q": "两张效率云图不能直接比是不是因为工艺不一样",
+    "expect": [
+      "motor-efficiency-map-test"
+    ]
+  },
+  {
+    "q": "效率地图测试用网格差分怎么看出改版后常用区变好",
+    "expect": [
+      "motor-efficiency-map-test"
+    ]
+  },
+  {
+    "q": "热稳定试验到底要跑到温度不再涨多少才算稳",
+    "expect": [
+      "motor-temperature-rise-test"
+    ]
+  },
+  {
+    "q": "温升测试停机后热态电阻测晚了为什么会偏低",
+    "expect": [
+      "motor-temperature-rise-test"
+    ]
+  },
+  {
+    "q": "电阻法算发热试验的温升为什么用235做基准",
+    "expect": [
+      "motor-temperature-rise-test"
+    ]
+  },
+  {
+    "q": "不通电慢转测矩一圈量到的顿挫感怎么变成数字",
+    "expect": [
+      "motor-cogging-torque-test"
+    ]
+  },
+  {
+    "q": "定位力矩测试为什么必须用高精度转矩传感器慢转",
+    "expect": [
+      "motor-cogging-torque-test"
+    ]
+  },
+  {
+    "q": "齿槽测试时不通电和小电流两种做法结果差在哪",
+    "expect": [
+      "motor-cogging-torque-test"
+    ]
+  },
+  {
+    "q": "振动测试的加速度计到底贴在轴承座还是机壳上",
+    "expect": [
+      "motor-vibration-noise-test"
+    ]
+  },
+  {
+    "q": "噪声测试在普通车间里量出来为什么只能看趋势",
+    "expect": [
+      "motor-vibration-noise-test"
+    ]
+  },
+  {
+    "q": "NVH 实测里评限值和查高频故障各看什么量",
+    "expect": [
+      "motor-vibration-noise-test"
+    ]
+  },
+  {
+    "q": "充磁后检验为什么整台转子要逐个磁极量磁通",
+    "expect": [
+      "motor-magnet-inspection-after-magnetizing"
+    ]
+  },
+  {
+    "q": "整台转子做磁位检查时要逐位量还是抽测",
+    "expect": [
+      "motor-magnet-inspection-after-magnetizing"
+    ]
+  },
+  {
+    "q": "磁通抽测为什么抓不住整台转子的磁位不均匀",
+    "expect": [
+      "motor-magnet-inspection-after-magnetizing"
+    ]
+  },
+  {
+    "q": "写协议引用标准时为什么先要有一张 IEC 标准地图",
+    "expect": [
+      "motor-iec-60034-family"
+    ]
+  },
+  {
+    "q": "电机国际标准族里额定性能试验振动各在哪本分册",
+    "expect": [
+      "motor-iec-60034-family"
+    ]
+  },
+  {
+    "q": "60034 系列标准为什么按主题分册而不是按一本文档",
+    "expect": [
+      "motor-iec-60034-family"
+    ]
+  },
+  {
+    "q": "工业电机按 IE 分级买时高一级到底贵在哪",
+    "expect": [
+      "motor-efficiency-class-ie"
+    ]
+  },
+  {
+    "q": "同功率段比效率等级之前为什么要先对齐标准版本",
+    "expect": [
+      "motor-efficiency-class-ie"
+    ]
+  },
+  {
+    "q": "能效等级高一级在连续运行场合一年能省多少电",
+    "expect": [
+      "motor-efficiency-class-ie"
+    ]
+  },
+  {
+    "q": "图纸上防护与冷却标准引用依据为什么要把代号和版本一起标",
+    "expect": [
+      "motor-ip-ic-standard-references"
+    ]
+  },
+  {
+    "q": "铭牌上印的防护和冷却代号标准出处要翻哪一版标准",
+    "expect": [
+      "motor-ip-ic-standard-references"
+    ]
+  },
+  {
+    "q": "技术协议里的铭牌代号依据为什么要写清标准版本",
+    "expect": [
+      "motor-ip-ic-standard-references"
+    ]
+  },
+  {
+    "q": "图纸上冷却方式的 IC 标注规范到底该按哪份标准写",
+    "expect": [
+      "motor-ip-ic-standard-references"
+    ]
+  },
+  {
+    "q": "振动烈度限值表里的 mm/s 为什么要按机座号和等级分档",
+    "expect": [
+      "motor-vibration-limit-standards"
+    ]
+  },
+  {
+    "q": "协议里选 N 级振动要求比普通级多花多少钱",
+    "expect": [
+      "motor-vibration-limit-standards"
+    ]
+  },
+  {
+    "q": "要求 S 级振动时轴承和平衡工艺为什么要加严",
+    "expect": [
+      "motor-vibration-limit-standards"
+    ]
+  },
+  {
+    "q": "电机坏了先别拆机排故路线图为什么先按部件分流",
+    "expect": [
+      "motor-failure-overview"
+    ]
+  },
+  {
+    "q": "轴承绕组磁钢都可能是元凶故障地图怎么帮你先分流",
+    "expect": [
+      "motor-failure-overview"
+    ]
+  },
+  {
+    "q": "现场电机坏了先看诊断入口怎么用现象反推验证手段",
+    "expect": [
+      "motor-failure-overview"
+    ]
+  },
+  {
+    "q": "轴承失效诊断怎么从滚道伤痕读出是剥落还是电蚀",
+    "expect": [
+      "motor-bearing-failure-analysis"
+    ]
+  },
+  {
+    "q": "拆下来的轴承滚道形貌分析怎么区分真伤和装拆压痕",
+    "expect": [
+      "motor-bearing-failure-analysis"
+    ]
+  },
+  {
+    "q": "拆解后的轴承尸检为什么要配合工况记录看保持架",
+    "expect": [
+      "motor-bearing-failure-analysis"
+    ]
+  },
+  {
+    "q": "绕组失效分析为什么不能只描述烧得多惨而要反推起点",
+    "expect": [
+      "motor-winding-burnout-insulation-failure"
+    ]
+  },
+  {
+    "q": "电机烧了重绕原因分析没找到起点为什么下次还会烧",
+    "expect": [
+      "motor-winding-burnout-insulation-failure"
+    ]
+  },
+  {
+    "q": "绝缘失效诊断里匝间对地和相间短路是怎么分层的",
+    "expect": [
+      "motor-winding-burnout-insulation-failure"
+    ]
+  },
+  {
+    "q": "查明原因后的失效闭环为什么必须走到改设计再验证",
+    "expect": [
+      "motor-failure-analysis-loop"
+    ]
+  },
+  {
+    "q": "根因闭环和返修流程差别在哪为什么只返修会重复付费",
+    "expect": [
+      "motor-failure-analysis-loop"
+    ]
+  },
+  {
+    "q": "失效报告里的纠正措施为什么还要验证归档才算闭环",
+    "expect": [
+      "motor-failure-analysis-loop"
+    ]
+  },
+  {
+    "q": "故障改进流程里六步为什么缺一步都会让教训留不下来",
+    "expect": [
+      "motor-failure-analysis-loop"
+    ]
+  }
+]
