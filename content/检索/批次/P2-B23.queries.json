@@ -1,0 +1,1202 @@
+[
+  {
+    "q": "域集中和按位置划分的路线怎么区分",
+    "expect": [
+      "elec-domain-centralized-arch"
+    ]
+  },
+  {
+    "q": "五域架构里动力底盘车身座舱智驾怎么分工",
+    "expect": [
+      "elec-domain-centralized-arch"
+    ]
+  },
+  {
+    "q": "域控架构为什么比分布式更受主机厂青睐",
+    "expect": [
+      "elec-domain-centralized-arch"
+    ]
+  },
+  {
+    "q": "功能域架构各域之间靠什么互联",
+    "expect": [
+      "elec-domain-centralized-arch"
+    ]
+  },
+  {
+    "q": "区域架构为什么要把控制器按车身位置摆放",
+    "expect": [
+      "elec-zonal-architecture"
+    ]
+  },
+  {
+    "q": "Zonal 架构怎么解决跨区域通信延迟",
+    "expect": [
+      "elec-zonal-architecture"
+    ]
+  },
+  {
+    "q": "分区架构和按功能划分的方案差在哪",
+    "expect": [
+      "elec-zonal-architecture"
+    ]
+  },
+  {
+    "q": "区域 + 中央架构为什么把应用集中到中央",
+    "expect": [
+      "elec-zonal-architecture"
+    ]
+  },
+  {
+    "q": "整车线束为什么是重量和成本大户",
+    "expect": [
+      "elec-wiring-harness"
+    ]
+  },
+  {
+    "q": "电线束的线径和路径是怎么定下来的",
+    "expect": [
+      "elec-wiring-harness"
+    ]
+  },
+  {
+    "q": "线束总成偶发接触不良怎么排查",
+    "expect": [
+      "elec-wiring-harness"
+    ]
+  },
+  {
+    "q": "Harness 在整车电子里指什么",
+    "expect": [
+      "elec-wiring-harness"
+    ]
+  },
+  {
+    "q": "车载连接器为什么总是失效率排前几名",
+    "expect": [
+      "elec-connector-technology"
+    ]
+  },
+  {
+    "q": "接插件的端子氧化后接触电阻会怎么变",
+    "expect": [
+      "elec-connector-technology"
+    ]
+  },
+  {
+    "q": "线对板连接器选型要看哪些参数",
+    "expect": [
+      "elec-connector-technology"
+    ]
+  },
+  {
+    "q": "插头插座为什么还要做防呆键位设计",
+    "expect": [
+      "elec-connector-technology"
+    ]
+  },
+  {
+    "q": "电源分配系统在整车里到底管什么",
+    "expect": [
+      "elec-power-distribution"
+    ]
+  },
+  {
+    "q": "配电盒 PDU 里熔断器和继电器怎么分工",
+    "expect": [
+      "elec-power-distribution"
+    ]
+  },
+  {
+    "q": "智能配电怎么做到故障时只切最小范围",
+    "expect": [
+      "elec-power-distribution"
+    ]
+  },
+  {
+    "q": "熔丝盒的熔断器选型为什么要看浪涌",
+    "expect": [
+      "elec-power-distribution"
+    ]
+  },
+  {
+    "q": "整车搭铁点布置不合理会带来什么干扰",
+    "expect": [
+      "elec-grounding-design"
+    ]
+  },
+  {
+    "q": "搭铁设计没做好为什么三个设备一起异常",
+    "expect": [
+      "elec-grounding-design"
+    ]
+  },
+  {
+    "q": "回流路径规划为什么会影响信号质量",
+    "expect": [
+      "elec-grounding-design"
+    ]
+  },
+  {
+    "q": "GND 网络和负极到底是不是一回事",
+    "expect": [
+      "elec-grounding-design"
+    ]
+  },
+  {
+    "q": "功率预算没算好为什么停放两周就亏电",
+    "expect": [
+      "elec-power-budget"
+    ]
+  },
+  {
+    "q": "电压降预算怎么分配到每段导线和接点",
+    "expect": [
+      "elec-power-budget"
+    ]
+  },
+  {
+    "q": "电气负荷计算要统计哪些工况和用电器",
+    "expect": [
+      "elec-power-budget"
+    ]
+  },
+  {
+    "q": "网络拓扑怎么决定哪些控制器进同一个网段",
+    "expect": [
+      "elec-network-topology-design"
+    ]
+  },
+  {
+    "q": "网段划分不合理为什么跨段报文延迟会超标",
+    "expect": [
+      "elec-network-topology-design"
+    ]
+  },
+  {
+    "q": "总线拓扑选型时怎么平衡带宽和故障隔离",
+    "expect": [
+      "elec-network-topology-design"
+    ]
+  },
+  {
+    "q": "网关在 CAN 和以太网之间到底干了什么",
+    "expect": [
+      "elec-gateway"
+    ]
+  },
+  {
+    "q": "中央网关为什么是整车诊断和安全的闸口",
+    "expect": [
+      "elec-gateway"
+    ]
+  },
+  {
+    "q": "路由网关对端收不到报文应该怎么排查",
+    "expect": [
+      "elec-gateway"
+    ]
+  },
+  {
+    "q": "协议转换器在跨网通信里负责翻译什么",
+    "expect": [
+      "elec-gateway"
+    ]
+  },
+  {
+    "q": "信号矩阵为什么是全车通信的唯一事实源",
+    "expect": [
+      "elec-dbc-signal-matrix"
+    ]
+  },
+  {
+    "q": "DBC 文件被口头改动后为什么解析全乱",
+    "expect": [
+      "elec-dbc-signal-matrix"
+    ]
+  },
+  {
+    "q": "信号数据库版本不一致会导致哪些通信问题",
+    "expect": [
+      "elec-dbc-signal-matrix"
+    ]
+  },
+  {
+    "q": "电子布置为什么要同时兼顾散热振动防水和维修",
+    "expect": [
+      "elec-ee-packaging"
+    ]
+  },
+  {
+    "q": "EE 布置和造型打架时到底该听谁的",
+    "expect": [
+      "elec-ee-packaging"
+    ]
+  },
+  {
+    "q": "部件布置在行李舱侧围为什么夏季会超温",
+    "expect": [
+      "elec-ee-packaging"
+    ]
+  },
+  {
+    "q": "SOA 为什么能让整车功能不再绑死硬件",
+    "expect": [
+      "elec-soa"
+    ]
+  },
+  {
+    "q": "服务化架构是不是把模块包一层接口就算完成",
+    "expect": [
+      "elec-soa"
+    ]
+  },
+  {
+    "q": "功能服务化之后跨控制器迁移功能难在哪",
+    "expect": [
+      "elec-soa"
+    ]
+  },
+  {
+    "q": "失效可运行和失效即停车到底怎么选",
+    "expect": [
+      "elec-fail-operational"
+    ]
+  },
+  {
+    "q": "高速转向失效时故障可运行期望怎么表现",
+    "expect": [
+      "elec-fail-operational"
+    ]
+  },
+  {
+    "q": "降级运行设计和冗余备份到底是不是一回事",
+    "expect": [
+      "elec-fail-operational"
+    ]
+  },
+  {
+    "q": "Fail-Operational 对 L3 接管时间窗提了什么要求",
+    "expect": [
+      "elec-fail-operational"
+    ]
+  },
+  {
+    "q": "冗余设计为什么不等于简单装两份硬件",
+    "expect": [
+      "elec-redundancy-architecture"
+    ]
+  },
+  {
+    "q": "双通道设计跑同一份代码为什么仍会同时失效",
+    "expect": [
+      "elec-redundancy-architecture"
+    ]
+  },
+  {
+    "q": "容错架构里电源通信计算执行该在哪层做备份",
+    "expect": [
+      "elec-redundancy-architecture"
+    ]
+  },
+  {
+    "q": "备份架构用重量功耗换来的到底是什么",
+    "expect": [
+      "elec-redundancy-architecture"
+    ]
+  },
+  {
+    "q": "SDV 是不是只要车里有软件就算数",
+    "expect": [
+      "elec-sdv-architecture"
+    ]
+  },
+  {
+    "q": "Software-Defined Vehicle 要具备哪些前提条件",
+    "expect": [
+      "elec-sdv-architecture"
+    ]
+  },
+  {
+    "q": "中央计算架构愿景为什么依赖远程升级和数据闭环",
+    "expect": [
+      "elec-sdv-architecture"
+    ]
+  },
+  {
+    "q": "持续演进车辆为什么动力底盘也能靠远程升级",
+    "expect": [
+      "elec-sdv-architecture"
+    ]
+  },
+  {
+    "q": "信号完整性出问题时为什么协议重传也救不回",
+    "expect": [
+      "elec-signal-integrity"
+    ]
+  },
+  {
+    "q": "SI 眼图闭合了应该先查走线还是芯片",
+    "expect": [
+      "elec-signal-integrity"
+    ]
+  },
+  {
+    "q": "高速走线设计里阻抗匹配为什么不能只加电阻",
+    "expect": [
+      "elec-signal-integrity"
+    ]
+  },
+  {
+    "q": "电磁兼容到底要同时管好哪两面能力",
+    "expect": [
+      "elec-emc-overview"
+    ]
+  },
+  {
+    "q": "EMC 问题为什么总被说成玄学其实可测可防",
+    "expect": [
+      "elec-emc-overview"
+    ]
+  },
+  {
+    "q": "电磁干扰管理为什么要从需求一路管到量产",
+    "expect": [
+      "elec-emc-overview"
+    ]
+  },
+  {
+    "q": "EMI 与 EMS 管理分别管发射还是抗扰",
+    "expect": [
+      "elec-emc-overview"
+    ]
+  },
+  {
+    "q": "传导发射超标应该先查电源线还是滤波电路",
+    "expect": [
+      "elec-emi-emissions"
+    ]
+  },
+  {
+    "q": "辐射发射是怎么把开关噪声泄露到收音机频段的",
+    "expect": [
+      "elec-emi-emissions"
+    ]
+  },
+  {
+    "q": "电磁干扰发射是不是就是自己打扰别人的那一面",
+    "expect": [
+      "elec-emi-emissions"
+    ]
+  },
+  {
+    "q": "电磁抗扰度试验的判据为什么要和功能挂钩",
+    "expect": [
+      "elec-immunity-ems"
+    ]
+  },
+  {
+    "q": "抗扰度不够时雨刮电机一开仪表为什么会抖",
+    "expect": [
+      "elec-immunity-ems"
+    ]
+  },
+  {
+    "q": "抗扰试验只过传导和瞬态就能代表辐射没问题吗",
+    "expect": [
+      "elec-immunity-ems"
+    ]
+  },
+  {
+    "q": "EMS Immunity 等级为什么要跟着安装位置调整",
+    "expect": [
+      "elec-immunity-ems"
+    ]
+  },
+  {
+    "q": "共模电流是怎么经车身构成回路的",
+    "expect": [
+      "elec-common-differential-mode"
+    ]
+  },
+  {
+    "q": "差模骚扰为什么总是在两条线之间往返",
+    "expect": [
+      "elec-common-differential-mode"
+    ]
+  },
+  {
+    "q": "共模噪声加普通电感为什么越滤越糟",
+    "expect": [
+      "elec-common-differential-mode"
+    ]
+  },
+  {
+    "q": "差模干扰和正常信号靠什么区分",
+    "expect": [
+      "elec-common-differential-mode"
+    ]
+  },
+  {
+    "q": "电源滤波标称衰减高实测却差很多",
+    "expect": [
+      "elec-emi-filtering"
+    ]
+  },
+  {
+    "q": "端口滤波应该放在电源入口还是信号出口",
+    "expect": [
+      "elec-emi-filtering"
+    ]
+  },
+  {
+    "q": "输入滤波能不能顺便把电压波动也稳定住",
+    "expect": [
+      "elec-emi-filtering"
+    ]
+  },
+  {
+    "q": "馈通滤波为什么适合装在屏蔽壳体壁上",
+    "expect": [
+      "elec-emi-filtering"
+    ]
+  },
+  {
+    "q": "电磁屏蔽到底是靠反射还是靠吸收",
+    "expect": [
+      "elec-shielding-design"
+    ]
+  },
+  {
+    "q": "法拉第笼上开了散热孔为什么屏蔽会失效",
+    "expect": [
+      "elec-shielding-design"
+    ]
+  },
+  {
+    "q": "屏蔽效能很好但线缆搭接不良为什么辐射仍超标",
+    "expect": [
+      "elec-shielding-design"
+    ]
+  },
+  {
+    "q": "PCB 布局里信号跨过地平面分割为什么会超标",
+    "expect": [
+      "elec-pcb-layout-emc"
+    ]
+  },
+  {
+    "q": "回流管理没做好为什么敷铜也救不了辐射",
+    "expect": [
+      "elec-pcb-layout-emc"
+    ]
+  },
+  {
+    "q": "叠层设计怎么决定高速板的辐射和抗扰表现",
+    "expect": [
+      "elec-pcb-layout-emc"
+    ]
+  },
+  {
+    "q": "板级 EMC 和可制造性评审为什么要分开做",
+    "expect": [
+      "elec-pcb-layout-emc"
+    ]
+  },
+  {
+    "q": "电源瞬态在大灯继电器断开时为什么会复位",
+    "expect": [
+      "elec-automotive-transients"
+    ]
+  },
+  {
+    "q": "抛负载时电压冲高为什么不能只靠滤波挡",
+    "expect": [
+      "elec-automotive-transients"
+    ]
+  },
+  {
+    "q": "Load Dump 和起动跌落防护方向为什么相反",
+    "expect": [
+      "elec-automotive-transients"
+    ]
+  },
+  {
+    "q": "瞬态抗扰要配 TVS 还是掉电保持电路",
+    "expect": [
+      "elec-automotive-transients"
+    ]
+  },
+  {
+    "q": "整车静电抗扰为什么冬天摸门把手最容易出问题",
+    "expect": [
+      "elec-esd-immunity"
+    ]
+  },
+  {
+    "q": "ESD 试验里同样器件路径不同结果为什么差一级",
+    "expect": [
+      "elec-esd-immunity"
+    ]
+  },
+  {
+    "q": "放电抗扰设计里能量该怎么引到安全路径",
+    "expect": [
+      "elec-esd-immunity"
+    ]
+  },
+  {
+    "q": "系统级 ESD 和芯片级防护考核的层级差在哪",
+    "expect": [
+      "elec-esd-immunity"
+    ]
+  },
+  {
+    "q": "可靠性工程到底怎么把多久会坏变成数字",
+    "expect": [
+      "elec-reliability-overview"
+    ]
+  },
+  {
+    "q": "浴盆曲线为什么能解释产品头三个月失效偏高",
+    "expect": [
+      "elec-reliability-overview"
+    ]
+  },
+  {
+    "q": "失效率管理为什么要先写清楚哪些失效计入",
+    "expect": [
+      "elec-reliability-overview"
+    ]
+  },
+  {
+    "q": "加速试验凭什么把十五年寿命压缩到几周验证",
+    "expect": [
+      "elec-reliability-testing"
+    ]
+  },
+  {
+    "q": "环境试验的温度循环和湿热分别逼出什么失效",
+    "expect": [
+      "elec-reliability-testing"
+    ]
+  },
+  {
+    "q": "寿命试验样本全部通过为什么还不能直接宣称达标",
+    "expect": [
+      "elec-reliability-testing"
+    ]
+  },
+  {
+    "q": "耐久试验是不是应力越大越能说明问题",
+    "expect": [
+      "elec-reliability-testing"
+    ]
+  },
+  {
+    "q": "FMEA 为什么要从元件清单一路往上推影响",
+    "expect": [
+      "elec-fmea-fta"
+    ]
+  },
+  {
+    "q": "FTA 为什么要从顶事件往下拆失效组合",
+    "expect": [
+      "elec-fmea-fta"
+    ]
+  },
+  {
+    "q": "故障树分析怎么查出备份方案里的隐藏共因",
+    "expect": [
+      "elec-fmea-fta"
+    ]
+  },
+  {
+    "q": "失效模式与影响分析只打分不改措施为什么没价值",
+    "expect": [
+      "elec-fmea-fta"
+    ]
+  },
+  {
+    "q": "降额让器件远离极限为什么能换来更长寿命",
+    "expect": [
+      "elec-derating-design"
+    ]
+  },
+  {
+    "q": "余量设计按最坏工况结温核算够不够保守",
+    "expect": [
+      "elec-derating-design"
+    ]
+  },
+  {
+    "q": "应力裕量遇到瞬态叠加时应该怎么重新核对",
+    "expect": [
+      "elec-derating-design"
+    ]
+  },
+  {
+    "q": "降额准则管少坏还是管检测失效",
+    "expect": [
+      "elec-derating-design"
+    ]
+  },
+  {
+    "q": "Mission Profile 为什么要先量化温度和振动经历",
+    "expect": [
+      "elec-mission-profile"
+    ]
+  },
+  {
+    "q": "寿命剖面只按全国通用设计为什么热带市场先坏",
+    "expect": [
+      "elec-mission-profile"
+    ]
+  },
+  {
+    "q": "载荷谱里的振动循环数是怎么换算出来的",
+    "expect": [
+      "elec-mission-profile"
+    ]
+  },
+  {
+    "q": "使用条件清单和试验条件到底谁决定谁",
+    "expect": [
+      "elec-mission-profile"
+    ]
+  },
+  {
+    "q": "三防设计为什么先断掉腐蚀链条上的必要条件",
+    "expect": [
+      "elec-corrosion-protection"
+    ]
+  },
+  {
+    "q": "盐雾防护没做好为什么端子两年后开始氧化",
+    "expect": [
+      "elec-corrosion-protection"
+    ]
+  },
+  {
+    "q": "湿热防护里水膜和偏压为什么会引发电化学迁移",
+    "expect": [
+      "elec-corrosion-protection"
+    ]
+  },
+  {
+    "q": "焊点疲劳为什么总在大电解电容根部先裂",
+    "expect": [
+      "elec-vibration-fatigue"
+    ]
+  },
+  {
+    "q": "共振管理为什么先要算控制板的固有频率",
+    "expect": [
+      "elec-vibration-fatigue"
+    ]
+  },
+  {
+    "q": "抗振设计在发动机舱和电池包里有什么不同",
+    "expect": [
+      "elec-vibration-fatigue"
+    ]
+  },
+  {
+    "q": "机械可靠性和温度循环为什么会叠加加速焊点失效",
+    "expect": [
+      "elec-vibration-fatigue"
+    ]
+  },
+  {
+    "q": "失效分析为什么要回答为什么坏和为什么没拦住",
+    "expect": [
+      "elec-field-failure-analysis"
+    ]
+  },
+  {
+    "q": "8D 报告只写更换零件不写根因为什么会复发",
+    "expect": [
+      "elec-field-failure-analysis"
+    ]
+  },
+  {
+    "q": "现场失效件返修台测正常到底该怎么做复现",
+    "expect": [
+      "elec-field-failure-analysis"
+    ]
+  },
+  {
+    "q": "售后失效解剖怎么区分单例问题和批次风险",
+    "expect": [
+      "elec-field-failure-analysis"
+    ]
+  },
+  {
+    "q": "问题管理循环为什么能避免同类失效反复再发",
+    "expect": [
+      "elec-quality-loop"
+    ]
+  },
+  {
+    "q": "IPTV 改进后下一批为什么还是看不到下降",
+    "expect": [
+      "elec-quality-loop"
+    ]
+  },
+  {
+    "q": "每千车故障数和部件失效率为什么不能直接对比",
+    "expect": [
+      "elec-quality-loop"
+    ]
+  },
+  {
+    "q": "保修数据运营怎么把现场失效变成改进输入",
+    "expect": [
+      "elec-quality-loop"
+    ]
+  },
+  {
+    "q": "PCBA 和裸板到底差在哪几个交付阶段",
+    "expect": [
+      "elec-pcba-flow"
+    ]
+  },
+  {
+    "q": "电子组装良率低时怎么定位缺陷出在哪一段",
+    "expect": [
+      "elec-pcba-flow"
+    ]
+  },
+  {
+    "q": "板级制造从贴装到测试要经过哪些关口",
+    "expect": [
+      "elec-pcba-flow"
+    ]
+  },
+  {
+    "q": "电子制造链里追溯和测试怎么配合交付",
+    "expect": [
+      "elec-pcba-flow"
+    ]
+  },
+  {
+    "q": "PCB 制板怎么把叠层图变成真实多层板",
+    "expect": [
+      "elec-pcb-fabrication"
+    ]
+  },
+  {
+    "q": "多层板压合后孔铜空洞为什么温度循环会开路",
+    "expect": [
+      "elec-pcb-fabrication"
+    ]
+  },
+  {
+    "q": "基板生产的最小孔径和线宽为什么会限制设计",
+    "expect": [
+      "elec-pcb-fabrication"
+    ]
+  },
+  {
+    "q": "线路板制造的阻抗偏差该从哪些工序查起",
+    "expect": [
+      "elec-pcb-fabrication"
+    ]
+  },
+  {
+    "q": "SMT 只是把元件放到板上还是包含焊接",
+    "expect": [
+      "elec-smt-assembly"
+    ]
+  },
+  {
+    "q": "贴片工艺里锡膏印刷和贴装哪个更影响立碑",
+    "expect": [
+      "elec-smt-assembly"
+    ]
+  },
+  {
+    "q": "表面组装技术下 BGA 虚焊该先查哪道工序",
+    "expect": [
+      "elec-smt-assembly"
+    ]
+  },
+  {
+    "q": "贴装线为什么要配多道光学检查",
+    "expect": [
+      "elec-smt-assembly"
+    ]
+  },
+  {
+    "q": "再流焊的温度曲线为什么要同时照顾最冷和最热点",
+    "expect": [
+      "elec-reflow-soldering"
+    ]
+  },
+  {
+    "q": "热风回流后 1206 电容批量开裂该查哪段曲线",
+    "expect": [
+      "elec-reflow-soldering"
+    ]
+  },
+  {
+    "q": "SMT 焊接和波峰工艺为什么不是一条路线",
+    "expect": [
+      "elec-reflow-soldering"
+    ]
+  },
+  {
+    "q": "回流炉焊接的首件确认为什么要在板上布测温点",
+    "expect": [
+      "elec-reflow-soldering"
+    ]
+  },
+  {
+    "q": "波峰焊为什么更适合带引脚的大件而不是小元件",
+    "expect": [
+      "elec-wave-selective-soldering"
+    ]
+  },
+  {
+    "q": "选择性波峰焊在混装板上怎么兼顾节拍和焊点透锡",
+    "expect": [
+      "elec-wave-selective-soldering"
+    ]
+  },
+  {
+    "q": "选择焊为什么按程序逐点给锡而不是整板一次过",
+    "expect": [
+      "elec-wave-selective-soldering"
+    ]
+  },
+  {
+    "q": "通孔焊接透锡不满同时部分焊点发灰该怎么归因",
+    "expect": [
+      "elec-wave-selective-soldering"
+    ]
+  },
+  {
+    "q": "SPI 是在回流前查锡膏体积和形状吗",
+    "expect": [
+      "elec-spi-aoi"
+    ]
+  },
+  {
+    "q": "AOI 误报高和漏检 BGA 应该怎么调阈值",
+    "expect": [
+      "elec-spi-aoi"
+    ]
+  },
+  {
+    "q": "锡膏测厚测的是高度体积还是面积轮廓",
+    "expect": [
+      "elec-spi-aoi"
+    ]
+  },
+  {
+    "q": "自动光学检测看不到 BGA 底部时该补什么手段",
+    "expect": [
+      "elec-spi-aoi"
+    ]
+  },
+  {
+    "q": "ICT 能测出器件装错但外观完好的问题吗",
+    "expect": [
+      "elec-ict-testing"
+    ]
+  },
+  {
+    "q": "针床测试覆盖率只有六成为什么要回头改设计",
+    "expect": [
+      "elec-ict-testing"
+    ]
+  },
+  {
+    "q": "在线测试和整机行为验证为什么不能互相替代",
+    "expect": [
+      "elec-ict-testing"
+    ]
+  },
+  {
+    "q": "在线电气测试测出的短路和阻值异常怎么定位",
+    "expect": [
+      "elec-ict-testing"
+    ]
+  },
+  {
+    "q": "EOL 为什么只在产线跑核心功能而不是全场景",
+    "expect": [
+      "elec-functional-eol-test"
+    ]
+  },
+  {
+    "q": "下线测试全过但装车异常该补哪些激励用例",
+    "expect": [
+      "elec-functional-eol-test"
+    ]
+  },
+  {
+    "q": "整机功能测试为什么能抓出软件刷错和配置不对",
+    "expect": [
+      "elec-functional-eol-test"
+    ]
+  },
+  {
+    "q": "出厂功能检测怎么兼顾产线节拍和覆盖深度",
+    "expect": [
+      "elec-functional-eol-test"
+    ]
+  },
+  {
+    "q": "HIL 为什么要用真实控制器连虚拟整车闭环跑",
+    "expect": [
+      "elec-hil-testing"
+    ]
+  },
+  {
+    "q": "硬件在环仿真能复现哪些实车不敢试的失效场景",
+    "expect": [
+      "elec-hil-testing"
+    ]
+  },
+  {
+    "q": "实时仿真测试的步长和模型精度怎么取舍",
+    "expect": [
+      "elec-hil-testing"
+    ]
+  },
+  {
+    "q": "闭环台架和纯软件仿真的差别只在硬件真假吗",
+    "expect": [
+      "elec-hil-testing"
+    ]
+  },
+  {
+    "q": "EMC 试验第一次合格复测却高出六 dB 该查什么",
+    "expect": [
+      "elec-emc-test-execution"
+    ]
+  },
+  {
+    "q": "电波暗室测试的场地校准有效为什么结果还会漂",
+    "expect": [
+      "elec-emc-test-execution"
+    ]
+  },
+  {
+    "q": "抗扰测试超标频点怎么反推骚扰源位置",
+    "expect": [
+      "elec-emc-test-execution"
+    ]
+  },
+  {
+    "q": "暗室测试和设计整改应该是先验收还是先施工",
+    "expect": [
+      "elec-emc-test-execution"
+    ]
+  },
+  {
+    "q": "ESS 是筛掉先天弱者而不是验证设计寿命吗",
+    "expect": [
+      "elec-burn-in-ess"
+    ]
+  },
+  {
+    "q": "环境应力筛选失效率从千分之三升到百分之二先查什么",
+    "expect": [
+      "elec-burn-in-ess"
+    ]
+  },
+  {
+    "q": "烧机抓的是电气边界还是焊点机械弱点",
+    "expect": [
+      "elec-burn-in-ess"
+    ]
+  },
+  {
+    "q": "加电老化和温度循环各自逼出哪类早期失效",
+    "expect": [
+      "elec-burn-in-ess"
+    ]
+  },
+  {
+    "q": "三防漆涂到插座针脚为什么接触电阻会变大",
+    "expect": [
+      "elec-conformal-coating"
+    ]
+  },
+  {
+    "q": "敷形涂覆工序里遮蔽失误为什么比漏涂更贵",
+    "expect": [
+      "elec-conformal-coating"
+    ]
+  },
+  {
+    "q": "保护漆喷涂和整体灌封在维修性上怎么取舍",
+    "expect": [
+      "elec-conformal-coating"
+    ]
+  },
+  {
+    "q": "压接工艺为什么靠弹性紧配合就能替代焊接",
+    "expect": [
+      "elec-press-fit-and-tht"
+    ]
+  },
+  {
+    "q": "免焊压接批次接触电阻离散偏大该查哪些配合",
+    "expect": [
+      "elec-press-fit-and-tht"
+    ]
+  },
+  {
+    "q": "顺应针压接的引脚弹性靠什么结构实现",
+    "expect": [
+      "elec-press-fit-and-tht"
+    ]
+  },
+  {
+    "q": "通孔插装里压接和焊接该按什么维度选",
+    "expect": [
+      "elec-press-fit-and-tht"
+    ]
+  },
+  {
+    "q": "X-ray 检测能看清 BGA 底下的空洞和虚焊吗",
+    "expect": [
+      "elec-xray-inspection"
+    ]
+  },
+  {
+    "q": "X 光检测发现散热焊盘空洞集中中心该怎么改",
+    "expect": [
+      "elec-xray-inspection"
+    ]
+  },
+  {
+    "q": "AXI 的灰度差怎么翻译成合格还是不合格",
+    "expect": [
+      "elec-xray-inspection"
+    ]
+  },
+  {
+    "q": "透视检测和外观检查的盲区到底差在哪",
+    "expect": [
+      "elec-xray-inspection"
+    ]
+  },
+  {
+    "q": "静电控制为什么靠环境体系而不是靠测试拦截",
+    "expect": [
+      "elec-esd-manufacturing-control"
+    ]
+  },
+  {
+    "q": "静电防护没做好为什么装车两个月后才批量坏芯片",
+    "expect": [
+      "elec-esd-manufacturing-control"
+    ]
+  },
+  {
+    "q": "防静电管理要盯人员接地材料和离子风哪些项",
+    "expect": [
+      "elec-esd-manufacturing-control"
+    ]
+  },
+  {
+    "q": "ESD 防护体系和芯片端口防护分别是第几道防线",
+    "expect": [
+      "elec-esd-manufacturing-control"
+    ]
+  },
+  {
+    "q": "MES 为什么能做到一个键牵出单板全部记录",
+    "expect": [
+      "elec-traceability-mes"
+    ]
+  },
+  {
+    "q": "生产追溯数据缺一段为什么召回圈定只能放大范围",
+    "expect": [
+      "elec-traceability-mes"
+    ]
+  },
+  {
+    "q": "批次追溯怎么从失效板倒查出问题物料批号",
+    "expect": [
+      "elec-traceability-mes"
+    ]
+  },
+  {
+    "q": "制造数据管理到底只管工位数据还是也管订单",
+    "expect": [
+      "elec-traceability-mes"
+    ]
+  },
+  {
+    "q": "IQC 是在货物进产线前把关还是产线过程巡检",
+    "expect": [
+      "elec-incoming-quality"
+    ]
+  },
+  {
+    "q": "来料检验怎么拦住吸湿塑封器件爆米花开裂",
+    "expect": [
+      "elec-incoming-quality"
+    ]
+  },
+  {
+    "q": "来料质量控制为什么判的是批次而不是单颗器件",
+    "expect": [
+      "elec-incoming-quality"
+    ]
+  },
+  {
+    "q": "直通率好看但最终良率一般到底该看哪个",
+    "expect": [
+      "elec-yield-rework"
+    ]
+  },
+  {
+    "q": "FPY 为什么要把返修板排除在一次通过之外",
+    "expect": [
+      "elec-yield-rework"
+    ]
+  },
+  {
+    "q": "返修工艺修好外观为什么还会消耗板的寿命冗余",
+    "expect": [
+      "elec-yield-rework"
+    ]
+  },
+  {
+    "q": "良率分析发现返修集中在 BGA 焊点该怎么改进",
+    "expect": [
+      "elec-yield-rework"
+    ]
+  },
+  {
+    "q": "NPI 为什么是设计到量产之间的桥梁工程",
+    "expect": [
+      "elec-npi-ramp"
+    ]
+  },
+  {
+    "q": "新产品导入流程为什么样机好向量产却频频翻车",
+    "expect": [
+      "elec-npi-ramp"
+    ]
+  },
+  {
+    "q": "试产爬坡没做完就直接放量会留下什么隐患",
+    "expect": [
+      "elec-npi-ramp"
+    ]
+  },
+  {
+    "q": "量产导入的放行判据只看良率数字够不够",
+    "expect": [
+      "elec-npi-ramp"
+    ]
+  }
+]
