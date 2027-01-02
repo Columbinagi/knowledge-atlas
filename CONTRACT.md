@@ -108,26 +108,20 @@
   - **同步方式（历史）**：整份替换、逐字节对齐——已随权威归一停用。**现行做法**：改完跑四道闸门（拼合两遍逐字节一致 / 严格校验 0 失败 0 未验 / 体检中英各满档 / 回归全绿），并在本节记一条变更。
   - **新变更仍记在本节**（AGENTS.md §8-7）。
 
-- **历史批次索引（2026-12-14–2026-12-19；细则、影响面与指纹见 §六 对应日期行与 `MEMORY.md`）**：
+- **历史批次索引（2026-12-14–2027-01-01；细则、影响面与指纹见 §六 对应日期行与 `MEMORY.md`）**：
   - 2026-12-14（T30）拆包竞态修复：语言意图道、按道序号、`kbCancelPendingPaint`；字段契约未动（`MEMORY.md` §256）。
   - 2026-12-15（T31）英文首屏超限修复（方案 A）：合并规则收敛到母版 `@@KB-MERGE-BEGIN@@…END@@` 与 `engineering/lib-merge.mjs`，拆包英文块改构建期预合并（`MEMORY.md` §257）。
   - 2026-12-17（T32）材料技术要求一键复制 → 使用者退回返工为独立参考框＋序号条文 → 上线前检查补日志；母版可搜 `.doc-sec.req-box`／`reqCopyText`（`MEMORY.md` §262–§264）。
   - 2026-12-18（T33）搜索收全卡正文与分层打分、材料技术要求独立成 `技术要求{,-en}/<id>.md`（`techReq` 只挂完整卡不进轻清单）、A8 清单 gzip 落盘（mat.t1 降至 4,641,556 B）；细节与闸门见 §六 与 `MEMORY.md` §265。
   - 2026-12-18–19（T34）标题与复制首行带当前语言材料名（`techReqHeading(t)`），并按 F1–F6 全量重写 923 id×中英 1,846 文件验收通过；细节见 §六 与 `MEMORY.md` §267。
   - 2026-12-19（整顿批）新增 `engineering/期望.mjs`＋`期望.json`（快照期望唯一来源）、`体检文档.mjs` ④ 改一次性上限、`收尾.mjs` 末尾事实块、`闸门.mjs`／`派工.mjs`；字段契约与产物字节零变化。
-
-- **2026-12-28（v1.12.0 批次 2 · 线上 #debug 误报修复）**：`#debug` 自检在 split 模式下先加载中文更新日志再渲染（`kbNeedOfHash` 对 `debug` 设 `need.changelog = true`，由 `kbEnsure` 等 `kbLoadLogs` 完成后再 `renderDebug`），消除「CHANGELOG 未定义」误报；`engineering/线上体检.mjs` A7 增加「报告不得含 CHANGELOG 未定义」断言；`engineering/期望.json` 随新产物重算。**影响面**：线上拆包版 `#debug` 自检与 A7 检查项；字段契约、视觉与内容卡未动。
-- **2026-12-28（v1.12.0 批次 3 · 未读红点＋锚点复制）**（母版 +198 −6）：① 红点：`clLatestDate()` 先读拆包版注入的 `ATLAS_LIBRARY.__changelog.latest`（`线上构建.mjs` 删 `lib.CHANGELOG` 前取全量日期最大值，唯一改动），单文件版回退现算；已读存 `localStorage['kbtpl_cl_read_v1']`，首访以最新条目为基线不显示，`latest > read` 才显示，打开 `#changelog` 即写已读；未读时才输出 7px 绝对定位红点（`role=img`＋`aria-label`／`title`），不改导航高度间距、日志视图内不显示；存储不可用静默降级。② 锚点复制：`sectionHtml()` 给带锚点分节标题末尾加 `.sec-copy`（不改编排；按钮本体 44px 透明热区、上下 −11px 外边距抵消行高，胶囊在 `.sec-copy-txt`；`aria-label`）；复制完整 URL，锚点用**复合 hash** `#<视图体>&atlas=&lang=&sec=<id>`；`sec=` 在 `parseHash`／`kbNeedOfHash`／`kbViewSig` 剥掉；`paint()` 消费 `pendingSec`，`scrollToSecAnchor()` 等分帧补节并补两刀、`scroll-margin-top` 防遮挡；仅普通列表视图把 `sec=` 留在地址栏；成功显示「已复制」1.5 秒，失败静默。字段契约未动。测试：回归 V 组 26 条、线上体检 A9。产物 28,349,071 B／`BCC4C80F…`，拆包 31 文件／45,668,027 B。
-- **2026-12-29（R1 规矩对齐 · 工程脚本）**：新增 `engineering/体检日志.mjs`（更新日志完整性门禁三查，缺条目即红）与 `engineering/闸门.mjs --release` 发布前步骤（三档划分不变）；`engineering/期望.json` 随 v1.12.0 日志回填重算。**影响面**：只加检查与发布前步骤，不改产物逻辑；母版、字段契约与五部内容零改动。
-- **2027-01-01（T44）线上构建与单文件解耦**：`engineering/线上构建.mjs` 不再读 `dist/知识图鉴.html`——改为 `loadAtlasLibrary(content)`＋`compactAtlasLibrary` 直接产出数据岛与轻清单；`拼合.mjs` 抽出 `renderTemplate(template, library, islandTag)` 并导出 `buildShell({ library, libText })`：单文件装全量数据岛、拆包装空岛，两条产物同一条母版链路（数据岛定位与标题分享卡只有一份实现）。壳内 `build.sourceSha`／`sourceBytes` 语义改为「内容模型数据岛原文的 SHA 与字节」，`engineering/线上校验.mjs` 拿 dist 的数据岛原文对账（双产物同源仍有人看着，但构建不再依赖单文件）。**字段契约一条未动**；`__changelog.latest`（R1 未读红点）保持不变。`engineering/期望.json` 的 `online.*` 按本轮产物重算。
+  - 2026-12-28（v1.12.0 批次 2／3）`#debug` split 模式先载日志消误报（A7 断言）；新增未读红点（`__changelog.latest`）与小节锚点复制（`.sec-copy`＋`sec=` 复合 hash）。字段契约未动（`MEMORY.md` §273）。
+  - 2026-12-29（R1）新增 `engineering/体检日志.mjs` 三查门禁与 `闸门.mjs --release` 步骤；字段契约未动（`MEMORY.md` §275）。
+  - 2026-12-31（T40 发现层 v1）首页三入口、`#find` 三维筛选、`content/同义词表.md`（零命中 0.75 打折）、详情四块互链、移动端 ≥44px；轻清单增派生字段 `reqScenes`/`hasQuiz`（见 §三 与 §六）。
+  - 2026-12-31（T46）24 数据块构建期 gzip 并改 `.json` 扩展名（规避平台 `.gz` 预检），`DecompressionStream` 解压，落点块并行预取；字段契约未动（`MEMORY.md` §287）。
+  - 2027-01-01（T41 体验补齐）首屏骨架、图片占位重试、对比框（≤4、URL 共享）、窄屏抽屉 ≥44px、Esc 清筛选；回归增 X 组 32 条；字段契约未动。
+  - 2027-01-01（T44／T44-A 返修）`线上构建.mjs` 与单文件解耦直读 content 模型，`拼合.mjs` 抽出 `renderTemplate`/`buildShell`；源日志直汇与 `JC_TEMPLATE` 母版统一；字段契约未动（见 §六 与 `MEMORY.md` §278–§280）。
 - **窄屏闸门**：改样式 / 布局后跑 `node engineering/体检.mjs`（16 档宽度 × 4 视图；`--quick` 快扫、`--lang=en` 扫英文界面），报问题即退出码 1。
-- **2026-12-31（T40 发现层 v1）**：① **首页三入口**「按材料找／按工艺找／查技术要求」（`.fd-entry`，指向 `#find&focus=mat|proc|scn&req=1`；刻意不用 `.home-card`/`.card`，不参与首页卡片栅格）。② **发现视图 `#find`**：合集级（`FIND_ATLASES = ['mat','craft']`），只用两部**轻清单**（`findPool()` 不 materialize 卡片、不发数据块请求）；三个分面＝材料（mat 主题/分类）、工艺（craft 主题；材料卡的适用工艺按其技术要求**场景名关键词**推断 `FD_PROC_RULES`，不是库里现成的分类）、场景（按当前结果集**动态**列场景名，「通用」不计）；语义＝**组内多选是「或」、维度之间是「且」**，另加「只看有技术要求的卡片」复选；结果计数＋列表分页（`FD_PAGE = 60`）；条件写回地址栏 `#find&mat=&proc=&scn=&req=1&focus=`（`history.replaceState`，不污染返回键）⇒ **URL 可分享**；空结果给引导（逐条去掉最窄条件／清除全部／改用关键词搜索／三条推荐组合），已选但当前 0 张的场景仍保留为可取消芯片。③ **同义词/别名**：`content/同义词表.md` → `ATLAS_LIBRARY.synonyms`；母版 `synGroupsOf()` 建索引、`searchQueryVariants()` 生成「整串＋单 token」变体（封顶 8）；**只有原文字面零命中时**才评估变体并按 `Math.round(score × 0.75)` 打折 ⇒ 原文命中的分数与排序不变。④ **卡片互链**：详情页「相关材料／相关工艺／相关标准／相关题目」四块，`relHtml(t)` 只用**本卡完整数据 ＋ 本部轻清单 ＋ 各部 TOPICS/CATEGORIES** 推导（不发新请求）；同类卡 `relPeers()`（同分类优先、其次同主题）；标准号走站内搜索链接；「相关题目」取本卡题目点到的词条 ＋ 同主题带题卡（刻意不与「相关材料」重复）；四块各自「有内容才出现」，全空则整块不渲染。⑤ **移动端**：`body.is-find` 隐藏侧栏、≤1023/≤560 断点、`any-pointer:coarse` 档 `.fd-chip/.fd-clear/.fd-more/.fd-btn/.fd-preset/.fd-summary/.fd-row/.fd-req` ≥44px（「只看有技术要求」的 input 透明铺满整条 label，可见方框由 `.fd-box` 画）；打印隐藏分面与入口。**字段契约**：完整卡与卡片正文零改动；轻清单新增两个**派生**字段 `reqScenes`/`hasQuiz`（见 §三），`schemaVersion` 不变。
-
-- **2027-01-01（T41 体验补齐）**：首屏骨架、图片占位与失败重试、空态与自检失败入口、对比框（≤4、URL 可分享、刷新保留）、窄屏筛选抽屉与 ≥44px 热区、Esc 清筛选、复制文案与 aria-label 统一；回归新增 X 组 32 条；**字段契约与卡片正文零改动**。
-
-- **2027-01-01 · T44-A 返修**。五部图鉴的线上构建改从源日志汇总，避免干净副本丢失全部条目。壳、数据读取、英文合并和校验共用母版选择规则，避免指定 `JC_TEMPLATE` 时混用默认母版。产物字段不变。
-
-- **2026-12-31（T46）数据块压缩＋落点块预取**：24 块构建期 gzip，扩展名由 `.txt` 改 `.json`（平台预检按扩展名数嵌套归档，`.gz` 被拒）；元数据增 `gzBytes` 与解压后 `sha256`；页面 `DecompressionStream` 解压，能力检测不通过则提示升级。总览页点进某部时与清单并行预取该部落点块；载入提示改为带进度的占位。
 
 - **2027-01-02（T50）**：检索接入构建期紧凑 `aliasIndex`（按图鉴分组的卡号表，跳过别名=标题 307 条，壳首屏≤1MB），模板先本部后他部、别名分低于标题分；新增 `engineering/检索评测.mjs` 两列对照；P2 扩评测集至 7652 条（正 7139、负 513，原 2351 条未改）并扩展 `content/检索/校验.mjs` 校验 P2 批次；字段契约未动。
 
@@ -136,6 +130,8 @@
 - **2027-01-02（T48，v1.14.1）**：三处卡顿修复——顶栏去毛玻璃、卡片悬停过渡收敛、首屏首节延迟队列（`7b5070f`）；`engineering/校验.mjs` 兼容拼音表延迟数据块（`887a067`）；期望快照更新（`4e201d0`）。字段契约未动。
 
 - **2027-01-02（B10 容差）**：`engineering/线上体检.mjs` B10 增 200ms 抖动容差（`c72ab35`／`462fba6`）；母版与字段契约未动。
+
+- **2027-01-02（T51）**：首页返场（`lastViewSig` 判定）与总览页入场/换部（`lastOvAtlasId`＋`ovArm` 1500ms 兜底）统一为同款 0.55s `homeRise`/`ovRise` 入场，返场与进/换部总览绕过 VT 防起始帧残影；改 `templates/词条图鉴模板.html` 与 `engineering/期望.json`；字段契约未动。
 
 ## 五、产物契约
 
