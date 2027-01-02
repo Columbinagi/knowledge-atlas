@@ -463,7 +463,10 @@ try {
    每个汉字都必须能在 PYI 映射表里查到，否则拼音首字母搜索会对该词条静默失效（不报错、肉眼也看不出）。
    修复路径：用 pypinyin 重新生成映射并补进母版 PYI（一次性工具，做法见 .workbuddy/memory/2026-09-27.md） */
 {
-  const mp = html.match(/var PYI = (\{[\s\S]*?\});/);
+  /* T48：母版把 PYI 表移入 <script type="text/plain" id="kbPyiData"> 延后解析，
+     这里同时认旧写法（var PYI = {...}）与新数据块。 */
+  const mp = html.match(/var PYI = (\{[\s\S]*?\});/) ||
+    html.match(/<script type="text\/plain" id="kbPyiData">(\{[\s\S]*?\})<\/script>/);
   if (!mp){ console.log('✗ 拼音映射：产物里找不到 PYI 表（母版结构变动？）'); fail++; }
   else {
     let pyi = null;
