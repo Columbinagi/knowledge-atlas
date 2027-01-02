@@ -1,0 +1,1202 @@
+[
+  {
+    "q": "刚接触知识图鉴看总览先读哪张卡",
+    "expect": [
+      "nev-start-here"
+    ]
+  },
+  {
+    "q": "知识地图把全书分成了哪几个层次",
+    "expect": [
+      "nev-start-here"
+    ]
+  },
+  {
+    "q": "三层九主题的划分依据到底是什么",
+    "expect": [
+      "nev-start-here"
+    ]
+  },
+  {
+    "q": "图鉴总览里每层主题的卡数怎么查",
+    "expect": [
+      "nev-start-here"
+    ]
+  },
+  {
+    "q": "整车这一层为什么先讲平台再讲零件",
+    "expect": [
+      "nev-vehicle-platform"
+    ]
+  },
+  {
+    "q": "Vehicle & Platform 属于认知层还是技术层",
+    "expect": [
+      "nev-vehicle-platform"
+    ]
+  },
+  {
+    "q": "同平台的两款车到底共用哪些东西",
+    "expect": [
+      "nev-vehicle-platform"
+    ]
+  },
+  {
+    "q": "一辆车的整车组成按职责能分成哪几块",
+    "expect": [
+      "nev-vehicle-systems"
+    ]
+  },
+  {
+    "q": "整车四大件和底盘这个说法怎么区分",
+    "expect": [
+      "nev-vehicle-systems"
+    ]
+  },
+  {
+    "q": "汽车构造入门该先记住哪几个系统",
+    "expect": [
+      "nev-vehicle-systems"
+    ]
+  },
+  {
+    "q": "纯电车型为什么能挂新能源牌照跑市区不限行",
+    "expect": [
+      "nev-powertrain-forms"
+    ]
+  },
+  {
+    "q": "插混车主平时上下班可以只烧油不充电吗",
+    "expect": [
+      "nev-powertrain-forms"
+    ]
+  },
+  {
+    "q": "增程车跑高速时发动机到底直不直接驱动车轮",
+    "expect": [
+      "nev-powertrain-forms"
+    ]
+  },
+  {
+    "q": "不插电混动为什么不算在新能源车销量里",
+    "expect": [
+      "nev-powertrain-forms"
+    ]
+  },
+  {
+    "q": "车型平台能不能让轿车和SUV共用一套底盘",
+    "expect": [
+      "nev-car-platform"
+    ]
+  },
+  {
+    "q": "平台化造车为什么能压低新车型的开发费",
+    "expect": [
+      "nev-car-platform"
+    ]
+  },
+  {
+    "q": "原生纯电平台为什么要把电池平铺在两排轴之间",
+    "expect": [
+      "nev-car-platform"
+    ]
+  },
+  {
+    "q": "油改电车型后排地台为什么常常隆起一块",
+    "expect": [
+      "nev-car-platform"
+    ]
+  },
+  {
+    "q": "滑板平台为什么能同一块底盘换三种车壳",
+    "expect": [
+      "nev-skateboard-chassis"
+    ]
+  },
+  {
+    "q": "上下分体式底盘的车身和底盘靠什么连起来",
+    "expect": [
+      "nev-skateboard-chassis"
+    ]
+  },
+  {
+    "q": "一体化智能底盘交付的是总成还是单个零件",
+    "expect": [
+      "nev-skateboard-chassis"
+    ]
+  },
+  {
+    "q": "Skateboard Chassis 为什么刹车转向都要全线控",
+    "expect": [
+      "nev-skateboard-chassis"
+    ]
+  },
+  {
+    "q": "A00 级车轴距车长通常落在什么范围",
+    "expect": [
+      "nev-vehicle-segments"
+    ]
+  },
+  {
+    "q": "紧凑型车轴距越来越长算不算越级",
+    "expect": [
+      "nev-vehicle-segments"
+    ]
+  },
+  {
+    "q": "B 级车销量榜单里为什么价格跨度那么大",
+    "expect": [
+      "nev-vehicle-segments"
+    ]
+  },
+  {
+    "q": "空气阻力系数为什么不是越小越省电这么简单",
+    "expect": [
+      "nev-drag-coefficient"
+    ]
+  },
+  {
+    "q": "风阻低的车跑高速续航能多出多少公里",
+    "expect": [
+      "nev-drag-coefficient"
+    ]
+  },
+  {
+    "q": "CdA 这个乘积为什么比单独看系数更能判断阻力",
+    "expect": [
+      "nev-drag-coefficient"
+    ]
+  },
+  {
+    "q": "Cd 数值是在风洞里用什么风速测出来的",
+    "expect": [
+      "nev-drag-coefficient"
+    ]
+  },
+  {
+    "q": "整备质量两吨多的纯电SUV还能装多少货",
+    "expect": [
+      "nev-vehicle-mass"
+    ]
+  },
+  {
+    "q": "行驶证上的最大允许总质量超过多少才要换驾照",
+    "expect": [
+      "nev-vehicle-mass"
+    ]
+  },
+  {
+    "q": "载质量在乘用车和货车行驶证上怎么签注",
+    "expect": [
+      "nev-vehicle-mass"
+    ]
+  },
+  {
+    "q": "开发流程里造型定稿以后为什么再改门板很贵",
+    "expect": [
+      "nev-vehicle-development"
+    ]
+  },
+  {
+    "q": "整车开发从立项到上市一般要经过哪些阶段",
+    "expect": [
+      "nev-vehicle-development"
+    ]
+  },
+  {
+    "q": "新车开发流程里样车试验验证一般做几轮",
+    "expect": [
+      "nev-vehicle-development"
+    ]
+  },
+  {
+    "q": "车身骨架用钢多还是用铝多会影响什么",
+    "expect": [
+      "nev-body-structure"
+    ]
+  },
+  {
+    "q": "白车身扭转刚度测试数值高就代表整车安全吗",
+    "expect": [
+      "nev-body-structure"
+    ]
+  },
+  {
+    "q": "承载式车身和非承载式车身跑烂路差别在哪",
+    "expect": [
+      "nev-body-structure"
+    ]
+  },
+  {
+    "q": "一体化大压铸的后地板撞坏为什么只能整体更换",
+    "expect": [
+      "nev-giga-casting"
+    ]
+  },
+  {
+    "q": "一体式压铸件为什么免热处理铝合金很关键",
+    "expect": [
+      "nev-giga-casting"
+    ]
+  },
+  {
+    "q": "超级大压铸要多少吨位的压铸机才够用",
+    "expect": [
+      "nev-giga-casting"
+    ]
+  },
+  {
+    "q": "主动安全里的自动紧急制动和车道保持谁先介入",
+    "expect": [
+      "nev-vehicle-safety"
+    ]
+  },
+  {
+    "q": "被动安全靠气囊和安全带约束系统怎么保护乘员",
+    "expect": [
+      "nev-vehicle-safety"
+    ]
+  },
+  {
+    "q": "汽车主被动安全为什么要分开评价碰撞成绩",
+    "expect": [
+      "nev-vehicle-safety"
+    ]
+  },
+  {
+    "q": "碰撞测试拿五星的车现实事故里为什么还是解体",
+    "expect": [
+      "nev-crash-testing"
+    ]
+  },
+  {
+    "q": "安全评级和强制性法规认证到底谁管上市准入",
+    "expect": [
+      "nev-crash-testing"
+    ]
+  },
+  {
+    "q": "碰撞星级五星的车是不是就代表绝对安全",
+    "expect": [
+      "nev-crash-testing"
+    ]
+  },
+  {
+    "q": "三电到底是哪三套系统按什么逻辑分出来的",
+    "expect": [
+      "nev-three-electric"
+    ]
+  },
+  {
+    "q": "三电系统如果出故障按哪三件事排查",
+    "expect": [
+      "nev-three-electric"
+    ]
+  },
+  {
+    "q": "Three-Electric 的三套系统为什么要分开学",
+    "expect": [
+      "nev-three-electric"
+    ]
+  },
+  {
+    "q": "能量流在驱动回收充电和低压供电四条路上怎么走",
+    "expect": [
+      "nev-energy-flow"
+    ]
+  },
+  {
+    "q": "整车能量流里电池为什么是所有路径的枢纽",
+    "expect": [
+      "nev-energy-flow"
+    ]
+  },
+  {
+    "q": "电能流动路径里交流直流和高压低压怎么转换",
+    "expect": [
+      "nev-energy-flow"
+    ]
+  },
+  {
+    "q": "Energy Flow 回收时电能是流回电池还是直接给电机用",
+    "expect": [
+      "nev-energy-flow"
+    ]
+  },
+  {
+    "q": "高压平台标称电压定下来以后电机耐压怎么跟着选",
+    "expect": [
+      "nev-voltage-platform"
+    ]
+  },
+  {
+    "q": "800V 平台的车为什么在老旧充电桩上充不快",
+    "expect": [
+      "nev-voltage-platform"
+    ]
+  },
+  {
+    "q": "电压等级高到800V以后绝缘怎么设计",
+    "expect": [
+      "nev-voltage-platform"
+    ]
+  },
+  {
+    "q": "能量回收松电门就减速是不是因为电机反拖发电",
+    "expect": [
+      "nev-regen-braking"
+    ]
+  },
+  {
+    "q": "动能回收强度调高以后为什么刹车片反而更耐用",
+    "expect": [
+      "nev-regen-braking"
+    ]
+  },
+  {
+    "q": "CRBS 让同一脚刹车里电回收和机械制动怎么无感衔接",
+    "expect": [
+      "nev-regen-braking"
+    ]
+  },
+  {
+    "q": "三电分工里续航变短该先找电池还是电机算账",
+    "expect": [
+      "nev-three-electric-division"
+    ]
+  },
+  {
+    "q": "加速变肉充电变慢的症状定位表先排哪一环",
+    "expect": [
+      "nev-three-electric-division"
+    ]
+  },
+  {
+    "q": "三电指标分工里充电速度由桩车电池谁决定",
+    "expect": [
+      "nev-three-electric-division"
+    ]
+  },
+  {
+    "q": "整车控制器接到加速踏板信号后怎么给电机下扭矩",
+    "expect": [
+      "nev-vcu"
+    ]
+  },
+  {
+    "q": "VCU 在低温电量低时为什么会主动限制加速功率",
+    "expect": [
+      "nev-vcu"
+    ]
+  },
+  {
+    "q": "Vehicle Control Unit 怎么把挡位制动踏板翻译成扭矩请求",
+    "expect": [
+      "nev-vcu"
+    ]
+  },
+  {
+    "q": "混动三电里发动机加入后电池和电机角色怎么变",
+    "expect": [
+      "nev-hybrid-three-electric"
+    ]
+  },
+  {
+    "q": "增程三电里发动机只发电不驱动车轮怎么理解",
+    "expect": [
+      "nev-hybrid-three-electric"
+    ]
+  },
+  {
+    "q": "串并联混动低速用电高速直驱为什么更省油",
+    "expect": [
+      "nev-hybrid-three-electric"
+    ]
+  },
+  {
+    "q": "P0–P4 电机位置里P1和P3分别能干什么",
+    "expect": [
+      "nev-hybrid-three-electric"
+    ]
+  },
+  {
+    "q": "双电机四驱日常巡航为什么只让前电机出力",
+    "expect": [
+      "nev-dual-motor-awd"
+    ]
+  },
+  {
+    "q": "电四驱过湿滑路面时扭矩分配比机械四驱快在哪",
+    "expect": [
+      "nev-dual-motor-awd"
+    ]
+  },
+  {
+    "q": "双电机 AWD 急加速时辅助桥电机什么时候加入",
+    "expect": [
+      "nev-dual-motor-awd"
+    ]
+  },
+  {
+    "q": "温度窗口里电池电机电控三者谁最怕冷又怕热",
+    "expect": [
+      "nev-temp-window"
+    ]
+  },
+  {
+    "q": "热窗口窄的电池为什么冬天续航打七折夏天高速掉功率",
+    "expect": [
+      "nev-temp-window"
+    ]
+  },
+  {
+    "q": "三电热约束为什么说热管理是隐形第四件",
+    "expect": [
+      "nev-temp-window"
+    ]
+  },
+  {
+    "q": "12V 小电瓶亏电以后电动车为什么会直接趴窝",
+    "expect": [
+      "nev-lv-system"
+    ]
+  },
+  {
+    "q": "低压蓄电池要负责车机灯光和控制器开机为什么不能省",
+    "expect": [
+      "nev-lv-system"
+    ]
+  },
+  {
+    "q": "双电压架构里高压大电池和低压小电瓶怎么连接",
+    "expect": [
+      "nev-lv-system"
+    ]
+  },
+  {
+    "q": "绝缘监测报警仪表提示绝缘故障时还能继续开吗",
+    "expect": [
+      "nev-hv-safety"
+    ]
+  },
+  {
+    "q": "高压互锁为什么插拔维修前要先断开高压回路",
+    "expect": [
+      "nev-hv-safety"
+    ]
+  },
+  {
+    "q": "雨天涉水后触电防护靠哪些机制保证不漏电",
+    "expect": [
+      "nev-hv-safety"
+    ]
+  },
+  {
+    "q": "高压安全体系里碰撞后高压断电和残压泄放怎么配合",
+    "expect": [
+      "nev-hv-safety"
+    ]
+  },
+  {
+    "q": "产业链里上游材料中游零件下游车企怎么分工",
+    "expect": [
+      "nev-market-chain"
+    ]
+  },
+  {
+    "q": "终端市场的变化怎么倒逼车企调整配置和价格",
+    "expect": [
+      "nev-market-chain"
+    ]
+  },
+  {
+    "q": "Market & Supply Chain 里的资金流和信息流怎么跑",
+    "expect": [
+      "nev-market-chain"
+    ]
+  },
+  {
+    "q": "产业链分层里给电池厂供隔膜的公司算哪一层",
+    "expect": [
+      "nev-supply-chain-map"
+    ]
+  },
+  {
+    "q": "供应链全景里Tier 1和链主分别站在哪一层",
+    "expect": [
+      "nev-supply-chain-map"
+    ]
+  },
+  {
+    "q": "汽车产业链上电池厂给材料厂谁算上游谁算下游",
+    "expect": [
+      "nev-supply-chain-map"
+    ]
+  },
+  {
+    "q": "垂直整合把供应商环节收回来做为什么不一定更省钱",
+    "expect": [
+      "nev-vertical-integration"
+    ]
+  },
+  {
+    "q": "自研自供电池和芯片为什么多数车企只做一半",
+    "expect": [
+      "nev-vertical-integration"
+    ]
+  },
+  {
+    "q": "纵向一体化从全外采到全自研中间还有哪些模式",
+    "expect": [
+      "nev-vertical-integration"
+    ]
+  },
+  {
+    "q": "自制外购的边界一般怎么按成本和产能来划",
+    "expect": [
+      "nev-vertical-integration"
+    ]
+  },
+  {
+    "q": "批发销量为什么总是比乘联会零售数字高出一截",
+    "expect": [
+      "nev-sales-metrics"
+    ]
+  },
+  {
+    "q": "上险量比车企官宣月销少几千台说明什么",
+    "expect": [
+      "nev-sales-metrics"
+    ]
+  },
+  {
+    "q": "交付量和上市发布之间为什么要隔大定锁单排产",
+    "expect": [
+      "nev-sales-metrics"
+    ]
+  },
+  {
+    "q": "销量统计口径不同导致各家榜单对不上该信哪个",
+    "expect": [
+      "nev-sales-metrics"
+    ]
+  },
+  {
+    "q": "渗透率破百分之六十是不是说明路上油车已经很少了",
+    "expect": [
+      "nev-market-penetration"
+    ]
+  },
+  {
+    "q": "新能源渗透率的分母到底包不包括燃油商用车和出口",
+    "expect": [
+      "nev-market-penetration"
+    ]
+  },
+  {
+    "q": "电动化渗透率从政策驱动走向市场驱动怎么判断拐点",
+    "expect": [
+      "nev-market-penetration"
+    ]
+  },
+  {
+    "q": "NEV 渗透率为什么不同机构公布的月度数字会打架",
+    "expect": [
+      "nev-market-penetration"
+    ]
+  },
+  {
+    "q": "价格战里车企降价的钱到底是从电池还是规模省出来的",
+    "expect": [
+      "nev-price-war"
+    ]
+  },
+  {
+    "q": "降价潮过后便宜车会不会在看不见的地方偷工减料",
+    "expect": [
+      "nev-price-war"
+    ]
+  },
+  {
+    "q": "成本结构里电池大件回落能给车价让出多少空间",
+    "expect": [
+      "nev-price-war"
+    ]
+  },
+  {
+    "q": "以价换量在销量上去以后为什么利润反而更薄",
+    "expect": [
+      "nev-price-war"
+    ]
+  },
+  {
+    "q": "车企阵营按创立背景和资本来源怎么分成五大类",
+    "expect": [
+      "nev-oem-landscape"
+    ]
+  },
+  {
+    "q": "造车阵营里新势力和跨界造车为什么常被混着算",
+    "expect": [
+      "nev-oem-landscape"
+    ]
+  },
+  {
+    "q": "车企分类为什么要看背后的集团关系和生产资质归属",
+    "expect": [
+      "nev-oem-landscape"
+    ]
+  },
+  {
+    "q": "OEM 格局里同一集团两个品牌为什么有时算不同阵营",
+    "expect": [
+      "nev-oem-landscape"
+    ]
+  },
+  {
+    "q": "汽车出海为什么不能只看出口数量排名",
+    "expect": [
+      "nev-globalization"
+    ]
+  },
+  {
+    "q": "海外建厂以后在泰国生产的车卖到欧洲算不算出口",
+    "expect": [
+      "nev-globalization"
+    ]
+  },
+  {
+    "q": "KD 组装方式为什么要先把零件运到当地再装车",
+    "expect": [
+      "nev-globalization"
+    ]
+  },
+  {
+    "q": "整车出口到海外遇到当地认证和售后网络门槛怎么过",
+    "expect": [
+      "nev-globalization"
+    ]
+  },
+  {
+    "q": "政策传导从节能减排目标到电机效率指标要过几道翻译",
+    "expect": [
+      "nev-policy-to-spec"
+    ]
+  },
+  {
+    "q": "标准传导里限值条款和试验方法分别管整车还是零件",
+    "expect": [
+      "nev-policy-to-spec"
+    ]
+  },
+  {
+    "q": "从政策到零件一条链条上哪一步给设计留了余量",
+    "expect": [
+      "nev-policy-to-spec"
+    ]
+  },
+  {
+    "q": "法规传导中车型认证为什么决定试验方法和判定规则",
+    "expect": [
+      "nev-policy-to-spec"
+    ]
+  },
+  {
+    "q": "毛利率百分之十五为什么扣完研发销售费用就算不上赚钱",
+    "expect": [
+      "nev-business-metrics"
+    ]
+  },
+  {
+    "q": "净利率转负的车企为什么还能继续降价抢市场",
+    "expect": [
+      "nev-business-metrics"
+    ]
+  },
+  {
+    "q": "单车利润一千块和卖三十万台怎么算出全年赚多少",
+    "expect": [
+      "nev-business-metrics"
+    ]
+  },
+  {
+    "q": "经营口径为什么要先分清价差和最终盈利两层读数",
+    "expect": [
+      "nev-business-metrics"
+    ]
+  },
+  {
+    "q": "汽车后市场里维修保险二手车充换电哪块最赚钱",
+    "expect": [
+      "nev-aftermarket"
+    ]
+  },
+  {
+    "q": "车后市场为什么电车保养便宜保险反而更贵",
+    "expect": [
+      "nev-aftermarket"
+    ]
+  },
+  {
+    "q": "售后市场里改装配件和充换电运营怎么抢车企生意",
+    "expect": [
+      "nev-aftermarket"
+    ]
+  },
+  {
+    "q": "Aftermarket 二手电车为什么掉价总比燃油车快一截",
+    "expect": [
+      "nev-aftermarket"
+    ]
+  },
+  {
+    "q": "动力电池包为什么是整车里最贵的一块部件",
+    "expect": [
+      "nev-battery-system"
+    ]
+  },
+  {
+    "q": "电池包能量密度和安全性之间矛盾该怎么取舍",
+    "expect": [
+      "nev-battery-system"
+    ]
+  },
+  {
+    "q": "Traction Battery 从化学体系到安全设计包含哪些层级",
+    "expect": [
+      "nev-battery-system"
+    ]
+  },
+  {
+    "q": "单体电池为什么是决定整块电池性能上限的一层",
+    "expect": [
+      "nev-battery-cell"
+    ]
+  },
+  {
+    "q": "电池单体的形状和正极材料在哪一层就被定死了",
+    "expect": [
+      "nev-battery-cell"
+    ]
+  },
+  {
+    "q": "电池单元先串并成模组再装包为什么中间要多一级",
+    "expect": [
+      "nev-battery-cell"
+    ]
+  },
+  {
+    "q": "单体电池做成4680大圆柱和刀片形状各有什么取舍",
+    "expect": [
+      "nev-battery-cell"
+    ]
+  },
+  {
+    "q": "磷酸铁锂电池为什么安全寿命长但冬天掉电快",
+    "expect": [
+      "nev-lfp"
+    ]
+  },
+  {
+    "q": "铁锂电池装车量反超三元以后份额为什么一路走高",
+    "expect": [
+      "nev-lfp"
+    ]
+  },
+  {
+    "q": "LFP 为什么靠成组结构创新来补能量密度短板",
+    "expect": [
+      "nev-lfp"
+    ]
+  },
+  {
+    "q": "LiFePO4 正极材料为什么既便宜又特别耐高温",
+    "expect": [
+      "nev-lfp"
+    ]
+  },
+  {
+    "q": "三元电池为什么能量密度高却循环寿命更短",
+    "expect": [
+      "nev-ternary"
+    ]
+  },
+  {
+    "q": "NCM 电池把镍含量从523提到811会提升多少续航",
+    "expect": [
+      "nev-ternary"
+    ]
+  },
+  {
+    "q": "NCA 电池为什么成本更容易被钴价牵着走",
+    "expect": [
+      "nev-ternary"
+    ]
+  },
+  {
+    "q": "镍钴锰酸锂电池的正极层状结构为什么能装更多锂",
+    "expect": [
+      "nev-ternary"
+    ]
+  },
+  {
+    "q": "磷酸锰铁锂靠锰元素把电压平台提到4.1V换能量密度",
+    "expect": [
+      "nev-lmfp"
+    ]
+  },
+  {
+    "q": "磷酸锰铁锂为什么被看作铁锂和三元之间的折中路线",
+    "expect": [
+      "nev-lmfp"
+    ]
+  },
+  {
+    "q": "LMFP 的橄榄石结构和铁锂一样为什么能量更高",
+    "expect": [
+      "nev-lmfp"
+    ]
+  },
+  {
+    "q": "磷酸铁锰锂材料为什么掺锰后电压平台升到4.1V",
+    "expect": [
+      "nev-lmfp"
+    ]
+  },
+  {
+    "q": "钠电池为什么不怕冷还便宜却只适合跑短途小车",
+    "expect": [
+      "nev-sodium-ion"
+    ]
+  },
+  {
+    "q": "钠电在碳酸锂价格回落后为什么推广节奏变慢",
+    "expect": [
+      "nev-sodium-ion"
+    ]
+  },
+  {
+    "q": "钠离子二次电池和锂电池共用摇椅式框架区别在哪",
+    "expect": [
+      "nev-sodium-ion"
+    ]
+  },
+  {
+    "q": "SIB 的能量密度短板决定了它先装在哪些车型上",
+    "expect": [
+      "nev-sodium-ion"
+    ]
+  },
+  {
+    "q": "CTP 砍掉模组以后电池维修为什么更麻烦",
+    "expect": [
+      "nev-pack-integration"
+    ]
+  },
+  {
+    "q": "CTC 把电池并入车身底盘以后碰撞安全怎么设计",
+    "expect": [
+      "nev-pack-integration"
+    ]
+  },
+  {
+    "q": "电池车身一体化以后换电和维修为什么都变得更难",
+    "expect": [
+      "nev-pack-integration"
+    ]
+  },
+  {
+    "q": "结构电池包把电池舱变成承力结构有什么代价",
+    "expect": [
+      "nev-pack-integration"
+    ]
+  },
+  {
+    "q": "BMS 表显电量从40%跳到20%多是哪里算错了",
+    "expect": [
+      "nev-bms"
+    ]
+  },
+  {
+    "q": "电池管理系统在冬天为什么要主动限制充电和放电功率",
+    "expect": [
+      "nev-bms"
+    ]
+  },
+  {
+    "q": "BMU 为什么既测电压温度又要把均衡指令发下去",
+    "expect": [
+      "nev-bms"
+    ]
+  },
+  {
+    "q": "电池管理单元算出来的可用功率冬天为什么被压低",
+    "expect": [
+      "nev-bms"
+    ]
+  },
+  {
+    "q": "链式放热反应一旦产热快过散热为什么会不可逆",
+    "expect": [
+      "nev-thermal-runaway"
+    ]
+  },
+  {
+    "q": "电池热失控触发一个单体以后怎么拦在本体里不蔓延",
+    "expect": [
+      "nev-thermal-runaway"
+    ]
+  },
+  {
+    "q": "热事件预警为什么要在喷气起火前几分钟就发出",
+    "expect": [
+      "nev-thermal-runaway"
+    ]
+  },
+  {
+    "q": "Thermal Runaway 的产热速度超过散热能力后会发生什么",
+    "expect": [
+      "nev-thermal-runaway"
+    ]
+  },
+  {
+    "q": "电池衰减到底按循环次数算还是按放着的年头算",
+    "expect": [
+      "nev-battery-degradation"
+    ]
+  },
+  {
+    "q": "容量衰减到百分之七十以后车还能不能正常开",
+    "expect": [
+      "nev-battery-degradation"
+    ]
+  },
+  {
+    "q": "SOH 表显健康度掉得快是不是说明电池快报废了",
+    "expect": [
+      "nev-battery-degradation"
+    ]
+  },
+  {
+    "q": "循环寿命与日历寿命哪个先到头取决于怎么充电",
+    "expect": [
+      "nev-battery-degradation"
+    ]
+  },
+  {
+    "q": "电池包电压范围610V到835V是怎么定出来的",
+    "expect": [
+      "nev-battery-voltage"
+    ]
+  },
+  {
+    "q": "串并联成组时198串2并为什么能凑出800V标称电压",
+    "expect": [
+      "nev-battery-voltage"
+    ]
+  },
+  {
+    "q": "串联数为什么决定母线耐压等级和高压线径选型",
+    "expect": [
+      "nev-battery-voltage"
+    ]
+  },
+  {
+    "q": "电池电压不是工程师能随便调的因为单节由材料定死",
+    "expect": [
+      "nev-battery-voltage"
+    ]
+  },
+  {
+    "q": "电驱总成除了电机还包括哪两道关键工序",
+    "expect": [
+      "nev-edrive-system"
+    ]
+  },
+  {
+    "q": "驱动总成把高压直流电变成车轮转动的能量损失在哪",
+    "expect": [
+      "nev-edrive-system"
+    ]
+  },
+  {
+    "q": "EDU 和单独一台电机相比效率差距主要在哪两段",
+    "expect": [
+      "nev-edrive-system"
+    ]
+  },
+  {
+    "q": "电驱是不是把电机装上去这么简单还是另有减速机构",
+    "expect": [
+      "nev-edrive-system"
+    ]
+  },
+  {
+    "q": "八合一电驱比三合一多集成的是DC-DC和充电机吗",
+    "expect": [
+      "nev-multi-in-one-drive"
+    ]
+  },
+  {
+    "q": "多合一总成把电机和控制器装进一个壳体能省多少线束",
+    "expect": [
+      "nev-multi-in-one-drive"
+    ]
+  },
+  {
+    "q": "集成式电驱和分体式方案在维修成本上怎么选",
+    "expect": [
+      "nev-multi-in-one-drive"
+    ]
+  },
+  {
+    "q": "X 合一到底合的是壳里塞了几件东西还是真省电",
+    "expect": [
+      "nev-multi-in-one-drive"
+    ]
+  },
+  {
+    "q": "永磁同步电机转子和定子磁场保持同步为什么没有转子铜耗",
+    "expect": [
+      "nev-pmsm"
+    ]
+  },
+  {
+    "q": "永磁电机里的磁钢会不会在高温下退磁",
+    "expect": [
+      "nev-pmsm"
+    ]
+  },
+  {
+    "q": "PMSM 的转子磁场来自磁钢为什么效率特别高",
+    "expect": [
+      "nev-pmsm"
+    ]
+  },
+  {
+    "q": "永磁同步驱动电机在高速弱磁区为什么功率会往下掉",
+    "expect": [
+      "nev-pmsm"
+    ]
+  },
+  {
+    "q": "发卡电机把定子槽里的圆铜线换成矩形铜线好处在哪",
+    "expect": [
+      "nev-hairpin-motor"
+    ]
+  },
+  {
+    "q": "扁线绕组槽满率从四成提到七成靠什么实现",
+    "expect": [
+      "nev-hairpin-motor"
+    ]
+  },
+  {
+    "q": "Hairpin 电机的矩形导体为什么高频下交流损耗更明显",
+    "expect": [
+      "nev-hairpin-motor"
+    ]
+  },
+  {
+    "q": "成型绕组电机为什么不适合小批量多品种的定制电机",
+    "expect": [
+      "nev-hairpin-motor"
+    ]
+  },
+  {
+    "q": "油冷电驱的绝缘冷却油直接喷淋绕组端部为什么更耐持续高功率",
+    "expect": [
+      "nev-oil-cooled-motor"
+    ]
+  },
+  {
+    "q": "喷油冷却电机把冷却点从机壳搬到发热源头强在哪",
+    "expect": [
+      "nev-oil-cooled-motor"
+    ]
+  },
+  {
+    "q": "油冷和水冷比持续功率能高出多少还怕不怕漏油",
+    "expect": [
+      "nev-oil-cooled-motor"
+    ]
+  },
+  {
+    "q": "喷油冷却对转子散热和轴承润滑会不会带来新麻烦",
+    "expect": [
+      "nev-oil-cooled-motor"
+    ]
+  },
+  {
+    "q": "异步电机转子不靠磁钢为什么必须转得比磁场慢一点",
+    "expect": [
+      "nev-induction-motor"
+    ]
+  },
+  {
+    "q": "感应电机被说淘汰怎么还在很多双电机车型上当辅助桥",
+    "expect": [
+      "nev-induction-motor"
+    ]
+  },
+  {
+    "q": "IM 转子感应电流产生转矩为什么低速效率偏低",
+    "expect": [
+      "nev-induction-motor"
+    ]
+  },
+  {
+    "q": "交流异步电机转子为什么没有永磁体也不怕高温退磁",
+    "expect": [
+      "nev-induction-motor"
+    ]
+  },
+  {
+    "q": "盘式电机定子转子两个盘中间的气隙为什么很窄",
+    "expect": [
+      "nev-axial-flux-motor"
+    ]
+  },
+  {
+    "q": "轴向磁通把电机做扁以后功率密度能高多少",
+    "expect": [
+      "nev-axial-flux-motor"
+    ]
+  },
+  {
+    "q": "AFPM 的磁通沿转轴方向穿过气隙为什么散热难",
+    "expect": [
+      "nev-axial-flux-motor"
+    ]
+  },
+  {
+    "q": "轴向磁通永磁电机卡在成本还是工艺上没大规模装车",
+    "expect": [
+      "nev-axial-flux-motor"
+    ]
+  },
+  {
+    "q": "逆变器怎么把电池直流电变成三相交流喂给电机",
+    "expect": [
+      "nev-motor-controller"
+    ]
+  },
+  {
+    "q": "MCU 标称峰值效率99%是不是就一定比别家省电",
+    "expect": [
+      "nev-motor-controller"
+    ]
+  },
+  {
+    "q": "电机逆变器频率调多高电机就转多快是什么原理",
+    "expect": [
+      "nev-motor-controller"
+    ]
+  },
+  {
+    "q": "变频器给电机的电流大小为什么直接决定扭矩输出",
+    "expect": [
+      "nev-motor-controller"
+    ]
+  }
+]
