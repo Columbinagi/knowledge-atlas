@@ -1,0 +1,2065 @@
+[
+  {
+    "q": "TPV是什么材料",
+    "expect": [
+      "mat-tpv"
+    ]
+  },
+  {
+    "q": "EPS泡沫板是什么",
+    "expect": [
+      "mat-eps"
+    ]
+  },
+  {
+    "q": "EPP发泡聚丙烯用途",
+    "expect": [
+      "mat-epp"
+    ]
+  },
+  {
+    "q": "PA11是什么尼龙",
+    "expect": [
+      "mat-pa11"
+    ]
+  },
+  {
+    "q": "PA46耐高温尼龙",
+    "expect": [
+      "mat-pa46"
+    ]
+  },
+  {
+    "q": "PPA高温尼龙是什么",
+    "expect": [
+      "mat-ppa"
+    ]
+  },
+  {
+    "q": "PC/ABS合金是什么",
+    "expect": [
+      "mat-pc-abs"
+    ]
+  },
+  {
+    "q": "PA6-GF30玻纤增强尼龙",
+    "expect": [
+      "mat-pa6-gf30"
+    ]
+  },
+  {
+    "q": "PETG材料是什么",
+    "expect": [
+      "mat-petg"
+    ]
+  },
+  {
+    "q": "EVA醋酸乙烯共聚物",
+    "expect": [
+      "mat-eva"
+    ]
+  },
+  {
+    "q": "汽车夹层玻璃PVB膜",
+    "expect": [
+      "mat-pvb"
+    ]
+  },
+  {
+    "q": "CPVC和PVC区别",
+    "expect": [
+      "mat-cpvc"
+    ]
+  },
+  {
+    "q": "HIPS高抗冲聚苯乙烯用途",
+    "expect": [
+      "mat-hips"
+    ]
+  },
+  {
+    "q": "SAN树脂是什么",
+    "expect": [
+      "mat-san"
+    ]
+  },
+  {
+    "q": "COC和COP光学塑料",
+    "expect": [
+      "mat-coc-cop"
+    ]
+  },
+  {
+    "q": "CPE氯化聚乙烯用途",
+    "expect": [
+      "mat-cpe"
+    ]
+  },
+  {
+    "q": "PPSU奶瓶材料",
+    "expect": [
+      "mat-ppsu"
+    ]
+  },
+  {
+    "q": "PSU聚砜是什么",
+    "expect": [
+      "mat-psu"
+    ]
+  },
+  {
+    "q": "PEKK和PEEK区别",
+    "expect": [
+      "mat-pekk"
+    ]
+  },
+  {
+    "q": "脲醛树脂胶是什么",
+    "expect": [
+      "mat-uf"
+    ]
+  },
+  {
+    "q": "MF密胺树脂是什么",
+    "expect": [
+      "mat-mf"
+    ]
+  },
+  {
+    "q": "呋喃树脂铸造用",
+    "expect": [
+      "mat-furan-resin"
+    ]
+  },
+  {
+    "q": "有机硅树脂耐温",
+    "expect": [
+      "mat-silicone-resin"
+    ]
+  },
+  {
+    "q": "BMI双马树脂",
+    "expect": [
+      "mat-bmi"
+    ]
+  },
+  {
+    "q": "氰酸酯树脂高速电路板",
+    "expect": [
+      "mat-cyanate-ester"
+    ]
+  },
+  {
+    "q": "PVDF压电膜",
+    "expect": [
+      "mat-pvdf"
+    ]
+  },
+  {
+    "q": "PFA和PTFE区别",
+    "expect": [
+      "mat-pfa"
+    ]
+  },
+  {
+    "q": "FEP和PFA区别",
+    "expect": [
+      "mat-fep"
+    ]
+  },
+  {
+    "q": "LLDPE和LDPE区别",
+    "expect": [
+      "mat-lldpe"
+    ]
+  },
+  {
+    "q": "滚塑PE储罐",
+    "expect": [
+      "mat-rotomolded-pe"
+    ]
+  },
+  {
+    "q": "EVOH高阻隔树脂",
+    "expect": [
+      "mat-evoh"
+    ]
+  },
+  {
+    "q": "PA1010是什么尼龙",
+    "expect": [
+      "mat-pa1010"
+    ]
+  },
+  {
+    "q": "PES聚醚砜耐温",
+    "expect": [
+      "mat-pes"
+    ]
+  },
+  {
+    "q": "PEBA尼龙弹性体",
+    "expect": [
+      "mat-peba"
+    ]
+  },
+  {
+    "q": "POE聚烯烃弹性体用途",
+    "expect": [
+      "mat-poe"
+    ]
+  },
+  {
+    "q": "PP-R冷热水管",
+    "expect": [
+      "mat-pp-r"
+    ]
+  },
+  {
+    "q": "PE-X地暖管",
+    "expect": [
+      "mat-pe-x"
+    ]
+  },
+  {
+    "q": "白乳胶是什么成分",
+    "expect": [
+      "mat-pvac"
+    ]
+  },
+  {
+    "q": "PVA聚乙烯醇水溶",
+    "expect": [
+      "mat-pva"
+    ]
+  },
+  {
+    "q": "玉米塑料PLA",
+    "expect": [
+      "mat-pla"
+    ]
+  },
+  {
+    "q": "PBAT可降解塑料",
+    "expect": [
+      "mat-pbat"
+    ]
+  },
+  {
+    "q": "PBS可降解塑料",
+    "expect": [
+      "mat-pbs"
+    ]
+  },
+  {
+    "q": "MC尼龙是什么",
+    "expect": [
+      "mat-mc-nylon"
+    ]
+  },
+  {
+    "q": "ETFE气枕膜",
+    "expect": [
+      "mat-etfe"
+    ]
+  },
+  {
+    "q": "乙烯基酯树脂防腐",
+    "expect": [
+      "mat-vinyl-ester"
+    ]
+  },
+  {
+    "q": "醇酸漆基料",
+    "expect": [
+      "mat-alkyd-resin"
+    ]
+  },
+  {
+    "q": "软水树脂是什么",
+    "expect": [
+      "mat-ion-exchange-resin"
+    ]
+  },
+  {
+    "q": "PP-B抗冲共聚",
+    "expect": [
+      "mat-pp-b"
+    ]
+  },
+  {
+    "q": "PE100燃气管",
+    "expect": [
+      "mat-pe100"
+    ]
+  },
+  {
+    "q": "mLLDPE和茂金属聚乙烯",
+    "expect": [
+      "mat-mpe"
+    ]
+  },
+  {
+    "q": "TPO热塑性聚烯烃是什么",
+    "expect": [
+      "mat-tpo"
+    ]
+  },
+  {
+    "q": "熔喷布是PP吗",
+    "expect": [
+      "mat-pp-nonwoven"
+    ]
+  },
+  {
+    "q": "PB-1聚丁烯管",
+    "expect": [
+      "mat-pb-1"
+    ]
+  },
+  {
+    "q": "HDPE双壁波纹管用途",
+    "expect": [
+      "mat-hdpe-corrugated"
+    ]
+  },
+  {
+    "q": "XLPE电缆料",
+    "expect": [
+      "mat-xlpe-cable"
+    ]
+  },
+  {
+    "q": "PVC电缆料配方",
+    "expect": [
+      "mat-pvc-cable"
+    ]
+  },
+  {
+    "q": "PVC糊树脂是什么",
+    "expect": [
+      "mat-pvc-paste"
+    ]
+  },
+  {
+    "q": "雪弗板是什么材料",
+    "expect": [
+      "mat-pvc-foam-board"
+    ]
+  },
+  {
+    "q": "珍珠棉是什么",
+    "expect": [
+      "mat-epe"
+    ]
+  },
+  {
+    "q": "万通板是什么",
+    "expect": [
+      "mat-pp-honeycomb-board"
+    ]
+  },
+  {
+    "q": "MBS树脂透明增韧",
+    "expect": [
+      "mat-mbs"
+    ]
+  },
+  {
+    "q": "PPO/PA合金是什么",
+    "expect": [
+      "mat-ppo-pa"
+    ]
+  },
+  {
+    "q": "PC/PBT合金是什么",
+    "expect": [
+      "mat-pc-pbt"
+    ]
+  },
+  {
+    "q": "PA56生物基尼龙是什么",
+    "expect": [
+      "mat-pa56"
+    ]
+  },
+  {
+    "q": "PCT聚酯耐高温",
+    "expect": [
+      "mat-pct"
+    ]
+  },
+  {
+    "q": "PEN聚萘二甲酸乙二醇酯用途",
+    "expect": [
+      "mat-pen"
+    ]
+  },
+  {
+    "q": "BOPET聚酯薄膜",
+    "expect": [
+      "mat-bopet"
+    ]
+  },
+  {
+    "q": "BOPP胶带膜",
+    "expect": [
+      "mat-bopp"
+    ]
+  },
+  {
+    "q": "PVDC肠衣膜",
+    "expect": [
+      "mat-pvdc"
+    ]
+  },
+  {
+    "q": "PVF氟膜耐候",
+    "expect": [
+      "mat-pvf"
+    ]
+  },
+  {
+    "q": "ePTFE防水透气膜",
+    "expect": [
+      "mat-eptfe"
+    ]
+  },
+  {
+    "q": "PPS滤袋耐温",
+    "expect": [
+      "mat-pps-fiber"
+    ]
+  },
+  {
+    "q": "导热塑料怎么散热",
+    "expect": [
+      "mat-thermal-plastic"
+    ]
+  },
+  {
+    "q": "SLA光敏树脂",
+    "expect": [
+      "mat-sla-resin"
+    ]
+  },
+  {
+    "q": "PIR聚异氰脲酸酯保温板",
+    "expect": [
+      "mat-pir"
+    ]
+  },
+  {
+    "q": "酚醛泡沫防火",
+    "expect": [
+      "mat-phenolic-foam"
+    ]
+  },
+  {
+    "q": "PHA海洋降解塑料",
+    "expect": [
+      "mat-pha"
+    ]
+  },
+  {
+    "q": "PCL聚己内酯熔点",
+    "expect": [
+      "mat-pcl"
+    ]
+  },
+  {
+    "q": "透明尼龙是什么",
+    "expect": [
+      "mat-transparent-pa"
+    ]
+  },
+  {
+    "q": "PVDF超滤膜",
+    "expect": [
+      "mat-pvdf-uf"
+    ]
+  },
+  {
+    "q": "PP-GF30增强料",
+    "expect": [
+      "mat-pp-gf30"
+    ]
+  },
+  {
+    "q": "聚丙烯编织袋布",
+    "expect": [
+      "mat-pp-woven"
+    ]
+  },
+  {
+    "q": "PE大棚膜流滴",
+    "expect": [
+      "mat-pe-greenhouse"
+    ]
+  },
+  {
+    "q": "TPU薄膜气密",
+    "expect": [
+      "mat-tpu-film"
+    ]
+  },
+  {
+    "q": "PVA水溶膜凝珠",
+    "expect": [
+      "mat-pva-film"
+    ]
+  },
+  {
+    "q": "缠绕膜拉伸原理",
+    "expect": [
+      "mat-stretch-wrap"
+    ]
+  },
+  {
+    "q": "气泡膜是什么",
+    "expect": [
+      "mat-bubble-wrap"
+    ]
+  },
+  {
+    "q": "PBT-GF30玻纤",
+    "expect": [
+      "mat-pbt-gf30"
+    ]
+  },
+  {
+    "q": "PE-RT地暖管",
+    "expect": [
+      "mat-pe-rt"
+    ]
+  },
+  {
+    "q": "HDPE硅芯管是什么",
+    "expect": [
+      "mat-silicone-core-pipe"
+    ]
+  },
+  {
+    "q": "3240环氧板",
+    "expect": [
+      "mat-epoxy-laminate"
+    ]
+  },
+  {
+    "q": "电木粉是什么",
+    "expect": [
+      "mat-pf-molding"
+    ]
+  },
+  {
+    "q": "仿瓷餐具是什么材料",
+    "expect": [
+      "mat-melamine-ware"
+    ]
+  },
+  {
+    "q": "ABS/PVC阻燃合金用途",
+    "expect": [
+      "mat-abspvc"
+    ]
+  },
+  {
+    "q": "醋酸纤维素是什么",
+    "expect": [
+      "mat-ca"
+    ]
+  },
+  {
+    "q": "纤维素醚HPMC",
+    "expect": [
+      "mat-cellulose-ether"
+    ]
+  },
+  {
+    "q": "PFA高纯管耐腐蚀",
+    "expect": [
+      "mat-pfa-pipe"
+    ]
+  },
+  {
+    "q": "PTT弹性聚酯",
+    "expect": [
+      "mat-ptt"
+    ]
+  },
+  {
+    "q": "HDPE土工膜防渗",
+    "expect": [
+      "mat-hdpe-geomembrane"
+    ]
+  },
+  {
+    "q": "丙纶防水卷材",
+    "expect": [
+      "mat-pe-pp-membrane"
+    ]
+  },
+  {
+    "q": "TPU涂层织物气密性",
+    "expect": [
+      "mat-tpu-coated-fabric"
+    ]
+  },
+  {
+    "q": "硅胶玻纤布焊毯",
+    "expect": [
+      "mat-silicone-glass-cloth"
+    ]
+  },
+  {
+    "q": "EPS线条装饰",
+    "expect": [
+      "mat-eps-ornament"
+    ]
+  },
+  {
+    "q": "BOPA尼龙膜",
+    "expect": [
+      "mat-bopa"
+    ]
+  },
+  {
+    "q": "EVA光伏胶膜",
+    "expect": [
+      "mat-eva-encapsulant"
+    ]
+  },
+  {
+    "q": "PETG收缩套标是什么",
+    "expect": [
+      "mat-petg-sleeve"
+    ]
+  },
+  {
+    "q": "塑钢型材是什么",
+    "expect": [
+      "mat-pvc-profile"
+    ]
+  },
+  {
+    "q": "PAI聚酰胺酰亚胺耐温",
+    "expect": [
+      "mat-pai"
+    ]
+  },
+  {
+    "q": "PBI聚苯并咪唑耐高温",
+    "expect": [
+      "mat-pbi"
+    ]
+  },
+  {
+    "q": "PCTFE低温氟塑料",
+    "expect": [
+      "mat-pctfe"
+    ]
+  },
+  {
+    "q": "EAA乙烯丙烯酸共聚物用途",
+    "expect": [
+      "mat-eaa"
+    ]
+  },
+  {
+    "q": "Parylene涂层工艺",
+    "expect": [
+      "mat-parylene"
+    ]
+  },
+  {
+    "q": "聚芳酯U玻璃",
+    "expect": [
+      "mat-par"
+    ]
+  },
+  {
+    "q": "PVC-O取向管是什么",
+    "expect": [
+      "mat-pvc-o"
+    ]
+  },
+  {
+    "q": "PGA聚乙醇酸可降解吗",
+    "expect": [
+      "mat-pga"
+    ]
+  },
+  {
+    "q": "PPC二氧化碳基塑料",
+    "expect": [
+      "mat-ppc"
+    ]
+  },
+  {
+    "q": "淀粉基降解塑料是什么",
+    "expect": [
+      "mat-starch-blend"
+    ]
+  },
+  {
+    "q": "PE透气膜微孔",
+    "expect": [
+      "mat-breathable-film"
+    ]
+  },
+  {
+    "q": "隔汽膜和防潮膜",
+    "expect": [
+      "mat-vapor-barrier"
+    ]
+  },
+  {
+    "q": "离型膜是什么",
+    "expect": [
+      "mat-release-film"
+    ]
+  },
+  {
+    "q": "PE保护膜不残胶",
+    "expect": [
+      "mat-protective-film"
+    ]
+  },
+  {
+    "q": "CPP流延膜热封",
+    "expect": [
+      "mat-cpp-film"
+    ]
+  },
+  {
+    "q": "VMPET镀铝膜",
+    "expect": [
+      "mat-vmpet"
+    ]
+  },
+  {
+    "q": "XPE交联泡棉",
+    "expect": [
+      "mat-xpe"
+    ]
+  },
+  {
+    "q": "PCR再生塑料",
+    "expect": [
+      "mat-pcr-plastic"
+    ]
+  },
+  {
+    "q": "EVA鞋中底泡棉",
+    "expect": [
+      "mat-eva-foam"
+    ]
+  },
+  {
+    "q": "POF热收缩膜是什么",
+    "expect": [
+      "mat-pof-shrink"
+    ]
+  },
+  {
+    "q": "反光膜回归反射",
+    "expect": [
+      "mat-retroreflective"
+    ]
+  },
+  {
+    "q": "色母粒是什么",
+    "expect": [
+      "mat-masterbatch"
+    ]
+  },
+  {
+    "q": "纳米海绵是什么",
+    "expect": [
+      "mat-melamine-foam"
+    ]
+  },
+  {
+    "q": "保鲜膜材质区别",
+    "expect": [
+      "mat-cling-wrap"
+    ]
+  },
+  {
+    "q": "FIBC吨袋",
+    "expect": [
+      "mat-jumbo-bag"
+    ]
+  },
+  {
+    "q": "PET塑钢带",
+    "expect": [
+      "mat-pet-strapping"
+    ]
+  },
+  {
+    "q": "PC阳光板保温",
+    "expect": [
+      "mat-pc-hollow-sheet"
+    ]
+  },
+  {
+    "q": "塑料建筑模板是什么",
+    "expect": [
+      "mat-pp-formwork"
+    ]
+  },
+  {
+    "q": "生料带是什么",
+    "expect": [
+      "mat-ptfe-tape"
+    ]
+  },
+  {
+    "q": "增塑剂DOP",
+    "expect": [
+      "mat-plasticizer"
+    ]
+  },
+  {
+    "q": "无卤阻燃剂",
+    "expect": [
+      "mat-halogen-free-fr"
+    ]
+  },
+  {
+    "q": "PMP聚甲基戊烯透光",
+    "expect": [
+      "mat-pmp"
+    ]
+  },
+  {
+    "q": "塑料抗氧剂光稳定剂",
+    "expect": [
+      "mat-plastic-antioxidant"
+    ]
+  },
+  {
+    "q": "PVC-U给水管",
+    "expect": [
+      "mat-pvc-pipe"
+    ]
+  },
+  {
+    "q": "POE光伏胶膜和EVA区别",
+    "expect": [
+      "mat-poe-film"
+    ]
+  },
+  {
+    "q": "PU气动软管是什么",
+    "expect": [
+      "mat-pu-tube"
+    ]
+  },
+  {
+    "q": "尼龙扎带材质",
+    "expect": [
+      "mat-nylon-cable-tie"
+    ]
+  },
+  {
+    "q": "电工胶带PVC",
+    "expect": [
+      "mat-pvc-electrical-tape"
+    ]
+  },
+  {
+    "q": "利乐包是什么材料",
+    "expect": [
+      "mat-aseptic-carton"
+    ]
+  },
+  {
+    "q": "PVC革和PU革区别",
+    "expect": [
+      "mat-pvc-leather",
+      "mat-pu-leather"
+    ]
+  },
+  {
+    "q": "PU合成革是什么",
+    "expect": [
+      "mat-pu-leather"
+    ]
+  },
+  {
+    "q": "LSZH低烟无卤",
+    "expect": [
+      "mat-lszh"
+    ]
+  },
+  {
+    "q": "防静电塑料ESD",
+    "expect": [
+      "mat-esd-plastic"
+    ]
+  },
+  {
+    "q": "土工格室是什么",
+    "expect": [
+      "mat-geocell"
+    ]
+  },
+  {
+    "q": "真空包装袋材质",
+    "expect": [
+      "mat-vacuum-pouch"
+    ]
+  },
+  {
+    "q": "PE地膜有什么用",
+    "expect": [
+      "mat-mulch-film"
+    ]
+  },
+  {
+    "q": "天然胶烟片胶",
+    "expect": [
+      "mat-nr"
+    ]
+  },
+  {
+    "q": "丁苯橡胶SBR",
+    "expect": [
+      "mat-sbr"
+    ]
+  },
+  {
+    "q": "顺丁橡胶BR",
+    "expect": [
+      "mat-br"
+    ]
+  },
+  {
+    "q": "丁腈橡胶耐油",
+    "expect": [
+      "mat-nbr"
+    ]
+  },
+  {
+    "q": "HNBR氢化丁腈",
+    "expect": [
+      "mat-hnbr"
+    ]
+  },
+  {
+    "q": "ACM丙烯酸酯橡胶耐油",
+    "expect": [
+      "mat-acm"
+    ]
+  },
+  {
+    "q": "三元乙丙EPDM",
+    "expect": [
+      "mat-epdm"
+    ]
+  },
+  {
+    "q": "氯丁橡胶CR",
+    "expect": [
+      "mat-cr"
+    ]
+  },
+  {
+    "q": "VMQ硅橡胶耐温",
+    "expect": [
+      "mat-vmq"
+    ]
+  },
+  {
+    "q": "FKM氟橡胶耐油",
+    "expect": [
+      "mat-fkm"
+    ]
+  },
+  {
+    "q": "FVMQ氟硅橡胶耐油",
+    "expect": [
+      "mat-fvmq"
+    ]
+  },
+  {
+    "q": "丁基橡胶气密性",
+    "expect": [
+      "mat-iir"
+    ]
+  },
+  {
+    "q": "聚氨酯橡胶AU",
+    "expect": [
+      "mat-au"
+    ]
+  },
+  {
+    "q": "聚氨酯筛板",
+    "expect": [
+      "mat-pu-screen"
+    ]
+  },
+  {
+    "q": "CSM氯磺化聚乙烯用途",
+    "expect": [
+      "mat-csm"
+    ]
+  },
+  {
+    "q": "FFKM全氟醚橡胶耐化学",
+    "expect": [
+      "mat-ffkm"
+    ]
+  },
+  {
+    "q": "ECO氯醚橡胶耐油",
+    "expect": [
+      "mat-eco"
+    ]
+  },
+  {
+    "q": "CM氯化聚乙烯橡胶耐候",
+    "expect": [
+      "mat-cm"
+    ]
+  },
+  {
+    "q": "XNBR羧基丁腈",
+    "expect": [
+      "mat-xnbr"
+    ]
+  },
+  {
+    "q": "聚硫橡胶密封",
+    "expect": [
+      "mat-polysulfide"
+    ]
+  },
+  {
+    "q": "TPEE聚酯弹性体是塑料吗",
+    "expect": [
+      "mat-tpee"
+    ]
+  },
+  {
+    "q": "卤化丁基橡胶气密性",
+    "expect": [
+      "mat-halobutyl"
+    ]
+  },
+  {
+    "q": "IR异戊橡胶是什么",
+    "expect": [
+      "mat-ir"
+    ]
+  },
+  {
+    "q": "再生胶是什么",
+    "expect": [
+      "mat-reclaimed-rubber"
+    ]
+  },
+  {
+    "q": "海绵橡胶发泡",
+    "expect": [
+      "mat-sponge-rubber"
+    ]
+  },
+  {
+    "q": "SBS热塑丁苯",
+    "expect": [
+      "mat-sbs"
+    ]
+  },
+  {
+    "q": "导电橡胶EMI",
+    "expect": [
+      "mat-conductive-rubber"
+    ]
+  },
+  {
+    "q": "天然胶乳手套",
+    "expect": [
+      "mat-latex"
+    ]
+  },
+  {
+    "q": "RTV室温硅橡胶",
+    "expect": [
+      "mat-rtv"
+    ]
+  },
+  {
+    "q": "LSR液体硅橡胶用途",
+    "expect": [
+      "mat-lsr"
+    ]
+  },
+  {
+    "q": "丁腈胶乳是什么",
+    "expect": [
+      "mat-nbr-latex"
+    ]
+  },
+  {
+    "q": "炭黑补强机理",
+    "expect": [
+      "mat-carbon-black"
+    ]
+  },
+  {
+    "q": "白炭黑是什么",
+    "expect": [
+      "mat-white-silica"
+    ]
+  },
+  {
+    "q": "PIB聚异丁烯",
+    "expect": [
+      "mat-pib"
+    ]
+  },
+  {
+    "q": "AEM乙烯丙烯酸酯橡胶耐热",
+    "expect": [
+      "mat-aem"
+    ]
+  },
+  {
+    "q": "SIS热熔压敏胶",
+    "expect": [
+      "mat-sis"
+    ]
+  },
+  {
+    "q": "HTPB丁羟胶",
+    "expect": [
+      "mat-htpb"
+    ]
+  },
+  {
+    "q": "环氧化天然橡胶ENR",
+    "expect": [
+      "mat-enr"
+    ]
+  },
+  {
+    "q": "杜仲胶是什么",
+    "expect": [
+      "mat-gutta-percha"
+    ]
+  },
+  {
+    "q": "氯化橡胶涂料",
+    "expect": [
+      "mat-chlorinated-rubber"
+    ]
+  },
+  {
+    "q": "橡胶磁是什么",
+    "expect": [
+      "mat-rubber-magnet"
+    ]
+  },
+  {
+    "q": "废轮胎胶粉",
+    "expect": [
+      "mat-crumb-rubber"
+    ]
+  },
+  {
+    "q": "丁苯胶乳是什么",
+    "expect": [
+      "mat-sbr-latex"
+    ]
+  },
+  {
+    "q": "粉末丁腈橡胶PNBR",
+    "expect": [
+      "mat-powder-nbr"
+    ]
+  },
+  {
+    "q": "NBR/PVC共混胶用途",
+    "expect": [
+      "mat-nbr-pvc"
+    ]
+  },
+  {
+    "q": "SEBS热塑弹性体",
+    "expect": [
+      "mat-sebs"
+    ]
+  },
+  {
+    "q": "喷涂聚脲SPUA",
+    "expect": [
+      "mat-polyurea"
+    ]
+  },
+  {
+    "q": "轮胎帘子布",
+    "expect": [
+      "mat-cord-fabric"
+    ]
+  },
+  {
+    "q": "氯丁胶乳用途",
+    "expect": [
+      "mat-cr-latex"
+    ]
+  },
+  {
+    "q": "陶瓷化硅橡胶耐火",
+    "expect": [
+      "mat-ceramifiable-silicone"
+    ]
+  },
+  {
+    "q": "高苯乙烯树脂HSR",
+    "expect": [
+      "mat-high-styrene-resin"
+    ]
+  },
+  {
+    "q": "橡胶减振件和机脚胶",
+    "expect": [
+      "mat-anti-vibration"
+    ]
+  },
+  {
+    "q": "橡胶护舷是什么",
+    "expect": [
+      "mat-marine-fender"
+    ]
+  },
+  {
+    "q": "三元乙丙密封条",
+    "expect": [
+      "mat-rubber-seal-strip"
+    ]
+  },
+  {
+    "q": "输送带橡胶",
+    "expect": [
+      "mat-conveyor-belt"
+    ]
+  },
+  {
+    "q": "液压胶管钢丝编织",
+    "expect": [
+      "mat-hydraulic-hose"
+    ]
+  },
+  {
+    "q": "印刷胶辊",
+    "expect": [
+      "mat-rubber-roller"
+    ]
+  },
+  {
+    "q": "丁基胶塞和卤化丁基",
+    "expect": [
+      "mat-butyl-stopper"
+    ]
+  },
+  {
+    "q": "丁腈手套和乳胶手套",
+    "expect": [
+      "mat-nbr-glove"
+    ]
+  },
+  {
+    "q": "橡胶止水带怎么用",
+    "expect": [
+      "mat-waterstop"
+    ]
+  },
+  {
+    "q": "丁基阻尼板汽车用",
+    "expect": [
+      "mat-butyl-damping"
+    ]
+  },
+  {
+    "q": "橡胶膨胀节避震喉",
+    "expect": [
+      "mat-rubber-expansion-joint"
+    ]
+  },
+  {
+    "q": "硬质橡胶ebonite",
+    "expect": [
+      "mat-ebonite"
+    ]
+  },
+  {
+    "q": "医用硅胶管铂金硫化",
+    "expect": [
+      "mat-medical-silicone-tube"
+    ]
+  },
+  {
+    "q": "橡胶空气弹簧是什么",
+    "expect": [
+      "mat-air-spring"
+    ]
+  },
+  {
+    "q": "丁基密封胶带中空玻璃",
+    "expect": [
+      "mat-butyl-seal-tape"
+    ]
+  },
+  {
+    "q": "骨架油封TC",
+    "expect": [
+      "mat-oil-seal"
+    ]
+  },
+  {
+    "q": "遇水膨胀橡胶止水条",
+    "expect": [
+      "mat-swelling-rubber"
+    ]
+  },
+  {
+    "q": "结构胶环氧",
+    "expect": [
+      "mat-structural-adhesive"
+    ]
+  },
+  {
+    "q": "热熔胶封箱",
+    "expect": [
+      "mat-hotmelt"
+    ]
+  },
+  {
+    "q": "502胶是什么",
+    "expect": [
+      "mat-cyanoacrylate"
+    ]
+  },
+  {
+    "q": "无石棉橡胶垫板是什么",
+    "expect": [
+      "mat-asbestos-free-gasket"
+    ]
+  },
+  {
+    "q": "四丙氟橡胶FEPM",
+    "expect": [
+      "mat-fepm"
+    ]
+  },
+  {
+    "q": "EVM乙烯醋酸乙烯橡胶用途",
+    "expect": [
+      "mat-evm"
+    ]
+  },
+  {
+    "q": "SSBR溶聚丁苯",
+    "expect": [
+      "mat-ssbr"
+    ]
+  },
+  {
+    "q": "浇注型聚氨酯CPU",
+    "expect": [
+      "mat-cpu-elastomer"
+    ]
+  },
+  {
+    "q": "布基胶带duct tape",
+    "expect": [
+      "mat-cloth-tape"
+    ]
+  },
+  {
+    "q": "双面胶带和双面胶区别",
+    "expect": [
+      "mat-double-sided-tape"
+    ]
+  },
+  {
+    "q": "动态硫化热塑性弹性体",
+    "expect": [
+      "mat-tpv"
+    ]
+  },
+  {
+    "q": "EPS和EPP区别",
+    "expect": [
+      "mat-eps",
+      "mat-epp"
+    ]
+  },
+  {
+    "q": "玻纤增强尼龙30是什么",
+    "expect": [
+      "mat-pa6-gf30"
+    ]
+  },
+  {
+    "q": "PETG和PET哪个透明",
+    "expect": [
+      "mat-petg"
+    ]
+  },
+  {
+    "q": "EVA醋酸乙烯含量",
+    "expect": [
+      "mat-eva"
+    ]
+  },
+  {
+    "q": "CPVC热水管",
+    "expect": [
+      "mat-cpvc"
+    ]
+  },
+  {
+    "q": "HIPS和ABS区别",
+    "expect": [
+      "mat-hips"
+    ]
+  },
+  {
+    "q": "COC环烯烃共聚物",
+    "expect": [
+      "mat-coc-cop"
+    ]
+  },
+  {
+    "q": "PPSU和PES区别",
+    "expect": [
+      "mat-ppsu",
+      "mat-pes"
+    ]
+  },
+  {
+    "q": "有机硅树脂和硅橡胶区别",
+    "expect": [
+      "mat-silicone-resin",
+      "mat-vmq"
+    ]
+  },
+  {
+    "q": "PVDF和PTFE区别",
+    "expect": [
+      "mat-pvdf"
+    ]
+  },
+  {
+    "q": "PFA可熔融加工氟塑料",
+    "expect": [
+      "mat-pfa"
+    ]
+  },
+  {
+    "q": "FEP和PFA哪个好",
+    "expect": [
+      "mat-fep",
+      "mat-pfa"
+    ]
+  },
+  {
+    "q": "LLDPE膜料",
+    "expect": [
+      "mat-lldpe"
+    ]
+  },
+  {
+    "q": "PP-R和PE-X区别",
+    "expect": [
+      "mat-pp-r",
+      "mat-pe-x"
+    ]
+  },
+  {
+    "q": "PVA聚乙烯醇用途",
+    "expect": [
+      "mat-pva"
+    ]
+  },
+  {
+    "q": "PLA和PBAT区别",
+    "expect": [
+      "mat-pla",
+      "mat-pbat"
+    ]
+  },
+  {
+    "q": "浇铸尼龙MC",
+    "expect": [
+      "mat-mc-nylon"
+    ]
+  },
+  {
+    "q": "ETFE膜结构建筑",
+    "expect": [
+      "mat-etfe"
+    ]
+  },
+  {
+    "q": "PE100和PE80区别",
+    "expect": [
+      "mat-pe100"
+    ]
+  },
+  {
+    "q": "TPO和TPE区别",
+    "expect": [
+      "mat-tpo"
+    ]
+  },
+  {
+    "q": "熔喷布和纺粘布区别",
+    "expect": [
+      "mat-pp-nonwoven"
+    ]
+  },
+  {
+    "q": "XLPE交联电缆绝缘",
+    "expect": [
+      "mat-xlpe-cable"
+    ]
+  },
+  {
+    "q": "雪弗板和安迪板区别",
+    "expect": [
+      "mat-pvc-foam-board"
+    ]
+  },
+  {
+    "q": "PPO/PA和PC/ABS区别",
+    "expect": [
+      "mat-ppo-pa",
+      "mat-pc-abs"
+    ]
+  },
+  {
+    "q": "PC/PBT合金用途",
+    "expect": [
+      "mat-pc-pbt"
+    ]
+  },
+  {
+    "q": "PA56和PA66区别",
+    "expect": [
+      "mat-pa56"
+    ]
+  },
+  {
+    "q": "BOPET和BOPP区别",
+    "expect": [
+      "mat-bopet",
+      "mat-bopp"
+    ]
+  },
+  {
+    "q": "PVDC和EVOH阻隔性",
+    "expect": [
+      "mat-pvdc",
+      "mat-evoh"
+    ]
+  },
+  {
+    "q": "ePTFE膜和PTFE区别",
+    "expect": [
+      "mat-eptfe"
+    ]
+  },
+  {
+    "q": "光敏树脂和光固化树脂",
+    "expect": [
+      "mat-sla-resin"
+    ]
+  },
+  {
+    "q": "PIR和PUR保温区别",
+    "expect": [
+      "mat-pir"
+    ]
+  },
+  {
+    "q": "PHA和PLA降解塑料",
+    "expect": [
+      "mat-pha",
+      "mat-pla"
+    ]
+  },
+  {
+    "q": "透明尼龙PA MACM12",
+    "expect": [
+      "mat-transparent-pa"
+    ]
+  },
+  {
+    "q": "PVDF中空纤维膜",
+    "expect": [
+      "mat-pvdf-uf"
+    ]
+  },
+  {
+    "q": "PP-GF30和PA6-GF30区别",
+    "expect": [
+      "mat-pp-gf30",
+      "mat-pa6-gf30"
+    ]
+  },
+  {
+    "q": "PVA水溶膜溶解速度",
+    "expect": [
+      "mat-pva-film"
+    ]
+  },
+  {
+    "q": "缠绕膜和保鲜膜区别",
+    "expect": [
+      "mat-stretch-wrap",
+      "mat-cling-wrap"
+    ]
+  },
+  {
+    "q": "PBT-GF30和PA6-GF30区别",
+    "expect": [
+      "mat-pbt-gf30",
+      "mat-pa6-gf30"
+    ]
+  },
+  {
+    "q": "PE-RT和PE-X区别",
+    "expect": [
+      "mat-pe-rt",
+      "mat-pe-x"
+    ]
+  },
+  {
+    "q": "ABS/PVC合金阻燃",
+    "expect": [
+      "mat-abspvc"
+    ]
+  },
+  {
+    "q": "HPMC和CMC区别",
+    "expect": [
+      "mat-cellulose-ether"
+    ]
+  },
+  {
+    "q": "PTT和PET聚酯区别",
+    "expect": [
+      "mat-ptt"
+    ]
+  },
+  {
+    "q": "BOPA和BOPET区别",
+    "expect": [
+      "mat-bopa",
+      "mat-bopet"
+    ]
+  },
+  {
+    "q": "PVC-O和PVC-U区别",
+    "expect": [
+      "mat-pvc-o",
+      "mat-pvc-pipe"
+    ]
+  },
+  {
+    "q": "CPP和BOPP区别",
+    "expect": [
+      "mat-cpp-film",
+      "mat-bopp"
+    ]
+  },
+  {
+    "q": "XPE和EPE区别",
+    "expect": [
+      "mat-xpe",
+      "mat-epe"
+    ]
+  },
+  {
+    "q": "PCR再生塑料和rPET",
+    "expect": [
+      "mat-pcr-plastic"
+    ]
+  },
+  {
+    "q": "EVA发泡鞋底",
+    "expect": [
+      "mat-eva-foam"
+    ]
+  },
+  {
+    "q": "色母粒和功能母粒",
+    "expect": [
+      "mat-masterbatch"
+    ]
+  },
+  {
+    "q": "FIBC吨袋和集装袋",
+    "expect": [
+      "mat-jumbo-bag"
+    ]
+  },
+  {
+    "q": "PVC-U管材耐压",
+    "expect": [
+      "mat-pvc-pipe"
+    ]
+  },
+  {
+    "q": "尼龙扎带PA66",
+    "expect": [
+      "mat-nylon-cable-tie"
+    ]
+  },
+  {
+    "q": "利乐包纸铝塑结构",
+    "expect": [
+      "mat-aseptic-carton"
+    ]
+  },
+  {
+    "q": "LSZH和无卤阻燃电缆料",
+    "expect": [
+      "mat-lszh"
+    ]
+  },
+  {
+    "q": "HDPE土工格室",
+    "expect": [
+      "mat-geocell"
+    ]
+  },
+  {
+    "q": "天然橡胶和丁苯橡胶区别",
+    "expect": [
+      "mat-nr",
+      "mat-sbr"
+    ]
+  },
+  {
+    "q": "丁苯橡胶和顺丁橡胶区别",
+    "expect": [
+      "mat-sbr",
+      "mat-br"
+    ]
+  },
+  {
+    "q": "顺丁橡胶和天然橡胶区别",
+    "expect": [
+      "mat-br",
+      "mat-nr"
+    ]
+  },
+  {
+    "q": "丁腈橡胶和天然橡胶耐油",
+    "expect": [
+      "mat-nbr"
+    ]
+  },
+  {
+    "q": "HNBR和NBR区别",
+    "expect": [
+      "mat-hnbr",
+      "mat-nbr"
+    ]
+  },
+  {
+    "q": "氯丁橡胶和丁腈橡胶区别",
+    "expect": [
+      "mat-cr",
+      "mat-nbr"
+    ]
+  },
+  {
+    "q": "硅橡胶和氟橡胶区别",
+    "expect": [
+      "mat-vmq",
+      "mat-fkm"
+    ]
+  },
+  {
+    "q": "氟橡胶和氟硅橡胶区别",
+    "expect": [
+      "mat-fkm",
+      "mat-fvmq"
+    ]
+  },
+  {
+    "q": "FVMQ和FKM耐油",
+    "expect": [
+      "mat-fvmq",
+      "mat-fkm"
+    ]
+  },
+  {
+    "q": "浇注聚氨酯和CPU",
+    "expect": [
+      "mat-au"
+    ]
+  },
+  {
+    "q": "ECO和NBR耐油区别",
+    "expect": [
+      "mat-eco",
+      "mat-nbr"
+    ]
+  },
+  {
+    "q": "TPEE和TPU区别",
+    "expect": [
+      "mat-tpee"
+    ]
+  },
+  {
+    "q": "溴化丁基和氯化丁基区别",
+    "expect": [
+      "mat-halobutyl"
+    ]
+  },
+  {
+    "q": "SBS和SEBS区别",
+    "expect": [
+      "mat-sbs",
+      "mat-sebs"
+    ]
+  },
+  {
+    "q": "导电橡胶和抗静电塑料区别",
+    "expect": [
+      "mat-conductive-rubber",
+      "mat-esd-plastic"
+    ]
+  },
+  {
+    "q": "天然胶乳和丁腈胶乳区别",
+    "expect": [
+      "mat-latex",
+      "mat-nbr-latex"
+    ]
+  },
+  {
+    "q": "RTV硅橡胶和LSR区别",
+    "expect": [
+      "mat-rtv",
+      "mat-lsr"
+    ]
+  },
+  {
+    "q": "LSR和HTV硅胶区别",
+    "expect": [
+      "mat-lsr"
+    ]
+  },
+  {
+    "q": "炭黑和白炭黑区别",
+    "expect": [
+      "mat-carbon-black",
+      "mat-white-silica"
+    ]
+  },
+  {
+    "q": "AEM和ACM区别",
+    "expect": [
+      "mat-aem",
+      "mat-acm"
+    ]
+  },
+  {
+    "q": "环氧化天然橡胶和天然橡胶区别",
+    "expect": [
+      "mat-enr",
+      "mat-nr"
+    ]
+  },
+  {
+    "q": "丁苯胶乳和丁苯橡胶区别",
+    "expect": [
+      "mat-sbr-latex",
+      "mat-sbr"
+    ]
+  },
+  {
+    "q": "NBR/PVC和NBR区别",
+    "expect": [
+      "mat-nbr-pvc",
+      "mat-nbr"
+    ]
+  },
+  {
+    "q": "SEBS氢化SBS",
+    "expect": [
+      "mat-sebs"
+    ]
+  },
+  {
+    "q": "氯丁胶乳和氯丁橡胶区别",
+    "expect": [
+      "mat-cr-latex",
+      "mat-cr"
+    ]
+  },
+  {
+    "q": "丁腈手套和乳胶手套区别",
+    "expect": [
+      "mat-nbr-glove"
+    ]
+  },
+  {
+    "q": "骨架油封和O型圈区别",
+    "expect": [
+      "mat-oil-seal"
+    ]
+  },
+  {
+    "q": "502胶和瞬干胶",
+    "expect": [
+      "mat-cyanoacrylate"
+    ]
+  },
+  {
+    "q": "SSBR和SBR区别",
+    "expect": [
+      "mat-ssbr",
+      "mat-sbr"
+    ]
+  },
+  {
+    "q": "布基胶带和duct tape",
+    "expect": [
+      "mat-cloth-tape"
+    ]
+  },
+  {
+    "q": "双面胶带怎么贴",
+    "expect": [
+      "mat-double-sided-tape"
+    ]
+  },
+  {
+    "q": "手机照片太多怎么整理",
+    "expect": []
+  },
+  {
+    "q": "微信聊天记录怎么备份",
+    "expect": []
+  },
+  {
+    "q": "Excel 合并单元格快捷键",
+    "expect": []
+  },
+  {
+    "q": "Word 怎么设置页眉页脚",
+    "expect": []
+  },
+  {
+    "q": "演示文稿字体推荐",
+    "expect": []
+  },
+  {
+    "q": "PDF 转 Word 免费工具",
+    "expect": []
+  },
+  {
+    "q": "电脑开机特别慢",
+    "expect": []
+  },
+  {
+    "q": "路由器信号差怎么解决",
+    "expect": []
+  },
+  {
+    "q": "手机贴膜起气泡",
+    "expect": []
+  },
+  {
+    "q": "蓝牙耳机连不上",
+    "expect": []
+  },
+  {
+    "q": "空调遥控器找不到",
+    "expect": []
+  },
+  {
+    "q": "洗衣机清洗方法",
+    "expect": []
+  },
+  {
+    "q": "冰箱异味怎么去除",
+    "expect": []
+  },
+  {
+    "q": "抽油烟机怎么拆洗",
+    "expect": []
+  },
+  {
+    "q": "羽绒被怎么洗",
+    "expect": []
+  },
+  {
+    "q": "毛衣起球怎么办",
+    "expect": []
+  },
+  {
+    "q": "白鞋发黄怎么洗白",
+    "expect": []
+  },
+  {
+    "q": "口红沾杯怎么避免",
+    "expect": []
+  },
+  {
+    "q": "防晒霜要卸妆吗",
+    "expect": []
+  },
+  {
+    "q": "面膜多久敷一次",
+    "expect": []
+  },
+  {
+    "q": "烫发后怎么护理",
+    "expect": []
+  },
+  {
+    "q": "猫粮怎么选",
+    "expect": []
+  },
+  {
+    "q": "狗狗驱虫多久一次",
+    "expect": []
+  },
+  {
+    "q": "多肉植物怎么浇水",
+    "expect": []
+  },
+  {
+    "q": "绿萝叶子发黄",
+    "expect": []
+  },
+  {
+    "q": "旅行箱尺寸规定",
+    "expect": []
+  },
+  {
+    "q": "民宿入住需要带什么",
+    "expect": []
+  },
+  {
+    "q": "露营装备清单",
+    "expect": []
+  },
+  {
+    "q": "钓鱼新手用什么竿",
+    "expect": []
+  }
+]

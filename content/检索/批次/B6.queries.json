@@ -1,0 +1,1738 @@
+[
+  {
+    "q": "电机知识图鉴怎么看",
+    "expect": [
+      "motor-how-to-use-this-atlas"
+    ]
+  },
+  {
+    "q": "电机分哪几类",
+    "expect": [
+      "motor-motor-family-overview"
+    ]
+  },
+  {
+    "q": "直流电机为什么用碳刷",
+    "expect": [
+      "motor-brushed-dc-motor"
+    ]
+  },
+  {
+    "q": "碳刷电机为什么会有火花",
+    "expect": [
+      "motor-brushed-dc-motor"
+    ]
+  },
+  {
+    "q": "鼠笼电机工作原理",
+    "expect": [
+      "motor-squirrel-cage-induction-motor"
+    ]
+  },
+  {
+    "q": "异步电机和感应电机是一回事吗",
+    "expect": [
+      "motor-squirrel-cage-induction-motor"
+    ]
+  },
+  {
+    "q": "滑环电机是干什么的",
+    "expect": [
+      "motor-wound-rotor-induction-motor"
+    ]
+  },
+  {
+    "q": "绕线转子电机串电阻启动",
+    "expect": [
+      "motor-wound-rotor-induction-motor"
+    ]
+  },
+  {
+    "q": "PMSM电机是什么意思",
+    "expect": [
+      "motor-permanent-magnet-synchronous-motor"
+    ]
+  },
+  {
+    "q": "永磁同步电机为什么高效",
+    "expect": [
+      "motor-permanent-magnet-synchronous-motor"
+    ]
+  },
+  {
+    "q": "BLDC是什么意思",
+    "expect": [
+      "motor-brushless-dc-motor"
+    ]
+  },
+  {
+    "q": "无刷直流电机需要霍尔吗",
+    "expect": [
+      "motor-brushless-dc-motor"
+    ]
+  },
+  {
+    "q": "同步磁阻电机有什么优缺点",
+    "expect": [
+      "motor-synchronous-reluctance-motor"
+    ]
+  },
+  {
+    "q": "同步磁阻电机为什么没有永磁体",
+    "expect": [
+      "motor-synchronous-reluctance-motor"
+    ]
+  },
+  {
+    "q": "开关磁阻电机为什么有脉冲",
+    "expect": [
+      "motor-switched-reluctance-motor"
+    ]
+  },
+  {
+    "q": "SRM电机为什么转矩脉动大",
+    "expect": [
+      "motor-switched-reluctance-motor"
+    ]
+  },
+  {
+    "q": "PMaSynRM是什么",
+    "expect": [
+      "motor-pm-assisted-synchronous-reluctance-motor"
+    ]
+  },
+  {
+    "q": "铁氧体辅助同步磁阻电机是什么",
+    "expect": [
+      "motor-pm-assisted-synchronous-reluctance-motor"
+    ]
+  },
+  {
+    "q": "直线电机怎么产生推力",
+    "expect": [
+      "motor-linear-motor"
+    ]
+  },
+  {
+    "q": "伺服电机和普通电机区别",
+    "expect": [
+      "motor-servo-motor"
+    ]
+  },
+  {
+    "q": "电动车驱动电机有哪些",
+    "expect": [
+      "motor-traction-motor"
+    ]
+  },
+  {
+    "q": "新能源汽车牵引电机是什么",
+    "expect": [
+      "motor-traction-motor"
+    ]
+  },
+  {
+    "q": "电机拆解能看到什么",
+    "expect": [
+      "motor-motor-exploded-view"
+    ]
+  },
+  {
+    "q": "定子总成包括什么",
+    "expect": [
+      "motor-stator-assembly"
+    ]
+  },
+  {
+    "q": "转子总成由什么组成",
+    "expect": [
+      "motor-rotor-assembly"
+    ]
+  },
+  {
+    "q": "机座和端盖的作用",
+    "expect": [
+      "motor-frame-and-end-bells",
+      "motor-motor-frame",
+      "motor-end-bell"
+    ]
+  },
+  {
+    "q": "电机轴承和轴系是什么",
+    "expect": [
+      "motor-bearings-and-shaft-system"
+    ]
+  },
+  {
+    "q": "电机轴系由哪些零件组成",
+    "expect": [
+      "motor-bearings-and-shaft-system"
+    ]
+  },
+  {
+    "q": "接线盒里有什么",
+    "expect": [
+      "motor-terminal-box-and-leads"
+    ]
+  },
+  {
+    "q": "电机铭牌参数怎么看",
+    "expect": [
+      "motor-nameplate-and-ratings"
+    ]
+  },
+  {
+    "q": "电机部件怎么装配",
+    "expect": [
+      "motor-assembly-relationships"
+    ]
+  },
+  {
+    "q": "磁感线是什么",
+    "expect": [
+      "motor-magnetic-field-basics"
+    ]
+  },
+  {
+    "q": "磁路和电路有什么区别",
+    "expect": [
+      "motor-magnetic-circuit-concept"
+    ]
+  },
+  {
+    "q": "磁动势是什么意思",
+    "expect": [
+      "motor-ampere-law-and-mmf"
+    ]
+  },
+  {
+    "q": "安培环路定律和磁动势关系",
+    "expect": [
+      "motor-ampere-law-and-mmf"
+    ]
+  },
+  {
+    "q": "磁通密度和磁导率关系",
+    "expect": [
+      "motor-flux-density-and-permeability"
+    ]
+  },
+  {
+    "q": "磁感应强度B是什么单位",
+    "expect": [
+      "motor-flux-density-and-permeability"
+    ]
+  },
+  {
+    "q": "磁化曲线为什么会饱和",
+    "expect": [
+      "motor-magnetization-curve"
+    ]
+  },
+  {
+    "q": "B-H曲线怎么看",
+    "expect": [
+      "motor-magnetization-curve"
+    ]
+  },
+  {
+    "q": "铁磁材料有哪些",
+    "expect": [
+      "motor-ferromagnetic-materials"
+    ]
+  },
+  {
+    "q": "磁滞损耗怎么产生",
+    "expect": [
+      "motor-hysteresis-loss"
+    ]
+  },
+  {
+    "q": "涡流损耗怎么减小",
+    "expect": [
+      "motor-eddy-current-loss"
+    ]
+  },
+  {
+    "q": "电机里涡流是怎么产生的",
+    "expect": [
+      "motor-eddy-current-loss"
+    ]
+  },
+  {
+    "q": "法拉第电磁感应定律公式",
+    "expect": [
+      "motor-faraday-law"
+    ]
+  },
+  {
+    "q": "电磁感应定律是谁提出的",
+    "expect": [
+      "motor-faraday-law"
+    ]
+  },
+  {
+    "q": "线圈感应电动势怎么算",
+    "expect": [
+      "motor-induced-emf-in-coil"
+    ]
+  },
+  {
+    "q": "楞次定律怎么判断方向",
+    "expect": [
+      "motor-lenz-law"
+    ]
+  },
+  {
+    "q": "载流导体在磁场中受力",
+    "expect": [
+      "motor-force-on-current-conductor"
+    ]
+  },
+  {
+    "q": "F=BIL公式什么意思",
+    "expect": [
+      "motor-force-on-current-conductor"
+    ]
+  },
+  {
+    "q": "左手定则和右手定则怎么区分",
+    "expect": [
+      "motor-left-right-hand-rules"
+    ]
+  },
+  {
+    "q": "左手定则判断电动机受力",
+    "expect": [
+      "motor-left-right-hand-rules"
+    ]
+  },
+  {
+    "q": "电机转矩是怎么产生的",
+    "expect": [
+      "motor-torque-generation-basics"
+    ]
+  },
+  {
+    "q": "电磁转矩和什么有关",
+    "expect": [
+      "motor-torque-generation-basics"
+    ]
+  },
+  {
+    "q": "旋转磁场是怎么形成的",
+    "expect": [
+      "motor-rotating-magnetic-field"
+    ]
+  },
+  {
+    "q": "三相交流电是什么意思",
+    "expect": [
+      "motor-three-phase-ac"
+    ]
+  },
+  {
+    "q": "相位差怎么计算",
+    "expect": [
+      "motor-phase-and-phasing"
+    ]
+  },
+  {
+    "q": "三相电相位差120度",
+    "expect": [
+      "motor-phase-and-phasing"
+    ]
+  },
+  {
+    "q": "有效值和峰值区别",
+    "expect": [
+      "motor-rms-and-peak-values"
+    ]
+  },
+  {
+    "q": "220V是有效值还是峰值",
+    "expect": [
+      "motor-rms-and-peak-values"
+    ]
+  },
+  {
+    "q": "电机转速和频率怎么换算",
+    "expect": [
+      "motor-speed-frequency-pole-pairs"
+    ]
+  },
+  {
+    "q": "60f/p是什么公式",
+    "expect": [
+      "motor-speed-frequency-pole-pairs"
+    ]
+  },
+  {
+    "q": "电机输入功率去哪了",
+    "expect": [
+      "motor-power-flow-in-motor"
+    ]
+  },
+  {
+    "q": "功率因数低有什么影响",
+    "expect": [
+      "motor-power-factor-basics"
+    ]
+  },
+  {
+    "q": "cosφ是什么意思",
+    "expect": [
+      "motor-power-factor-basics"
+    ]
+  },
+  {
+    "q": "感抗和阻抗什么区别",
+    "expect": [
+      "motor-reactance-and-impedance"
+    ]
+  },
+  {
+    "q": "ωL是什么",
+    "expect": [
+      "motor-reactance-and-impedance"
+    ]
+  },
+  {
+    "q": "集肤效应是什么",
+    "expect": [
+      "motor-skin-effect-in-wires"
+    ]
+  },
+  {
+    "q": "高频电流为什么只走表面",
+    "expect": [
+      "motor-skin-effect-in-wires"
+    ]
+  },
+  {
+    "q": "气隙为什么影响电机性能",
+    "expect": [
+      "motor-magnetic-energy-and-air-gap"
+    ]
+  },
+  {
+    "q": "PMSM电机结构组成",
+    "expect": [
+      "motor-pmsm-body-overview"
+    ]
+  },
+  {
+    "q": "表贴式永磁转子有什么优缺点",
+    "expect": [
+      "motor-surface-mounted-pm-rotor"
+    ]
+  },
+  {
+    "q": "表贴式转子为什么没有磁阻转矩",
+    "expect": [
+      "motor-surface-mounted-pm-rotor"
+    ]
+  },
+  {
+    "q": "内嵌式转子为什么有凸极效应",
+    "expect": [
+      "motor-interior-pm-rotor-salience"
+    ]
+  },
+  {
+    "q": "内嵌式转子为什么适合高速",
+    "expect": [
+      "motor-interior-pm-rotor-salience"
+    ]
+  },
+  {
+    "q": "气隙磁通与磁链是什么",
+    "expect": [
+      "motor-air-gap-flux-and-psi-f"
+    ]
+  },
+  {
+    "q": "电机反电动势是怎么产生的",
+    "expect": [
+      "motor-back-emf-basics"
+    ]
+  },
+  {
+    "q": "电机断电后为什么还有电压",
+    "expect": [
+      "motor-back-emf-basics"
+    ]
+  },
+  {
+    "q": "反电动势波形哪种更好",
+    "expect": [
+      "motor-back-emf-waveform-sine-vs-trapezoid"
+    ]
+  },
+  {
+    "q": "梯形波反电动势配什么驱动",
+    "expect": [
+      "motor-back-emf-waveform-sine-vs-trapezoid"
+    ]
+  },
+  {
+    "q": "转矩方程里iq是什么",
+    "expect": [
+      "motor-torque-equation-psi-f-times-iq"
+    ]
+  },
+  {
+    "q": "dq转矩方程怎么理解",
+    "expect": [
+      "motor-torque-equation-psi-f-times-iq"
+    ]
+  },
+  {
+    "q": "磁阻转矩和电磁转矩区别",
+    "expect": [
+      "motor-reluctance-torque"
+    ]
+  },
+  {
+    "q": "d轴q轴是什么意思",
+    "expect": [
+      "motor-dq-axes-concept"
+    ]
+  },
+  {
+    "q": "dq坐标系怎么变换",
+    "expect": [
+      "motor-dq-axes-concept"
+    ]
+  },
+  {
+    "q": "MTPA是什么意思",
+    "expect": [
+      "motor-current-angle-and-mtpa"
+    ]
+  },
+  {
+    "q": "电流角怎么调转矩最大",
+    "expect": [
+      "motor-current-angle-and-mtpa"
+    ]
+  },
+  {
+    "q": "弱磁控制是什么原理",
+    "expect": [
+      "motor-field-weakening-concept"
+    ]
+  },
+  {
+    "q": "弱磁扩速为什么高速转矩下降",
+    "expect": [
+      "motor-field-weakening-concept"
+    ]
+  },
+  {
+    "q": "电机电压为什么有上限",
+    "expect": [
+      "motor-voltage-equation-and-emf-limit"
+    ]
+  },
+  {
+    "q": "齿槽转矩怎么产生的",
+    "expect": [
+      "motor-cogging-torque"
+    ]
+  },
+  {
+    "q": "断电后转子为什么会被吸住",
+    "expect": [
+      "motor-cogging-torque"
+    ]
+  },
+  {
+    "q": "转矩脉动大是什么原因",
+    "expect": [
+      "motor-torque-ripple"
+    ]
+  },
+  {
+    "q": "转矩纹波是什么原因造成的",
+    "expect": [
+      "motor-torque-ripple"
+    ]
+  },
+  {
+    "q": "KT和KE有什么关系",
+    "expect": [
+      "motor-kt-and-ke-constants"
+    ]
+  },
+  {
+    "q": "KT和KE数值一样吗",
+    "expect": [
+      "motor-kt-and-ke-constants"
+    ]
+  },
+  {
+    "q": "PMSM极对数怎么选",
+    "expect": [
+      "motor-pole-pairs-in-pmsm"
+    ]
+  },
+  {
+    "q": "极对数越多转速越慢吗",
+    "expect": [
+      "motor-pole-pairs-in-pmsm"
+    ]
+  },
+  {
+    "q": "电机恒功率区是什么",
+    "expect": [
+      "motor-power-torque-speed-relation"
+    ]
+  },
+  {
+    "q": "PMSM损耗有哪些",
+    "expect": [
+      "motor-pmsm-loss-overview"
+    ]
+  },
+  {
+    "q": "铜损怎么计算",
+    "expect": [
+      "motor-copper-loss"
+    ]
+  },
+  {
+    "q": "永磁电机铁损有哪些",
+    "expect": [
+      "motor-iron-loss-in-pmsm"
+    ]
+  },
+  {
+    "q": "磁钢过热会退磁吗",
+    "expect": [
+      "motor-magnet-temperature-risk"
+    ]
+  },
+  {
+    "q": "钕铁硼120度还能用吗",
+    "expect": [
+      "motor-magnet-temperature-risk"
+    ]
+  },
+  {
+    "q": "电机短路会退磁吗",
+    "expect": [
+      "motor-short-circuit-demag-protection"
+    ]
+  },
+  {
+    "q": "短路时磁钢为什么会退磁",
+    "expect": [
+      "motor-short-circuit-demag-protection"
+    ]
+  },
+  {
+    "q": "无感控制怎么知道转子位置",
+    "expect": [
+      "motor-position-sensing-and-synchronism"
+    ]
+  },
+  {
+    "q": "PMSM和BLDC有什么区别",
+    "expect": [
+      "motor-pmsm-vs-bldc-boundary"
+    ]
+  },
+  {
+    "q": "正弦波电机和方波电机区别",
+    "expect": [
+      "motor-pmsm-vs-bldc-boundary"
+    ]
+  },
+  {
+    "q": "定子铁芯为什么用叠片",
+    "expect": [
+      "motor-stator-laminated-core"
+    ]
+  },
+  {
+    "q": "定子冲片为什么要叠起来",
+    "expect": [
+      "motor-stator-laminated-core"
+    ]
+  },
+  {
+    "q": "电机定子槽和齿怎么设计",
+    "expect": [
+      "motor-stator-slots-and-teeth"
+    ]
+  },
+  {
+    "q": "集中绕组和分布绕组区别",
+    "expect": [
+      "motor-concentrated-vs-distributed-winding"
+    ]
+  },
+  {
+    "q": "分数槽集中绕组有什么优缺点",
+    "expect": [
+      "motor-concentrated-vs-distributed-winding"
+    ]
+  },
+  {
+    "q": "每极每相槽数q怎么算",
+    "expect": [
+      "motor-slots-per-pole-per-phase"
+    ]
+  },
+  {
+    "q": "每极每相槽数是分数代表什么",
+    "expect": [
+      "motor-slots-per-pole-per-phase"
+    ]
+  },
+  {
+    "q": "绕组节距怎么选",
+    "expect": [
+      "motor-coil-pitch"
+    ]
+  },
+  {
+    "q": "短距绕组为什么能削弱谐波",
+    "expect": [
+      "motor-coil-pitch"
+    ]
+  },
+  {
+    "q": "双层绕组怎么嵌线",
+    "expect": [
+      "motor-double-layer-winding"
+    ]
+  },
+  {
+    "q": "双层绕组和单层绕组区别",
+    "expect": [
+      "motor-double-layer-winding",
+      "motor-single-layer-winding"
+    ]
+  },
+  {
+    "q": "单层绕组有什么特点",
+    "expect": [
+      "motor-single-layer-winding"
+    ]
+  },
+  {
+    "q": "单层链式绕组怎么接线",
+    "expect": [
+      "motor-single-layer-winding"
+    ]
+  },
+  {
+    "q": "叠绕组和波绕组区别",
+    "expect": [
+      "motor-lap-and-wave-winding"
+    ]
+  },
+  {
+    "q": "相带是什么意思",
+    "expect": [
+      "motor-phase-belts-60"
+    ]
+  },
+  {
+    "q": "槽满率多少合适",
+    "expect": [
+      "motor-slot-fill-factor"
+    ]
+  },
+  {
+    "q": "电机绕组并联支路怎么选",
+    "expect": [
+      "motor-wire-gauge-and-parallel-paths"
+    ]
+  },
+  {
+    "q": "扁线绕组和圆线绕组区别",
+    "expect": [
+      "motor-hairpin-winding"
+    ]
+  },
+  {
+    "q": "发卡绕组为什么用扁铜线",
+    "expect": [
+      "motor-hairpin-winding"
+    ]
+  },
+  {
+    "q": "绕组端部为什么容易发热",
+    "expect": [
+      "motor-end-turns-and-forming"
+    ]
+  },
+  {
+    "q": "绕组系数怎么计算",
+    "expect": [
+      "motor-winding-factor"
+    ]
+  },
+  {
+    "q": "绕组系数和分布系数关系",
+    "expect": [
+      "motor-winding-factor",
+      "motor-distribution-factor"
+    ]
+  },
+  {
+    "q": "分布系数是什么",
+    "expect": [
+      "motor-distribution-factor"
+    ]
+  },
+  {
+    "q": "节距系数怎么算",
+    "expect": [
+      "motor-pitch-factor"
+    ]
+  },
+  {
+    "q": "谐波对电机有什么危害",
+    "expect": [
+      "motor-harmonics-and-winding-design"
+    ]
+  },
+  {
+    "q": "槽绝缘和相间绝缘区别",
+    "expect": [
+      "motor-slot-and-phase-insulation"
+    ]
+  },
+  {
+    "q": "真空浸漆有什么作用",
+    "expect": [
+      "motor-varnish-impregnation"
+    ]
+  },
+  {
+    "q": "绝缘等级F和H区别",
+    "expect": [
+      "motor-insulation-class"
+    ]
+  },
+  {
+    "q": "H级绝缘耐温多少度",
+    "expect": [
+      "motor-insulation-class"
+    ]
+  },
+  {
+    "q": "星形和三角形接法怎么选",
+    "expect": [
+      "motor-star-delta-connection"
+    ]
+  },
+  {
+    "q": "星三角启动电流怎么变小",
+    "expect": [
+      "motor-star-delta-connection"
+    ]
+  },
+  {
+    "q": "绕组匝间短路有什么现象",
+    "expect": [
+      "motor-winding-failure-modes"
+    ]
+  },
+  {
+    "q": "转子由哪些部分组成",
+    "expect": [
+      "motor-rotor-overview"
+    ]
+  },
+  {
+    "q": "转子铁芯为什么也要叠片",
+    "expect": [
+      "motor-rotor-laminated-core"
+    ]
+  },
+  {
+    "q": "永磁材料有哪几种",
+    "expect": [
+      "motor-magnet-material-families"
+    ]
+  },
+  {
+    "q": "钕铁硼和铁氧体区别",
+    "expect": [
+      "motor-magnet-material-families"
+    ]
+  },
+  {
+    "q": "钕铁硼牌号N35是什么意思",
+    "expect": [
+      "motor-magnet-grade-families"
+    ]
+  },
+  {
+    "q": "磁钢牌号N42和N52区别",
+    "expect": [
+      "motor-magnet-grade-families"
+    ]
+  },
+  {
+    "q": "Br和Hcj分别是什么",
+    "expect": [
+      "motor-remanence-and-coercivity"
+    ]
+  },
+  {
+    "q": "Hcj和Br哪个决定退磁",
+    "expect": [
+      "motor-remanence-and-coercivity"
+    ]
+  },
+  {
+    "q": "退磁曲线怎么看",
+    "expect": [
+      "motor-demag-curve-working-point"
+    ]
+  },
+  {
+    "q": "磁钢工作点怎么确定",
+    "expect": [
+      "motor-demag-curve-working-point"
+    ]
+  },
+  {
+    "q": "磁能积越大越好吗",
+    "expect": [
+      "motor-energy-product-bhmax"
+    ]
+  },
+  {
+    "q": "磁钢温度系数是多少",
+    "expect": [
+      "motor-temperature-effects-on-magnets"
+    ]
+  },
+  {
+    "q": "磁钢剩磁温度系数是多少",
+    "expect": [
+      "motor-temperature-effects-on-magnets"
+    ]
+  },
+  {
+    "q": "表贴式转子结构特点",
+    "expect": [
+      "motor-surface-pm-rotor-structure"
+    ]
+  },
+  {
+    "q": "表贴转子高速为什么需要护套",
+    "expect": [
+      "motor-surface-pm-rotor-structure"
+    ]
+  },
+  {
+    "q": "内嵌式转子结构有什么优劣势",
+    "expect": [
+      "motor-interior-pm-rotor-structure"
+    ]
+  },
+  {
+    "q": "内嵌转子为什么车用更常见",
+    "expect": [
+      "motor-interior-pm-rotor-structure"
+    ]
+  },
+  {
+    "q": "V形磁钢怎么排布",
+    "expect": [
+      "motor-v-shape-magnet-layout"
+    ]
+  },
+  {
+    "q": "隔磁槽和隔磁桥作用",
+    "expect": [
+      "motor-flux-barriers-and-bridges"
+    ]
+  },
+  {
+    "q": "转子磁路为什么会饱和",
+    "expect": [
+      "motor-rotor-saturation"
+    ]
+  },
+  {
+    "q": "磁钢固定方式有几种",
+    "expect": [
+      "motor-magnet-retention-methods"
+    ]
+  },
+  {
+    "q": "电机磁钢怎么充磁",
+    "expect": [
+      "motor-magnetization-methods"
+    ]
+  },
+  {
+    "q": "磁钢可以先充磁再装配吗",
+    "expect": [
+      "motor-magnetization-methods"
+    ]
+  },
+  {
+    "q": "转子斜极和分段斜极区别",
+    "expect": [
+      "motor-rotor-skew-and-segmentation"
+    ]
+  },
+  {
+    "q": "分段斜极怎么削弱齿槽转矩",
+    "expect": [
+      "motor-rotor-skew-and-segmentation"
+    ]
+  },
+  {
+    "q": "转子动平衡怎么做",
+    "expect": [
+      "motor-rotor-balancing"
+    ]
+  },
+  {
+    "q": "自启动永磁转子是什么",
+    "expect": [
+      "motor-line-start-pm-rotor"
+    ]
+  },
+  {
+    "q": "转子常见失效有哪些",
+    "expect": [
+      "motor-rotor-failure-modes"
+    ]
+  },
+  {
+    "q": "转子扫膛是什么原因",
+    "expect": [
+      "motor-rotor-failure-modes"
+    ]
+  },
+  {
+    "q": "转子设计怎么权衡",
+    "expect": [
+      "motor-rotor-design-tradeoffs"
+    ]
+  },
+  {
+    "q": "电机机座号是什么意思",
+    "expect": [
+      "motor-frame-size-designation"
+    ]
+  },
+  {
+    "q": "电机机座起什么作用",
+    "expect": [
+      "motor-motor-frame"
+    ]
+  },
+  {
+    "q": "电机端盖起什么作用",
+    "expect": [
+      "motor-end-bell"
+    ]
+  },
+  {
+    "q": "电机轴承怎么布置",
+    "expect": [
+      "motor-bearing-and-shaft-system"
+    ]
+  },
+  {
+    "q": "轴承固定端和浮动端怎么区分",
+    "expect": [
+      "motor-bearing-and-shaft-system"
+    ]
+  },
+  {
+    "q": "电机轴的作用是什么",
+    "expect": [
+      "motor-motor-shaft"
+    ]
+  },
+  {
+    "q": "电机轴伸尺寸怎么查",
+    "expect": [
+      "motor-shaft-extension"
+    ]
+  },
+  {
+    "q": "键和键槽怎么传扭矩",
+    "expect": [
+      "motor-shaft-key"
+    ]
+  },
+  {
+    "q": "电机法兰怎么安装",
+    "expect": [
+      "motor-mounting-flange"
+    ]
+  },
+  {
+    "q": "电机安装方式B3和B5区别",
+    "expect": [
+      "motor-mounting-arrangement-codes"
+    ]
+  },
+  {
+    "q": "IM B5安装和B35区别",
+    "expect": [
+      "motor-mounting-arrangement-codes"
+    ]
+  },
+  {
+    "q": "电机卧式和立式安装区别",
+    "expect": [
+      "motor-horizontal-vs-vertical-mounting"
+    ]
+  },
+  {
+    "q": "IP防护等级怎么看的",
+    "expect": [
+      "motor-ip-ingress-protection"
+    ]
+  },
+  {
+    "q": "IP54和IP55区别",
+    "expect": [
+      "motor-ip-ingress-protection"
+    ]
+  },
+  {
+    "q": "IC冷却方式代码怎么读",
+    "expect": [
+      "motor-ic-cooling-codes"
+    ]
+  },
+  {
+    "q": "IC411是什么意思",
+    "expect": [
+      "motor-ic-cooling-codes"
+    ]
+  },
+  {
+    "q": "电机防水怎么做",
+    "expect": [
+      "motor-motor-sealing"
+    ]
+  },
+  {
+    "q": "风罩和风扇有什么作用",
+    "expect": [
+      "motor-fan-cowl-and-fan"
+    ]
+  },
+  {
+    "q": "接线盒结构长什么样",
+    "expect": [
+      "motor-terminal-box-structure"
+    ]
+  },
+  {
+    "q": "电机吊装和地脚怎么设计",
+    "expect": [
+      "motor-lifting-and-feet"
+    ]
+  },
+  {
+    "q": "电机振动原因有哪些",
+    "expect": [
+      "motor-motor-vibration"
+    ]
+  },
+  {
+    "q": "电机噪声从哪来",
+    "expect": [
+      "motor-motor-noise-nvh"
+    ]
+  },
+  {
+    "q": "联轴器对中怎么找正",
+    "expect": [
+      "motor-alignment-and-coupling"
+    ]
+  },
+  {
+    "q": "表面粗糙度Ra是什么意思",
+    "expect": [
+      "motor-surface-roughness-machining"
+    ]
+  },
+  {
+    "q": "公差配合怎么标注",
+    "expect": [
+      "motor-fit-tolerance-basics"
+    ]
+  },
+  {
+    "q": "止口配合起什么作用",
+    "expect": [
+      "motor-spigot-fit-frame-end-bell"
+    ]
+  },
+  {
+    "q": "轴承配合怎么选",
+    "expect": [
+      "motor-bearing-fits-inner-outer"
+    ]
+  },
+  {
+    "q": "轴伸键配合怎么选",
+    "expect": [
+      "motor-shaft-extension-key-fits"
+    ]
+  },
+  {
+    "q": "形位公差和基准怎么用",
+    "expect": [
+      "motor-geometric-tolerance-datums"
+    ]
+  },
+  {
+    "q": "公差链和装配间隙怎么算",
+    "expect": [
+      "motor-tolerance-chain-axial-clearance"
+    ]
+  },
+  {
+    "q": "电工硅钢是什么材料",
+    "expect": [
+      "motor-electrical-steel-overview"
+    ]
+  },
+  {
+    "q": "取向硅钢和无取向硅钢区别",
+    "expect": [
+      "motor-non-oriented-vs-oriented"
+    ]
+  },
+  {
+    "q": "NGO硅钢和GO区别",
+    "expect": [
+      "motor-non-oriented-vs-oriented"
+    ]
+  },
+  {
+    "q": "硅钢牌号50W470怎么读",
+    "expect": [
+      "motor-iron-loss-grade-naming"
+    ]
+  },
+  {
+    "q": "50W470铁损是多少",
+    "expect": [
+      "motor-iron-loss-grade-naming"
+    ]
+  },
+  {
+    "q": "叠片厚度越薄越好吗",
+    "expect": [
+      "motor-lamination-thickness"
+    ]
+  },
+  {
+    "q": "电机冲片怎么冲压",
+    "expect": [
+      "motor-stamping-process"
+    ]
+  },
+  {
+    "q": "激光切割硅钢片怎么样",
+    "expect": [
+      "motor-laser-cutting-prototypes"
+    ]
+  },
+  {
+    "q": "叠片紧固方式有哪些",
+    "expect": [
+      "motor-lamination-stacking-methods"
+    ]
+  },
+  {
+    "q": "叠压系数和退火作用",
+    "expect": [
+      "motor-stacking-factor-annealing"
+    ]
+  },
+  {
+    "q": "叠片绝缘涂层有什么用",
+    "expect": [
+      "motor-lamination-insulation-coating"
+    ]
+  },
+  {
+    "q": "漆包线是什么",
+    "expect": [
+      "motor-magnet-wire-overview"
+    ]
+  },
+  {
+    "q": "扁线是怎么制造出来的",
+    "expect": [
+      "motor-flat-wire-manufacturing"
+    ]
+  },
+  {
+    "q": "磁钢制造流程是什么",
+    "expect": [
+      "motor-magnet-manufacturing-overview"
+    ]
+  },
+  {
+    "q": "充磁工艺是怎么做的",
+    "expect": [
+      "motor-magnetizing-process"
+    ]
+  },
+  {
+    "q": "磁钢充磁后怎么测量分档",
+    "expect": [
+      "motor-magnet-measurement-sorting"
+    ]
+  },
+  {
+    "q": "机座铸造和压铸区别",
+    "expect": [
+      "motor-frame-casting-processes"
+    ]
+  },
+  {
+    "q": "端盖压铸工艺是什么",
+    "expect": [
+      "motor-aluminum-end-bell-casting"
+    ]
+  },
+  {
+    "q": "笼条压铸是什么工艺",
+    "expect": [
+      "motor-rotor-cage-casting"
+    ]
+  },
+  {
+    "q": "电机装配工艺流程",
+    "expect": [
+      "motor-motor-assembly-process"
+    ]
+  },
+  {
+    "q": "电机需求怎么转成指标",
+    "expect": [
+      "motor-requirements-and-specs"
+    ]
+  },
+  {
+    "q": "额定点和过载能力怎么定义",
+    "expect": [
+      "motor-rated-point-and-overload"
+    ]
+  },
+  {
+    "q": "电机转速范围怎么设计",
+    "expect": [
+      "motor-speed-range-design"
+    ]
+  },
+  {
+    "q": "极槽配合怎么选",
+    "expect": [
+      "motor-slot-pole-combination"
+    ]
+  },
+  {
+    "q": "9槽8极和12槽10极区别",
+    "expect": [
+      "motor-slot-pole-combination"
+    ]
+  },
+  {
+    "q": "匝数和线径怎么匹配",
+    "expect": [
+      "motor-turns-and-wire-sizing"
+    ]
+  },
+  {
+    "q": "磁钢选择看哪些指标",
+    "expect": [
+      "motor-magnet-selection-in-design"
+    ]
+  },
+  {
+    "q": "磁路校核要算什么",
+    "expect": [
+      "motor-magnetic-circuit-check"
+    ]
+  },
+  {
+    "q": "损耗和效率怎么设计",
+    "expect": [
+      "motor-loss-efficiency-design"
+    ]
+  },
+  {
+    "q": "电机热校核怎么做",
+    "expect": [
+      "motor-thermal-check-design"
+    ]
+  },
+  {
+    "q": "电机机械校核校什么",
+    "expect": [
+      "motor-mechanical-check-design"
+    ]
+  },
+  {
+    "q": "轴承寿命L10怎么算",
+    "expect": [
+      "motor-bearing-life-design"
+    ]
+  },
+  {
+    "q": "临界转速校核怎么做",
+    "expect": [
+      "motor-critical-speed-check"
+    ]
+  },
+  {
+    "q": "公差链怎么设计",
+    "expect": [
+      "motor-tolerance-chain-design"
+    ]
+  },
+  {
+    "q": "面向制造的设计DFM是什么",
+    "expect": [
+      "motor-dfm-motor-design"
+    ]
+  },
+  {
+    "q": "电机和逆变器怎么匹配",
+    "expect": [
+      "motor-inverter-matching"
+    ]
+  },
+  {
+    "q": "电机和减速器怎么匹配",
+    "expect": [
+      "motor-reducer-matching"
+    ]
+  },
+  {
+    "q": "电机设计要输出哪些文件",
+    "expect": [
+      "motor-design-output-bom-drawings"
+    ]
+  },
+  {
+    "q": "电机设计评审看什么",
+    "expect": [
+      "motor-design-review-process"
+    ]
+  },
+  {
+    "q": "设计变更ECN流程是什么",
+    "expect": [
+      "motor-change-management-design"
+    ]
+  },
+  {
+    "q": "电机平台化设计是什么",
+    "expect": [
+      "motor-platform-design-motors"
+    ]
+  },
+  {
+    "q": "电机可靠性目标怎么定",
+    "expect": [
+      "motor-reliability-targets"
+    ]
+  },
+  {
+    "q": "电机NVH目标怎么定",
+    "expect": [
+      "motor-nvh-targets-design"
+    ]
+  },
+  {
+    "q": "电机设计怎么控制成本",
+    "expect": [
+      "motor-cost-awareness-design"
+    ]
+  },
+  {
+    "q": "需求到绕组设计案例",
+    "expect": [
+      "motor-case-a-requirement-to-winding"
+    ]
+  },
+  {
+    "q": "磁热机三关是什么",
+    "expect": [
+      "motor-case-b-em-thermal-mechanical"
+    ]
+  },
+  {
+    "q": "样机迭代设计案例",
+    "expect": [
+      "motor-case-c-prototype-iteration"
+    ]
+  },
+  {
+    "q": "电机测试分哪几种",
+    "expect": [
+      "motor-test-overview"
+    ]
+  },
+  {
+    "q": "绝缘电阻和耐压怎么测",
+    "expect": [
+      "motor-insulation-resistance-hipot"
+    ]
+  },
+  {
+    "q": "绕组直流电阻怎么测",
+    "expect": [
+      "motor-winding-resistance-measurement"
+    ]
+  },
+  {
+    "q": "反电动势怎么测试",
+    "expect": [
+      "motor-back-emf-test"
+    ]
+  },
+  {
+    "q": "转矩转速曲线怎么测",
+    "expect": [
+      "motor-torque-speed-curve-test"
+    ]
+  },
+  {
+    "q": "效率MAP怎么测",
+    "expect": [
+      "motor-efficiency-map-test"
+    ]
+  },
+  {
+    "q": "电机温升怎么测",
+    "expect": [
+      "motor-temperature-rise-test"
+    ]
+  },
+  {
+    "q": "绕组温升用电阻法怎么算",
+    "expect": [
+      "motor-temperature-rise-test"
+    ]
+  },
+  {
+    "q": "齿槽转矩怎么测",
+    "expect": [
+      "motor-cogging-torque-test"
+    ]
+  },
+  {
+    "q": "齿槽转矩测试为什么要慢转",
+    "expect": [
+      "motor-cogging-torque-test"
+    ]
+  },
+  {
+    "q": "电机振动噪声怎么测",
+    "expect": [
+      "motor-vibration-noise-test"
+    ]
+  },
+  {
+    "q": "磁钢充磁后要检验什么",
+    "expect": [
+      "motor-magnet-inspection-after-magnetizing"
+    ]
+  },
+  {
+    "q": "IEC 60034标准包含什么",
+    "expect": [
+      "motor-iec-60034-family"
+    ]
+  },
+  {
+    "q": "电机IE效率等级怎么分",
+    "expect": [
+      "motor-efficiency-class-ie"
+    ]
+  },
+  {
+    "q": "IE3和IE4电机区别",
+    "expect": [
+      "motor-efficiency-class-ie"
+    ]
+  },
+  {
+    "q": "IP和IC代号依据什么标准",
+    "expect": [
+      "motor-ip-ic-standard-references"
+    ]
+  },
+  {
+    "q": "振动限值标准怎么选级",
+    "expect": [
+      "motor-vibration-limit-standards"
+    ]
+  },
+  {
+    "q": "振动等级N级R级S级区别",
+    "expect": [
+      "motor-vibration-limit-standards"
+    ]
+  },
+  {
+    "q": "电机失效怎么快速排查",
+    "expect": [
+      "motor-failure-overview"
+    ]
+  },
+  {
+    "q": "轴承失效怎么分析",
+    "expect": [
+      "motor-bearing-failure-analysis"
+    ]
+  },
+  {
+    "q": "绕组烧毁是什么原因",
+    "expect": [
+      "motor-winding-burnout-insulation-failure"
+    ]
+  },
+  {
+    "q": "电机绕组重绕前要查什么",
+    "expect": [
+      "motor-winding-burnout-insulation-failure"
+    ]
+  },
+  {
+    "q": "失效分析闭环怎么做",
+    "expect": [
+      "motor-failure-analysis-loop"
+    ]
+  },
+  {
+    "q": "新手摆摊卖什么",
+    "expect": []
+  },
+  {
+    "q": "小本生意做什么好",
+    "expect": []
+  },
+  {
+    "q": "开店营业执照怎么办",
+    "expect": []
+  },
+  {
+    "q": "个体户报税流程",
+    "expect": []
+  },
+  {
+    "q": "淘宝退货退款流程",
+    "expect": []
+  },
+  {
+    "q": "闲鱼卖东西注意什么",
+    "expect": []
+  },
+  {
+    "q": "拼多多百亿补贴真假",
+    "expect": []
+  },
+  {
+    "q": "直播间优惠券怎么领",
+    "expect": []
+  },
+  {
+    "q": "双十一满减怎么算",
+    "expect": []
+  },
+  {
+    "q": "快递丢件怎么理赔",
+    "expect": []
+  },
+  {
+    "q": "外卖红包怎么领",
+    "expect": []
+  },
+  {
+    "q": "信用卡逾期后果",
+    "expect": []
+  },
+  {
+    "q": "花呗分期手续费",
+    "expect": []
+  },
+  {
+    "q": "借条怎么写有法律效力",
+    "expect": []
+  },
+  {
+    "q": "劳动仲裁需要多久",
+    "expect": []
+  },
+  {
+    "q": "离职后社保怎么办",
+    "expect": []
+  },
+  {
+    "q": "跨省社保转移流程",
+    "expect": []
+  },
+  {
+    "q": "医保报销比例",
+    "expect": []
+  },
+  {
+    "q": "生育津贴怎么领",
+    "expect": []
+  },
+  {
+    "q": "养老金计算公式",
+    "expect": []
+  },
+  {
+    "q": "残疾人补贴申请",
+    "expect": []
+  },
+  {
+    "q": "低保申请条件",
+    "expect": []
+  },
+  {
+    "q": "廉租房申请流程",
+    "expect": []
+  },
+  {
+    "q": "法律援助怎么申请",
+    "expect": []
+  },
+  {
+    "q": "合同违约金一般多少",
+    "expect": []
+  },
+  {
+    "q": "定金和订金区别",
+    "expect": []
+  },
+  {
+    "q": "租房合同注意事项",
+    "expect": []
+  },
+  {
+    "q": "交通事故责任认定",
+    "expect": []
+  }
+]

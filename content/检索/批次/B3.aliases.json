@@ -1,0 +1,2165 @@
+[
+  {
+    "term": "BOPP 封箱胶带",
+    "cardId": "mat-packing-tape",
+    "aliases": [
+      "封箱胶带",
+      "透明胶带",
+      "BOPP tape"
+    ]
+  },
+  {
+    "term": "三元乙丙发泡条",
+    "cardId": "mat-epdm-sponge",
+    "aliases": [
+      "EPDM 海绵条",
+      "发泡密封条",
+      "车门密封条",
+      "EPDM 发泡条"
+    ]
+  },
+  {
+    "term": "氯丁泡棉（潜水料）",
+    "cardId": "mat-neoprene-foam",
+    "aliases": [
+      "氯丁泡棉",
+      "潜水料",
+      "neoprene"
+    ]
+  },
+  {
+    "term": "乳胶海绵",
+    "cardId": "mat-latex-foam",
+    "aliases": [
+      "乳胶床垫",
+      "天然乳胶海绵",
+      "latex foam"
+    ]
+  },
+  {
+    "term": "O 形圈",
+    "cardId": "mat-oring",
+    "aliases": [
+      "O 型圈",
+      "O形密封圈",
+      "O-ring"
+    ]
+  },
+  {
+    "term": "子午线轮胎",
+    "cardId": "mat-tire",
+    "aliases": [
+      "子午胎",
+      "radial tire",
+      "钢丝胎"
+    ]
+  },
+  {
+    "term": "预硫化胎面与翻新胎",
+    "cardId": "mat-retread-tire",
+    "aliases": [
+      "翻新胎",
+      "预硫化翻新",
+      "冷翻工艺"
+    ]
+  },
+  {
+    "term": "V 带",
+    "cardId": "mat-v-belt",
+    "aliases": [
+      "三角带",
+      "普通 V 带",
+      "v-belt"
+    ]
+  },
+  {
+    "term": "橡胶防老剂",
+    "cardId": "mat-rubber-antioxidant",
+    "aliases": [
+      "防老剂",
+      "抗老化剂",
+      "6PPD",
+      "4020"
+    ]
+  },
+  {
+    "term": "氧化锌",
+    "cardId": "mat-zinc-oxide",
+    "aliases": [
+      "ZnO",
+      "锌白",
+      "活性氧化锌",
+      "zinc oxide"
+    ]
+  },
+  {
+    "term": "硅烷偶联剂",
+    "cardId": "mat-silane",
+    "aliases": [
+      "KH550",
+      "570 系",
+      "coupling agent",
+      "硅烷"
+    ]
+  },
+  {
+    "term": "石油树脂",
+    "cardId": "mat-petroleum-resin",
+    "aliases": [
+      "C5",
+      "C9 树脂",
+      "hydrocarbon resin"
+    ]
+  },
+  {
+    "term": "EPDM 彩色颗粒",
+    "cardId": "mat-epdm-granule",
+    "aliases": [
+      "EPDM 颗粒",
+      "彩色胶粒",
+      "塑胶跑道颗粒"
+    ]
+  },
+  {
+    "term": "橡胶地垫",
+    "cardId": "mat-rubber-floor",
+    "aliases": [
+      "橡胶地板",
+      "健身房地垫",
+      "rubber flooring"
+    ]
+  },
+  {
+    "term": "硫化促进剂",
+    "cardId": "mat-vulcanization-accelerator",
+    "aliases": [
+      "促进剂",
+      "硫化促进体系",
+      "次磺酰胺促进剂"
+    ]
+  },
+  {
+    "term": "Al2O3 氧化铝陶瓷",
+    "cardId": "mat-al2o3",
+    "aliases": [
+      "刚玉瓷",
+      "高铝瓷",
+      "氧化铝瓷",
+      "alumina",
+      "Al2O3"
+    ]
+  },
+  {
+    "term": "ZrO2 氧化锆陶瓷",
+    "cardId": "mat-zro2",
+    "aliases": [
+      "氧化锆",
+      "锆瓷",
+      "Y-TZP",
+      "稳定氧化锆",
+      "ZrO2"
+    ]
+  },
+  {
+    "term": "SiC 碳化硅陶瓷",
+    "cardId": "mat-sic",
+    "aliases": [
+      "碳化硅瓷",
+      "金刚砂陶瓷",
+      "SSiC",
+      "RBSiC",
+      "SiC"
+    ]
+  },
+  {
+    "term": "Si3N4 氮化硅陶瓷",
+    "cardId": "mat-si3n4",
+    "aliases": [
+      "氮化硅瓷",
+      "氮化硅轴承球材料",
+      "Si3N4",
+      "氮化硅陶瓷"
+    ]
+  },
+  {
+    "term": "Sialon 赛隆陶瓷",
+    "cardId": "mat-sialon",
+    "aliases": [
+      "赛隆瓷",
+      "sialon",
+      "β-Sialon",
+      "α-Sialon"
+    ]
+  },
+  {
+    "term": "PZT 压电陶瓷",
+    "cardId": "mat-pzt",
+    "aliases": [
+      "锆钛酸铅",
+      "压电陶瓷",
+      "PZT",
+      "Pb(Zr,Ti)O3",
+      "压电陶瓷 PZT"
+    ]
+  },
+  {
+    "term": "MnZn 铁氧体",
+    "cardId": "mat-mnzn",
+    "aliases": [
+      "锰锌铁氧体",
+      "软磁铁氧体",
+      "磁芯料",
+      "MnZn"
+    ]
+  },
+  {
+    "term": "LTCC 低温共烧陶瓷",
+    "cardId": "mat-ltcc",
+    "aliases": [
+      "低温共烧陶瓷",
+      "LTCC 基板",
+      "LTCC"
+    ]
+  },
+  {
+    "term": "钠钙玻璃",
+    "cardId": "mat-soda-lime-glass",
+    "aliases": [
+      "普通玻璃",
+      "窗玻璃",
+      "平板玻璃",
+      "钙钠玻璃"
+    ]
+  },
+  {
+    "term": "高硼硅玻璃",
+    "cardId": "mat-borosilicate-glass",
+    "aliases": [
+      "硼硅玻璃",
+      "耐热玻璃",
+      "实验室玻璃"
+    ]
+  },
+  {
+    "term": "石英玻璃",
+    "cardId": "mat-quartz-glass",
+    "aliases": [
+      "熔融石英",
+      "fused silica",
+      "石英光学玻璃"
+    ]
+  },
+  {
+    "term": "钢化玻璃",
+    "cardId": "mat-tempered-glass",
+    "aliases": [
+      "淬火玻璃",
+      "安全玻璃",
+      "钢化玻璃"
+    ]
+  },
+  {
+    "term": "微晶玻璃",
+    "cardId": "mat-glass-ceramic",
+    "aliases": [
+      "玻璃陶瓷",
+      "结晶玻璃",
+      "微晶玻璃"
+    ]
+  },
+  {
+    "term": "防弹玻璃",
+    "cardId": "mat-bulletproof-glass",
+    "aliases": [
+      "防弹复合玻璃",
+      "透明装甲",
+      "防弹夹层玻璃"
+    ]
+  },
+  {
+    "term": "AlN 氮化铝陶瓷",
+    "cardId": "mat-aln",
+    "aliases": [
+      "氮化铝",
+      "氮化铝基板",
+      "AlN",
+      "氮化铝陶瓷"
+    ]
+  },
+  {
+    "term": "莫来石",
+    "cardId": "mat-mullite",
+    "aliases": [
+      "富铝红柱石",
+      "莫来石耐火材料",
+      "Mullite",
+      "3Al2O3·2SiO2"
+    ]
+  },
+  {
+    "term": "堇青石陶瓷",
+    "cardId": "mat-cordierite",
+    "aliases": [
+      "堇青石",
+      "Cordierite",
+      "Mg2Al4Si5O18"
+    ]
+  },
+  {
+    "term": "ZTA 氧化锆增韧氧化铝",
+    "cardId": "mat-zta",
+    "aliases": [
+      "氧化锆增韧氧化铝",
+      "锆刚玉复相陶瓷",
+      "ZTA"
+    ]
+  },
+  {
+    "term": "B4C 碳化硼陶瓷",
+    "cardId": "mat-b4c",
+    "aliases": [
+      "碳化硼",
+      "一碳化四硼",
+      "B4C",
+      "碳化硼陶瓷"
+    ]
+  },
+  {
+    "term": "YAG 透明陶瓷",
+    "cardId": "mat-yag-ceramic",
+    "aliases": [
+      "钇铝石榴石透明陶瓷",
+      "多晶 YAG",
+      "YAG",
+      "钇铝石榴石",
+      "Y3Al5O12"
+    ]
+  },
+  {
+    "term": "玻璃微珠",
+    "cardId": "mat-glass-microsphere",
+    "aliases": [
+      "玻璃珠",
+      "反光珠",
+      "空心玻璃微珠"
+    ]
+  },
+  {
+    "term": "建筑瓷砖",
+    "cardId": "mat-ceramic-tile",
+    "aliases": [
+      "墙地砖",
+      "釉面砖",
+      "瓷质砖"
+    ]
+  },
+  {
+    "term": "卫生陶瓷",
+    "cardId": "mat-sanitary-ware",
+    "aliases": [
+      "卫生洁具陶瓷",
+      "釉面洁具",
+      "卫生陶瓷",
+      "洁具陶瓷"
+    ]
+  },
+  {
+    "term": "高铝耐火砖",
+    "cardId": "mat-high-alumina-brick",
+    "aliases": [
+      "高铝砖",
+      "高铝质耐火砖",
+      "高铝耐火砖"
+    ]
+  },
+  {
+    "term": "耐火浇注料",
+    "cardId": "mat-castable-refractory",
+    "aliases": [
+      "耐火混凝土",
+      "浇注耐火材料",
+      "不定形耐火材料"
+    ]
+  },
+  {
+    "term": "石英坩埚",
+    "cardId": "mat-quartz-crucible",
+    "aliases": [
+      "熔融石英坩埚",
+      "单晶炉石英坩埚",
+      "石英坩埚"
+    ]
+  },
+  {
+    "term": "生物氧化锆",
+    "cardId": "mat-bio-zro2",
+    "aliases": [
+      "牙科氧化锆",
+      "3Y-TZP",
+      "全瓷牙材料"
+    ]
+  },
+  {
+    "term": "YSZ 氧化锆电解质",
+    "cardId": "mat-ysz",
+    "aliases": [
+      "钇稳定氧化锆",
+      "氧化锆固体电解质",
+      "YSZ",
+      "8YSZ"
+    ]
+  },
+  {
+    "term": "ZnO 压敏陶瓷",
+    "cardId": "mat-zno-varistor",
+    "aliases": [
+      "氧化锌压敏电阻",
+      "MOV",
+      "压敏陶瓷"
+    ]
+  },
+  {
+    "term": "MLCC 介质陶瓷",
+    "cardId": "mat-mlcc",
+    "aliases": [
+      "片式多层陶瓷电容器",
+      "贴片电容",
+      "MLCC",
+      "多层陶瓷电容器",
+      "多层陶瓷电容"
+    ]
+  },
+  {
+    "term": "NTC 热敏陶瓷",
+    "cardId": "mat-ntc",
+    "aliases": [
+      "负温度系数热敏电阻",
+      "NTC 热敏电阻",
+      "NTC",
+      "NTC 热敏陶瓷"
+    ]
+  },
+  {
+    "term": "PTC 热敏陶瓷",
+    "cardId": "mat-ptc",
+    "aliases": [
+      "正温度系数热敏电阻",
+      "PTC 加热元件",
+      "PTC",
+      "PTC 热敏陶瓷",
+      "PTC 热敏电阻"
+    ]
+  },
+  {
+    "term": "中空玻璃",
+    "cardId": "mat-insulated-glass",
+    "aliases": [
+      "双玻",
+      "三玻两腔",
+      "中空窗玻璃",
+      "IGU"
+    ]
+  },
+  {
+    "term": "Low-E 镀膜玻璃",
+    "cardId": "mat-low-e-glass",
+    "aliases": [
+      "低辐射镀膜玻璃",
+      "节能镀膜玻璃",
+      "Low-E",
+      "Low-E 玻璃"
+    ]
+  },
+  {
+    "term": "真空玻璃",
+    "cardId": "mat-vacuum-glass",
+    "aliases": [
+      "真空玻璃窗",
+      "VIG",
+      "真空玻璃"
+    ]
+  },
+  {
+    "term": "BN 氮化硼陶瓷",
+    "cardId": "mat-bn",
+    "aliases": [
+      "六方氮化硼",
+      "白色石墨",
+      "HBN 陶瓷",
+      "BN"
+    ]
+  },
+  {
+    "term": "夹层玻璃",
+    "cardId": "mat-laminated-glass",
+    "aliases": [
+      "安全夹层玻璃",
+      "PVB 玻璃",
+      "夹胶玻璃"
+    ]
+  },
+  {
+    "term": "刚玉砖",
+    "cardId": "mat-corundum-brick",
+    "aliases": [
+      "刚玉耐火砖",
+      "电熔刚玉砖",
+      "高纯氧化铝砖"
+    ]
+  },
+  {
+    "term": "陶瓷纤维毯",
+    "cardId": "mat-ceramic-fiber-blanket",
+    "aliases": [
+      "硅酸铝纤维毯",
+      "耐火纤维毯",
+      "陶瓷纤维毡"
+    ]
+  },
+  {
+    "term": "氧化锆珠",
+    "cardId": "mat-zirconia-bead",
+    "aliases": [
+      "锆珠",
+      "钇稳定氧化锆球",
+      "氧化锆研磨球"
+    ]
+  },
+  {
+    "term": "泡沫陶瓷",
+    "cardId": "mat-ceramic-foam",
+    "aliases": [
+      "泡沫陶瓷过滤器",
+      "多孔陶瓷滤芯",
+      "泡沫陶瓷"
+    ]
+  },
+  {
+    "term": "电瓷",
+    "cardId": "mat-electrical-porcelain",
+    "aliases": [
+      "电工陶瓷",
+      "瓷绝缘子",
+      "高压电瓷"
+    ]
+  },
+  {
+    "term": "琉璃瓦",
+    "cardId": "mat-glazed-tile",
+    "aliases": [
+      "琉璃屋瓦",
+      "彩釉瓦",
+      "琉璃构件"
+    ]
+  },
+  {
+    "term": "分子筛",
+    "cardId": "mat-molecular-sieve",
+    "aliases": [
+      "沸石分子筛",
+      "3A",
+      "4A",
+      "5A",
+      "13X 分子筛",
+      "人工沸石"
+    ]
+  },
+  {
+    "term": "调光玻璃",
+    "cardId": "mat-smart-glass",
+    "aliases": [
+      "电控调光玻璃",
+      "雾化玻璃",
+      "智能变色玻璃"
+    ]
+  },
+  {
+    "term": "气敏陶瓷",
+    "cardId": "mat-gas-sensor-ceramic",
+    "aliases": [
+      "半导体气敏陶瓷",
+      "金属氧化物气体传感器",
+      "SnO2 气敏元件"
+    ]
+  },
+  {
+    "term": "生物活性玻璃",
+    "cardId": "mat-bioactive-glass",
+    "aliases": [
+      "45S5 生物玻璃",
+      "骨修复玻璃",
+      "Bioglass"
+    ]
+  },
+  {
+    "term": "化学钢化玻璃",
+    "cardId": "mat-chem-strengthened-glass",
+    "aliases": [
+      "离子交换强化玻璃",
+      "化学增强玻璃",
+      "盖板玻璃强化层"
+    ]
+  },
+  {
+    "term": "超高温陶瓷",
+    "cardId": "mat-uhtc",
+    "aliases": [
+      "UHTC",
+      "硼化锆陶瓷",
+      "难熔金属陶瓷"
+    ]
+  },
+  {
+    "term": "钛酸钡陶瓷",
+    "cardId": "mat-batio3",
+    "aliases": [
+      "BaTiO3",
+      "钛酸钡",
+      "钛酸钡粉体",
+      "钙钛矿铁电陶瓷"
+    ]
+  },
+  {
+    "term": "镁铝尖晶石",
+    "cardId": "mat-spinel",
+    "aliases": [
+      "尖晶石砖",
+      "MA 尖晶石",
+      "镁铝尖晶石耐火材料"
+    ]
+  },
+  {
+    "term": "镁碳砖",
+    "cardId": "mat-mgo-c-brick",
+    "aliases": [
+      "MgO-C 砖",
+      "镁碳质耐火材料",
+      "转炉衬砖"
+    ]
+  },
+  {
+    "term": "黏土耐火砖",
+    "cardId": "mat-fireclay-brick",
+    "aliases": [
+      "黏土砖",
+      "火泥砖",
+      "耐火黏土砖"
+    ]
+  },
+  {
+    "term": "硅砖",
+    "cardId": "mat-silica-brick",
+    "aliases": [
+      "硅质耐火砖",
+      "SiO₂ 砖",
+      "焦炉硅砖"
+    ]
+  },
+  {
+    "term": "电熔锆刚玉砖",
+    "cardId": "mat-azs-brick",
+    "aliases": [
+      "AZS 砖",
+      "电熔锆刚玉",
+      "白铁砖",
+      "AZS"
+    ]
+  },
+  {
+    "term": "NiZn 铁氧体",
+    "cardId": "mat-nizn-ferrite",
+    "aliases": [
+      "镍锌铁氧体",
+      "NiZn 铁氧体磁芯",
+      "抗干扰磁环",
+      "NiZn"
+    ]
+  },
+  {
+    "term": "搪瓷",
+    "cardId": "mat-enamel",
+    "aliases": [
+      "珐琅",
+      "搪玻璃",
+      "瓷釉涂层"
+    ]
+  },
+  {
+    "term": "可加工微晶玻璃",
+    "cardId": "mat-machinable-glass-ceramic",
+    "aliases": [
+      "可加工陶瓷",
+      "云母玻璃陶瓷",
+      "MACOR 类体系"
+    ]
+  },
+  {
+    "term": "铝酸钙水泥",
+    "cardId": "mat-calcium-aluminate-cement",
+    "aliases": [
+      "高铝水泥",
+      "CA 水泥",
+      "铝酸盐水泥"
+    ]
+  },
+  {
+    "term": "硅酸锆珠",
+    "cardId": "mat-zircon-silicate-bead",
+    "aliases": [
+      "65 锆珠",
+      "硅酸锆研磨珠",
+      "锆英砂珠"
+    ]
+  },
+  {
+    "term": "熔融石英陶瓷",
+    "cardId": "mat-fused-silica-ceramic",
+    "aliases": [
+      "石英陶瓷",
+      "熔融石英制品",
+      "硅微粉陶瓷"
+    ]
+  },
+  {
+    "term": "氧化铝研磨球",
+    "cardId": "mat-alumina-grinding-ball",
+    "aliases": [
+      "高铝球",
+      "92 瓷球",
+      "研磨瓷球"
+    ]
+  },
+  {
+    "term": "蜂窝陶瓷载体",
+    "cardId": "mat-honeycomb-substrate",
+    "aliases": [
+      "蜂窝陶瓷",
+      "催化剂载体",
+      "三元催化载体"
+    ]
+  },
+  {
+    "term": "光学玻璃",
+    "cardId": "mat-optical-glass",
+    "aliases": [
+      "光学镜片玻璃",
+      "冕牌",
+      "火石玻璃",
+      "精密光学玻璃"
+    ]
+  },
+  {
+    "term": "骨瓷",
+    "cardId": "mat-bone-china",
+    "aliases": [
+      "骨质瓷",
+      "骨灰瓷",
+      "Bone China"
+    ]
+  },
+  {
+    "term": "铸石",
+    "cardId": "mat-cast-basalt",
+    "aliases": [
+      "铸石板",
+      "玄武岩铸石",
+      "耐磨铸石"
+    ]
+  },
+  {
+    "term": "棕刚玉磨料",
+    "cardId": "mat-brown-alundum",
+    "aliases": [
+      "棕刚玉",
+      "A 磨料",
+      "电熔氧化铝磨料"
+    ]
+  },
+  {
+    "term": "石榴石磨料",
+    "cardId": "mat-garnet-abrasive",
+    "aliases": [
+      "石榴石砂",
+      "水刀砂",
+      "天然磨料"
+    ]
+  },
+  {
+    "term": "陶瓷插芯",
+    "cardId": "mat-ferrule-ceramic",
+    "aliases": [
+      "光纤插芯",
+      "氧化锆插芯",
+      "LC 插芯"
+    ]
+  },
+  {
+    "term": "氮化硅轴承球",
+    "cardId": "mat-si3n4-ball",
+    "aliases": [
+      "氮化硅球",
+      "陶瓷球",
+      "Si3N4 ball"
+    ]
+  },
+  {
+    "term": "碳化硼装甲",
+    "cardId": "mat-b4c-armor",
+    "aliases": [
+      "碳化硼插板",
+      "防弹陶瓷",
+      "B4C armor"
+    ]
+  },
+  {
+    "term": "超白玻璃",
+    "cardId": "mat-ultra-clear",
+    "aliases": [
+      "低铁玻璃",
+      "low-iron glass",
+      "超白玻璃"
+    ]
+  },
+  {
+    "term": "防火玻璃",
+    "cardId": "mat-fire-glass",
+    "aliases": [
+      "铯钾玻璃",
+      "灌浆防火玻璃",
+      "防火玻璃"
+    ]
+  },
+  {
+    "term": "微波介质陶瓷",
+    "cardId": "mat-microwave-dielectric",
+    "aliases": [
+      "微波陶瓷",
+      "介质谐振器材料",
+      "dielectric ceramic"
+    ]
+  },
+  {
+    "term": "氧化锆陶瓷刀",
+    "cardId": "mat-ceramic-knife",
+    "aliases": [
+      "陶瓷刀",
+      "氧化锆刀",
+      "zirconia knife"
+    ]
+  },
+  {
+    "term": "氧化铝基片",
+    "cardId": "mat-alumina-substrate",
+    "aliases": [
+      "氧化铝基板",
+      "96 瓷基片",
+      "alumina substrate"
+    ]
+  },
+  {
+    "term": "MCH 陶瓷发热体",
+    "cardId": "mat-mch",
+    "aliases": [
+      "MCH",
+      "陶瓷发热片",
+      "金属陶瓷加热器"
+    ]
+  },
+  {
+    "term": "镁砖",
+    "cardId": "mat-mg-brick",
+    "aliases": [
+      "镁砖",
+      "烧结镁砖",
+      "magnesite brick"
+    ]
+  },
+  {
+    "term": "轻质隔热砖",
+    "cardId": "mat-insulating-brick",
+    "aliases": [
+      "轻质砖",
+      "隔热耐火砖",
+      "insulating firebrick"
+    ]
+  },
+  {
+    "term": "氮化硅结合碳化硅",
+    "cardId": "mat-nsic",
+    "aliases": [
+      "NSIC",
+      "氮化硅结合碳化硅",
+      "窑具材料"
+    ]
+  },
+  {
+    "term": "陶瓷辊棒",
+    "cardId": "mat-ceramic-roller",
+    "aliases": [
+      "辊棒",
+      "窑用辊",
+      "陶瓷辊道棒"
+    ]
+  },
+  {
+    "term": "白刚玉磨料",
+    "cardId": "mat-white-alundum",
+    "aliases": [
+      "白刚玉",
+      "白色熔融氧化铝",
+      "white alumina"
+    ]
+  },
+  {
+    "term": "锆刚玉磨料",
+    "cardId": "mat-zirconia-alundum",
+    "aliases": [
+      "锆刚玉",
+      "AZ 磨料",
+      "锆铝系磨料"
+    ]
+  },
+  {
+    "term": "减反射玻璃",
+    "cardId": "mat-ar-glass",
+    "aliases": [
+      "AR 玻璃",
+      "减反射镀膜玻璃",
+      "anti-reflective glass"
+    ]
+  },
+  {
+    "term": "壁流式陶瓷滤芯（DPF）",
+    "cardId": "mat-dpf",
+    "aliases": [
+      "DPF",
+      "柴油颗粒捕集器",
+      "wall-flow filter"
+    ]
+  },
+  {
+    "term": "高岭土",
+    "cardId": "mat-kaolin",
+    "aliases": [
+      "瓷土",
+      "kaolin clay",
+      "高岭石"
+    ]
+  },
+  {
+    "term": "陶瓷透水砖",
+    "cardId": "mat-ceramic-pervious-brick",
+    "aliases": [
+      "透水砖",
+      "陶瓷透水砖",
+      "permeable brick"
+    ]
+  },
+  {
+    "term": "紫砂",
+    "cardId": "mat-zisha",
+    "aliases": [
+      "宜兴紫砂",
+      "紫砂泥",
+      "紫砂陶",
+      "purple clay"
+    ]
+  },
+  {
+    "term": "陶瓷阀芯",
+    "cardId": "mat-ceramic-cartridge",
+    "aliases": [
+      "陶瓷阀芯",
+      "水龙头阀芯",
+      "ceramic disc cartridge"
+    ]
+  },
+  {
+    "term": "陶瓷分离膜",
+    "cardId": "mat-ceramic-membrane",
+    "aliases": [
+      "陶瓷膜",
+      "无机膜",
+      "ceramic membrane"
+    ]
+  },
+  {
+    "term": "陶瓷散堆填料",
+    "cardId": "mat-ceramic-random-packing",
+    "aliases": [
+      "拉西环",
+      "鲍尔环",
+      "陶瓷填料"
+    ]
+  },
+  {
+    "term": "陶瓷蓄热球",
+    "cardId": "mat-heat-storage-ball",
+    "aliases": [
+      "蓄热球",
+      "RTO 陶瓷球",
+      "蓄热体"
+    ]
+  },
+  {
+    "term": "氮化硅 AMB 基板",
+    "cardId": "mat-amb-substrate",
+    "aliases": [
+      "AMB 基板",
+      "活性金属钎焊基板",
+      "Si3N4 覆铜基板"
+    ]
+  },
+  {
+    "term": "玻璃基板（TGV）",
+    "cardId": "mat-tgv-substrate",
+    "aliases": [
+      "TGV 基板",
+      "玻璃芯基板",
+      "玻璃载板",
+      "玻璃通孔基板"
+    ]
+  },
+  {
+    "term": "CFRP 碳纤维增强塑料",
+    "cardId": "mat-cfrp",
+    "aliases": [
+      "碳纤维复材",
+      "碳纤",
+      "碳纤维板",
+      "CFRP",
+      "碳纤维增强塑料"
+    ]
+  },
+  {
+    "term": "碳纤维辊筒",
+    "cardId": "mat-cfrp-roller",
+    "aliases": [
+      "碳纤维辊",
+      "CFRP 辊",
+      "碳纤维导辊"
+    ]
+  },
+  {
+    "term": "GFRP 玻璃纤维增强塑料",
+    "cardId": "mat-gfrp",
+    "aliases": [
+      "玻璃钢",
+      "玻纤复材",
+      "fiberglass",
+      "GFRP"
+    ]
+  },
+  {
+    "term": "透波天线罩复材",
+    "cardId": "mat-radome-composite",
+    "aliases": [
+      "天线罩",
+      "雷达罩复材",
+      "透波结构件"
+    ]
+  },
+  {
+    "term": "芳纶纤维复合材料",
+    "cardId": "mat-aramid",
+    "aliases": [
+      "芳纶",
+      "对位芳纶",
+      "芳香族聚酰胺纤维",
+      "aramid"
+    ]
+  },
+  {
+    "term": "玄武岩纤维复合材料",
+    "cardId": "mat-basalt-fiber",
+    "aliases": [
+      "玄武岩纤维",
+      "BF",
+      "岩石纤维"
+    ]
+  },
+  {
+    "term": "陶瓷基复合材料",
+    "cardId": "mat-cmc",
+    "aliases": [
+      "陶瓷基复材",
+      "SiC/SiC",
+      "CMC"
+    ]
+  },
+  {
+    "term": "蜂窝夹层结构",
+    "cardId": "mat-honeycomb",
+    "aliases": [
+      "蜂窝板",
+      "芳纶纸蜂窝板",
+      "Honeycomb sandwich structure"
+    ]
+  },
+  {
+    "term": "泡沫夹层结构",
+    "cardId": "mat-foam-sandwich",
+    "aliases": [
+      "泡沫三明治",
+      "泡沫芯复合板",
+      "风电叶片芯材"
+    ]
+  },
+  {
+    "term": "金属基复合材料",
+    "cardId": "mat-mmc",
+    "aliases": [
+      "金属基复材",
+      "铝基复合材料",
+      "MMC",
+      "Al/SiCp",
+      "铝基复合材"
+    ]
+  },
+  {
+    "term": "碳碳复合材料",
+    "cardId": "mat-cfc",
+    "aliases": [
+      "碳碳复材",
+      "C/C",
+      "碳/碳"
+    ]
+  },
+  {
+    "term": "WPC 木塑复合材料",
+    "cardId": "mat-wpc",
+    "aliases": [
+      "木塑",
+      "塑木",
+      "生态木",
+      "WPC"
+    ]
+  },
+  {
+    "term": "CF 预浸料",
+    "cardId": "mat-prepreg",
+    "aliases": [
+      "碳纤维预浸料",
+      "预浸布",
+      "CF 预浸料"
+    ]
+  },
+  {
+    "term": "多轴向玻纤织物",
+    "cardId": "mat-multiaxial-fabric",
+    "aliases": [
+      "多轴向布",
+      "缝编织物",
+      "多轴向缝编毡"
+    ]
+  },
+  {
+    "term": "SMC 片状模塑料",
+    "cardId": "mat-smc",
+    "aliases": [
+      "片状模塑料",
+      "SMC 片材",
+      "SMC"
+    ]
+  },
+  {
+    "term": "BMC 团状模塑料",
+    "cardId": "mat-bmc",
+    "aliases": [
+      "团状模塑料",
+      "DMC",
+      "BMC"
+    ]
+  },
+  {
+    "term": "CFRTP 连续纤维热塑复材",
+    "cardId": "mat-cfrtp",
+    "aliases": [
+      "连续纤维热塑复材",
+      "热塑碳纤板",
+      "CFRTP"
+    ]
+  },
+  {
+    "term": "亚麻纤维复合材料",
+    "cardId": "mat-flax-composite",
+    "aliases": [
+      "亚麻复材",
+      "天然纤维复合材料",
+      "亚麻纤维"
+    ]
+  },
+  {
+    "term": "C/SiC 碳陶复合材料",
+    "cardId": "mat-csic",
+    "aliases": [
+      "碳陶",
+      "碳纤维增强碳化硅",
+      "C/SiC",
+      "碳陶复合材料"
+    ]
+  },
+  {
+    "term": "三维编织复合材料",
+    "cardId": "mat-braided-composite",
+    "aliases": [
+      "3D 编织复材",
+      "整体编织结构",
+      "三维编织"
+    ]
+  },
+  {
+    "term": "复合材料缠绕气瓶",
+    "cardId": "mat-copv",
+    "aliases": [
+      "纤维缠绕气瓶",
+      "缠绕气瓶",
+      "COPV"
+    ]
+  },
+  {
+    "term": "风电叶片",
+    "cardId": "mat-wind-blade",
+    "aliases": [
+      "风机叶片",
+      "风轮叶片",
+      "风电叶片",
+      "风力发电机叶片"
+    ]
+  },
+  {
+    "term": "碳纤维复合芯导线",
+    "cardId": "mat-accc",
+    "aliases": [
+      "复合芯导线",
+      "碳纤维导线",
+      "ACCC",
+      "碳纤维复合芯铝绞线"
+    ]
+  },
+  {
+    "term": "防弹插板",
+    "cardId": "mat-ballistic-plate",
+    "aliases": [
+      "防弹陶瓷板",
+      "单兵防护插板",
+      "防弹插板"
+    ]
+  },
+  {
+    "term": "玻纤网格布",
+    "cardId": "mat-fiberglass-mesh",
+    "aliases": [
+      "网格布",
+      "耐碱网格布",
+      "玻纤网格布"
+    ]
+  },
+  {
+    "term": "拉挤复材型材",
+    "cardId": "mat-pultrusion",
+    "aliases": [
+      "拉挤玻璃钢",
+      "拉挤型材",
+      "pultrusion"
+    ]
+  },
+  {
+    "term": "复合材料光伏边框",
+    "cardId": "mat-pv-frame",
+    "aliases": [
+      "复材边框",
+      "玻纤边框",
+      "光伏复合材料边框"
+    ]
+  },
+  {
+    "term": "GMT 玻纤毡热塑板",
+    "cardId": "mat-gmt",
+    "aliases": [
+      "玻纤毡热塑板",
+      "GMT 片材",
+      "玻纤增强 PP 片材",
+      "GMT"
+    ]
+  },
+  {
+    "term": "LFT 长纤维热塑复材",
+    "cardId": "mat-lft",
+    "aliases": [
+      "长纤维增强热塑材料",
+      "LFT-G 粒料",
+      "LFT-D 在线配混",
+      "LFT"
+    ]
+  },
+  {
+    "term": "复合绝缘子",
+    "cardId": "mat-composite-insulator",
+    "aliases": [
+      "合成绝缘子",
+      "硅橡胶绝缘子",
+      "芯棒伞裙绝缘子"
+    ]
+  },
+  {
+    "term": "GFRP 筋",
+    "cardId": "mat-gfrp-rebar",
+    "aliases": [
+      "玻璃钢筋",
+      "纤维筋",
+      "FRP 筋"
+    ]
+  },
+  {
+    "term": "FRP 管道",
+    "cardId": "mat-frp-pipe",
+    "aliases": [
+      "玻璃钢管道",
+      "缠绕玻璃钢管",
+      "GRP 管"
+    ]
+  },
+  {
+    "term": "巴沙木芯材",
+    "cardId": "mat-balsa-core",
+    "aliases": [
+      "轻木芯材",
+      "巴尔沙木",
+      "端纹轻木芯"
+    ]
+  },
+  {
+    "term": "碳化硅纤维",
+    "cardId": "mat-sic-fiber",
+    "aliases": [
+      "SiC 纤维",
+      "连续碳化硅纤维",
+      "先驱体转化 SiC 纤维"
+    ]
+  },
+  {
+    "term": "混杂纤维复材",
+    "cardId": "mat-hybrid-composite",
+    "aliases": [
+      "混杂复材",
+      "碳玻混杂层板",
+      "interply hybrid"
+    ]
+  },
+  {
+    "term": "瓦楞纸板",
+    "cardId": "mat-corrugated-board",
+    "aliases": [
+      "瓦楞纸箱板",
+      "楞纸板",
+      "瓦通纸"
+    ]
+  },
+  {
+    "term": "纤维金属层板",
+    "cardId": "mat-fml",
+    "aliases": [
+      "纤维金属层压板",
+      "GLARE",
+      "ARALL",
+      "超混杂层板"
+    ]
+  },
+  {
+    "term": "砂轮",
+    "cardId": "mat-grinding-wheel",
+    "aliases": [
+      "砂轮片",
+      "树脂砂轮",
+      "陶瓷砂轮",
+      "CBN 砂轮"
+    ]
+  },
+  {
+    "term": "铝蜂窝板",
+    "cardId": "mat-alu-honeycomb-panel",
+    "aliases": [
+      "铝蜂窝复合板",
+      "蜂窝铝板",
+      "金属蜂窝板"
+    ]
+  },
+  {
+    "term": "爆炸复合板",
+    "cardId": "mat-clad-plate",
+    "aliases": [
+      "爆炸焊接复合板",
+      "钛钢复合板",
+      "双金属复合板"
+    ]
+  },
+  {
+    "term": "钢纤维混凝土",
+    "cardId": "mat-sfrc",
+    "aliases": [
+      "SFRC",
+      "纤维混凝土",
+      "钢纤维增强混凝土"
+    ]
+  },
+  {
+    "term": "GRC 玻纤增强水泥",
+    "cardId": "mat-grc",
+    "aliases": [
+      "玻璃纤维增强水泥",
+      "GRC 构件",
+      "耐碱玻纤水泥板",
+      "GRC"
+    ]
+  },
+  {
+    "term": "碳纤维加固布",
+    "cardId": "mat-cfrp-sheet",
+    "aliases": [
+      "碳纤维布",
+      "CFRP 加固片材",
+      "结构加固碳布"
+    ]
+  },
+  {
+    "term": "土工格栅",
+    "cardId": "mat-geogrid",
+    "aliases": [
+      "土工加筋格栅",
+      "玻纤格栅",
+      "单向塑料格栅",
+      "双向格栅",
+      "单向格栅"
+    ]
+  },
+  {
+    "term": "膜结构膜材",
+    "cardId": "mat-membrane-fabric",
+    "aliases": [
+      "张拉膜材",
+      "涂层膜材",
+      "PTFE 膜",
+      "PVDF 膜"
+    ]
+  },
+  {
+    "term": "电木板（酚醛层压板）",
+    "cardId": "mat-phenolic-laminate",
+    "aliases": [
+      "酚醛层压板",
+      "胶木板",
+      "酚醛层压塑料"
+    ]
+  },
+  {
+    "term": "铝塑复合管",
+    "cardId": "mat-alu-plastic-pipe",
+    "aliases": [
+      "PAP 管",
+      "对接焊铝塑管",
+      "铝塑复合压力管",
+      "铝塑管"
+    ]
+  },
+  {
+    "term": "陶瓷贴片衬板",
+    "cardId": "mat-ceramic-lining",
+    "aliases": [
+      "陶瓷复合衬板",
+      "耐磨陶瓷贴片",
+      "刚玉衬板"
+    ]
+  },
+  {
+    "term": "FRP 格栅",
+    "cardId": "mat-frp-grating",
+    "aliases": [
+      "玻璃钢格栅",
+      "模塑格栅",
+      "洗车房格栅板"
+    ]
+  },
+  {
+    "term": "蜂窝纸板",
+    "cardId": "mat-paper-honeycomb",
+    "aliases": [
+      "蜂窝纸芯板",
+      "纸质蜂窝板",
+      "缓冲蜂窝板"
+    ]
+  },
+  {
+    "term": "聚合物混凝土",
+    "cardId": "mat-polymer-concrete",
+    "aliases": [
+      "树脂混凝土",
+      "PC 聚合物混凝土",
+      "人造石混凝土"
+    ]
+  },
+  {
+    "term": "隔震橡胶支座",
+    "cardId": "mat-seismic-bearing",
+    "aliases": [
+      "叠层橡胶支座",
+      "铅芯橡胶支座",
+      "高阻尼橡胶支座"
+    ]
+  },
+  {
+    "term": "氧化铝纤维",
+    "cardId": "mat-alumina-fiber",
+    "aliases": [
+      "多晶氧化铝纤维",
+      "莫来石纤维",
+      "耐高温铝纤维"
+    ]
+  },
+  {
+    "term": "酚醛复合风管",
+    "cardId": "mat-phenolic-duct",
+    "aliases": [
+      "酚醛泡沫复合风管",
+      "铝箔酚醛风管",
+      "超级风管"
+    ]
+  },
+  {
+    "term": "PET 泡沫芯材",
+    "cardId": "mat-pet-foam-core",
+    "aliases": [
+      "PET 泡沫",
+      "热塑聚酯芯材",
+      "Airex T92"
+    ]
+  },
+  {
+    "term": "PVC 泡沫芯材",
+    "cardId": "mat-pvc-foam-core",
+    "aliases": [
+      "PVC 结构泡沫",
+      "交联 PVC 泡沫",
+      "Divinycell"
+    ]
+  },
+  {
+    "term": "PMI 泡沫芯材",
+    "cardId": "mat-pmi-foam-core",
+    "aliases": [
+      "PMI 泡沫",
+      "聚甲基丙烯酰亚胺",
+      "Rohacell"
+    ]
+  },
+  {
+    "term": "玻璃钢储罐",
+    "cardId": "mat-frp-tank",
+    "aliases": [
+      "FRP储罐",
+      "玻璃钢罐",
+      "缠绕储罐"
+    ]
+  },
+  {
+    "term": "玻璃钢化粪池",
+    "cardId": "mat-frp-septic-tank",
+    "aliases": [
+      "SMC 化粪池",
+      "整体化粪池",
+      "一体化化粪池"
+    ]
+  },
+  {
+    "term": "SMC 组装水箱",
+    "cardId": "mat-smc-water-tank",
+    "aliases": [
+      "SMC水箱",
+      "玻璃钢水箱",
+      "拼装水箱"
+    ]
+  },
+  {
+    "term": "玻璃钢烟囱",
+    "cardId": "mat-frp-stack",
+    "aliases": [
+      "FRP 烟囱",
+      "玻璃钢排气筒",
+      "脱硫烟囱"
+    ]
+  },
+  {
+    "term": "玻璃钢锚杆",
+    "cardId": "mat-frp-bolt",
+    "aliases": [
+      "FRP 锚杆",
+      "玻纤锚杆",
+      "复合材料锚杆"
+    ]
+  },
+  {
+    "term": "玻璃纤维板簧",
+    "cardId": "mat-frp-leaf-spring",
+    "aliases": [
+      "玻纤板簧",
+      "复材板簧",
+      "复合材料弹簧板"
+    ]
+  },
+  {
+    "term": "复合井盖",
+    "cardId": "mat-composite-manhole",
+    "aliases": [
+      "SMC 井盖",
+      "复合材料井盖",
+      "树脂井盖"
+    ]
+  },
+  {
+    "term": "钢芯铝绞线",
+    "cardId": "mat-acsr",
+    "aliases": [
+      "ACSR 导线",
+      "钢芯铝线",
+      "架空导线",
+      "ACSR"
+    ]
+  },
+  {
+    "term": "土工布",
+    "cardId": "mat-geotextile",
+    "aliases": [
+      "土工织物",
+      "无纺土工布",
+      "短纤针刺土工布"
+    ]
+  },
+  {
+    "term": "凹凸型排水板",
+    "cardId": "mat-drainage-board",
+    "aliases": [
+      "排水板",
+      "排蓄水板",
+      "凹凸疏水板"
+    ]
+  },
+  {
+    "term": "芳纶蜂窝芯",
+    "cardId": "mat-nomex-honeycomb",
+    "aliases": [
+      "Nomex 蜂窝",
+      "芳纶纸蜂窝",
+      "诺梅克斯蜂窝"
+    ]
+  },
+  {
+    "term": "PP 蜂窝板",
+    "cardId": "mat-pp-honeycomb-panel",
+    "aliases": [
+      "聚丙烯蜂窝板",
+      "PP 蜂窝复合板",
+      "塑料蜂窝板"
+    ]
+  },
+  {
+    "term": "不锈钢蜂窝板",
+    "cardId": "mat-stainless-honeycomb-panel",
+    "aliases": [
+      "不锈钢蜂窝复合板",
+      "电梯蜂窝板",
+      "幕墙蜂窝板"
+    ]
+  },
+  {
+    "term": "钢丝网骨架复合管",
+    "cardId": "mat-psp-pipe",
+    "aliases": [
+      "PSP 管",
+      "钢丝网复合管",
+      "钢骨架 PE 管",
+      "PSP"
+    ]
+  },
+  {
+    "term": "衬塑钢管",
+    "cardId": "mat-lined-steel-pipe",
+    "aliases": [
+      "钢衬塑管",
+      "衬 PE 钢管",
+      "内衬复合管"
+    ]
+  },
+  {
+    "term": "复合铜箔",
+    "cardId": "mat-composite-copper-foil",
+    "aliases": [
+      "PET 铜箔",
+      "复合集流体铜箔",
+      "复合铜箔"
+    ]
+  },
+  {
+    "term": "蒸煮袋",
+    "cardId": "mat-retort-pouch",
+    "aliases": [
+      "软罐头袋",
+      "铝箔蒸煮袋",
+      "高温杀菌袋"
+    ]
+  },
+  {
+    "term": "碳纤维预制体",
+    "cardId": "mat-cf-preform",
+    "aliases": [
+      "CF 预制体",
+      "干态碳纤维织体",
+      "RTM 预制体"
+    ]
+  },
+  {
+    "term": "碳纤维自行车架",
+    "cardId": "mat-cf-bike-frame",
+    "aliases": [
+      "碳纤车架",
+      "CF 车架",
+      "carbon bike frame"
+    ]
+  },
+  {
+    "term": "玻璃钢船体",
+    "cardId": "mat-frp-boat",
+    "aliases": [
+      "玻璃钢船",
+      "FRP 船体",
+      "GRP hull"
+    ]
+  },
+  {
+    "term": "沥青基碳纤维",
+    "cardId": "mat-pitch-cf",
+    "aliases": [
+      "沥青碳纤",
+      "pitch CF",
+      "mesophase pitch fiber"
+    ]
+  },
+  {
+    "term": "石英纤维",
+    "cardId": "mat-quartz-fiber",
+    "aliases": [
+      "石英纤维",
+      "高纯硅纤维",
+      "quartz fiber"
+    ]
+  },
+  {
+    "term": "碳纤维球拍",
+    "cardId": "mat-cf-racket",
+    "aliases": [
+      "碳纤球拍",
+      "CF racket",
+      "carbon racket"
+    ]
+  },
+  {
+    "term": "陶瓷复合装甲",
+    "cardId": "mat-composite-armor",
+    "aliases": [
+      "陶瓷装甲系统",
+      "复合装甲",
+      "ceramic armor system"
+    ]
+  },
+  {
+    "term": "玻璃钢冷却塔",
+    "cardId": "mat-frp-cooling-tower",
+    "aliases": [
+      "FRP 冷却塔",
+      "玻璃钢凉水塔",
+      "cooling tower"
+    ]
+  },
+  {
+    "term": "FRP 采光板",
+    "cardId": "mat-frp-skylight",
+    "aliases": [
+      "采光板",
+      "玻璃钢采光瓦",
+      "FRP lighting panel"
+    ]
+  },
+  {
+    "term": "芳纶 UD 防弹布",
+    "cardId": "mat-aramid-ud",
+    "aliases": [
+      "芳纶 UD",
+      "单向布",
+      "UD fabric"
+    ]
+  },
+  {
+    "term": "FRP 桥面板",
+    "cardId": "mat-frp-deck",
+    "aliases": [
+      "FRP 桥板",
+      "复合材料桥面板",
+      "FRP deck"
+    ]
+  },
+  {
+    "term": "复合轨枕",
+    "cardId": "mat-composite-sleeper",
+    "aliases": [
+      "合成轨枕",
+      "聚氨酯轨枕",
+      "塑木轨枕"
+    ]
+  },
+  {
+    "term": "CIPP 紫外光固化内衬",
+    "cardId": "mat-cipp-liner",
+    "aliases": [
+      "原位固化内衬",
+      "翻转内衬",
+      "紫外光固化软管",
+      "CIPP"
+    ]
+  },
+  {
+    "term": "膨润土防水毯（GCL）",
+    "cardId": "mat-gcl",
+    "aliases": [
+      "GCL",
+      "钠基膨润土毯",
+      "膨润土垫"
+    ]
+  },
+  {
+    "term": "石材蜂窝复合板",
+    "cardId": "mat-stone-honeycomb-panel",
+    "aliases": [
+      "石材蜂窝板",
+      "超薄石材复合板",
+      "轻质石材板"
+    ]
+  },
+  {
+    "term": "硬木与软木",
+    "cardId": "mat-hardwood-softwood",
+    "aliases": [
+      "阔叶材",
+      "针叶材",
+      "hardwood",
+      "softwood"
+    ]
+  },
+  {
+    "term": "胶合板",
+    "cardId": "mat-plywood",
+    "aliases": [
+      "夹板",
+      "多层板",
+      "ply",
+      "海洋板"
+    ]
+  },
+  {
+    "term": "中密度纤维板 MDF",
+    "cardId": "mat-mdf",
+    "aliases": [
+      "密度板",
+      "纤维板",
+      "MDF"
+    ]
+  },
+  {
+    "term": "实木颗粒板",
+    "cardId": "mat-particleboard",
+    "aliases": [
+      "刨花板",
+      "颗粒板",
+      "chipboard",
+      "均质刨花板"
+    ]
+  },
+  {
+    "term": "竹材与竹胶板",
+    "cardId": "mat-bamboo",
+    "aliases": [
+      "毛竹",
+      "竹集成材",
+      "竹胶合板"
+    ]
+  },
+  {
+    "term": "头层牛皮",
+    "cardId": "mat-full-grain-leather",
+    "aliases": [
+      "全粒面皮",
+      "粒面皮",
+      "头层皮",
+      "full-grain"
+    ]
+  },
+  {
+    "term": "二层牛皮",
+    "cardId": "mat-split-leather",
+    "aliases": [
+      "剖层皮",
+      "覆膜二层皮",
+      "磨砂二层皮",
+      "split leather"
+    ]
+  },
+  {
+    "term": "再生革",
+    "cardId": "mat-bonded-leather",
+    "aliases": [
+      "再生皮",
+      "皮纤维板",
+      "重组皮",
+      "bonded leather"
+    ]
+  },
+  {
+    "term": "棉与麻",
+    "cardId": "mat-cotton-hemp",
+    "aliases": [
+      "天然纤维素纤维",
+      "cotton",
+      "linen",
+      "hemp",
+      "麻类"
+    ]
+  },
+  {
+    "term": "羊毛与蚕丝",
+    "cardId": "mat-wool-silk",
+    "aliases": [
+      "蛋白质纤维",
+      "wool",
+      "silk",
+      "真丝",
+      "桑蚕丝"
+    ]
+  },
+  {
+    "term": "花岗岩",
+    "cardId": "mat-granite",
+    "aliases": [
+      "花岗石",
+      "火成岩石材",
+      "麻石"
+    ]
+  },
+  {
+    "term": "大理石",
+    "cardId": "mat-marble",
+    "aliases": [
+      "云石",
+      "变质岩石材",
+      "汉白玉"
+    ]
+  },
+  {
+    "term": "热改性木",
+    "cardId": "mat-thermowood",
+    "aliases": [
+      "热处理木",
+      "炭化木",
+      "热改性木",
+      "热处理木材"
+    ]
+  },
+  {
+    "term": "胶合木",
+    "cardId": "mat-glulam",
+    "aliases": [
+      "层板胶合木",
+      "GluLam",
+      "集成材"
+    ]
+  },
+  {
+    "term": "LVL 单板层积材",
+    "cardId": "mat-lvl",
+    "aliases": [
+      "单板层积材",
+      "层积材",
+      "LVL",
+      "LVL 单板层积材"
+    ]
+  },
+  {
+    "term": "OSB 定向刨花板",
+    "cardId": "mat-osb",
+    "aliases": [
+      "欧松板",
+      "定向结构刨花板",
+      "OSB",
+      "定向刨花板"
+    ]
+  },
+  {
+    "term": "细木工板",
+    "cardId": "mat-blockboard",
+    "aliases": [
+      "大芯板",
+      "木工板",
+      "细木工板"
+    ]
+  },
+  {
+    "term": "纸面石膏板",
+    "cardId": "mat-gypsum-board",
+    "aliases": [
+      "石膏板",
+      "纸面石膏板",
+      "Gypsum board"
+    ]
+  },
+  {
+    "term": "硅酸钙板",
+    "cardId": "mat-calcium-silicate-board",
+    "aliases": [
+      "硅钙板",
+      "防火板",
+      "纤维增强硅酸钙板"
+    ]
+  },
+  {
+    "term": "纤维水泥板",
+    "cardId": "mat-fiber-cement-board",
+    "aliases": [
+      "水泥纤维板",
+      "纤维水泥板",
+      "水泥板"
+    ]
+  },
+  {
+    "term": "加气混凝土",
+    "cardId": "mat-aac-block",
+    "aliases": [
+      "蒸压加气混凝土",
+      "加气块",
+      "AAC 砌块",
+      "AAC"
+    ]
+  },
+  {
+    "term": "普通混凝土",
+    "cardId": "mat-concrete",
+    "aliases": [
+      "砼",
+      "素混凝土",
+      "钢筋混凝土"
+    ]
+  },
+  {
+    "term": "HRB400 钢筋",
+    "cardId": "mat-hrb400",
+    "aliases": [
+      "三级钢",
+      "400 兆帕带肋钢筋",
+      "HRB400",
+      "HRB400E",
+      "热轧带肋钢筋"
+    ]
+  },
+  {
+    "term": "预应力钢绞线",
+    "cardId": "mat-pc-strand",
+    "aliases": [
+      "钢绞线",
+      "预应力筋",
+      "PC strand",
+      "7 丝钢绞线",
+      "预应力钢绞线"
+    ]
+  },
+  {
+    "term": "烧结多孔砖",
+    "cardId": "mat-porous-brick",
+    "aliases": [
+      "多孔砖",
+      "承重多孔砖",
+      "烧结多孔砖"
+    ]
+  },
+  {
+    "term": "玻璃棉",
+    "cardId": "mat-glass-wool",
+    "aliases": [
+      "离心玻璃棉",
+      "玻璃纤维棉",
+      "玻璃棉"
+    ]
+  },
+  {
+    "term": "岩棉",
+    "cardId": "mat-rock-wool",
+    "aliases": [
+      "矿物棉",
+      "岩棉板",
+      "岩棉条"
+    ]
+  },
+  {
+    "term": "橡塑保温材料",
+    "cardId": "mat-rubber-insulation",
+    "aliases": [
+      "橡塑海绵",
+      "NBR/PVC 保温管",
+      "橡塑管壳"
+    ]
+  },
+  {
+    "term": "XPS 挤塑聚苯板",
+    "cardId": "mat-xps",
+    "aliases": [
+      "挤塑板",
+      "XPS 保温板",
+      "XPS",
+      "挤塑聚苯板",
+      "XPS 板"
+    ]
+  },
+  {
+    "term": "VIP 真空绝热板",
+    "cardId": "mat-vip",
+    "aliases": [
+      "真空绝热板",
+      "真空保温板",
+      "VIP"
+    ]
+  },
+  {
+    "term": "岩板",
+    "cardId": "mat-sintered-slab",
+    "aliases": [
+      "烧结石",
+      "大规格陶瓷薄板",
+      "超大规格瓷质板材"
+    ]
+  },
+  {
+    "term": "人造石英石",
+    "cardId": "mat-engineered-quartz",
+    "aliases": [
+      "石英石台面",
+      "人造石英石",
+      "石英石"
+    ]
+  },
+  {
+    "term": "SBS 防水卷材",
+    "cardId": "mat-sbs-membrane",
+    "aliases": [
+      "弹性体改性沥青防水卷材",
+      "SBS 卷材",
+      "SBS",
+      "改性沥青防水卷材",
+      "SBS 防水卷材"
+    ]
+  }
+]

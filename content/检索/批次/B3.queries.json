@@ -1,0 +1,2026 @@
+[
+  {
+    "q": "BOPP封箱胶带怎么选",
+    "expect": [
+      "mat-packing-tape"
+    ]
+  },
+  {
+    "q": "三元乙丙发泡条用途",
+    "expect": [
+      "mat-epdm-sponge"
+    ]
+  },
+  {
+    "q": "氯丁橡胶发泡材料",
+    "expect": [
+      "mat-neoprene-foam"
+    ]
+  },
+  {
+    "q": "乳胶海绵是什么材料",
+    "expect": [
+      "mat-latex-foam"
+    ]
+  },
+  {
+    "q": "O型圈是什么",
+    "expect": [
+      "mat-oring"
+    ]
+  },
+  {
+    "q": "子午线轮胎和斜交胎区别",
+    "expect": [
+      "mat-tire"
+    ]
+  },
+  {
+    "q": "轮胎翻新怎么做",
+    "expect": [
+      "mat-retread-tire"
+    ]
+  },
+  {
+    "q": "三角带是什么",
+    "expect": [
+      "mat-v-belt"
+    ]
+  },
+  {
+    "q": "橡胶防老剂有哪些",
+    "expect": [
+      "mat-rubber-antioxidant"
+    ]
+  },
+  {
+    "q": "ZnO是什么材料",
+    "expect": [
+      "mat-zinc-oxide"
+    ]
+  },
+  {
+    "q": "硅烷偶联剂KH550用途",
+    "expect": [
+      "mat-silane"
+    ]
+  },
+  {
+    "q": "石油树脂C5和C9区别",
+    "expect": [
+      "mat-petroleum-resin"
+    ]
+  },
+  {
+    "q": "EPDM彩色颗粒用途",
+    "expect": [
+      "mat-epdm-granule"
+    ]
+  },
+  {
+    "q": "橡胶地垫健身房用",
+    "expect": [
+      "mat-rubber-floor"
+    ]
+  },
+  {
+    "q": "硫化促进剂是什么",
+    "expect": [
+      "mat-vulcanization-accelerator"
+    ]
+  },
+  {
+    "q": "氧化铝陶瓷和氧化锆陶瓷区别",
+    "expect": [
+      "mat-al2o3"
+    ]
+  },
+  {
+    "q": "Y-TZP是什么材料",
+    "expect": [
+      "mat-zro2"
+    ]
+  },
+  {
+    "q": "碳化硅陶瓷耐温多少",
+    "expect": [
+      "mat-sic"
+    ]
+  },
+  {
+    "q": "氮化硅陶瓷和碳化硅区别",
+    "expect": [
+      "mat-si3n4"
+    ]
+  },
+  {
+    "q": "赛隆陶瓷是什么",
+    "expect": [
+      "mat-sialon"
+    ]
+  },
+  {
+    "q": "PZT压电陶瓷用途",
+    "expect": [
+      "mat-pzt"
+    ]
+  },
+  {
+    "q": "锰锌铁氧体磁芯用途",
+    "expect": [
+      "mat-mnzn"
+    ]
+  },
+  {
+    "q": "LTCC低温共烧陶瓷工艺",
+    "expect": [
+      "mat-ltcc"
+    ]
+  },
+  {
+    "q": "钠钙玻璃和硼硅玻璃区别",
+    "expect": [
+      "mat-soda-lime-glass"
+    ]
+  },
+  {
+    "q": "高硼硅玻璃耐高温吗",
+    "expect": [
+      "mat-borosilicate-glass"
+    ]
+  },
+  {
+    "q": "石英玻璃和普通玻璃区别",
+    "expect": [
+      "mat-quartz-glass"
+    ]
+  },
+  {
+    "q": "钢化玻璃和化学钢化区别",
+    "expect": [
+      "mat-tempered-glass"
+    ]
+  },
+  {
+    "q": "微晶玻璃和普通玻璃区别",
+    "expect": [
+      "mat-glass-ceramic"
+    ]
+  },
+  {
+    "q": "防弹玻璃是怎么做的",
+    "expect": [
+      "mat-bulletproof-glass"
+    ]
+  },
+  {
+    "q": "氮化铝陶瓷基板用途",
+    "expect": [
+      "mat-aln"
+    ]
+  },
+  {
+    "q": "莫来石是什么材料",
+    "expect": [
+      "mat-mullite"
+    ]
+  },
+  {
+    "q": "堇青石陶瓷用途",
+    "expect": [
+      "mat-cordierite"
+    ]
+  },
+  {
+    "q": "ZTA陶瓷是什么材料",
+    "expect": [
+      "mat-zta"
+    ]
+  },
+  {
+    "q": "碳化硼陶瓷和碳化硅区别",
+    "expect": [
+      "mat-b4c"
+    ]
+  },
+  {
+    "q": "钇铝石榴石透明陶瓷",
+    "expect": [
+      "mat-yag-ceramic"
+    ]
+  },
+  {
+    "q": "玻璃微珠是什么",
+    "expect": [
+      "mat-glass-microsphere"
+    ]
+  },
+  {
+    "q": "建筑瓷砖怎么分类",
+    "expect": [
+      "mat-ceramic-tile"
+    ]
+  },
+  {
+    "q": "卫生洁具陶瓷怎么选",
+    "expect": [
+      "mat-sanitary-ware"
+    ]
+  },
+  {
+    "q": "高铝砖和粘土砖区别",
+    "expect": [
+      "mat-high-alumina-brick"
+    ]
+  },
+  {
+    "q": "耐火浇注料怎么施工",
+    "expect": [
+      "mat-castable-refractory"
+    ]
+  },
+  {
+    "q": "石英坩埚拉晶寿命",
+    "expect": [
+      "mat-quartz-crucible"
+    ]
+  },
+  {
+    "q": "牙科氧化锆是什么材料",
+    "expect": [
+      "mat-bio-zro2"
+    ]
+  },
+  {
+    "q": "YSZ氧化锆电解质燃料电池",
+    "expect": [
+      "mat-ysz"
+    ]
+  },
+  {
+    "q": "氧化锌压敏电阻作用",
+    "expect": [
+      "mat-zno-varistor"
+    ]
+  },
+  {
+    "q": "MLCC介质陶瓷是什么",
+    "expect": [
+      "mat-mlcc"
+    ]
+  },
+  {
+    "q": "NTC热敏电阻温度特性",
+    "expect": [
+      "mat-ntc"
+    ]
+  },
+  {
+    "q": "PTC热敏陶瓷和NTC区别",
+    "expect": [
+      "mat-ptc"
+    ]
+  },
+  {
+    "q": "中空玻璃和夹层玻璃区别",
+    "expect": [
+      "mat-insulated-glass",
+      "mat-laminated-glass"
+    ]
+  },
+  {
+    "q": "Low-E玻璃怎么选",
+    "expect": [
+      "mat-low-e-glass"
+    ]
+  },
+  {
+    "q": "真空玻璃和双层中空玻璃区别",
+    "expect": [
+      "mat-vacuum-glass",
+      "mat-insulated-glass"
+    ]
+  },
+  {
+    "q": "氮化硼陶瓷耐温多少",
+    "expect": [
+      "mat-bn"
+    ]
+  },
+  {
+    "q": "夹层玻璃PVB胶膜",
+    "expect": [
+      "mat-laminated-glass"
+    ]
+  },
+  {
+    "q": "刚玉砖和锆刚玉砖区别",
+    "expect": [
+      "mat-corundum-brick"
+    ]
+  },
+  {
+    "q": "陶瓷纤维毯耐温多少",
+    "expect": [
+      "mat-ceramic-fiber-blanket"
+    ]
+  },
+  {
+    "q": "氧化锆珠和硅酸锆珠区别",
+    "expect": [
+      "mat-zirconia-bead",
+      "mat-zircon-silicate-bead"
+    ]
+  },
+  {
+    "q": "泡沫陶瓷过滤器用途",
+    "expect": [
+      "mat-ceramic-foam"
+    ]
+  },
+  {
+    "q": "电瓷绝缘子是什么",
+    "expect": [
+      "mat-electrical-porcelain"
+    ]
+  },
+  {
+    "q": "琉璃瓦是什么材料",
+    "expect": [
+      "mat-glazed-tile"
+    ]
+  },
+  {
+    "q": "分子筛和活性炭区别",
+    "expect": [
+      "mat-molecular-sieve"
+    ]
+  },
+  {
+    "q": "调光玻璃雾化原理",
+    "expect": [
+      "mat-smart-glass"
+    ]
+  },
+  {
+    "q": "气敏陶瓷传感器原理",
+    "expect": [
+      "mat-gas-sensor-ceramic"
+    ]
+  },
+  {
+    "q": "生物活性玻璃骨修复",
+    "expect": [
+      "mat-bioactive-glass"
+    ]
+  },
+  {
+    "q": "化学钢化玻璃和物理钢化区别",
+    "expect": [
+      "mat-chem-strengthened-glass",
+      "mat-tempered-glass"
+    ]
+  },
+  {
+    "q": "超高温陶瓷有哪些",
+    "expect": [
+      "mat-uhtc"
+    ]
+  },
+  {
+    "q": "钛酸钡陶瓷介电性能",
+    "expect": [
+      "mat-batio3"
+    ]
+  },
+  {
+    "q": "镁铝尖晶石耐火材料",
+    "expect": [
+      "mat-spinel"
+    ]
+  },
+  {
+    "q": "镁碳砖炼钢炉用",
+    "expect": [
+      "mat-mgo-c-brick"
+    ]
+  },
+  {
+    "q": "粘土耐火砖和硅砖区别",
+    "expect": [
+      "mat-fireclay-brick",
+      "mat-silica-brick"
+    ]
+  },
+  {
+    "q": "硅砖焦炉用途",
+    "expect": [
+      "mat-silica-brick"
+    ]
+  },
+  {
+    "q": "电熔锆刚玉砖AZS",
+    "expect": [
+      "mat-azs-brick"
+    ]
+  },
+  {
+    "q": "镍锌铁氧体抗干扰磁环",
+    "expect": [
+      "mat-nizn-ferrite"
+    ]
+  },
+  {
+    "q": "搪瓷涂层耐温多少",
+    "expect": [
+      "mat-enamel"
+    ]
+  },
+  {
+    "q": "可加工微晶玻璃是什么",
+    "expect": [
+      "mat-machinable-glass-ceramic"
+    ]
+  },
+  {
+    "q": "铝酸钙水泥耐火浇注料",
+    "expect": [
+      "mat-calcium-aluminate-cement"
+    ]
+  },
+  {
+    "q": "硅酸锆珠研磨用",
+    "expect": [
+      "mat-zircon-silicate-bead"
+    ]
+  },
+  {
+    "q": "熔融石英陶瓷特性",
+    "expect": [
+      "mat-fused-silica-ceramic"
+    ]
+  },
+  {
+    "q": "氧化铝研磨球怎么选",
+    "expect": [
+      "mat-alumina-grinding-ball"
+    ]
+  },
+  {
+    "q": "蜂窝陶瓷载体催化器",
+    "expect": [
+      "mat-honeycomb-substrate"
+    ]
+  },
+  {
+    "q": "光学玻璃冕牌和火石区别",
+    "expect": [
+      "mat-optical-glass"
+    ]
+  },
+  {
+    "q": "骨瓷和普通陶瓷区别",
+    "expect": [
+      "mat-bone-china"
+    ]
+  },
+  {
+    "q": "铸石管耐磨吗",
+    "expect": [
+      "mat-cast-basalt"
+    ]
+  },
+  {
+    "q": "棕刚玉磨料用途",
+    "expect": [
+      "mat-brown-alundum"
+    ]
+  },
+  {
+    "q": "石榴石磨料水刀切割",
+    "expect": [
+      "mat-garnet-abrasive"
+    ]
+  },
+  {
+    "q": "光纤陶瓷插芯是什么",
+    "expect": [
+      "mat-ferrule-ceramic"
+    ]
+  },
+  {
+    "q": "氮化硅轴承球和钢球区别",
+    "expect": [
+      "mat-si3n4-ball"
+    ]
+  },
+  {
+    "q": "碳化硼防弹装甲",
+    "expect": [
+      "mat-b4c-armor"
+    ]
+  },
+  {
+    "q": "超白玻璃和普通玻璃区别",
+    "expect": [
+      "mat-ultra-clear"
+    ]
+  },
+  {
+    "q": "防火玻璃和钢化玻璃区别",
+    "expect": [
+      "mat-fire-glass",
+      "mat-tempered-glass"
+    ]
+  },
+  {
+    "q": "微波介质陶瓷介电常数",
+    "expect": [
+      "mat-microwave-dielectric"
+    ]
+  },
+  {
+    "q": "氧化锆陶瓷刀怎么样",
+    "expect": [
+      "mat-ceramic-knife"
+    ]
+  },
+  {
+    "q": "氧化铝基片导热吗",
+    "expect": [
+      "mat-alumina-substrate"
+    ]
+  },
+  {
+    "q": "MCH陶瓷发热体原理",
+    "expect": [
+      "mat-mch"
+    ]
+  },
+  {
+    "q": "镁砖和镁碳砖区别",
+    "expect": [
+      "mat-mg-brick",
+      "mat-mgo-c-brick"
+    ]
+  },
+  {
+    "q": "轻质隔热砖和耐火砖区别",
+    "expect": [
+      "mat-insulating-brick"
+    ]
+  },
+  {
+    "q": "氮化硅结合碳化硅窑具",
+    "expect": [
+      "mat-nsic"
+    ]
+  },
+  {
+    "q": "陶瓷辊棒窑炉用途",
+    "expect": [
+      "mat-ceramic-roller"
+    ]
+  },
+  {
+    "q": "白刚玉和棕刚玉区别",
+    "expect": [
+      "mat-white-alundum"
+    ]
+  },
+  {
+    "q": "锆刚玉磨料用途",
+    "expect": [
+      "mat-zirconia-alundum"
+    ]
+  },
+  {
+    "q": "减反射玻璃原理",
+    "expect": [
+      "mat-ar-glass"
+    ]
+  },
+  {
+    "q": "壁流式陶瓷滤芯DPF再生",
+    "expect": [
+      "mat-dpf"
+    ]
+  },
+  {
+    "q": "高岭土和瓷土一样吗",
+    "expect": [
+      "mat-kaolin"
+    ]
+  },
+  {
+    "q": "陶瓷透水砖透水率",
+    "expect": [
+      "mat-ceramic-pervious-brick"
+    ]
+  },
+  {
+    "q": "宜兴紫砂和普通陶土区别",
+    "expect": [
+      "mat-zisha"
+    ]
+  },
+  {
+    "q": "陶瓷阀芯水龙头漏水怎么办",
+    "expect": [
+      "mat-ceramic-cartridge"
+    ]
+  },
+  {
+    "q": "陶瓷分离膜净水",
+    "expect": [
+      "mat-ceramic-membrane"
+    ]
+  },
+  {
+    "q": "陶瓷散堆填料和规整填料区别",
+    "expect": [
+      "mat-ceramic-random-packing"
+    ]
+  },
+  {
+    "q": "陶瓷蓄热球蓄热原理",
+    "expect": [
+      "mat-heat-storage-ball"
+    ]
+  },
+  {
+    "q": "氮化硅AMB基板功率模块",
+    "expect": [
+      "mat-amb-substrate"
+    ]
+  },
+  {
+    "q": "玻璃基板TGV封装",
+    "expect": [
+      "mat-tgv-substrate"
+    ]
+  },
+  {
+    "q": "CFRP碳纤维复材和GFRP区别",
+    "expect": [
+      "mat-cfrp"
+    ]
+  },
+  {
+    "q": "碳纤维辊筒用途",
+    "expect": [
+      "mat-cfrp-roller"
+    ]
+  },
+  {
+    "q": "GFRP玻璃钢和碳纤维区别",
+    "expect": [
+      "mat-gfrp"
+    ]
+  },
+  {
+    "q": "透波天线罩材料怎么选",
+    "expect": [
+      "mat-radome-composite"
+    ]
+  },
+  {
+    "q": "芳纶纤维复合材料和碳纤维区别",
+    "expect": [
+      "mat-aramid"
+    ]
+  },
+  {
+    "q": "玄武岩纤维复合材料用途",
+    "expect": [
+      "mat-basalt-fiber"
+    ]
+  },
+  {
+    "q": "陶瓷基复合材料CMC用途",
+    "expect": [
+      "mat-cmc"
+    ]
+  },
+  {
+    "q": "蜂窝夹层结构铝蜂窝芯",
+    "expect": [
+      "mat-honeycomb"
+    ]
+  },
+  {
+    "q": "泡沫夹层结构芯材怎么选",
+    "expect": [
+      "mat-foam-sandwich"
+    ]
+  },
+  {
+    "q": "金属基复合材料铝基碳化硅",
+    "expect": [
+      "mat-mmc"
+    ]
+  },
+  {
+    "q": "碳碳复合材料和碳陶区别",
+    "expect": [
+      "mat-cfc"
+    ]
+  },
+  {
+    "q": "木塑复合材料户外地板",
+    "expect": [
+      "mat-wpc"
+    ]
+  },
+  {
+    "q": "碳纤维预浸料怎么铺层",
+    "expect": [
+      "mat-prepreg"
+    ]
+  },
+  {
+    "q": "多轴向玻纤织物是什么",
+    "expect": [
+      "mat-multiaxial-fabric"
+    ]
+  },
+  {
+    "q": "SMC片状模塑料汽车件",
+    "expect": [
+      "mat-smc"
+    ]
+  },
+  {
+    "q": "BMC团状模塑料和SMC区别",
+    "expect": [
+      "mat-bmc"
+    ]
+  },
+  {
+    "q": "CFRTP热塑复材和热固复材区别",
+    "expect": [
+      "mat-cfrtp"
+    ]
+  },
+  {
+    "q": "亚麻纤维复合材料和玻纤区别",
+    "expect": [
+      "mat-flax-composite"
+    ]
+  },
+  {
+    "q": "碳陶刹车盘C/SiC",
+    "expect": [
+      "mat-csic"
+    ]
+  },
+  {
+    "q": "三维编织复合材料航空用",
+    "expect": [
+      "mat-braided-composite"
+    ]
+  },
+  {
+    "q": "碳纤维缠绕气瓶COPV",
+    "expect": [
+      "mat-copv"
+    ]
+  },
+  {
+    "q": "风电叶片复合材料",
+    "expect": [
+      "mat-wind-blade"
+    ]
+  },
+  {
+    "q": "碳纤维复合芯导线ACCC",
+    "expect": [
+      "mat-accc"
+    ]
+  },
+  {
+    "q": "防弹插板碳化硼和氧化铝",
+    "expect": [
+      "mat-ballistic-plate"
+    ]
+  },
+  {
+    "q": "耐碱玻纤网格布用途",
+    "expect": [
+      "mat-fiberglass-mesh"
+    ]
+  },
+  {
+    "q": "拉挤玻璃钢型材",
+    "expect": [
+      "mat-pultrusion"
+    ]
+  },
+  {
+    "q": "复合材料光伏边框和铝合金区别",
+    "expect": [
+      "mat-pv-frame"
+    ]
+  },
+  {
+    "q": "GMT片材是什么",
+    "expect": [
+      "mat-gmt"
+    ]
+  },
+  {
+    "q": "LFT长纤维热塑复材是什么",
+    "expect": [
+      "mat-lft"
+    ]
+  },
+  {
+    "q": "复合绝缘子硅橡胶伞裙",
+    "expect": [
+      "mat-composite-insulator"
+    ]
+  },
+  {
+    "q": "GFRP筋代替钢筋吗",
+    "expect": [
+      "mat-gfrp-rebar"
+    ]
+  },
+  {
+    "q": "FRP玻璃钢管道耐腐蚀",
+    "expect": [
+      "mat-frp-pipe"
+    ]
+  },
+  {
+    "q": "巴沙木芯材风力叶片",
+    "expect": [
+      "mat-balsa-core"
+    ]
+  },
+  {
+    "q": "碳化硅纤维应用",
+    "expect": [
+      "mat-sic-fiber"
+    ]
+  },
+  {
+    "q": "混杂纤维复合材料是什么",
+    "expect": [
+      "mat-hybrid-composite"
+    ]
+  },
+  {
+    "q": "瓦楞纸板楞型和强度",
+    "expect": [
+      "mat-corrugated-board"
+    ]
+  },
+  {
+    "q": "纤维金属层板和复合材料区别",
+    "expect": [
+      "mat-fml"
+    ]
+  },
+  {
+    "q": "树脂砂轮和陶瓷砂轮区别",
+    "expect": [
+      "mat-grinding-wheel"
+    ]
+  },
+  {
+    "q": "铝蜂窝板幕墙用途",
+    "expect": [
+      "mat-alu-honeycomb-panel"
+    ]
+  },
+  {
+    "q": "爆炸复合板和堆焊区别",
+    "expect": [
+      "mat-clad-plate"
+    ]
+  },
+  {
+    "q": "钢纤维混凝土怎么用",
+    "expect": [
+      "mat-sfrc"
+    ]
+  },
+  {
+    "q": "GRC玻璃纤维增强水泥",
+    "expect": [
+      "mat-grc"
+    ]
+  },
+  {
+    "q": "碳纤维加固布怎么贴",
+    "expect": [
+      "mat-cfrp-sheet"
+    ]
+  },
+  {
+    "q": "土工格栅玻纤和塑料区别",
+    "expect": [
+      "mat-geogrid"
+    ]
+  },
+  {
+    "q": "膜结构膜材PVC和PTFE区别",
+    "expect": [
+      "mat-membrane-fabric"
+    ]
+  },
+  {
+    "q": "电木板酚醛层压板用途",
+    "expect": [
+      "mat-phenolic-laminate"
+    ]
+  },
+  {
+    "q": "铝塑复合管和PPR管区别",
+    "expect": [
+      "mat-alu-plastic-pipe"
+    ]
+  },
+  {
+    "q": "陶瓷贴片衬板耐磨",
+    "expect": [
+      "mat-ceramic-lining"
+    ]
+  },
+  {
+    "q": "玻璃钢格栅和钢格栅区别",
+    "expect": [
+      "mat-frp-grating"
+    ]
+  },
+  {
+    "q": "蜂窝纸板承重用途",
+    "expect": [
+      "mat-paper-honeycomb"
+    ]
+  },
+  {
+    "q": "聚合物混凝土和普通混凝土区别",
+    "expect": [
+      "mat-polymer-concrete",
+      "mat-concrete"
+    ]
+  },
+  {
+    "q": "隔震橡胶支座怎么选",
+    "expect": [
+      "mat-seismic-bearing"
+    ]
+  },
+  {
+    "q": "氧化铝纤维耐温多少",
+    "expect": [
+      "mat-alumina-fiber"
+    ]
+  },
+  {
+    "q": "酚醛复合风管防火吗",
+    "expect": [
+      "mat-phenolic-duct"
+    ]
+  },
+  {
+    "q": "PET泡沫芯材和PVC区别",
+    "expect": [
+      "mat-pet-foam-core"
+    ]
+  },
+  {
+    "q": "PVC泡沫芯材风电",
+    "expect": [
+      "mat-pvc-foam-core"
+    ]
+  },
+  {
+    "q": "PMI泡沫芯材用途",
+    "expect": [
+      "mat-pmi-foam-core"
+    ]
+  },
+  {
+    "q": "玻璃钢储罐耐酸碱吗",
+    "expect": [
+      "mat-frp-tank"
+    ]
+  },
+  {
+    "q": "玻璃钢化粪池和水泥化粪池区别",
+    "expect": [
+      "mat-frp-septic-tank"
+    ]
+  },
+  {
+    "q": "SMC组装水箱怎么选",
+    "expect": [
+      "mat-smc-water-tank"
+    ]
+  },
+  {
+    "q": "玻璃钢烟囱耐温",
+    "expect": [
+      "mat-frp-stack"
+    ]
+  },
+  {
+    "q": "玻璃钢锚杆煤矿用",
+    "expect": [
+      "mat-frp-bolt"
+    ]
+  },
+  {
+    "q": "玻璃纤维板簧汽车轻量化",
+    "expect": [
+      "mat-frp-leaf-spring"
+    ]
+  },
+  {
+    "q": "复合井盖和铸铁井盖区别",
+    "expect": [
+      "mat-composite-manhole"
+    ]
+  },
+  {
+    "q": "钢芯铝绞线ACSR是什么",
+    "expect": [
+      "mat-acsr"
+    ]
+  },
+  {
+    "q": "土工布作用是什么",
+    "expect": [
+      "mat-geotextile"
+    ]
+  },
+  {
+    "q": "凹凸型排水板车库顶板",
+    "expect": [
+      "mat-drainage-board"
+    ]
+  },
+  {
+    "q": "芳纶蜂窝芯航空用",
+    "expect": [
+      "mat-nomex-honeycomb"
+    ]
+  },
+  {
+    "q": "PP蜂窝板和铝蜂窝板区别",
+    "expect": [
+      "mat-pp-honeycomb-panel",
+      "mat-alu-honeycomb-panel"
+    ]
+  },
+  {
+    "q": "不锈钢蜂窝板幕墙",
+    "expect": [
+      "mat-stainless-honeycomb-panel"
+    ]
+  },
+  {
+    "q": "钢丝网骨架复合管PSP",
+    "expect": [
+      "mat-psp-pipe"
+    ]
+  },
+  {
+    "q": "衬塑钢管和涂塑钢管区别",
+    "expect": [
+      "mat-lined-steel-pipe"
+    ]
+  },
+  {
+    "q": "复合铜箔PET和PP区别",
+    "expect": [
+      "mat-composite-copper-foil"
+    ]
+  },
+  {
+    "q": "蒸煮袋和普通真空袋区别",
+    "expect": [
+      "mat-retort-pouch"
+    ]
+  },
+  {
+    "q": "碳纤维预制体怎么成型",
+    "expect": [
+      "mat-cf-preform"
+    ]
+  },
+  {
+    "q": "碳纤维自行车架优缺点",
+    "expect": [
+      "mat-cf-bike-frame"
+    ]
+  },
+  {
+    "q": "玻璃钢船体修补",
+    "expect": [
+      "mat-frp-boat"
+    ]
+  },
+  {
+    "q": "沥青基碳纤维和PAN基区别",
+    "expect": [
+      "mat-pitch-cf"
+    ]
+  },
+  {
+    "q": "石英纤维和玻璃纤维区别",
+    "expect": [
+      "mat-quartz-fiber"
+    ]
+  },
+  {
+    "q": "碳纤维球拍和铝合金球拍区别",
+    "expect": [
+      "mat-cf-racket"
+    ]
+  },
+  {
+    "q": "陶瓷复合装甲防弹",
+    "expect": [
+      "mat-composite-armor"
+    ]
+  },
+  {
+    "q": "玻璃钢冷却塔防腐",
+    "expect": [
+      "mat-frp-cooling-tower"
+    ]
+  },
+  {
+    "q": "FRP采光板透明度和耐候",
+    "expect": [
+      "mat-frp-skylight"
+    ]
+  },
+  {
+    "q": "芳纶UD防弹布是什么",
+    "expect": [
+      "mat-aramid-ud"
+    ]
+  },
+  {
+    "q": "FRP桥面板铺装",
+    "expect": [
+      "mat-frp-deck"
+    ]
+  },
+  {
+    "q": "复合轨枕和混凝土枕区别",
+    "expect": [
+      "mat-composite-sleeper"
+    ]
+  },
+  {
+    "q": "CIPP紫外光固化内衬修复",
+    "expect": [
+      "mat-cipp-liner"
+    ]
+  },
+  {
+    "q": "膨润土防水毯GCL施工",
+    "expect": [
+      "mat-gcl"
+    ]
+  },
+  {
+    "q": "石材蜂窝复合板幕墙",
+    "expect": [
+      "mat-stone-honeycomb-panel"
+    ]
+  },
+  {
+    "q": "硬木和软木怎么区分",
+    "expect": [
+      "mat-hardwood-softwood"
+    ]
+  },
+  {
+    "q": "胶合板多层板区别",
+    "expect": [
+      "mat-plywood"
+    ]
+  },
+  {
+    "q": "中密度纤维板MDF防水吗",
+    "expect": [
+      "mat-mdf"
+    ]
+  },
+  {
+    "q": "实木颗粒板和密度板区别",
+    "expect": [
+      "mat-particleboard"
+    ]
+  },
+  {
+    "q": "竹胶板和木胶合板区别",
+    "expect": [
+      "mat-bamboo",
+      "mat-plywood"
+    ]
+  },
+  {
+    "q": "头层牛皮和二层牛皮区别",
+    "expect": [
+      "mat-full-grain-leather",
+      "mat-split-leather"
+    ]
+  },
+  {
+    "q": "二层牛皮是真皮吗",
+    "expect": [
+      "mat-split-leather"
+    ]
+  },
+  {
+    "q": "再生革是什么材料",
+    "expect": [
+      "mat-bonded-leather"
+    ]
+  },
+  {
+    "q": "棉麻面料优缺点",
+    "expect": [
+      "mat-cotton-hemp"
+    ]
+  },
+  {
+    "q": "羊毛和蚕丝区别",
+    "expect": [
+      "mat-wool-silk"
+    ]
+  },
+  {
+    "q": "花岗岩和大理石区别",
+    "expect": [
+      "mat-granite",
+      "mat-marble"
+    ]
+  },
+  {
+    "q": "大理石装修怎么选",
+    "expect": [
+      "mat-marble"
+    ]
+  },
+  {
+    "q": "热改性木和炭化木区别",
+    "expect": [
+      "mat-thermowood"
+    ]
+  },
+  {
+    "q": "胶合木和实木区别",
+    "expect": [
+      "mat-glulam"
+    ]
+  },
+  {
+    "q": "LVL单板层积材用途",
+    "expect": [
+      "mat-lvl"
+    ]
+  },
+  {
+    "q": "OSB定向刨花板环保吗",
+    "expect": [
+      "mat-osb"
+    ]
+  },
+  {
+    "q": "细木工板打柜子怎么样",
+    "expect": [
+      "mat-blockboard"
+    ]
+  },
+  {
+    "q": "纸面石膏板耐水吗",
+    "expect": [
+      "mat-gypsum-board"
+    ]
+  },
+  {
+    "q": "硅酸钙板和石膏板区别",
+    "expect": [
+      "mat-calcium-silicate-board"
+    ]
+  },
+  {
+    "q": "纤维水泥板外墙挂板",
+    "expect": [
+      "mat-fiber-cement-board"
+    ]
+  },
+  {
+    "q": "加气混凝土砌块和红砖区别",
+    "expect": [
+      "mat-aac-block"
+    ]
+  },
+  {
+    "q": "普通混凝土和钢筋混凝土区别",
+    "expect": [
+      "mat-concrete"
+    ]
+  },
+  {
+    "q": "HRB400钢筋是什么",
+    "expect": [
+      "mat-hrb400"
+    ]
+  },
+  {
+    "q": "预应力钢绞线7丝什么意思",
+    "expect": [
+      "mat-pc-strand"
+    ]
+  },
+  {
+    "q": "烧结多孔砖和空心砖区别",
+    "expect": [
+      "mat-porous-brick"
+    ]
+  },
+  {
+    "q": "离心玻璃棉和岩棉区别",
+    "expect": [
+      "mat-glass-wool",
+      "mat-rock-wool"
+    ]
+  },
+  {
+    "q": "岩棉保温板防火吗",
+    "expect": [
+      "mat-rock-wool"
+    ]
+  },
+  {
+    "q": "橡塑保温管和玻璃棉区别",
+    "expect": [
+      "mat-rubber-insulation",
+      "mat-glass-wool"
+    ]
+  },
+  {
+    "q": "XPS挤塑板和EPS泡沫板区别",
+    "expect": [
+      "mat-xps"
+    ]
+  },
+  {
+    "q": "真空绝热板和真空玻璃区别",
+    "expect": [
+      "mat-vip",
+      "mat-vacuum-glass"
+    ]
+  },
+  {
+    "q": "岩板和大理石瓷砖区别",
+    "expect": [
+      "mat-sintered-slab"
+    ]
+  },
+  {
+    "q": "人造石英石台面怎么选",
+    "expect": [
+      "mat-engineered-quartz"
+    ]
+  },
+  {
+    "q": "SBS防水卷材和自粘卷材区别",
+    "expect": [
+      "mat-sbs-membrane"
+    ]
+  },
+  {
+    "q": "BOPP胶带是什么",
+    "expect": [
+      "mat-packing-tape"
+    ]
+  },
+  {
+    "q": "EPDM发泡条耐老化吗",
+    "expect": [
+      "mat-epdm-sponge"
+    ]
+  },
+  {
+    "q": "潜水料氯丁橡胶用途",
+    "expect": [
+      "mat-neoprene-foam"
+    ]
+  },
+  {
+    "q": "O形圈密封原理",
+    "expect": [
+      "mat-oring"
+    ]
+  },
+  {
+    "q": "汽车子午线轮胎特点",
+    "expect": [
+      "mat-tire"
+    ]
+  },
+  {
+    "q": "V带和同步带区别",
+    "expect": [
+      "mat-v-belt"
+    ]
+  },
+  {
+    "q": "锌白是什么化工原料",
+    "expect": [
+      "mat-zinc-oxide"
+    ]
+  },
+  {
+    "q": "硅烷偶联剂和钛酸酯区别",
+    "expect": [
+      "mat-silane"
+    ]
+  },
+  {
+    "q": "石油树脂增粘剂用途",
+    "expect": [
+      "mat-petroleum-resin"
+    ]
+  },
+  {
+    "q": "硫化促进剂和硫化剂区别",
+    "expect": [
+      "mat-vulcanization-accelerator"
+    ]
+  },
+  {
+    "q": "Al2O3陶瓷硬度多少",
+    "expect": [
+      "mat-al2o3"
+    ]
+  },
+  {
+    "q": "氧化锆陶瓷增韧原理",
+    "expect": [
+      "mat-zro2"
+    ]
+  },
+  {
+    "q": "SiC陶瓷导热性能",
+    "expect": [
+      "mat-sic"
+    ]
+  },
+  {
+    "q": "氮化硅陶瓷轴承用途",
+    "expect": [
+      "mat-si3n4"
+    ]
+  },
+  {
+    "q": "压电陶瓷PZT和BaTiO3区别",
+    "expect": [
+      "mat-pzt"
+    ]
+  },
+  {
+    "q": "MnZn铁氧体高频损耗",
+    "expect": [
+      "mat-mnzn"
+    ]
+  },
+  {
+    "q": "LTCC陶瓷封装基板",
+    "expect": [
+      "mat-ltcc"
+    ]
+  },
+  {
+    "q": "高硼硅玻璃和石英玻璃区别",
+    "expect": [
+      "mat-borosilicate-glass",
+      "mat-quartz-glass"
+    ]
+  },
+  {
+    "q": "钢化玻璃碎片为什么是颗粒",
+    "expect": [
+      "mat-tempered-glass"
+    ]
+  },
+  {
+    "q": "微晶玻璃电磁炉面板",
+    "expect": [
+      "mat-glass-ceramic"
+    ]
+  },
+  {
+    "q": "氮化铝陶瓷导热系数",
+    "expect": [
+      "mat-aln"
+    ]
+  },
+  {
+    "q": "莫来石砖耐火度",
+    "expect": [
+      "mat-mullite"
+    ]
+  },
+  {
+    "q": "堇青石为什么耐热冲击",
+    "expect": [
+      "mat-cordierite"
+    ]
+  },
+  {
+    "q": "ZTA陶瓷刀和氧化锆刀区别",
+    "expect": [
+      "mat-zta"
+    ]
+  },
+  {
+    "q": "B4C碳化硼硬度",
+    "expect": [
+      "mat-b4c"
+    ]
+  },
+  {
+    "q": "YAG陶瓷和蓝宝石区别",
+    "expect": [
+      "mat-yag-ceramic"
+    ]
+  },
+  {
+    "q": "高铝砖耐火度多少",
+    "expect": [
+      "mat-high-alumina-brick"
+    ]
+  },
+  {
+    "q": "单晶硅石英坩埚用途",
+    "expect": [
+      "mat-quartz-crucible"
+    ]
+  },
+  {
+    "q": "YSZ固体电解质工作原理",
+    "expect": [
+      "mat-ysz"
+    ]
+  },
+  {
+    "q": "ZnO压敏陶瓷为什么非线性",
+    "expect": [
+      "mat-zno-varistor"
+    ]
+  },
+  {
+    "q": "MLCC和钽电容区别",
+    "expect": [
+      "mat-mlcc"
+    ]
+  },
+  {
+    "q": "NTC热敏陶瓷怎么测温",
+    "expect": [
+      "mat-ntc"
+    ]
+  },
+  {
+    "q": "PTC陶瓷加热片原理",
+    "expect": [
+      "mat-ptc"
+    ]
+  },
+  {
+    "q": "Low-E玻璃和普通中空区别",
+    "expect": [
+      "mat-low-e-glass"
+    ]
+  },
+  {
+    "q": "真空玻璃保温原理",
+    "expect": [
+      "mat-vacuum-glass"
+    ]
+  },
+  {
+    "q": "六方氮化硼和石墨区别",
+    "expect": [
+      "mat-bn"
+    ]
+  },
+  {
+    "q": "陶瓷纤维毯和岩棉区别",
+    "expect": [
+      "mat-ceramic-fiber-blanket",
+      "mat-rock-wool"
+    ]
+  },
+  {
+    "q": "泡沫陶瓷和蜂窝陶瓷区别",
+    "expect": [
+      "mat-ceramic-foam"
+    ]
+  },
+  {
+    "q": "分子筛制氧原理",
+    "expect": [
+      "mat-molecular-sieve"
+    ]
+  },
+  {
+    "q": "化学钢化玻璃手机屏幕",
+    "expect": [
+      "mat-chem-strengthened-glass"
+    ]
+  },
+  {
+    "q": "超高温陶瓷用在什么领域",
+    "expect": [
+      "mat-uhtc"
+    ]
+  },
+  {
+    "q": "钛酸钡和PZT区别",
+    "expect": [
+      "mat-batio3"
+    ]
+  },
+  {
+    "q": "电熔锆刚玉砖玻璃窑用",
+    "expect": [
+      "mat-azs-brick"
+    ]
+  },
+  {
+    "q": "镍锌铁氧体和锰锌区别",
+    "expect": [
+      "mat-nizn-ferrite"
+    ]
+  },
+  {
+    "q": "光纤插芯为什么用氧化锆",
+    "expect": [
+      "mat-ferrule-ceramic"
+    ]
+  },
+  {
+    "q": "超白玻璃光伏用处",
+    "expect": [
+      "mat-ultra-clear"
+    ]
+  },
+  {
+    "q": "防火玻璃耐火等级",
+    "expect": [
+      "mat-fire-glass"
+    ]
+  },
+  {
+    "q": "微波介质陶瓷5G滤波器",
+    "expect": [
+      "mat-microwave-dielectric"
+    ]
+  },
+  {
+    "q": "MCH陶瓷发热体和PTC区别",
+    "expect": [
+      "mat-mch"
+    ]
+  },
+  {
+    "q": "氮化硅结合碳化硅窑具寿命",
+    "expect": [
+      "mat-nsic"
+    ]
+  },
+  {
+    "q": "DPF陶瓷滤芯再生温度",
+    "expect": [
+      "mat-dpf"
+    ]
+  },
+  {
+    "q": "紫砂壶为什么透气",
+    "expect": [
+      "mat-zisha"
+    ]
+  },
+  {
+    "q": "CFRP碳纤维增强塑料耐温",
+    "expect": [
+      "mat-cfrp"
+    ]
+  },
+  {
+    "q": "GFRP玻璃钢密度多少",
+    "expect": [
+      "mat-gfrp"
+    ]
+  },
+  {
+    "q": "CMC陶瓷基复材耐温",
+    "expect": [
+      "mat-cmc"
+    ]
+  },
+  {
+    "q": "MMC金属基复合材料和碳陶区别",
+    "expect": [
+      "mat-mmc"
+    ]
+  },
+  {
+    "q": "碳/碳复合材料刹车盘",
+    "expect": [
+      "mat-cfc"
+    ]
+  },
+  {
+    "q": "预浸料和手糊玻璃钢区别",
+    "expect": [
+      "mat-prepreg"
+    ]
+  },
+  {
+    "q": "SMC片材模压成型工艺",
+    "expect": [
+      "mat-smc"
+    ]
+  },
+  {
+    "q": "BMC和DMC有什么区别",
+    "expect": [
+      "mat-bmc"
+    ]
+  },
+  {
+    "q": "亚麻纤维复合材料轻量化",
+    "expect": [
+      "mat-flax-composite"
+    ]
+  },
+  {
+    "q": "碳陶复合材料C/SiC刹车",
+    "expect": [
+      "mat-csic"
+    ]
+  },
+  {
+    "q": "纤维缠绕气瓶和钢瓶区别",
+    "expect": [
+      "mat-copv"
+    ]
+  },
+  {
+    "q": "ACCC导线和ACSR区别",
+    "expect": [
+      "mat-accc"
+    ]
+  },
+  {
+    "q": "GMT玻纤毡热塑板用途",
+    "expect": [
+      "mat-gmt"
+    ]
+  },
+  {
+    "q": "LFT和GMT材料区别",
+    "expect": [
+      "mat-lft"
+    ]
+  },
+  {
+    "q": "碳化硅纤维和碳纤维区别",
+    "expect": [
+      "mat-sic-fiber"
+    ]
+  },
+  {
+    "q": "砂轮片怎么选粒度",
+    "expect": [
+      "mat-grinding-wheel"
+    ]
+  },
+  {
+    "q": "钢纤维混凝土和普通混凝土区别",
+    "expect": [
+      "mat-sfrc",
+      "mat-concrete"
+    ]
+  },
+  {
+    "q": "GRC构件是什么材料",
+    "expect": [
+      "mat-grc"
+    ]
+  },
+  {
+    "q": "土工格栅怎么施工",
+    "expect": [
+      "mat-geogrid"
+    ]
+  },
+  {
+    "q": "铝塑管能走热水吗",
+    "expect": [
+      "mat-alu-plastic-pipe"
+    ]
+  },
+  {
+    "q": "聚合物混凝土修补地面",
+    "expect": [
+      "mat-polymer-concrete"
+    ]
+  },
+  {
+    "q": "PET泡沫芯材密度多少",
+    "expect": [
+      "mat-pet-foam-core"
+    ]
+  },
+  {
+    "q": "钢芯铝绞线规格怎么选",
+    "expect": [
+      "mat-acsr"
+    ]
+  },
+  {
+    "q": "PSP管和PE管区别",
+    "expect": [
+      "mat-psp-pipe"
+    ]
+  },
+  {
+    "q": "复合铜箔和电解铜箔区别",
+    "expect": [
+      "mat-composite-copper-foil"
+    ]
+  },
+  {
+    "q": "玻璃钢船体和铝合金船区别",
+    "expect": [
+      "mat-frp-boat"
+    ]
+  },
+  {
+    "q": "陶瓷复合装甲和反应装甲区别",
+    "expect": [
+      "mat-composite-armor"
+    ]
+  },
+  {
+    "q": "膨润土防水毯搭接宽度",
+    "expect": [
+      "mat-gcl"
+    ]
+  },
+  {
+    "q": "针叶材和阔叶材区别",
+    "expect": [
+      "mat-hardwood-softwood"
+    ]
+  },
+  {
+    "q": "花岗岩台面优缺点",
+    "expect": [
+      "mat-granite"
+    ]
+  },
+  {
+    "q": "HRB400E抗震钢筋区别",
+    "expect": [
+      "mat-hrb400"
+    ]
+  },
+  {
+    "q": "真空绝热板用在冰箱吗",
+    "expect": [
+      "mat-vip"
+    ]
+  },
+  {
+    "q": "王者荣耀新英雄玩法",
+    "expect": []
+  },
+  {
+    "q": "原神每日委托攻略",
+    "expect": []
+  },
+  {
+    "q": "剧本杀新手推荐",
+    "expect": []
+  },
+  {
+    "q": "桌游聚会玩什么",
+    "expect": []
+  },
+  {
+    "q": "电影票怎么选座",
+    "expect": []
+  },
+  {
+    "q": "演唱会抢票技巧",
+    "expect": []
+  },
+  {
+    "q": "吉他入门先学什么",
+    "expect": []
+  },
+  {
+    "q": "钢琴考级有用吗",
+    "expect": []
+  },
+  {
+    "q": "素描线条怎么练",
+    "expect": []
+  },
+  {
+    "q": "手机摄影构图教程",
+    "expect": []
+  },
+  {
+    "q": "剪映怎么加字幕",
+    "expect": []
+  },
+  {
+    "q": "短视频封面尺寸",
+    "expect": []
+  },
+  {
+    "q": "小说大纲怎么写",
+    "expect": []
+  },
+  {
+    "q": "公众号排版编辑器推荐",
+    "expect": []
+  },
+  {
+    "q": "英语四级听力怎么练",
+    "expect": []
+  },
+  {
+    "q": "雅思口语题库",
+    "expect": []
+  },
+  {
+    "q": "考研数学复习计划",
+    "expect": []
+  },
+  {
+    "q": "教资面试穿什么",
+    "expect": []
+  },
+  {
+    "q": "留学文书怎么写",
+    "expect": []
+  },
+  {
+    "q": "日语五十音记忆方法",
+    "expect": []
+  },
+  {
+    "q": "护士资格证报名时间",
+    "expect": []
+  },
+  {
+    "q": "法考客观题备考",
+    "expect": []
+  },
+  {
+    "q": "驾照科目二倒车入库",
+    "expect": []
+  },
+  {
+    "q": "驾照过期怎么换证",
+    "expect": []
+  },
+  {
+    "q": "交通违章怎么处理",
+    "expect": []
+  },
+  {
+    "q": "火车票候补成功率",
+    "expect": []
+  },
+  {
+    "q": "地铁换乘怎么走",
+    "expect": []
+  },
+  {
+    "q": "周末爬山穿什么鞋",
+    "expect": []
+  },
+  {
+    "q": "滑雪新手装备租还是买",
+    "expect": []
+  }
+]

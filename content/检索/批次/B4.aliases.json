@@ -1,0 +1,2460 @@
+[
+  {
+    "term": "硅酮密封胶",
+    "cardId": "mat-silicone-sealant",
+    "aliases": [
+      "玻璃胶",
+      "硅酮胶",
+      "耐候胶",
+      "Silicone sealant"
+    ]
+  },
+  {
+    "term": "高性能混凝土",
+    "cardId": "mat-hpc",
+    "aliases": [
+      "HPC",
+      "高性能混凝土",
+      "high performance concrete"
+    ]
+  },
+  {
+    "term": "PVC 塑胶地板",
+    "cardId": "mat-pvc-floor",
+    "aliases": [
+      "弹性地板",
+      "PVC 地胶",
+      "卷材地板",
+      "PVC 塑胶地板",
+      "PVC resilient flooring"
+    ]
+  },
+  {
+    "term": "铝塑复合板",
+    "cardId": "mat-acp",
+    "aliases": [
+      "铝塑板",
+      "ACP 铝塑板",
+      "ACP",
+      "铝塑复合板"
+    ]
+  },
+  {
+    "term": "透水混凝土",
+    "cardId": "mat-pervious-concrete",
+    "aliases": [
+      "无砂混凝土",
+      "透水铺装",
+      "生态透水混凝土",
+      "透水混凝土",
+      "Pervious concrete"
+    ]
+  },
+  {
+    "term": "生态砂基透水砖",
+    "cardId": "mat-sand-pervious-brick",
+    "aliases": [
+      "砂基透水砖",
+      "透水砂基砖",
+      "生态砂砖",
+      "sand-based permeable brick"
+    ]
+  },
+  {
+    "term": "MS 密封胶",
+    "cardId": "mat-ms-sealant",
+    "aliases": [
+      "改性硅烷密封胶",
+      "MS 胶",
+      "硅烷改性聚醚胶",
+      "MS密封胶",
+      "MS polymer sealant"
+    ]
+  },
+  {
+    "term": "通用水泥",
+    "cardId": "mat-cement",
+    "aliases": [
+      "硅酸盐水泥",
+      "普通硅酸盐水泥",
+      "波特兰水泥",
+      "Portland cement",
+      "P·O"
+    ]
+  },
+  {
+    "term": "建筑砂浆",
+    "cardId": "mat-mortar",
+    "aliases": [
+      "水泥砂浆",
+      "混合砂浆",
+      "抹灰砂浆",
+      "建筑砂浆",
+      "Building mortar"
+    ]
+  },
+  {
+    "term": "建筑石灰",
+    "cardId": "mat-lime",
+    "aliases": [
+      "生石灰",
+      "熟石灰",
+      "消石灰",
+      "石灰膏",
+      "Building lime"
+    ]
+  },
+  {
+    "term": "建筑石膏",
+    "cardId": "mat-gypsum-plaster",
+    "aliases": [
+      "半水石膏",
+      "熟石膏",
+      "抹灰石膏",
+      "建筑石膏",
+      "Gypsum plaster"
+    ]
+  },
+  {
+    "term": "膨胀珍珠岩",
+    "cardId": "mat-expanded-perlite",
+    "aliases": [
+      "珍珠岩颗粒",
+      "膨胀珠光砂",
+      "轻质保温砂",
+      "膨胀珍珠岩",
+      "Expanded perlite"
+    ]
+  },
+  {
+    "term": "泡沫玻璃",
+    "cardId": "mat-foam-glass",
+    "aliases": [
+      "多孔玻璃",
+      "泡沫玻璃板",
+      "保温泡沫玻璃",
+      "泡沫玻璃",
+      "Foam glass"
+    ]
+  },
+  {
+    "term": "水磨石",
+    "cardId": "mat-terrazzo",
+    "aliases": [
+      "磨石子",
+      "水磨石地面",
+      "预制水磨石板",
+      "水磨石",
+      "Terrazzo"
+    ]
+  },
+  {
+    "term": "瓷砖胶",
+    "cardId": "mat-tile-adhesive",
+    "aliases": [
+      "陶瓷砖粘结剂",
+      "干混瓷砖胶",
+      "薄贴砂浆",
+      "C1",
+      "C2",
+      "Tile adhesive"
+    ]
+  },
+  {
+    "term": "软木（栓皮）",
+    "cardId": "mat-cork",
+    "aliases": [
+      "栓皮",
+      "软木塞料",
+      "木栓",
+      "软木",
+      "Cork"
+    ]
+  },
+  {
+    "term": "道路沥青",
+    "cardId": "mat-road-asphalt",
+    "aliases": [
+      "石油沥青",
+      "bitumen",
+      "道路石油沥青",
+      "道路沥青",
+      "Road asphalt"
+    ]
+  },
+  {
+    "term": "橡胶沥青",
+    "cardId": "mat-rubber-asphalt",
+    "aliases": [
+      "胶粉改性沥青",
+      "AR 沥青",
+      "橡胶改性沥青",
+      "橡胶沥青",
+      "rubber asphalt"
+    ]
+  },
+  {
+    "term": "聚合物水泥防水涂料",
+    "cardId": "mat-js-waterproof",
+    "aliases": [
+      "JS 复合防水涂料",
+      "聚合物水泥基防水涂料",
+      "II 型",
+      "I 型 JS",
+      "JS涂料"
+    ]
+  },
+  {
+    "term": "涤纶",
+    "cardId": "mat-polyester-fiber",
+    "aliases": [
+      "PET 纤维",
+      "的确良",
+      "聚酯纤维",
+      "涤纶",
+      "PET"
+    ]
+  },
+  {
+    "term": "锦纶",
+    "cardId": "mat-nylon-fiber",
+    "aliases": [
+      "尼龙纤维",
+      "聚酰胺纤维",
+      "Nylon"
+    ]
+  },
+  {
+    "term": "氨纶",
+    "cardId": "mat-spandex",
+    "aliases": [
+      "聚氨酯弹性纤维",
+      "莱卡类",
+      "Spandex",
+      "莱卡"
+    ]
+  },
+  {
+    "term": "粘胶纤维",
+    "cardId": "mat-viscose",
+    "aliases": [
+      "人造棉",
+      "Rayon",
+      "再生纤维素纤维",
+      "viscose fiber"
+    ]
+  },
+  {
+    "term": "腈纶",
+    "cardId": "mat-acrylic-fiber",
+    "aliases": [
+      "聚丙烯腈纤维",
+      "PAN 纤维",
+      "亚克力纤维",
+      "acrylic fiber",
+      "人造羊毛"
+    ]
+  },
+  {
+    "term": "丙纶",
+    "cardId": "mat-pp-fiber",
+    "aliases": [
+      "聚丙烯纤维",
+      "PP 纤维",
+      "丙纶丝",
+      "polypropylene fiber",
+      "PP"
+    ]
+  },
+  {
+    "term": "CLT 交叉层压木材",
+    "cardId": "mat-clt",
+    "aliases": [
+      "正交胶合木",
+      "交叉层积材",
+      "CLT 板",
+      "cross-laminated timber",
+      "CLT"
+    ]
+  },
+  {
+    "term": "重组竹",
+    "cardId": "mat-recombined-bamboo",
+    "aliases": [
+      "重组成竹",
+      "竹重组材",
+      "高耐温竹材",
+      "recombined bamboo"
+    ]
+  },
+  {
+    "term": "玻镁板",
+    "cardId": "mat-mgo-board",
+    "aliases": [
+      "玻镁防火板",
+      "MgO 板",
+      "氯氧镁水泥板",
+      "magnesium oxide board"
+    ]
+  },
+  {
+    "term": "金属面夹芯板",
+    "cardId": "mat-sandwich-panel",
+    "aliases": [
+      "彩钢夹芯板",
+      "EPS 夹芯板",
+      "岩棉夹芯板",
+      "sandwich panel",
+      "PIR"
+    ]
+  },
+  {
+    "term": "合成树脂瓦",
+    "cardId": "mat-resin-tile",
+    "aliases": [
+      "ASA 树脂瓦",
+      "仿古树脂瓦",
+      "塑料琉璃瓦",
+      "synthetic resin roof tile",
+      "ASA"
+    ]
+  },
+  {
+    "term": "TPO 防水卷材",
+    "cardId": "mat-tpo-membrane",
+    "aliases": [
+      "热塑性聚烯烃卷材",
+      "TPO 防水膜",
+      "屋面 TPO",
+      "TPO waterproofing membrane",
+      "TPO"
+    ]
+  },
+  {
+    "term": "EPDM 防水卷材",
+    "cardId": "mat-epdm-membrane",
+    "aliases": [
+      "三元乙丙卷材",
+      "EPDM 防水膜",
+      "橡胶防水卷材",
+      "EPDM waterproofing membrane",
+      "三元乙丙"
+    ]
+  },
+  {
+    "term": "SPC 石晶地板",
+    "cardId": "mat-spc-floor",
+    "aliases": [
+      "石塑地板",
+      "SPC 锁扣地板",
+      "石晶地板",
+      "SPC flooring",
+      "SPC"
+    ]
+  },
+  {
+    "term": "悬浮拼装 PP 运动地板",
+    "cardId": "mat-pp-sport-floor",
+    "aliases": [
+      "悬浮地板",
+      "拼装地板",
+      "PP 运动地板",
+      "interlocking PP sport tile"
+    ]
+  },
+  {
+    "term": "陶粒",
+    "cardId": "mat-ceramsite",
+    "aliases": [
+      "轻质陶粒",
+      "页岩陶粒",
+      "回填陶粒",
+      "ceramsite"
+    ]
+  },
+  {
+    "term": "陶粒支撑剂",
+    "cardId": "mat-proppant",
+    "aliases": [
+      "压裂支撑剂",
+      "压裂陶粒",
+      "proppant",
+      "ceramic proppant",
+      "高铝陶瓷球"
+    ]
+  },
+  {
+    "term": "ALC 轻质条板",
+    "cardId": "mat-alc-panel",
+    "aliases": [
+      "蒸压加气混凝土板",
+      "ALC 板",
+      "加气条板",
+      "ALC panel",
+      "ALC"
+    ]
+  },
+  {
+    "term": "轻钢龙骨",
+    "cardId": "mat-light-steel-keel",
+    "aliases": [
+      "轻钢龙骨",
+      "C 型龙骨",
+      "U 型龙骨",
+      "light steel keel"
+    ]
+  },
+  {
+    "term": "UHPC 超高性能混凝土",
+    "cardId": "mat-uhpc",
+    "aliases": [
+      "超高性能混凝土",
+      "活性粉末混凝土",
+      "RPC",
+      "ultra-high performance concrete",
+      "UHPC"
+    ]
+  },
+  {
+    "term": "混凝土空心砌块",
+    "cardId": "mat-hollow-block",
+    "aliases": [
+      "混凝土砌块",
+      "CMU",
+      "空心砌块",
+      "concrete hollow block"
+    ]
+  },
+  {
+    "term": "强化地板",
+    "cardId": "mat-laminate-flooring",
+    "aliases": [
+      "浸渍纸层压木质地板",
+      "强化木地板",
+      "laminate flooring",
+      "强化地板"
+    ]
+  },
+  {
+    "term": "矿棉板",
+    "cardId": "mat-mineral-fiber-board",
+    "aliases": [
+      "矿棉吸音板",
+      "吊顶矿棉板",
+      "mineral wool ceiling",
+      "mineral fiber board",
+      "矿棉"
+    ]
+  },
+  {
+    "term": "铝扣板",
+    "cardId": "mat-aluminum-ceiling",
+    "aliases": [
+      "集成吊顶",
+      "铝天花",
+      "aluminum ceiling panel",
+      "铝扣板"
+    ]
+  },
+  {
+    "term": "硅藻泥",
+    "cardId": "mat-diatom-mud",
+    "aliases": [
+      "硅藻土",
+      "墙面硅藻泥",
+      "diatom mud",
+      "diatomaceous coating"
+    ]
+  },
+  {
+    "term": "人造文化石",
+    "cardId": "mat-culture-stone",
+    "aliases": [
+      "文化石",
+      "人造石块",
+      "cultured stone",
+      "仿石装饰块"
+    ]
+  },
+  {
+    "term": "软瓷 MCM 柔性饰面",
+    "cardId": "mat-mcm",
+    "aliases": [
+      "软瓷",
+      "MCM 柔性面材",
+      "改性无机粉复合饰面片",
+      "MCM flexible facing tile",
+      "MCM"
+    ]
+  },
+  {
+    "term": "泡沫混凝土",
+    "cardId": "mat-foam-concrete",
+    "aliases": [
+      "发泡混凝土",
+      "泡沫砼",
+      "cellular concrete",
+      "foam concrete"
+    ]
+  },
+  {
+    "term": "断桥铝型材",
+    "cardId": "mat-thermal-break-alu",
+    "aliases": [
+      "断桥铝合金",
+      "隔热铝型材",
+      "thermal break profile",
+      "thermal break aluminum",
+      "断桥铝"
+    ]
+  },
+  {
+    "term": "沥青瓦",
+    "cardId": "mat-asphalt-shingle",
+    "aliases": [
+      "玻纤瓦",
+      "油毡瓦",
+      "asphalt shingle",
+      "沥青瓦"
+    ]
+  },
+  {
+    "term": "彩钢瓦",
+    "cardId": "mat-color-steel-tile",
+    "aliases": [
+      "彩涂钢板",
+      "压型钢板",
+      "color coated steel",
+      "color steel tile",
+      "彩钢瓦"
+    ]
+  },
+  {
+    "term": "陶土板",
+    "cardId": "mat-terra-cotta-panel",
+    "aliases": [
+      "陶板",
+      "陶土板幕墙",
+      "terracotta panel",
+      "陶土板"
+    ]
+  },
+  {
+    "term": "自粘防水卷材",
+    "cardId": "mat-self-adhered-membrane",
+    "aliases": [
+      "自粘卷材",
+      "pre-applied membrane",
+      "自粘沥青卷材",
+      "self-adhered membrane",
+      "预铺反粘"
+    ]
+  },
+  {
+    "term": "聚氨酯防水涂料",
+    "cardId": "mat-pu-waterproof",
+    "aliases": [
+      "PU 防水涂料",
+      "911",
+      "单组分聚氨酯",
+      "pu coating",
+      "polyurethane waterproof coating"
+    ]
+  },
+  {
+    "term": "聚羧酸减水剂",
+    "cardId": "mat-pce-superplasticizer",
+    "aliases": [
+      "PCE",
+      "聚羧酸系减水剂",
+      "高性能减水剂",
+      "PCE superplasticizer"
+    ]
+  },
+  {
+    "term": "自流平砂浆",
+    "cardId": "mat-self-leveling",
+    "aliases": [
+      "自流平",
+      "水泥自流平",
+      "self-leveling compound",
+      "self-leveling mortar"
+    ]
+  },
+  {
+    "term": "建筑腻子",
+    "cardId": "mat-wall-putty",
+    "aliases": [
+      "腻子",
+      "耐水腻子",
+      "wall putty",
+      "建筑腻子"
+    ]
+  },
+  {
+    "term": "环氧地坪",
+    "cardId": "mat-epoxy-flooring",
+    "aliases": [
+      "环氧地坪漆",
+      "工业地坪",
+      "epoxy floor coating",
+      "epoxy flooring"
+    ]
+  },
+  {
+    "term": "重防腐涂装体系",
+    "cardId": "mat-heavy-duty-coating",
+    "aliases": [
+      "重防腐体系",
+      "锌底环氧面漆配套",
+      "钢结构防腐涂装",
+      "heavy-duty anticorrosion coating system",
+      "富锌底漆"
+    ]
+  },
+  {
+    "term": "防腐木",
+    "cardId": "mat-preserved-wood",
+    "aliases": [
+      "防腐木材",
+      "ACQ 防腐木",
+      "treated lumber",
+      "preserved wood",
+      "ACQ"
+    ]
+  },
+  {
+    "term": "三聚氰胺饰面板（生态板）",
+    "cardId": "mat-melamine-faced-board",
+    "aliases": [
+      "生态板",
+      "免漆板",
+      "三聚氰胺板",
+      "melamine board",
+      "三聚氰胺饰面板"
+    ]
+  },
+  {
+    "term": "铝单板",
+    "cardId": "mat-aluminum-panel",
+    "aliases": [
+      "幕墙铝单板",
+      "氟碳铝板",
+      "aluminum cladding",
+      "aluminum panel",
+      "铝单板"
+    ]
+  },
+  {
+    "term": "真石漆",
+    "cardId": "mat-stone-paint",
+    "aliases": [
+      "仿石涂料",
+      "stone paint",
+      "stone-effect coating",
+      "硅丙乳液"
+    ]
+  },
+  {
+    "term": "乳胶漆",
+    "cardId": "mat-latex-paint",
+    "aliases": [
+      "内墙涂料",
+      "latex paint",
+      "丙烯酸乳液涂料",
+      "乳胶漆"
+    ]
+  },
+  {
+    "term": "无机矿物涂料",
+    "cardId": "mat-mineral-paint",
+    "aliases": [
+      "矿物涂料",
+      "无机涂料",
+      "硅酸盐涂料",
+      "inorganic mineral paint",
+      "硅溶胶"
+    ]
+  },
+  {
+    "term": "防火涂料",
+    "cardId": "mat-intumescent-paint",
+    "aliases": [
+      "膨胀型防火涂料",
+      "钢结构防火漆",
+      "intumescent paint",
+      "intumescent coating"
+    ]
+  },
+  {
+    "term": "防火封堵材料",
+    "cardId": "mat-firestop",
+    "aliases": [
+      "防火泥",
+      "防火密封胶",
+      "阻火圈",
+      "防火封堵组件",
+      "firestop materials"
+    ]
+  },
+  {
+    "term": "粉煤灰",
+    "cardId": "mat-fly-ash",
+    "aliases": [
+      "粉煤灰",
+      "飞灰",
+      "fly ash"
+    ]
+  },
+  {
+    "term": "水泥基灌浆料",
+    "cardId": "mat-grouting-material",
+    "aliases": [
+      "灌浆料",
+      "无收缩灌浆料",
+      "CGM 灌浆料",
+      "cementitious grout",
+      "干混料"
+    ]
+  },
+  {
+    "term": "预制直埋保温管",
+    "cardId": "mat-preinsulated-pipe",
+    "aliases": [
+      "直埋保温管",
+      "预制保温管",
+      "管中管",
+      "preinsulated district heating pipe"
+    ]
+  },
+  {
+    "term": "形状记忆合金 NiTi",
+    "cardId": "mat-niti-sma",
+    "aliases": [
+      "镍钛记忆合金",
+      "Nitinol",
+      "SMA",
+      "Nickel-titanium shape memory alloy",
+      "NiTi"
+    ]
+  },
+  {
+    "term": "金属玻璃（非晶合金）",
+    "cardId": "mat-amorphous-alloy",
+    "aliases": [
+      "非晶合金",
+      "amorphous alloy",
+      "块体金属玻璃",
+      "metallic glass",
+      "金属玻璃"
+    ]
+  },
+  {
+    "term": "气凝胶",
+    "cardId": "mat-aerogel",
+    "aliases": [
+      "气凝胶",
+      "silica aerogel",
+      "纳米孔保温材料",
+      "Aerogel"
+    ]
+  },
+  {
+    "term": "磁流体",
+    "cardId": "mat-ferrofluid",
+    "aliases": [
+      "磁性流体",
+      "ferrofluid",
+      "磁液",
+      "magnetic fluid"
+    ]
+  },
+  {
+    "term": "相变材料 PCM",
+    "cardId": "mat-pcm",
+    "aliases": [
+      "相变蓄热材料",
+      "PCM",
+      "石蜡类",
+      "水合盐类",
+      "微胶囊 PCM",
+      "Phase change material"
+    ]
+  },
+  {
+    "term": "热电材料",
+    "cardId": "mat-thermoelectric",
+    "aliases": [
+      "温差电材料",
+      "TE 材料",
+      "Bi2Te3 系",
+      "制冷片材料",
+      "Thermoelectric material"
+    ]
+  },
+  {
+    "term": "超导材料",
+    "cardId": "mat-superconductor",
+    "aliases": [
+      "超导体",
+      "低温超导 NbTi",
+      "Nb3Sn",
+      "高温超导 YBCO",
+      "REBCO"
+    ]
+  },
+  {
+    "term": "石墨烯",
+    "cardId": "mat-graphene",
+    "aliases": [
+      "石墨烯",
+      "graphene",
+      "单层石墨",
+      "氧化石墨烯"
+    ]
+  },
+  {
+    "term": "碳纳米管",
+    "cardId": "mat-cnt",
+    "aliases": [
+      "碳管",
+      "CNT",
+      "单壁",
+      "多壁碳纳米管",
+      "Carbon nanotube"
+    ]
+  },
+  {
+    "term": "液态金属（镓基）",
+    "cardId": "mat-liquid-metal",
+    "aliases": [
+      "镓铟锡合金",
+      "Galinstan",
+      "液态金属导热膏",
+      "导热剂",
+      "Gallium-based liquid metal",
+      "EGaInSn"
+    ]
+  },
+  {
+    "term": "超高分子量聚乙烯纤维",
+    "cardId": "mat-uhmwpe-fiber",
+    "aliases": [
+      "UHMWPE 纤维",
+      "高强PE纤维",
+      "UHMWPE fiber",
+      "超高分子量聚乙烯纤维"
+    ]
+  },
+  {
+    "term": "泡沫铝",
+    "cardId": "mat-aluminum-foam",
+    "aliases": [
+      "发泡铝",
+      "多孔铝",
+      "闭孔泡沫铝",
+      "Aluminum foam"
+    ]
+  },
+  {
+    "term": "人造金刚石",
+    "cardId": "mat-synthetic-diamond",
+    "aliases": [
+      "合成金刚石",
+      "工业金刚石",
+      "培育钻石",
+      "CVD 金刚石",
+      "HPHT 金刚石",
+      "Synthetic diamond"
+    ]
+  },
+  {
+    "term": "石英晶体",
+    "cardId": "mat-quartz-crystal",
+    "aliases": [
+      "水晶",
+      "石英晶片",
+      "AT 切晶体",
+      "晶振用石英",
+      "Quartz crystal"
+    ]
+  },
+  {
+    "term": "贮氢合金",
+    "cardId": "mat-hydrogen-alloy",
+    "aliases": [
+      "吸氢合金",
+      "储氢材料",
+      "Hydrogen storage alloy",
+      "LaNi5",
+      "TiFe",
+      "Mg2Ni"
+    ]
+  },
+  {
+    "term": "形状记忆聚合物",
+    "cardId": "mat-smp",
+    "aliases": [
+      "SMP",
+      "热致形状记忆高分子",
+      "SMP shape memory polymer",
+      "形状记忆高分子"
+    ]
+  },
+  {
+    "term": "Terfenol-D 磁致伸缩材料",
+    "cardId": "mat-terfenol-d",
+    "aliases": [
+      "铽镝铁",
+      "超磁致伸缩材料",
+      "Terfenol-D magnetostrictive material",
+      "Tb-Dy-Fe",
+      "Tb0.3Dy0.7Fe2"
+    ]
+  },
+  {
+    "term": "单晶硅",
+    "cardId": "mat-mono-si",
+    "aliases": [
+      "单晶硅棒",
+      "硅片",
+      "CZ 硅",
+      "Monocrystalline silicon"
+    ]
+  },
+  {
+    "term": "SOI 硅光晶圆",
+    "cardId": "mat-soi-wafer",
+    "aliases": [
+      "SOI",
+      "绝缘体上硅",
+      "硅光晶圆",
+      "silicon-on-insulator"
+    ]
+  },
+  {
+    "term": "砷化镓",
+    "cardId": "mat-gaas",
+    "aliases": [
+      "GaAs",
+      "砷化镓衬底",
+      "GaAs gallium arsenide",
+      "gallium arsenide",
+      "砷化镓"
+    ]
+  },
+  {
+    "term": "碳化硅衬底",
+    "cardId": "mat-sic-substrate",
+    "aliases": [
+      "SiC 单晶衬底",
+      "第三代半导体衬底",
+      "SiC substrate",
+      "4H-SiC",
+      "碳化硅衬底"
+    ]
+  },
+  {
+    "term": "蓝宝石",
+    "cardId": "mat-sapphire",
+    "aliases": [
+      "刚玉单晶",
+      "白宝石",
+      "Al2O3 单晶",
+      "Sapphire",
+      "α-Al2O3"
+    ]
+  },
+  {
+    "term": "ITO 透明导电膜",
+    "cardId": "mat-ito",
+    "aliases": [
+      "氧化铟锡",
+      "透明导电氧化物",
+      "ITO indium tin oxide film",
+      "ITO",
+      "In2O3"
+    ]
+  },
+  {
+    "term": "磁流变液",
+    "cardId": "mat-mr-fluid",
+    "aliases": [
+      "MR 流体",
+      "磁流变阻尼介质",
+      "Magnetorheological fluid",
+      "磁流变液",
+      "MR"
+    ]
+  },
+  {
+    "term": "铜基记忆合金",
+    "cardId": "mat-cu-sma",
+    "aliases": [
+      "铜铝镍记忆合金",
+      "铜锌铝记忆合金",
+      "Cu-based shape memory alloy",
+      "Cu-Al-Ni",
+      "Cu-Zn-Al"
+    ]
+  },
+  {
+    "term": "阻尼合金",
+    "cardId": "mat-damping-alloy",
+    "aliases": [
+      "高阻尼合金",
+      "减振合金",
+      "High damping alloy",
+      "阻尼合金"
+    ]
+  },
+  {
+    "term": "电磁屏蔽材料",
+    "cardId": "mat-emi-shielding",
+    "aliases": [
+      "EMI 屏蔽材料",
+      "电磁兼容（EMC）防护材料",
+      "EMI shielding material",
+      "EMC"
+    ]
+  },
+  {
+    "term": "导电银浆",
+    "cardId": "mat-silver-paste",
+    "aliases": [
+      "银浆",
+      "光伏银浆",
+      "导电油墨",
+      "Conductive silver paste"
+    ]
+  },
+  {
+    "term": "银包铜粉与浆料",
+    "cardId": "mat-silver-coated-copper",
+    "aliases": [
+      "银包铜",
+      "覆银铜粉",
+      "包银铜粉",
+      "silver-coated copper",
+      "银包铜粉"
+    ]
+  },
+  {
+    "term": "SAC305 无铅焊料",
+    "cardId": "mat-sac305",
+    "aliases": [
+      "锡银铜焊料",
+      "SAC305",
+      "SAC305 lead-free solder",
+      "Sn-3.0Ag-0.5Cu"
+    ]
+  },
+  {
+    "term": "导热界面材料",
+    "cardId": "mat-tim",
+    "aliases": [
+      "TIM",
+      "导热硅脂",
+      "导热垫",
+      "导热相变片",
+      "TIM thermal interface material"
+    ]
+  },
+  {
+    "term": "YAG:Ce 荧光粉",
+    "cardId": "mat-yag-phosphor",
+    "aliases": [
+      "铈掺杂钇铝石榴石",
+      "LED 黄粉",
+      "YAG:Ce phosphor",
+      "YAG:Ce"
+    ]
+  },
+  {
+    "term": "闪烁晶体",
+    "cardId": "mat-scintillator",
+    "aliases": [
+      "闪烁体",
+      "发光晶体",
+      "Scintillator crystal",
+      "NaI(Tl)",
+      "LSO",
+      "GAGG"
+    ]
+  },
+  {
+    "term": "Nd:YAG 激光晶体",
+    "cardId": "mat-nd-yag",
+    "aliases": [
+      "掺钕钇铝石榴石",
+      "YAG 激光棒",
+      "Nd:YAG laser crystal",
+      "Nd:YAG"
+    ]
+  },
+  {
+    "term": "铌酸锂",
+    "cardId": "mat-linbo3",
+    "aliases": [
+      "LN 晶体",
+      "铌酸锂单晶",
+      "LiNbO3 lithium niobate",
+      "LiNbO3",
+      "铌酸锂"
+    ]
+  },
+  {
+    "term": "EMC 环氧塑封料",
+    "cardId": "mat-emc",
+    "aliases": [
+      "环氧塑封料",
+      "塑封料",
+      "EMC epoxy molding compound",
+      "EMC",
+      "Epoxy Molding Compound"
+    ]
+  },
+  {
+    "term": "FR-4 覆铜板",
+    "cardId": "mat-fr4",
+    "aliases": [
+      "环氧玻纤板",
+      "FR-4 覆铜板",
+      "FR-4 copper-clad laminate",
+      "FR-4",
+      "覆铜板"
+    ]
+  },
+  {
+    "term": "挠性覆铜板",
+    "cardId": "mat-fccl",
+    "aliases": [
+      "柔性覆铜板",
+      "FPC 基材",
+      "FCCL flexible copper-clad laminate",
+      "FCCL"
+    ]
+  },
+  {
+    "term": "光刻胶",
+    "cardId": "mat-photoresist",
+    "aliases": [
+      "光致抗蚀剂",
+      "PR",
+      "Photoresist",
+      "正胶",
+      "负胶"
+    ]
+  },
+  {
+    "term": "OLED 发光材料",
+    "cardId": "mat-oled-material",
+    "aliases": [
+      "有机电致发光材料",
+      "OLED 有机材料",
+      "OLED emissive material",
+      "TADF"
+    ]
+  },
+  {
+    "term": "钙钛矿光伏材料",
+    "cardId": "mat-perovskite-pv",
+    "aliases": [
+      "钙钛矿太阳能电池材料",
+      "PSC 材料",
+      "Perovskite photovoltaic material",
+      "钙钛矿",
+      "ABX3"
+    ]
+  },
+  {
+    "term": "磷酸铁锂正极",
+    "cardId": "mat-lfp",
+    "aliases": [
+      "LiFePO4",
+      "LFP lithium iron phosphate cathode",
+      "LFP",
+      "磷酸铁锂"
+    ]
+  },
+  {
+    "term": "锂电电解液",
+    "cardId": "mat-li-electrolyte",
+    "aliases": [
+      "电解液",
+      "锂盐溶液体系",
+      "Lithium battery electrolyte",
+      "LiPF6"
+    ]
+  },
+  {
+    "term": "锂电隔膜",
+    "cardId": "mat-li-separator",
+    "aliases": [
+      "隔膜",
+      "微孔膜",
+      "Lithium battery separator"
+    ]
+  },
+  {
+    "term": "吸波材料",
+    "cardId": "mat-wave-absorber",
+    "aliases": [
+      "雷达吸波材料",
+      "微波吸收材料",
+      "Microwave absorbing material"
+    ]
+  },
+  {
+    "term": "永磁铁氧体",
+    "cardId": "mat-hard-ferrite",
+    "aliases": [
+      "锶铁氧体",
+      "铁氧体永磁",
+      "陶瓷磁体",
+      "Hard ferrite permanent magnet",
+      "SrFe12O19"
+    ]
+  },
+  {
+    "term": "长余辉蓄光材料",
+    "cardId": "mat-glow-pigment",
+    "aliases": [
+      "夜光粉",
+      "蓄光材料",
+      "光致储能发光材料",
+      "Persistent luminescent material",
+      "SrAl2O4:Eu,Dy"
+    ]
+  },
+  {
+    "term": "超级电容炭",
+    "cardId": "mat-edlc-carbon",
+    "aliases": [
+      "双电层炭",
+      "电容活性炭",
+      "EDLC 炭",
+      "EDLC activated carbon"
+    ]
+  },
+  {
+    "term": "熔盐储热材料",
+    "cardId": "mat-molten-salt",
+    "aliases": [
+      "太阳盐",
+      "二元熔盐",
+      "Molten salt heat storage material"
+    ]
+  },
+  {
+    "term": "液晶材料",
+    "cardId": "mat-liquid-crystal",
+    "aliases": [
+      "介晶材料",
+      "液晶分子",
+      "LC 材料",
+      "Liquid crystal material",
+      "LC"
+    ]
+  },
+  {
+    "term": "氮化镓",
+    "cardId": "mat-gan",
+    "aliases": [
+      "GaN",
+      "GaN-on-Si",
+      "氮化镓",
+      "Gallium nitride"
+    ]
+  },
+  {
+    "term": "石英光纤",
+    "cardId": "mat-optical-fiber",
+    "aliases": [
+      "光纤",
+      "G.652 常规单模光纤",
+      "光导纤维",
+      "Silica optical fiber"
+    ]
+  },
+  {
+    "term": "衍射光波导",
+    "cardId": "mat-ar-waveguide",
+    "aliases": [
+      "衍射波导",
+      "光学波导",
+      "光栅波导",
+      "光导镜片",
+      "AR waveguide",
+      "AR眼镜"
+    ]
+  },
+  {
+    "term": "石墨负极",
+    "cardId": "mat-graphite-anode",
+    "aliases": [
+      "人造石墨",
+      "天然石墨负极",
+      "负极材料",
+      "Graphite anode",
+      "LiC₆"
+    ]
+  },
+  {
+    "term": "三元正极",
+    "cardId": "mat-ncm-ternary",
+    "aliases": [
+      "NCM",
+      "NCA 正极",
+      "镍钴锰酸锂",
+      "三元材料",
+      "NCM ternary cathode"
+    ]
+  },
+  {
+    "term": "固态电解质",
+    "cardId": "mat-solid-electrolyte",
+    "aliases": [
+      "固体电解质",
+      "全固态电解质",
+      "SSE",
+      "Solid electrolyte"
+    ]
+  },
+  {
+    "term": "钠离子电池正极",
+    "cardId": "mat-na-cathode",
+    "aliases": [
+      "钠电正极",
+      "层状钠氧化物",
+      "普鲁士蓝类似物",
+      "Sodium-ion battery cathode",
+      "聚阴离子"
+    ]
+  },
+  {
+    "term": "硅碳负极",
+    "cardId": "mat-si-c-anode",
+    "aliases": [
+      "硅基负极",
+      "氧化亚硅负极",
+      "硅碳复合材料",
+      "Si-C composite anode"
+    ]
+  },
+  {
+    "term": "量子点材料",
+    "cardId": "mat-quantum-dot",
+    "aliases": [
+      "QD",
+      "半导体纳米晶",
+      "胶体量子点",
+      "Quantum dot",
+      "CdSe",
+      "量子点"
+    ]
+  },
+  {
+    "term": "偏光片",
+    "cardId": "mat-polarizer",
+    "aliases": [
+      "偏振片",
+      "PVA 偏光膜",
+      "POL 膜",
+      "Polarizer",
+      "PVA",
+      "TAC"
+    ]
+  },
+  {
+    "term": "磷化铟",
+    "cardId": "mat-inp",
+    "aliases": [
+      "InP",
+      "磷化铟衬底",
+      "InP 光子芯片",
+      "indium phosphide"
+    ]
+  },
+  {
+    "term": "碲化镉薄膜",
+    "cardId": "mat-cdte-thin-film",
+    "aliases": [
+      "CdTe 太阳能电池",
+      "碲化镉组件",
+      "薄膜光伏",
+      "CdTe thin film",
+      "碲化镉"
+    ]
+  },
+  {
+    "term": "羟基磷灰石",
+    "cardId": "mat-hydroxyapatite",
+    "aliases": [
+      "HA",
+      "羟基磷灰石陶瓷",
+      "磷灰石生物陶瓷",
+      "Hydroxyapatite",
+      "羟基磷灰石"
+    ]
+  },
+  {
+    "term": "石墨散热膜",
+    "cardId": "mat-graphite-film",
+    "aliases": [
+      "人工石墨片",
+      "石墨散热片",
+      "热扩散石墨膜",
+      "Graphite heat spreader film"
+    ]
+  },
+  {
+    "term": "摩擦材料",
+    "cardId": "mat-friction-material",
+    "aliases": [
+      "刹车片材料",
+      "摩阻材料",
+      "无石棉有机摩擦材料",
+      "Friction material",
+      "刹车片"
+    ]
+  },
+  {
+    "term": "水凝胶",
+    "cardId": "mat-hydrogel",
+    "aliases": [
+      "含水凝胶",
+      "PVA 水凝胶",
+      "聚丙烯酰胺凝胶",
+      "医用敷料凝胶",
+      "Hydrogel",
+      "PVA"
+    ]
+  },
+  {
+    "term": "银纳米线",
+    "cardId": "mat-silver-nanowire",
+    "aliases": [
+      "AgNW",
+      "纳米银线",
+      "银线透明导电膜",
+      "Silver nanowire",
+      "银纳米线"
+    ]
+  },
+  {
+    "term": "非线性光学晶体",
+    "cardId": "mat-nlo-crystal",
+    "aliases": [
+      "频率变换晶体",
+      "KTP",
+      "BBO",
+      "LBO 晶体",
+      "倍频晶体"
+    ]
+  },
+  {
+    "term": "硫系红外玻璃",
+    "cardId": "mat-chalcogenide-glass",
+    "aliases": [
+      "硫属玻璃",
+      "红外硫系玻璃",
+      "As2S3",
+      "Ge-Sb-Se 玻璃",
+      "Chalcogenide infrared glass"
+    ]
+  },
+  {
+    "term": "锆合金",
+    "cardId": "mat-zirconium-alloy",
+    "aliases": [
+      "Zircaloy-2",
+      "M5 合金",
+      "锆锡合金",
+      "Zirconium alloy",
+      "Zircaloy",
+      "锆合金"
+    ]
+  },
+  {
+    "term": "光伏玻璃",
+    "cardId": "mat-pv-glass",
+    "aliases": [
+      "压延光伏玻璃",
+      "AR 镀膜光伏玻璃",
+      "PV glass",
+      "光伏玻璃"
+    ]
+  },
+  {
+    "term": "导电胶",
+    "cardId": "mat-conductive-adhesive",
+    "aliases": [
+      "各向同性导电胶",
+      "各向异性导电膜",
+      "银胶",
+      "Conductive adhesive",
+      "ICA"
+    ]
+  },
+  {
+    "term": "抗菌材料",
+    "cardId": "mat-antimicrobial-material",
+    "aliases": [
+      "抗菌剂与抗菌制品",
+      "抑菌材料",
+      "银离子抗菌材料",
+      "Antimicrobial material"
+    ]
+  },
+  {
+    "term": "烧蚀防热材料",
+    "cardId": "mat-ablative-material",
+    "aliases": [
+      "烧蚀材料",
+      "热防护材料",
+      "碳化烧蚀层",
+      "Ablative thermal protection material"
+    ]
+  },
+  {
+    "term": "纳米纤维素",
+    "cardId": "mat-nanocellulose",
+    "aliases": [
+      "纤维素纳米晶",
+      "纤维素纳米纤维",
+      "微纤化纤维素",
+      "Nanocellulose",
+      "CNC",
+      "CNF"
+    ]
+  },
+  {
+    "term": "高熵合金",
+    "cardId": "mat-high-entropy-alloy",
+    "aliases": [
+      "多主元合金",
+      "等原子比合金",
+      "FCC",
+      "BCC 高熵合金",
+      "High-entropy alloy",
+      "HEA"
+    ]
+  },
+  {
+    "term": "可降解镁合金",
+    "cardId": "mat-biodegradable-magnesium",
+    "aliases": [
+      "医用可吸收镁",
+      "镁基生物材料",
+      "Mg-Zn-Ca",
+      "WE43 医用体系",
+      "Biodegradable magnesium alloy"
+    ]
+  },
+  {
+    "term": "富勒烯",
+    "cardId": "mat-fullerene",
+    "aliases": [
+      "C60",
+      "足球烯",
+      "巴克敏斯特富勒烯",
+      "Fullerene",
+      "富勒烯"
+    ]
+  },
+  {
+    "term": "质子交换膜",
+    "cardId": "mat-pem",
+    "aliases": [
+      "PEM 膜",
+      "全氟磺酸膜",
+      "Nafion 类体系",
+      "proton exchange membrane",
+      "PFSA"
+    ]
+  },
+  {
+    "term": "反渗透膜",
+    "cardId": "mat-ro-membrane",
+    "aliases": [
+      "RO 膜",
+      "聚酰胺复合膜",
+      "海水淡化膜",
+      "reverse osmosis membrane",
+      "RO"
+    ]
+  },
+  {
+    "term": "血液透析膜",
+    "cardId": "mat-dialysis-membrane",
+    "aliases": [
+      "透析器膜",
+      "空心纤维透析膜",
+      "血液滤过膜",
+      "hemodialysis membrane",
+      "PES"
+    ]
+  },
+  {
+    "term": "电池铝箔",
+    "cardId": "mat-battery-al-foil",
+    "aliases": [
+      "电池铝箔",
+      "正极集流体",
+      "涂碳铝箔",
+      "battery aluminum foil"
+    ]
+  },
+  {
+    "term": "硬碳负极",
+    "cardId": "mat-hard-carbon",
+    "aliases": [
+      "无定形碳负极",
+      "钠电硬碳",
+      "Hard Carbon",
+      "hard carbon anode",
+      "硬碳"
+    ]
+  },
+  {
+    "term": "磷酸锰铁锂正极",
+    "cardId": "mat-lmfp",
+    "aliases": [
+      "磷酸锰铁锂",
+      "LMFP",
+      "Mn-Fe LFP",
+      "lithium manganese iron phosphate"
+    ]
+  },
+  {
+    "term": "钴酸锂正极",
+    "cardId": "mat-licoo2",
+    "aliases": [
+      "钴酸锂",
+      "LCO",
+      "LiCoO₂",
+      "lithium cobalt oxide"
+    ]
+  },
+  {
+    "term": "铂碳催化剂",
+    "cardId": "mat-ptc-catalyst",
+    "aliases": [
+      "Pt/C 催化剂",
+      "燃料电池催化剂",
+      "铂碳",
+      "platinum on carbon catalyst",
+      "Pt/C"
+    ]
+  },
+  {
+    "term": "燃料电池碳纸",
+    "cardId": "mat-carbon-paper",
+    "aliases": [
+      "GDL 碳纸",
+      "气体扩散层",
+      "碳纤维扩散纸",
+      "fuel cell carbon paper",
+      "GDL"
+    ]
+  },
+  {
+    "term": "燃料电池双极板",
+    "cardId": "mat-bipolar-plate",
+    "aliases": [
+      "双极板",
+      "流场板",
+      "separator plate",
+      "fuel cell bipolar plate"
+    ]
+  },
+  {
+    "term": "溅射靶材",
+    "cardId": "mat-sputtering-target",
+    "aliases": [
+      "溅射靶",
+      "镀膜靶材",
+      "PVD 靶材",
+      "sputtering target",
+      "PVD"
+    ]
+  },
+  {
+    "term": "底部填充胶",
+    "cardId": "mat-underfill",
+    "aliases": [
+      "底填胶",
+      "倒装底填",
+      "Capillary Underfill",
+      "underfill adhesive"
+    ]
+  },
+  {
+    "term": "键合引线",
+    "cardId": "mat-bonding-wire",
+    "aliases": [
+      "键合丝",
+      "金线",
+      "铜线",
+      "Wire Bond",
+      "bonding wire"
+    ]
+  },
+  {
+    "term": "光学扩散膜",
+    "cardId": "mat-diffusion-film",
+    "aliases": [
+      "扩散膜",
+      "匀光膜",
+      "Diffuser Film",
+      "optical diffusion film"
+    ]
+  },
+  {
+    "term": "超薄柔性玻璃",
+    "cardId": "mat-utg",
+    "aliases": [
+      "UTG",
+      "超薄玻璃",
+      "折叠屏玻璃",
+      "ultra-thin glass",
+      "超薄柔性玻璃"
+    ]
+  },
+  {
+    "term": "MXene 二维材料",
+    "cardId": "mat-mxene",
+    "aliases": [
+      "MXene",
+      "Ti₃C₂Tx",
+      "二维碳化物",
+      "MXene 2D material",
+      "MAX 相"
+    ]
+  },
+  {
+    "term": "二硫化钼",
+    "cardId": "mat-mos2",
+    "aliases": [
+      "MoS₂",
+      "二硫化钼润滑剂",
+      "固体润滑剂",
+      "molybdenum disulfide",
+      "二硫化钼"
+    ]
+  },
+  {
+    "term": "全钒液流电解液",
+    "cardId": "mat-vrf-electrolyte",
+    "aliases": [
+      "钒电解液",
+      "VRB 电解液",
+      "全钒液流电池液",
+      "vanadium redox flow electrolyte"
+    ]
+  },
+  {
+    "term": "二氧化钛光催化",
+    "cardId": "mat-tio2-photocatalyst",
+    "aliases": [
+      "光触媒",
+      "TiO₂ 光催化",
+      "二氧化钛自洁",
+      "TiO₂ photocatalyst",
+      "TiO₂"
+    ]
+  },
+  {
+    "term": "活性炭",
+    "cardId": "mat-activated-carbon",
+    "aliases": [
+      "活性碳",
+      "AC",
+      "多孔碳",
+      "activated carbon",
+      "活性炭"
+    ]
+  },
+  {
+    "term": "烧结银",
+    "cardId": "mat-sintered-silver",
+    "aliases": [
+      "银烧结",
+      "低温烧结银",
+      "SLT",
+      "sintered silver",
+      "烧结银"
+    ]
+  },
+  {
+    "term": "自修复材料",
+    "cardId": "mat-self-healing",
+    "aliases": [
+      "自愈合材料",
+      "self-healing",
+      "微胶囊自修复",
+      "自修复材料"
+    ]
+  },
+  {
+    "term": "泡沫镍",
+    "cardId": "mat-nickel-foam",
+    "aliases": [
+      "镍网",
+      "多孔镍",
+      "nickel foam",
+      "泡沫镍"
+    ]
+  },
+  {
+    "term": "MOF 材料",
+    "cardId": "mat-mof",
+    "aliases": [
+      "金属有机框架",
+      "MOFs",
+      "多孔配位聚合物",
+      "metal-organic framework",
+      "MOF"
+    ]
+  },
+  {
+    "term": "活性氧化铝",
+    "cardId": "mat-activated-alumina",
+    "aliases": [
+      "干燥剂",
+      "γ-Al₂O₃",
+      "activated alumina",
+      "活性氧化铝"
+    ]
+  },
+  {
+    "term": "热管",
+    "cardId": "mat-heat-pipe",
+    "aliases": [
+      "热管",
+      "HP",
+      "两相传热管",
+      "heat pipe"
+    ]
+  },
+  {
+    "term": "均热板",
+    "cardId": "mat-vapor-chamber",
+    "aliases": [
+      "VC 均热板",
+      "Vapor Chamber",
+      "二维热管",
+      "VC"
+    ]
+  },
+  {
+    "term": "感光干膜",
+    "cardId": "mat-dry-film",
+    "aliases": [
+      "干膜光刻胶",
+      "PCB 干膜",
+      "光致抗蚀干膜",
+      "dry film photoresist",
+      "感光干膜"
+    ]
+  },
+  {
+    "term": "塑料光纤",
+    "cardId": "mat-pof",
+    "aliases": [
+      "POF",
+      "PMMA 光纤",
+      "塑料光导纤维",
+      "plastic optical fiber"
+    ]
+  },
+  {
+    "term": "锗窗口",
+    "cardId": "mat-ge-window",
+    "aliases": [
+      "锗窗",
+      "Ge 窗口",
+      "红外锗片",
+      "germanium window",
+      "锗窗口"
+    ]
+  },
+  {
+    "term": "OCA 光学胶",
+    "cardId": "mat-oca",
+    "aliases": [
+      "光学胶",
+      "OCA 膜",
+      "触控贴合胶",
+      "optically clear adhesive",
+      "OCA",
+      "LOCA"
+    ]
+  },
+  {
+    "term": "铝塑膜",
+    "cardId": "mat-al-plastic-film",
+    "aliases": [
+      "铝塑复合膜",
+      "软包电池壳膜",
+      "AL 膜",
+      "aluminum plastic film",
+      "铝塑膜"
+    ]
+  },
+  {
+    "term": "耐火云母带",
+    "cardId": "mat-mica-tape",
+    "aliases": [
+      "云母带",
+      "耐火绝缘带",
+      "金云母带",
+      "fire-resistant mica tape"
+    ]
+  },
+  {
+    "term": "高温超导带材",
+    "cardId": "mat-rebco",
+    "aliases": [
+      "REBCO 带材",
+      "2G 高温超导",
+      "涂层导体",
+      "REBCO HTS tape",
+      "REBCO"
+    ]
+  },
+  {
+    "term": "银氧化锡触头",
+    "cardId": "mat-agsn-contact",
+    "aliases": [
+      "AgSnO₂ 触头",
+      "银金属氧化物触头",
+      "电气触点",
+      "silver tin oxide contact",
+      "AgSnO₂",
+      "银氧化锡"
+    ]
+  },
+  {
+    "term": "铝基覆铜板",
+    "cardId": "mat-mcpcb",
+    "aliases": [
+      "铝基板",
+      "MCPCB",
+      "金属基覆铜板",
+      "aluminum-based copper-clad laminate",
+      "铝基覆铜板"
+    ]
+  },
+  {
+    "term": "显示基板玻璃",
+    "cardId": "mat-display-substrate-glass",
+    "aliases": [
+      "TFT 玻璃",
+      "无碱玻璃",
+      "基板玻璃",
+      "display substrate glass",
+      "无碱铝硅玻璃"
+    ]
+  },
+  {
+    "term": "高铝盖板玻璃",
+    "cardId": "mat-cover-glass",
+    "aliases": [
+      "盖板玻璃",
+      "高铝玻璃",
+      "强化手机玻璃",
+      "aluminosilicate cover glass"
+    ]
+  },
+  {
+    "term": "液冷板",
+    "cardId": "mat-liquid-cooling-plate",
+    "aliases": [
+      "水冷板",
+      "冷板",
+      "液冷散热器",
+      "liquid cooling plate",
+      "液冷板"
+    ]
+  },
+  {
+    "term": "立方氮化硼",
+    "cardId": "mat-cbn",
+    "aliases": [
+      "CBN",
+      "立方晶氮化硼",
+      "氮化硼超硬磨料",
+      "cubic boron nitride"
+    ]
+  },
+  {
+    "term": "锡膏",
+    "cardId": "mat-solder-paste",
+    "aliases": [
+      "锡膏",
+      "SMT 焊膏",
+      "回流焊膏",
+      "solder paste"
+    ]
+  },
+  {
+    "term": "IC 载板",
+    "cardId": "mat-ic-substrate",
+    "aliases": [
+      "封装基板",
+      "ABF 载板",
+      "BT 载板",
+      "IC substrate",
+      "载板"
+    ]
+  },
+  {
+    "term": "积层介电膜（ABF 类）",
+    "cardId": "mat-abf-film",
+    "aliases": [
+      "ABF 膜",
+      "积层膜",
+      "感光介电膜",
+      "buildup 膜",
+      "ABF buildup dielectric film",
+      "ABF"
+    ]
+  },
+  {
+    "term": "球形硅微粉",
+    "cardId": "mat-spherical-silica",
+    "aliases": [
+      "球硅",
+      "球形二氧化硅",
+      "封装填料",
+      "spherical silica filler",
+      "球形硅微粉"
+    ]
+  },
+  {
+    "term": "高纯石英砂",
+    "cardId": "mat-high-purity-quartz",
+    "aliases": [
+      "高纯砂",
+      "HPQ",
+      "电子级石英砂",
+      "high purity quartz",
+      "高纯石英砂"
+    ]
+  },
+  {
+    "term": "高吸水树脂",
+    "cardId": "mat-sap",
+    "aliases": [
+      "SAP",
+      "吸水粉",
+      "保水剂",
+      "superabsorbent polymer",
+      "聚丙烯酸钠"
+    ]
+  },
+  {
+    "term": "聚丙烯酰胺",
+    "cardId": "mat-pam",
+    "aliases": [
+      "PAM",
+      "絮凝剂",
+      "阳离子 PAM",
+      "polyacrylamide",
+      "聚丙烯酰胺"
+    ]
+  },
+  {
+    "term": "壳聚糖",
+    "cardId": "mat-chitosan",
+    "aliases": [
+      "脱乙酰甲壳素",
+      "聚葡萄糖胺",
+      "chitosan",
+      "甲壳素"
+    ]
+  },
+  {
+    "term": "柔性石墨",
+    "cardId": "mat-flexible-graphite",
+    "aliases": [
+      "石墨板",
+      "膨胀石墨板",
+      "柔性石墨密封件",
+      "flexible graphite",
+      "膨胀石墨"
+    ]
+  },
+  {
+    "term": "氮化硼导热膜",
+    "cardId": "mat-bn-film",
+    "aliases": [
+      "hBN 膜",
+      "氮化硼散热膜",
+      "白色石墨烯膜",
+      "boron nitride film",
+      "hBN"
+    ]
+  },
+  {
+    "term": "HEPA 滤纸",
+    "cardId": "mat-hepa",
+    "aliases": [
+      "高效滤纸",
+      "玻纤滤材",
+      "H14 滤材",
+      "HEPA filter media",
+      "HEPA"
+    ]
+  },
+  {
+    "term": "高折射光学树脂",
+    "cardId": "mat-high-index-resin",
+    "aliases": [
+      "高折树脂",
+      "高折射率镜片材料",
+      "high index optical resin"
+    ]
+  },
+  {
+    "term": "碲镉汞",
+    "cardId": "mat-mct",
+    "aliases": [
+      "MCT",
+      "HgCdTe",
+      "碲化镉汞",
+      "mercury cadmium telluride"
+    ]
+  },
+  {
+    "term": "电子纸",
+    "cardId": "mat-e-paper",
+    "aliases": [
+      "电子墨水屏",
+      "EPD",
+      "电泳显示",
+      "electrophoretic display"
+    ]
+  },
+  {
+    "term": "石墨电极",
+    "cardId": "mat-graphite-electrode",
+    "aliases": [
+      "人造石墨电极",
+      "超高功率电极",
+      "graphite electrode",
+      "石墨电极"
+    ]
+  },
+  {
+    "term": "氧化铈抛光粉",
+    "cardId": "mat-cerium-oxide",
+    "aliases": [
+      "铈抛光粉",
+      "稀土抛光粉",
+      "cerium oxide polishing powder",
+      "CeO₂",
+      "氧化铈"
+    ]
+  },
+  {
+    "term": "金属化聚丙烯膜",
+    "cardId": "mat-met-pp-film",
+    "aliases": [
+      "金属化膜",
+      "镀铝 PP 膜",
+      "薄膜电容介质",
+      "metallized polypropylene film",
+      "金属化聚丙烯膜"
+    ]
+  },
+  {
+    "term": "电伴热带",
+    "cardId": "mat-heating-trace",
+    "aliases": [
+      "电热带",
+      "伴热电缆",
+      "自限温电热带",
+      "electric heat tracing cable",
+      "PTC"
+    ]
+  },
+  {
+    "term": "热缩管",
+    "cardId": "mat-heat-shrink-tubing",
+    "aliases": [
+      "热收缩管",
+      "收缩套管",
+      "热缩套管",
+      "heat shrink tubing",
+      "热缩管"
+    ]
+  },
+  {
+    "term": "聚酰亚胺薄膜",
+    "cardId": "mat-pi-film",
+    "aliases": [
+      "PI 膜",
+      "聚酰亚胺膜",
+      "耐高温薄膜",
+      "polyimide film",
+      "PI"
+    ]
+  },
+  {
+    "term": "CMP 抛光液",
+    "cardId": "mat-cmp-slurry",
+    "aliases": [
+      "化学机械抛光液",
+      "slurry",
+      "CMP slurry",
+      "CMP"
+    ]
+  },
+  {
+    "term": "引线框架",
+    "cardId": "mat-leadframe",
+    "aliases": [
+      "引线框架",
+      "lead frame",
+      "封装框架",
+      "C19400",
+      "C7025"
+    ]
+  },
+  {
+    "term": "纳滤膜",
+    "cardId": "mat-nanofiltration",
+    "aliases": [
+      "纳滤膜",
+      "NF 膜",
+      "nanofiltration",
+      "NF"
+    ]
+  },
+  {
+    "term": "MBR 膜",
+    "cardId": "mat-mbr-membrane",
+    "aliases": [
+      "膜生物反应器",
+      "MBR 膜组件",
+      "membrane bioreactor",
+      "MBR"
+    ]
+  },
+  {
+    "term": "增材制造金属粉末",
+    "cardId": "mat-am-metal-powder",
+    "aliases": [
+      "3D 打印金属粉",
+      "增材粉末",
+      "AM powder",
+      "metal AM powder"
+    ]
+  },
+  {
+    "term": "高纯石墨",
+    "cardId": "mat-high-purity-graphite",
+    "aliases": [
+      "等静压石墨",
+      "高纯石墨件",
+      "isostatic graphite",
+      "high-purity graphite",
+      "高纯石墨"
+    ]
+  },
+  {
+    "term": "金刚线",
+    "cardId": "mat-diamond-wire",
+    "aliases": [
+      "金刚石线",
+      "金刚切割线",
+      "diamond wire",
+      "diamond wire saw",
+      "金刚石微粉"
+    ]
+  },
+  {
+    "term": "离子交换膜",
+    "cardId": "mat-ion-exchange-membrane",
+    "aliases": [
+      "离子膜",
+      "电渗析膜",
+      "ion exchange membrane",
+      "阳膜",
+      "阴膜"
+    ]
+  },
+  {
+    "term": "三元催化",
+    "cardId": "mat-three-way-catalyst",
+    "aliases": [
+      "三元催化器",
+      "TWC",
+      "catalytic converter",
+      "three-way catalyst",
+      "三元催化"
+    ]
+  },
+  {
+    "term": "纳米晶软磁带",
+    "cardId": "mat-nanocrystalline",
+    "aliases": [
+      "纳米晶带材",
+      "Finemet 类",
+      "nanocrystalline ribbon",
+      "nanocrystalline soft magnetic",
+      "Finemet"
+    ]
+  },
+  {
+    "term": "间位芳纶",
+    "cardId": "mat-pmia",
+    "aliases": [
+      "芳纶 1313",
+      "Nomex 类",
+      "meta-aramid",
+      "间位芳纶",
+      "Nomex"
+    ]
+  },
+  {
+    "term": "漆包线",
+    "cardId": "mat-enamelled-wire",
+    "aliases": [
+      "电磁线",
+      "漆包铜线",
+      "magnet wire",
+      "enamelled wire",
+      "绕组线"
+    ]
+  },
+  {
+    "term": "热障涂层",
+    "cardId": "mat-tbc",
+    "aliases": [
+      "TBC",
+      "热喷覆隔热涂层",
+      "thermal barrier coating",
+      "YSZ",
+      "热障涂层"
+    ]
+  },
+  {
+    "term": "电刷",
+    "cardId": "mat-carbon-brush",
+    "aliases": [
+      "碳刷",
+      "电刷块",
+      "carbon brush",
+      "电刷"
+    ]
+  },
+  {
+    "term": "锂电铜箔",
+    "cardId": "mat-li-cu-foil",
+    "aliases": [
+      "负极铜箔",
+      "电池铜箔",
+      "动力铜箔",
+      "battery copper foil"
+    ]
+  },
+  {
+    "term": "光伏焊带",
+    "cardId": "mat-pv-ribbon",
+    "aliases": [
+      "涂锡铜带",
+      "互连条",
+      "汇流带",
+      "photovoltaic ribbon",
+      "焊带"
+    ]
+  },
+  {
+    "term": "锂电极片粘结剂",
+    "cardId": "mat-li-binder",
+    "aliases": [
+      "电池粘结剂",
+      "极片粘结剂",
+      "PVDF 粘结剂",
+      "electrode binder",
+      "PVDF"
+    ]
+  },
+  {
+    "term": "锂电导电剂",
+    "cardId": "mat-li-conductive-agent",
+    "aliases": [
+      "导电炭黑",
+      "碳纳米管导电浆料",
+      "导电剂",
+      "conductive additive"
+    ]
+  },
+  {
+    "term": "数据中心浸没式冷却液",
+    "cardId": "mat-immersion-coolant",
+    "aliases": [
+      "浸没式液冷工质",
+      "介电冷却液",
+      "氟化液",
+      "immersion cooling fluid"
+    ]
+  },
+  {
+    "term": "低介电电子玻璃布",
+    "cardId": "mat-low-dk-glass-cloth",
+    "aliases": [
+      "低介电玻纤布",
+      "Low-Dk 玻璃布",
+      "高速覆铜板玻璃布",
+      "low-Dk glass fabric"
+    ]
+  },
+  {
+    "term": "封接玻璃",
+    "cardId": "mat-sealing-glass",
+    "aliases": [
+      "焊料玻璃",
+      "低熔点玻璃",
+      "封接玻璃粉",
+      "sealing glass"
+    ]
+  },
+  {
+    "term": "CMP 抛光垫",
+    "cardId": "mat-cmp-pad",
+    "aliases": [
+      "抛光垫",
+      "聚氨酯抛光垫",
+      "CMP 研磨垫",
+      "CMP polishing pad",
+      "CMP"
+    ]
+  },
+  {
+    "term": "大圆柱电池壳钢带",
+    "cardId": "mat-battery-shell-steel",
+    "aliases": [
+      "电池壳钢带",
+      "镀镍电池钢壳",
+      "圆柱电池外壳材料",
+      "battery shell steel strip",
+      "46系"
+    ]
+  },
+  {
+    "term": "铝电解电容阳极箔",
+    "cardId": "mat-anode-foil",
+    "aliases": [
+      "腐蚀箔",
+      "化成箔",
+      "电容铝箔",
+      "capacitor anode aluminum foil",
+      "阳极箔"
+    ]
+  }
+]

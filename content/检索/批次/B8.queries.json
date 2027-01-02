@@ -1,0 +1,988 @@
+[
+  {
+    "q": "三层九主题是什么",
+    "expect": [
+      "nev-start-here"
+    ]
+  },
+  {
+    "q": "同平台是什么意思",
+    "expect": [
+      "nev-vehicle-platform"
+    ]
+  },
+  {
+    "q": "三电系统指哪三电",
+    "expect": [
+      "nev-three-electric"
+    ]
+  },
+  {
+    "q": "产业链里谁在造车谁在供货",
+    "expect": [
+      "nev-market-chain"
+    ]
+  },
+  {
+    "q": "动力电池包是什么",
+    "expect": [
+      "nev-battery-system"
+    ]
+  },
+  {
+    "q": "E/E架构是什么",
+    "expect": [
+      "nev-eea-system"
+    ]
+  },
+  {
+    "q": "补能和热管理为什么一起讲",
+    "expect": [
+      "nev-charging-thermal"
+    ]
+  },
+  {
+    "q": "智驾和底盘什么关系",
+    "expect": [
+      "nev-adas-chassis"
+    ]
+  },
+  {
+    "q": "岗位与能力地图怎么看",
+    "expect": [
+      "nev-career-map"
+    ]
+  },
+  {
+    "q": "电驱总成是什么",
+    "expect": [
+      "nev-edrive-system"
+    ]
+  },
+  {
+    "q": "交流慢充和OBC是什么关系",
+    "expect": [
+      "nev-ac-charging"
+    ]
+  },
+  {
+    "q": "自动驾驶L0到L5怎么分",
+    "expect": [
+      "nev-adas-levels"
+    ]
+  },
+  {
+    "q": "电芯是什么东西",
+    "expect": [
+      "nev-battery-cell"
+    ]
+  },
+  {
+    "q": "电子电气架构怎么演进",
+    "expect": [
+      "nev-eea-evolution"
+    ]
+  },
+  {
+    "q": "三电能量流怎么看",
+    "expect": [
+      "nev-energy-flow"
+    ]
+  },
+  {
+    "q": "多合一电驱是什么",
+    "expect": [
+      "nev-multi-in-one-drive"
+    ]
+  },
+  {
+    "q": "车企岗位分类地图",
+    "expect": [
+      "nev-role-map"
+    ]
+  },
+  {
+    "q": "汽车产业链全景图",
+    "expect": [
+      "nev-supply-chain-map"
+    ]
+  },
+  {
+    "q": "一辆电动车由哪些部分组成",
+    "expect": [
+      "nev-vehicle-systems"
+    ]
+  },
+  {
+    "q": "直流快充为什么比慢充快",
+    "expect": [
+      "nev-dc-fast-charging"
+    ]
+  },
+  {
+    "q": "汽车功能域是怎么划分的",
+    "expect": [
+      "nev-domain-controller"
+    ]
+  },
+  {
+    "q": "LFP电池是什么",
+    "expect": [
+      "nev-lfp"
+    ]
+  },
+  {
+    "q": "电机本体设计工程师做什么",
+    "expect": [
+      "nev-motor-design-role"
+    ]
+  },
+  {
+    "q": "PMSM是什么电机",
+    "expect": [
+      "nev-pmsm"
+    ]
+  },
+  {
+    "q": "纯电插混增程怎么区分",
+    "expect": [
+      "nev-powertrain-forms"
+    ]
+  },
+  {
+    "q": "自动驾驶需要哪些传感器",
+    "expect": [
+      "nev-sensor-suite"
+    ]
+  },
+  {
+    "q": "车企为什么要垂直整合",
+    "expect": [
+      "nev-vertical-integration"
+    ]
+  },
+  {
+    "q": "800V高压平台是什么",
+    "expect": [
+      "nev-voltage-platform"
+    ]
+  },
+  {
+    "q": "端到端智驾大模型是什么",
+    "expect": [
+      "nev-adas-algorithm"
+    ]
+  },
+  {
+    "q": "原生纯电平台是什么",
+    "expect": [
+      "nev-car-platform"
+    ]
+  },
+  {
+    "q": "充电接口国标有哪些",
+    "expect": [
+      "nev-charging-protocol"
+    ]
+  },
+  {
+    "q": "电驱系统集成岗做什么",
+    "expect": [
+      "nev-edrive-system-role"
+    ]
+  },
+  {
+    "q": "发卡电机是什么",
+    "expect": [
+      "nev-hairpin-motor"
+    ]
+  },
+  {
+    "q": "动能回收和刹车怎么配合",
+    "expect": [
+      "nev-regen-braking"
+    ]
+  },
+  {
+    "q": "批发销量和上险量区别",
+    "expect": [
+      "nev-sales-metrics"
+    ]
+  },
+  {
+    "q": "三元锂电池为什么能量密度高",
+    "expect": [
+      "nev-ternary"
+    ]
+  },
+  {
+    "q": "区域电子电气架构是什么",
+    "expect": [
+      "nev-zonal-architecture"
+    ]
+  },
+  {
+    "q": "CAN总线是怎么通信的",
+    "expect": [
+      "nev-can-bus"
+    ]
+  },
+  {
+    "q": "充电曲线和充电倍率怎么看",
+    "expect": [
+      "nev-charging-curve"
+    ]
+  },
+  {
+    "q": "磷酸锰铁锂和磷酸铁锂区别",
+    "expect": [
+      "nev-lmfp",
+      "nev-lfp"
+    ]
+  },
+  {
+    "q": "新能源渗透率怎么算",
+    "expect": [
+      "nev-market-penetration"
+    ]
+  },
+  {
+    "q": "油冷电机怎么散热",
+    "expect": [
+      "nev-oil-cooled-motor"
+    ]
+  },
+  {
+    "q": "滑板底盘是什么",
+    "expect": [
+      "nev-skateboard-chassis"
+    ]
+  },
+  {
+    "q": "智能座舱是什么体验",
+    "expect": [
+      "nev-smart-cockpit"
+    ]
+  },
+  {
+    "q": "热管理工程师做什么",
+    "expect": [
+      "nev-thermal-role"
+    ]
+  },
+  {
+    "q": "三电各自负责什么指标",
+    "expect": [
+      "nev-three-electric-division"
+    ]
+  },
+  {
+    "q": "车载以太网和CAN区别",
+    "expect": [
+      "nev-automotive-ethernet"
+    ]
+  },
+  {
+    "q": "车机操作系统有哪些",
+    "expect": [
+      "nev-cockpit-os"
+    ]
+  },
+  {
+    "q": "交流异步电机为什么不怕退磁",
+    "expect": [
+      "nev-induction-motor"
+    ]
+  },
+  {
+    "q": "兆瓦闪充是什么概念",
+    "expect": [
+      "nev-megawatt-charging"
+    ]
+  },
+  {
+    "q": "NVH工程师主要做什么",
+    "expect": [
+      "nev-nvh-role"
+    ]
+  },
+  {
+    "q": "车企价格战为什么打不停",
+    "expect": [
+      "nev-price-war"
+    ]
+  },
+  {
+    "q": "钠离子电池为什么不常见",
+    "expect": [
+      "nev-sodium-ion"
+    ]
+  },
+  {
+    "q": "VCU整车控制器作用",
+    "expect": [
+      "nev-vcu"
+    ]
+  },
+  {
+    "q": "A00级和A级车怎么分",
+    "expect": [
+      "nev-vehicle-segments"
+    ]
+  },
+  {
+    "q": "轴向磁通电机是什么",
+    "expect": [
+      "nev-axial-flux-motor"
+    ]
+  },
+  {
+    "q": "换电模式车电分离是什么",
+    "expect": [
+      "nev-battery-swap"
+    ]
+  },
+  {
+    "q": "电控软件工程师做什么",
+    "expect": [
+      "nev-controls-software-role"
+    ]
+  },
+  {
+    "q": "风阻系数CdA怎么算",
+    "expect": [
+      "nev-drag-coefficient"
+    ]
+  },
+  {
+    "q": "插混和增程三电有什么区别",
+    "expect": [
+      "nev-hybrid-three-electric"
+    ]
+  },
+  {
+    "q": "LIN总线和FlexRay区别",
+    "expect": [
+      "nev-lin-flexray"
+    ]
+  },
+  {
+    "q": "车企阵营怎么分派系",
+    "expect": [
+      "nev-oem-landscape"
+    ]
+  },
+  {
+    "q": "CTP和CTC什么区别",
+    "expect": [
+      "nev-pack-integration"
+    ]
+  },
+  {
+    "q": "线控转向SBW是什么",
+    "expect": [
+      "nev-steer-by-wire"
+    ]
+  },
+  {
+    "q": "BMS电池管理系统负责什么",
+    "expect": [
+      "nev-bms"
+    ]
+  },
+  {
+    "q": "线控制动EHB和EMB区别",
+    "expect": [
+      "nev-brake-by-wire"
+    ]
+  },
+  {
+    "q": "双电机四驱怎么分配扭矩",
+    "expect": [
+      "nev-dual-motor-awd"
+    ]
+  },
+  {
+    "q": "中国车企为什么出海建厂",
+    "expect": [
+      "nev-globalization"
+    ]
+  },
+  {
+    "q": "电机控制器MCU和逆变器区别",
+    "expect": [
+      "nev-motor-controller"
+    ]
+  },
+  {
+    "q": "试验验证岗DV和PV区别",
+    "expect": [
+      "nev-test-validation-role"
+    ]
+  },
+  {
+    "q": "V2G和V2L有什么区别",
+    "expect": [
+      "nev-v2g-v2l"
+    ]
+  },
+  {
+    "q": "整备质量和总质量区别",
+    "expect": [
+      "nev-vehicle-mass"
+    ]
+  },
+  {
+    "q": "整车线束由什么组成",
+    "expect": [
+      "nev-wiring-harness"
+    ]
+  },
+  {
+    "q": "空气悬架和CDC区别",
+    "expect": [
+      "nev-air-suspension"
+    ]
+  },
+  {
+    "q": "ISO 26262功能安全是什么",
+    "expect": [
+      "nev-functional-safety"
+    ]
+  },
+  {
+    "q": "政策怎么变成汽车技术指标",
+    "expect": [
+      "nev-policy-to-spec"
+    ]
+  },
+  {
+    "q": "整车项目经理每天做什么",
+    "expect": [
+      "nev-project-management-role"
+    ]
+  },
+  {
+    "q": "SiC MOSFET是什么器件",
+    "expect": [
+      "nev-sic-mosfet"
+    ]
+  },
+  {
+    "q": "三电温度窗口是什么意思",
+    "expect": [
+      "nev-temp-window"
+    ]
+  },
+  {
+    "q": "整车热管理包括哪些部分",
+    "expect": [
+      "nev-thermal-management"
+    ]
+  },
+  {
+    "q": "电池热失控是怎么发生的",
+    "expect": [
+      "nev-thermal-runaway"
+    ]
+  },
+  {
+    "q": "整车开发流程有哪些阶段",
+    "expect": [
+      "nev-vehicle-development"
+    ]
+  },
+  {
+    "q": "车载网络安全怎么防攻击",
+    "expect": [
+      "nev-automotive-cybersecurity"
+    ]
+  },
+  {
+    "q": "电池衰减怎么看SOH",
+    "expect": [
+      "nev-battery-degradation"
+    ]
+  },
+  {
+    "q": "白车身和承载式车身是什么",
+    "expect": [
+      "nev-body-structure"
+    ]
+  },
+  {
+    "q": "车企利润率和单车利润怎么算",
+    "expect": [
+      "nev-business-metrics"
+    ]
+  },
+  {
+    "q": "底盘域控制器做了什么",
+    "expect": [
+      "nev-chassis-domain"
+    ]
+  },
+  {
+    "q": "热泵空调比PTC省电吗",
+    "expect": [
+      "nev-heat-pump"
+    ]
+  },
+  {
+    "q": "新能源汽车12V小电瓶是什么",
+    "expect": [
+      "nev-lv-system"
+    ]
+  },
+  {
+    "q": "SQE供应商质量管理做什么",
+    "expect": [
+      "nev-quality-supplier-role"
+    ]
+  },
+  {
+    "q": "电车减速器为什么只有一个挡",
+    "expect": [
+      "nev-reducer"
+    ]
+  },
+  {
+    "q": "新能源车后市场有哪些生意",
+    "expect": [
+      "nev-aftermarket"
+    ]
+  },
+  {
+    "q": "电池包电压由什么决定",
+    "expect": [
+      "nev-battery-voltage"
+    ]
+  },
+  {
+    "q": "能力项自评三问是什么",
+    "expect": [
+      "nev-capability-self-assessment"
+    ]
+  },
+  {
+    "q": "底盘调校主要调什么",
+    "expect": [
+      "nev-chassis-tuning"
+    ]
+  },
+  {
+    "q": "电机效率MAP怎么看",
+    "expect": [
+      "nev-efficiency-map"
+    ]
+  },
+  {
+    "q": "一体化压铸修起来贵吗",
+    "expect": [
+      "nev-giga-casting"
+    ]
+  },
+  {
+    "q": "新能源车高压安全怎么防",
+    "expect": [
+      "nev-hv-safety"
+    ]
+  },
+  {
+    "q": "热管理耦合和借热是什么",
+    "expect": [
+      "nev-thermal-coupling"
+    ]
+  },
+  {
+    "q": "扭矩请求和仲裁怎么工作",
+    "expect": [
+      "nev-torque-request"
+    ]
+  },
+  {
+    "q": "汽车人转岗怎么迁移能力",
+    "expect": [
+      "nev-career-transition"
+    ]
+  },
+  {
+    "q": "电车冬天续航打几折",
+    "expect": [
+      "nev-cold-weather-strategy"
+    ]
+  },
+  {
+    "q": "车用电机评价指标有哪些",
+    "expect": [
+      "nev-motor-evaluation"
+    ]
+  },
+  {
+    "q": "高压配电盒PDU是什么",
+    "expect": [
+      "nev-power-distribution"
+    ]
+  },
+  {
+    "q": "整车NVH主要评价什么",
+    "expect": [
+      "nev-vehicle-nvh"
+    ]
+  },
+  {
+    "q": "整车安全包括哪些方面",
+    "expect": [
+      "nev-vehicle-safety"
+    ]
+  },
+  {
+    "q": "C-NCAP碰撞测试几星怎么评",
+    "expect": [
+      "nev-crash-testing"
+    ]
+  },
+  {
+    "q": "UDS诊断和OBD区别",
+    "expect": [
+      "nev-diagnostics-uds"
+    ]
+  },
+  {
+    "q": "自动泊车APA和记忆泊车区别",
+    "expect": [
+      "nev-intelligent-parking"
+    ]
+  },
+  {
+    "q": "电池包热蔓延怎么阻断",
+    "expect": [
+      "nev-thermal-safety"
+    ]
+  },
+  {
+    "q": "电驱总成EDU是什么",
+    "expect": [
+      "nev-edrive-system"
+    ]
+  },
+  {
+    "q": "慢充和快充有什么区别",
+    "expect": [
+      "nev-ac-charging",
+      "nev-dc-fast-charging"
+    ]
+  },
+  {
+    "q": "方形电芯和圆柱电芯区别",
+    "expect": [
+      "nev-battery-cell"
+    ]
+  },
+  {
+    "q": "三合一和八合一电驱区别",
+    "expect": [
+      "nev-multi-in-one-drive"
+    ]
+  },
+  {
+    "q": "产业链分成哪几层",
+    "expect": [
+      "nev-supply-chain-map"
+    ]
+  },
+  {
+    "q": "整车四大件是什么",
+    "expect": [
+      "nev-vehicle-systems"
+    ]
+  },
+  {
+    "q": "DCFC快充是什么",
+    "expect": [
+      "nev-dc-fast-charging"
+    ]
+  },
+  {
+    "q": "智能车为什么要有域控制器",
+    "expect": [
+      "nev-domain-controller"
+    ]
+  },
+  {
+    "q": "铁锂电池和三元电池哪个好",
+    "expect": [
+      "nev-lfp",
+      "nev-ternary"
+    ]
+  },
+  {
+    "q": "永磁同步和异步电机哪个好",
+    "expect": [
+      "nev-pmsm",
+      "nev-induction-motor"
+    ]
+  },
+  {
+    "q": "BEV PHEV EREV HEV区别",
+    "expect": [
+      "nev-powertrain-forms"
+    ]
+  },
+  {
+    "q": "400V和800V平台区别",
+    "expect": [
+      "nev-voltage-platform"
+    ]
+  },
+  {
+    "q": "BEV+Transformer是什么",
+    "expect": [
+      "nev-adas-algorithm"
+    ]
+  },
+  {
+    "q": "充电枪接口标准有哪些",
+    "expect": [
+      "nev-charging-protocol"
+    ]
+  },
+  {
+    "q": "扁线绕组为什么效率高",
+    "expect": [
+      "nev-hairpin-motor"
+    ]
+  },
+  {
+    "q": "CRBS是什么",
+    "expect": [
+      "nev-regen-braking"
+    ]
+  },
+  {
+    "q": "NCM和NCA电池区别",
+    "expect": [
+      "nev-ternary"
+    ]
+  },
+  {
+    "q": "车载CAN网络是什么",
+    "expect": [
+      "nev-can-bus"
+    ]
+  },
+  {
+    "q": "C-rate是什么",
+    "expect": [
+      "nev-charging-curve"
+    ]
+  },
+  {
+    "q": "LMFP是什么材料",
+    "expect": [
+      "nev-lmfp"
+    ]
+  },
+  {
+    "q": "喷油冷却电机是什么",
+    "expect": [
+      "nev-oil-cooled-motor"
+    ]
+  },
+  {
+    "q": "单对以太网是什么",
+    "expect": [
+      "nev-automotive-ethernet"
+    ]
+  },
+  {
+    "q": "异步电机为什么便宜",
+    "expect": [
+      "nev-induction-motor"
+    ]
+  },
+  {
+    "q": "MCS兆瓦充电系统是什么",
+    "expect": [
+      "nev-megawatt-charging"
+    ]
+  },
+  {
+    "q": "VCU和BMS有什么区别",
+    "expect": [
+      "nev-vcu",
+      "nev-bms"
+    ]
+  },
+  {
+    "q": "AFPM电机是什么",
+    "expect": [
+      "nev-axial-flux-motor"
+    ]
+  },
+  {
+    "q": "P0到P4电机位置是什么",
+    "expect": [
+      "nev-hybrid-three-electric"
+    ]
+  },
+  {
+    "q": "电池包成组方式演进",
+    "expect": [
+      "nev-pack-integration"
+    ]
+  },
+  {
+    "q": "电池管理系统BMU和BCU区别",
+    "expect": [
+      "nev-bms"
+    ]
+  },
+  {
+    "q": "One-Box线控制动是什么",
+    "expect": [
+      "nev-brake-by-wire"
+    ]
+  },
+  {
+    "q": "车网互动可以反向放电吗",
+    "expect": [
+      "nev-v2g-v2l"
+    ]
+  },
+  {
+    "q": "碳化硅为什么适合800V平台",
+    "expect": [
+      "nev-sic-mosfet",
+      "nev-voltage-platform"
+    ]
+  },
+  {
+    "q": "热蔓延和热失控区别",
+    "expect": [
+      "nev-thermal-runaway"
+    ]
+  },
+  {
+    "q": "电池循环寿命和日历寿命区别",
+    "expect": [
+      "nev-battery-degradation"
+    ]
+  },
+  {
+    "q": "低温热泵为什么还要PTC",
+    "expect": [
+      "nev-heat-pump"
+    ]
+  },
+  {
+    "q": "串联数和电压平台怎么匹配",
+    "expect": [
+      "nev-battery-voltage"
+    ]
+  },
+  {
+    "q": "效率场和等效率线是什么",
+    "expect": [
+      "nev-efficiency-map"
+    ]
+  },
+  {
+    "q": "GB/T 18488考核哪些指标",
+    "expect": [
+      "nev-motor-evaluation"
+    ]
+  },
+  {
+    "q": "车载DTC故障码怎么读",
+    "expect": [
+      "nev-diagnostics-uds"
+    ]
+  },
+  {
+    "q": "电池包热安全防护有哪些",
+    "expect": [
+      "nev-thermal-safety"
+    ]
+  },
+  {
+    "q": "家常菜谱大全",
+    "expect": []
+  },
+  {
+    "q": "电饭煲做蛋糕",
+    "expect": []
+  },
+  {
+    "q": "空气炸锅炸薯条",
+    "expect": []
+  },
+  {
+    "q": "厨房收纳技巧",
+    "expect": []
+  },
+  {
+    "q": "小户型怎么布置",
+    "expect": []
+  },
+  {
+    "q": "出租屋改造预算",
+    "expect": []
+  },
+  {
+    "q": "阳台种菜入门",
+    "expect": []
+  },
+  {
+    "q": "猫砂多久换一次",
+    "expect": []
+  },
+  {
+    "q": "宠物洗澡频率",
+    "expect": []
+  },
+  {
+    "q": "鱼缸换水方法",
+    "expect": []
+  },
+  {
+    "q": "室内养什么花",
+    "expect": []
+  },
+  {
+    "q": "插花入门教程",
+    "expect": []
+  },
+  {
+    "q": "香薰蜡烛怎么选",
+    "expect": []
+  },
+  {
+    "q": "睡眠质量怎么提高",
+    "expect": []
+  },
+  {
+    "q": "颈椎不舒服怎么放松",
+    "expect": []
+  },
+  {
+    "q": "泡脚水温多少",
+    "expect": []
+  },
+  {
+    "q": "喝茶有什么讲究",
+    "expect": []
+  },
+  {
+    "q": "咖啡豆怎么保存",
+    "expect": []
+  },
+  {
+    "q": "周末宅家做什么",
+    "expect": []
+  },
+  {
+    "q": "家庭聚会小游戏",
+    "expect": []
+  }
+]

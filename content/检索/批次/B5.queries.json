@@ -1,0 +1,1563 @@
+[
+  {
+    "q": "工艺知识图鉴怎么用",
+    "expect": [
+      "craft-overview"
+    ]
+  },
+  {
+    "q": "翻砂是什么工艺",
+    "expect": [
+      "craft-sand-casting"
+    ]
+  },
+  {
+    "q": "呋喃树脂砂",
+    "expect": [
+      "craft-resin-sand-casting"
+    ]
+  },
+  {
+    "q": "钢模铸造",
+    "expect": [
+      "craft-permanent-mold-casting"
+    ]
+  },
+  {
+    "q": "压铸是什么工艺",
+    "expect": [
+      "craft-high-pressure-die-casting"
+    ]
+  },
+  {
+    "q": "低压铸造工艺",
+    "expect": [
+      "craft-low-pressure-casting"
+    ]
+  },
+  {
+    "q": "失蜡法铸造",
+    "expect": [
+      "craft-investment-casting"
+    ]
+  },
+  {
+    "q": "消失模铸造怎么做",
+    "expect": [
+      "craft-lost-foam-casting"
+    ]
+  },
+  {
+    "q": "离心浇铸",
+    "expect": [
+      "craft-centrifugal-casting"
+    ]
+  },
+  {
+    "q": "连铸工艺流程",
+    "expect": [
+      "craft-continuous-casting"
+    ]
+  },
+  {
+    "q": "薄壳铸造",
+    "expect": [
+      "craft-shell-mold-casting"
+    ]
+  },
+  {
+    "q": "液态模锻是什么",
+    "expect": [
+      "craft-squeeze-casting"
+    ]
+  },
+  {
+    "q": "半固态压铸",
+    "expect": [
+      "craft-semi-solid-forming"
+    ]
+  },
+  {
+    "q": "反压铸造",
+    "expect": [
+      "craft-counter-pressure-casting"
+    ]
+  },
+  {
+    "q": "真空密封造型",
+    "expect": [
+      "craft-v-process-casting"
+    ]
+  },
+  {
+    "q": "砂芯怎么制作",
+    "expect": [
+      "craft-core-making"
+    ]
+  },
+  {
+    "q": "石膏模铸造",
+    "expect": [
+      "craft-plaster-mold-casting"
+    ]
+  },
+  {
+    "q": "负压吸铸",
+    "expect": [
+      "craft-vacuum-suction-casting"
+    ]
+  },
+  {
+    "q": "自由锻造工艺",
+    "expect": [
+      "craft-free-forging"
+    ]
+  },
+  {
+    "q": "热模锻",
+    "expect": [
+      "craft-die-forging"
+    ]
+  },
+  {
+    "q": "冷镦成形",
+    "expect": [
+      "craft-cold-upsetting"
+    ]
+  },
+  {
+    "q": "冷挤压工艺",
+    "expect": [
+      "craft-cold-extrusion"
+    ]
+  },
+  {
+    "q": "热挤压加工",
+    "expect": [
+      "craft-hot-extrusion"
+    ]
+  },
+  {
+    "q": "落料冲孔",
+    "expect": [
+      "craft-blanking"
+    ]
+  },
+  {
+    "q": "拉延工艺",
+    "expect": [
+      "craft-deep-drawing"
+    ]
+  },
+  {
+    "q": "板材折弯",
+    "expect": [
+      "craft-bending"
+    ]
+  },
+  {
+    "q": "翻孔翻边",
+    "expect": [
+      "craft-flanging"
+    ]
+  },
+  {
+    "q": "金属旋压成形",
+    "expect": [
+      "craft-spinning"
+    ]
+  },
+  {
+    "q": "轧钢工艺流程",
+    "expect": [
+      "craft-rolling"
+    ]
+  },
+  {
+    "q": "冷拔加工",
+    "expect": [
+      "craft-drawing"
+    ]
+  },
+  {
+    "q": "精冲工艺",
+    "expect": [
+      "craft-fine-blanking"
+    ]
+  },
+  {
+    "q": "辊锻工艺",
+    "expect": [
+      "craft-roll-forging"
+    ]
+  },
+  {
+    "q": "粉末压制烧结",
+    "expect": [
+      "craft-powder-metallurgy"
+    ]
+  },
+  {
+    "q": "楔横轧工艺",
+    "expect": [
+      "craft-cross-wedge-rolling"
+    ]
+  },
+  {
+    "q": "内高压成形",
+    "expect": [
+      "craft-hydroforming"
+    ]
+  },
+  {
+    "q": "热镦成形",
+    "expect": [
+      "craft-hot-upsetting"
+    ]
+  },
+  {
+    "q": "滚丝工艺",
+    "expect": [
+      "craft-thread-rolling"
+    ]
+  },
+  {
+    "q": "MIM 工艺",
+    "expect": [
+      "craft-metal-injection-molding"
+    ]
+  },
+  {
+    "q": "车床加工",
+    "expect": [
+      "craft-turning"
+    ]
+  },
+  {
+    "q": "铣床加工",
+    "expect": [
+      "craft-milling"
+    ]
+  },
+  {
+    "q": "钻削加工",
+    "expect": [
+      "craft-drilling"
+    ]
+  },
+  {
+    "q": "镗缸",
+    "expect": [
+      "craft-boring"
+    ]
+  },
+  {
+    "q": "铰削加工",
+    "expect": [
+      "craft-reaming"
+    ]
+  },
+  {
+    "q": "磨床加工",
+    "expect": [
+      "craft-grinding"
+    ]
+  },
+  {
+    "q": "内孔珩磨",
+    "expect": [
+      "craft-honing"
+    ]
+  },
+  {
+    "q": "滚齿加工",
+    "expect": [
+      "craft-gear-hobbing"
+    ]
+  },
+  {
+    "q": "插齿加工",
+    "expect": [
+      "craft-gear-shaping"
+    ]
+  },
+  {
+    "q": "拉削加工",
+    "expect": [
+      "craft-broaching"
+    ]
+  },
+  {
+    "q": "刨床加工",
+    "expect": [
+      "craft-planing-and-slotting"
+    ]
+  },
+  {
+    "q": "攻螺纹",
+    "expect": [
+      "craft-tapping-and-threading"
+    ]
+  },
+  {
+    "q": "电火花加工",
+    "expect": [
+      "craft-edm-sinking"
+    ]
+  },
+  {
+    "q": "慢走丝线切割",
+    "expect": [
+      "craft-wire-edm"
+    ]
+  },
+  {
+    "q": "光纤激光切割",
+    "expect": [
+      "craft-laser-cutting"
+    ]
+  },
+  {
+    "q": "水射流切割",
+    "expect": [
+      "craft-waterjet-cutting"
+    ]
+  },
+  {
+    "q": "等离子弧切割",
+    "expect": [
+      "craft-plasma-cutting"
+    ]
+  },
+  {
+    "q": "超声波打孔",
+    "expect": [
+      "craft-ultrasonic-machining"
+    ]
+  },
+  {
+    "q": "剃齿加工",
+    "expect": [
+      "craft-gear-shaving"
+    ]
+  },
+  {
+    "q": "磨齿加工",
+    "expect": [
+      "craft-gear-grinding"
+    ]
+  },
+  {
+    "q": "枪钻",
+    "expect": [
+      "craft-gundrilling"
+    ]
+  },
+  {
+    "q": "珩齿加工",
+    "expect": [
+      "craft-gear-honing"
+    ]
+  },
+  {
+    "q": "平面研磨",
+    "expect": [
+      "craft-lapping"
+    ]
+  },
+  {
+    "q": "镜面抛光",
+    "expect": [
+      "craft-polishing"
+    ]
+  },
+  {
+    "q": "磨粒流加工",
+    "expect": [
+      "craft-abrasive-flow-machining"
+    ]
+  },
+  {
+    "q": "带锯下料",
+    "expect": [
+      "craft-sawing"
+    ]
+  },
+  {
+    "q": "焊条电弧焊",
+    "expect": [
+      "craft-smaw"
+    ]
+  },
+  {
+    "q": "钨极氩弧焊",
+    "expect": [
+      "craft-tig-welding"
+    ]
+  },
+  {
+    "q": "二保焊是什么",
+    "expect": [
+      "craft-mig-mag-welding"
+    ]
+  },
+  {
+    "q": "激光焊接工艺",
+    "expect": [
+      "craft-laser-welding"
+    ]
+  },
+  {
+    "q": "点焊",
+    "expect": [
+      "craft-spot-welding"
+    ]
+  },
+  {
+    "q": "滚焊",
+    "expect": [
+      "craft-seam-welding"
+    ]
+  },
+  {
+    "q": "搅拌摩擦焊原理",
+    "expect": [
+      "craft-friction-stir-welding"
+    ]
+  },
+  {
+    "q": "超声波熔接",
+    "expect": [
+      "craft-ultrasonic-welding"
+    ]
+  },
+  {
+    "q": "真空电子束焊",
+    "expect": [
+      "craft-electron-beam-welding"
+    ]
+  },
+  {
+    "q": "硬钎焊",
+    "expect": [
+      "craft-brazing"
+    ]
+  },
+  {
+    "q": "扩散焊工艺",
+    "expect": [
+      "craft-diffusion-welding"
+    ]
+  },
+  {
+    "q": "结构胶粘接",
+    "expect": [
+      "craft-adhesive-bonding"
+    ]
+  },
+  {
+    "q": "拉铆",
+    "expect": [
+      "craft-riveting"
+    ]
+  },
+  {
+    "q": "螺栓防松",
+    "expect": [
+      "craft-threaded-fasteners"
+    ]
+  },
+  {
+    "q": "过盈配合怎么装",
+    "expect": [
+      "craft-interference-fit"
+    ]
+  },
+  {
+    "q": "卡扣装配",
+    "expect": [
+      "craft-snap-fit"
+    ]
+  },
+  {
+    "q": "埋弧自动焊",
+    "expect": [
+      "craft-submerged-arc-welding"
+    ]
+  },
+  {
+    "q": "药芯焊丝焊接",
+    "expect": [
+      "craft-fcaw"
+    ]
+  },
+  {
+    "q": "等离子焊接",
+    "expect": [
+      "craft-plasma-arc-welding"
+    ]
+  },
+  {
+    "q": "螺母凸焊",
+    "expect": [
+      "craft-projection-welding"
+    ]
+  },
+  {
+    "q": "栓钉焊",
+    "expect": [
+      "craft-stud-welding"
+    ]
+  },
+  {
+    "q": "耐磨堆焊",
+    "expect": [
+      "craft-hardfacing"
+    ]
+  },
+  {
+    "q": "摩擦焊工艺",
+    "expect": [
+      "craft-friction-welding"
+    ]
+  },
+  {
+    "q": "激光复合焊",
+    "expect": [
+      "craft-laser-hybrid-welding"
+    ]
+  },
+  {
+    "q": "氧乙炔焊",
+    "expect": [
+      "craft-oxyfuel-welding"
+    ]
+  },
+  {
+    "q": "注塑工艺",
+    "expect": [
+      "craft-injection-molding"
+    ]
+  },
+  {
+    "q": "双色注塑工艺",
+    "expect": [
+      "craft-two-shot-molding"
+    ]
+  },
+  {
+    "q": "气辅成形",
+    "expect": [
+      "craft-gas-assisted-injection"
+    ]
+  },
+  {
+    "q": "塑料挤出",
+    "expect": [
+      "craft-extrusion"
+    ]
+  },
+  {
+    "q": "中空吹塑",
+    "expect": [
+      "craft-blow-molding"
+    ]
+  },
+  {
+    "q": "压延成膜",
+    "expect": [
+      "craft-calendering"
+    ]
+  },
+  {
+    "q": "滚塑工艺",
+    "expect": [
+      "craft-rotomolding"
+    ]
+  },
+  {
+    "q": "模压成形",
+    "expect": [
+      "craft-compression-and-transfer-molding"
+    ]
+  },
+  {
+    "q": "吸塑",
+    "expect": [
+      "craft-thermoforming"
+    ]
+  },
+  {
+    "q": "微发泡注塑",
+    "expect": [
+      "craft-foaming"
+    ]
+  },
+  {
+    "q": "玻璃钢手糊",
+    "expect": [
+      "craft-hand-layup"
+    ]
+  },
+  {
+    "q": "纤维缠绕工艺",
+    "expect": [
+      "craft-filament-winding"
+    ]
+  },
+  {
+    "q": "拉挤工艺",
+    "expect": [
+      "craft-pultrusion"
+    ]
+  },
+  {
+    "q": "热压罐固化",
+    "expect": [
+      "craft-autoclave"
+    ]
+  },
+  {
+    "q": "RTM 成型",
+    "expect": [
+      "craft-rtm"
+    ]
+  },
+  {
+    "q": "片状模塑料模压",
+    "expect": [
+      "craft-smc-molding"
+    ]
+  },
+  {
+    "q": "热板熔接",
+    "expect": [
+      "craft-hot-plate-welding"
+    ]
+  },
+  {
+    "q": "真空导入",
+    "expect": [
+      "craft-vacuum-infusion"
+    ]
+  },
+  {
+    "q": "透射激光焊接",
+    "expect": [
+      "craft-laser-transmission-welding"
+    ]
+  },
+  {
+    "q": "模内贴标",
+    "expect": [
+      "craft-in-mold-decoration"
+    ]
+  },
+  {
+    "q": "真空袋工艺",
+    "expect": [
+      "craft-vacuum-bagging"
+    ]
+  },
+  {
+    "q": "嵌件包胶",
+    "expect": [
+      "craft-insert-molding"
+    ]
+  },
+  {
+    "q": "注拉吹",
+    "expect": [
+      "craft-stretch-blow-molding"
+    ]
+  },
+  {
+    "q": "流延薄膜",
+    "expect": [
+      "craft-cast-film-extrusion"
+    ]
+  },
+  {
+    "q": "FDM 打印",
+    "expect": [
+      "craft-fdm"
+    ]
+  },
+  {
+    "q": "光固化 3D 打印",
+    "expect": [
+      "craft-sla-dlp"
+    ]
+  },
+  {
+    "q": "激光粉末烧结",
+    "expect": [
+      "craft-sls"
+    ]
+  },
+  {
+    "q": "金属 3D 打印",
+    "expect": [
+      "craft-slm"
+    ]
+  },
+  {
+    "q": "电子束熔融",
+    "expect": [
+      "craft-ebm"
+    ]
+  },
+  {
+    "q": "粘结剂喷射成形",
+    "expect": [
+      "craft-binder-jetting"
+    ]
+  },
+  {
+    "q": "定向能量沉积",
+    "expect": [
+      "craft-ded"
+    ]
+  },
+  {
+    "q": "连续纤维 3D 打印",
+    "expect": [
+      "craft-continuous-fiber-printing"
+    ]
+  },
+  {
+    "q": "多材料 3D 打印",
+    "expect": [
+      "craft-multi-material-printing"
+    ]
+  },
+  {
+    "q": "电弧增材制造",
+    "expect": [
+      "craft-waam"
+    ]
+  },
+  {
+    "q": "激光熔覆技术",
+    "expect": [
+      "craft-laser-cladding"
+    ]
+  },
+  {
+    "q": "退火工艺",
+    "expect": [
+      "craft-annealing"
+    ]
+  },
+  {
+    "q": "正火工艺",
+    "expect": [
+      "craft-normalizing"
+    ]
+  },
+  {
+    "q": "淬火工艺",
+    "expect": [
+      "craft-quenching"
+    ]
+  },
+  {
+    "q": "回火工艺",
+    "expect": [
+      "craft-tempering"
+    ]
+  },
+  {
+    "q": "调质处理",
+    "expect": [
+      "craft-quench-and-temper"
+    ]
+  },
+  {
+    "q": "渗碳淬火",
+    "expect": [
+      "craft-carburizing"
+    ]
+  },
+  {
+    "q": "氮化处理",
+    "expect": [
+      "craft-nitriding"
+    ]
+  },
+  {
+    "q": "高频淬火",
+    "expect": [
+      "craft-induction-hardening"
+    ]
+  },
+  {
+    "q": "固溶淬火",
+    "expect": [
+      "craft-solution-treatment"
+    ]
+  },
+  {
+    "q": "沉淀硬化",
+    "expect": [
+      "craft-age-hardening"
+    ]
+  },
+  {
+    "q": "超深冷处理",
+    "expect": [
+      "craft-cryogenic-treatment"
+    ]
+  },
+  {
+    "q": "消除应力退火",
+    "expect": [
+      "craft-stress-relief-annealing"
+    ]
+  },
+  {
+    "q": "真空淬火",
+    "expect": [
+      "craft-vacuum-heat-treatment"
+    ]
+  },
+  {
+    "q": "加工硬化",
+    "expect": [
+      "craft-work-hardening"
+    ]
+  },
+  {
+    "q": "贝氏体淬火",
+    "expect": [
+      "craft-isothermal-quenching"
+    ]
+  },
+  {
+    "q": "激光表面淬火",
+    "expect": [
+      "craft-laser-hardening"
+    ]
+  },
+  {
+    "q": "HIP 处理",
+    "expect": [
+      "craft-hot-isostatic-pressing"
+    ]
+  },
+  {
+    "q": "球化退火工艺",
+    "expect": [
+      "craft-spheroidizing"
+    ]
+  },
+  {
+    "q": "矫直",
+    "expect": [
+      "craft-straightening"
+    ]
+  },
+  {
+    "q": "马氏体分级淬火",
+    "expect": [
+      "craft-martempering"
+    ]
+  },
+  {
+    "q": "室温时效",
+    "expect": [
+      "craft-natural-aging"
+    ]
+  },
+  {
+    "q": "去毛刺工艺",
+    "expect": [
+      "craft-deburring"
+    ]
+  },
+  {
+    "q": "喷丸处理",
+    "expect": [
+      "craft-shot-peening"
+    ]
+  },
+  {
+    "q": "无损检测方法",
+    "expect": [
+      "craft-ndt-overview"
+    ]
+  },
+  {
+    "q": "超声波探伤",
+    "expect": [
+      "craft-ultrasonic-testing"
+    ]
+  },
+  {
+    "q": "X 光探伤",
+    "expect": [
+      "craft-radiographic-testing"
+    ]
+  },
+  {
+    "q": "磁粉探伤",
+    "expect": [
+      "craft-magnetic-particle-testing"
+    ]
+  },
+  {
+    "q": "着色渗透探伤",
+    "expect": [
+      "craft-penetrant-testing"
+    ]
+  },
+  {
+    "q": "涡流探伤",
+    "expect": [
+      "craft-eddy-current-testing"
+    ]
+  },
+  {
+    "q": "金相检验",
+    "expect": [
+      "craft-metallographic-analysis"
+    ]
+  },
+  {
+    "q": "三坐标测量机",
+    "expect": [
+      "craft-cmm-measurement"
+    ]
+  },
+  {
+    "q": "工业CT",
+    "expect": [
+      "craft-industrial-ct"
+    ]
+  },
+  {
+    "q": "零件清洁度",
+    "expect": [
+      "craft-cleanliness-testing"
+    ]
+  },
+  {
+    "q": "气密性试验",
+    "expect": [
+      "craft-leak-testing"
+    ]
+  },
+  {
+    "q": "滚压光整",
+    "expect": [
+      "craft-burnishing"
+    ]
+  },
+  {
+    "q": "洛氏硬度",
+    "expect": [
+      "craft-hardness-testing"
+    ]
+  },
+  {
+    "q": "残余应力测试",
+    "expect": [
+      "craft-residual-stress-testing"
+    ]
+  },
+  {
+    "q": "粗糙度检测",
+    "expect": [
+      "craft-roughness-measurement"
+    ]
+  },
+  {
+    "q": "直读光谱",
+    "expect": [
+      "craft-spectrometric-analysis"
+    ]
+  },
+  {
+    "q": "力学性能测试",
+    "expect": [
+      "craft-mechanical-testing"
+    ]
+  },
+  {
+    "q": "酸洗除鳞",
+    "expect": [
+      "craft-acid-pickling"
+    ]
+  },
+  {
+    "q": "振动研磨",
+    "expect": [
+      "craft-vibratory-finishing"
+    ]
+  },
+  {
+    "q": "砂型铸造和压铸区别",
+    "expect": [
+      "craft-sand-casting",
+      "craft-high-pressure-die-casting"
+    ]
+  },
+  {
+    "q": "HPDC是什么",
+    "expect": [
+      "craft-high-pressure-die-casting"
+    ]
+  },
+  {
+    "q": "熔模铸造精度怎么样",
+    "expect": [
+      "craft-investment-casting"
+    ]
+  },
+  {
+    "q": "离心铸造铸管",
+    "expect": [
+      "craft-centrifugal-casting"
+    ]
+  },
+  {
+    "q": "楔横轧阶梯轴",
+    "expect": [
+      "craft-cross-wedge-rolling"
+    ]
+  },
+  {
+    "q": "精冲和普通冲裁区别",
+    "expect": [
+      "craft-fine-blanking",
+      "craft-blanking"
+    ]
+  },
+  {
+    "q": "落料和冲孔区别",
+    "expect": [
+      "craft-blanking"
+    ]
+  },
+  {
+    "q": "拉深系数",
+    "expect": [
+      "craft-deep-drawing"
+    ]
+  },
+  {
+    "q": "折弯回弹",
+    "expect": [
+      "craft-bending"
+    ]
+  },
+  {
+    "q": "车削和铣削区别",
+    "expect": [
+      "craft-turning",
+      "craft-milling"
+    ]
+  },
+  {
+    "q": "CNC 加工中心是什么",
+    "expect": [
+      "craft-milling"
+    ]
+  },
+  {
+    "q": "磨削和研磨区别",
+    "expect": [
+      "craft-grinding",
+      "craft-lapping"
+    ]
+  },
+  {
+    "q": "发动机缸孔珩磨",
+    "expect": [
+      "craft-honing"
+    ]
+  },
+  {
+    "q": "滚齿和插齿区别",
+    "expect": [
+      "craft-gear-hobbing",
+      "craft-gear-shaping"
+    ]
+  },
+  {
+    "q": "电火花和线切割区别",
+    "expect": [
+      "craft-edm-sinking",
+      "craft-wire-edm"
+    ]
+  },
+  {
+    "q": "慢走丝和快走丝区别",
+    "expect": [
+      "craft-wire-edm"
+    ]
+  },
+  {
+    "q": "激光切割和等离子切割区别",
+    "expect": [
+      "craft-laser-cutting",
+      "craft-plasma-cutting"
+    ]
+  },
+  {
+    "q": "磨料水刀和纯水刀区别",
+    "expect": [
+      "craft-waterjet-cutting"
+    ]
+  },
+  {
+    "q": "陶瓷超声波打孔",
+    "expect": [
+      "craft-ultrasonic-machining"
+    ]
+  },
+  {
+    "q": "研磨和抛光区别",
+    "expect": [
+      "craft-lapping",
+      "craft-polishing"
+    ]
+  },
+  {
+    "q": "布轮抛光",
+    "expect": [
+      "craft-polishing"
+    ]
+  },
+  {
+    "q": "焊条电弧焊和氩弧焊区别",
+    "expect": [
+      "craft-smaw",
+      "craft-tig-welding"
+    ]
+  },
+  {
+    "q": "氩弧焊和二保焊区别",
+    "expect": [
+      "craft-tig-welding",
+      "craft-mig-mag-welding"
+    ]
+  },
+  {
+    "q": "MIG 和 MAG 区别",
+    "expect": [
+      "craft-mig-mag-welding"
+    ]
+  },
+  {
+    "q": "点焊和缝焊区别",
+    "expect": [
+      "craft-spot-welding",
+      "craft-seam-welding"
+    ]
+  },
+  {
+    "q": "铝合金搅拌摩擦焊",
+    "expect": [
+      "craft-friction-stir-welding"
+    ]
+  },
+  {
+    "q": "电子束焊和激光焊区别",
+    "expect": [
+      "craft-electron-beam-welding",
+      "craft-laser-welding"
+    ]
+  },
+  {
+    "q": "硬钎焊和软钎焊区别",
+    "expect": [
+      "craft-brazing"
+    ]
+  },
+  {
+    "q": "复合材料胶接",
+    "expect": [
+      "craft-adhesive-bonding"
+    ]
+  },
+  {
+    "q": "压铆和拉铆区别",
+    "expect": [
+      "craft-riveting"
+    ]
+  },
+  {
+    "q": "热套和冷缩装配区别",
+    "expect": [
+      "craft-interference-fit"
+    ]
+  },
+  {
+    "q": "卡扣怎么设计",
+    "expect": [
+      "craft-snap-fit"
+    ]
+  },
+  {
+    "q": "埋弧焊剂作用",
+    "expect": [
+      "craft-submerged-arc-welding"
+    ]
+  },
+  {
+    "q": "FCAW 焊是什么",
+    "expect": [
+      "craft-fcaw"
+    ]
+  },
+  {
+    "q": "凸焊和点焊区别",
+    "expect": [
+      "craft-projection-welding"
+    ]
+  },
+  {
+    "q": "注塑缩痕怎么解决",
+    "expect": [
+      "craft-injection-molding"
+    ]
+  },
+  {
+    "q": "注塑和吹塑区别",
+    "expect": [
+      "craft-injection-molding",
+      "craft-blow-molding"
+    ]
+  },
+  {
+    "q": "双色注塑和包胶区别",
+    "expect": [
+      "craft-two-shot-molding",
+      "craft-insert-molding"
+    ]
+  },
+  {
+    "q": "气辅注塑缩痕",
+    "expect": [
+      "craft-gas-assisted-injection"
+    ]
+  },
+  {
+    "q": "挤吹和注吹区别",
+    "expect": [
+      "craft-blow-molding"
+    ]
+  },
+  {
+    "q": "RTM 和真空灌注区别",
+    "expect": [
+      "craft-rtm",
+      "craft-vacuum-infusion"
+    ]
+  },
+  {
+    "q": "SMC 和 BMC 区别",
+    "expect": [
+      "craft-smc-molding"
+    ]
+  },
+  {
+    "q": "VARTM 工艺",
+    "expect": [
+      "craft-vacuum-infusion"
+    ]
+  },
+  {
+    "q": "FDM 和光固化区别",
+    "expect": [
+      "craft-fdm",
+      "craft-sla-dlp"
+    ]
+  },
+  {
+    "q": "SLA 和 DLP 区别",
+    "expect": [
+      "craft-sla-dlp"
+    ]
+  },
+  {
+    "q": "SLS 尼龙打印",
+    "expect": [
+      "craft-sls"
+    ]
+  },
+  {
+    "q": "SLM 和 SLS 区别",
+    "expect": [
+      "craft-slm",
+      "craft-sls"
+    ]
+  },
+  {
+    "q": "钛合金电子束熔融",
+    "expect": [
+      "craft-ebm"
+    ]
+  },
+  {
+    "q": "砂型 3D 打印",
+    "expect": [
+      "craft-binder-jetting"
+    ]
+  },
+  {
+    "q": "DED 金属修复",
+    "expect": [
+      "craft-ded"
+    ]
+  },
+  {
+    "q": "激光熔覆和激光淬火区别",
+    "expect": [
+      "craft-laser-cladding",
+      "craft-laser-hardening"
+    ]
+  },
+  {
+    "q": "退火和正火区别",
+    "expect": [
+      "craft-annealing",
+      "craft-normalizing"
+    ]
+  },
+  {
+    "q": "淬火和回火区别",
+    "expect": [
+      "craft-quenching",
+      "craft-tempering"
+    ]
+  },
+  {
+    "q": "45钢淬火硬度",
+    "expect": [
+      "craft-quenching"
+    ]
+  },
+  {
+    "q": "回火温度怎么选",
+    "expect": [
+      "craft-tempering"
+    ]
+  },
+  {
+    "q": "渗碳和渗氮区别",
+    "expect": [
+      "craft-carburizing",
+      "craft-nitriding"
+    ]
+  },
+  {
+    "q": "离子氮化",
+    "expect": [
+      "craft-nitriding"
+    ]
+  },
+  {
+    "q": "高频淬火和中频淬火区别",
+    "expect": [
+      "craft-induction-hardening"
+    ]
+  },
+  {
+    "q": "激光淬火和感应淬火区别",
+    "expect": [
+      "craft-laser-hardening",
+      "craft-induction-hardening"
+    ]
+  },
+  {
+    "q": "固溶处理和时效区别",
+    "expect": [
+      "craft-solution-treatment",
+      "craft-age-hardening"
+    ]
+  },
+  {
+    "q": "T6 和 T7 区别",
+    "expect": [
+      "craft-age-hardening"
+    ]
+  },
+  {
+    "q": "自然时效和人工时效区别",
+    "expect": [
+      "craft-natural-aging"
+    ]
+  },
+  {
+    "q": "等温淬火和分级淬火区别",
+    "expect": [
+      "craft-isothermal-quenching",
+      "craft-martempering"
+    ]
+  },
+  {
+    "q": "深冷处理作用",
+    "expect": [
+      "craft-cryogenic-treatment"
+    ]
+  },
+  {
+    "q": "喷丸和滚压强化区别",
+    "expect": [
+      "craft-shot-peening",
+      "craft-burnishing"
+    ]
+  },
+  {
+    "q": "无损检测有哪几种",
+    "expect": [
+      "craft-ndt-overview"
+    ]
+  },
+  {
+    "q": "磁粉和渗透检测区别",
+    "expect": [
+      "craft-magnetic-particle-testing",
+      "craft-penetrant-testing"
+    ]
+  },
+  {
+    "q": "工业CT和X光区别",
+    "expect": [
+      "craft-industrial-ct",
+      "craft-radiographic-testing"
+    ]
+  },
+  {
+    "q": "去毛刺方法",
+    "expect": [
+      "craft-deburring"
+    ]
+  },
+  {
+    "q": "氦质谱检漏",
+    "expect": [
+      "craft-leak-testing"
+    ]
+  },
+  {
+    "q": "三坐标怎么测量",
+    "expect": [
+      "craft-cmm-measurement"
+    ]
+  },
+  {
+    "q": "粗糙度怎么测",
+    "expect": [
+      "craft-roughness-measurement"
+    ]
+  },
+  {
+    "q": "拉伸试验和冲击试验区别",
+    "expect": [
+      "craft-mechanical-testing"
+    ]
+  },
+  {
+    "q": "包饺子皮怎么和面",
+    "expect": []
+  },
+  {
+    "q": "馒头蒸多久",
+    "expect": []
+  },
+  {
+    "q": "酸菜鱼片怎么腌",
+    "expect": []
+  },
+  {
+    "q": "火锅蘸料配方",
+    "expect": []
+  },
+  {
+    "q": "烧烤腌肉配方",
+    "expect": []
+  },
+  {
+    "q": "小龙虾怎么洗",
+    "expect": []
+  },
+  {
+    "q": "牛排几分熟好吃",
+    "expect": []
+  },
+  {
+    "q": "寿司醋比例",
+    "expect": []
+  },
+  {
+    "q": "戚风蛋糕塌腰原因",
+    "expect": []
+  },
+  {
+    "q": "吐司发酵多久",
+    "expect": []
+  },
+  {
+    "q": "煮米饭水米比例",
+    "expect": []
+  },
+  {
+    "q": "绿豆汤怎么煮出沙",
+    "expect": []
+  },
+  {
+    "q": "银耳羹出胶技巧",
+    "expect": []
+  },
+  {
+    "q": "红烧排骨上色",
+    "expect": []
+  },
+  {
+    "q": "凉拌黄瓜入味",
+    "expect": []
+  },
+  {
+    "q": "自制酸奶安全吗",
+    "expect": []
+  },
+  {
+    "q": "柠檬水要不要去皮",
+    "expect": []
+  },
+  {
+    "q": "生姜怎么保存",
+    "expect": []
+  },
+  {
+    "q": "大蒜快速剥皮",
+    "expect": []
+  },
+  {
+    "q": "洋葱切了不辣眼睛",
+    "expect": []
+  },
+  {
+    "q": "冰箱冷冻肉多久吃完",
+    "expect": []
+  },
+  {
+    "q": "食品保质期怎么看",
+    "expect": []
+  },
+  {
+    "q": "外卖到了凉了怎么办",
+    "expect": []
+  },
+  {
+    "q": "剩饭怎么加热好吃",
+    "expect": []
+  },
+  {
+    "q": "减脂餐怎么做好吃",
+    "expect": []
+  }
+]

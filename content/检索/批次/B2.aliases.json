@@ -1,0 +1,2516 @@
+[
+  {
+    "term": "TPV 热塑性硫化橡胶",
+    "cardId": "mat-tpv",
+    "aliases": [
+      "TPV",
+      "动态硫化热塑性弹性体",
+      "热塑性硫化橡胶",
+      "PP 动态硫化胶",
+      "thermoplastic vulcanizate"
+    ]
+  },
+  {
+    "term": "EPS 发泡聚苯乙烯",
+    "cardId": "mat-eps",
+    "aliases": [
+      "EPS",
+      "发泡聚苯乙烯",
+      "泡沫板",
+      "缓冲包装泡沫",
+      "expanded polystyrene"
+    ]
+  },
+  {
+    "term": "EPP 发泡聚丙烯",
+    "cardId": "mat-epp",
+    "aliases": [
+      "EPP",
+      "发泡聚丙烯",
+      "循环包装泡沫",
+      "expanded polypropylene"
+    ]
+  },
+  {
+    "term": "PA11 尼龙 11",
+    "cardId": "mat-pa11",
+    "aliases": [
+      "PA11",
+      "尼龙 11",
+      "聚十一酰胺",
+      "polyamide 11"
+    ]
+  },
+  {
+    "term": "PA46 尼龙 46",
+    "cardId": "mat-pa46",
+    "aliases": [
+      "PA46",
+      "尼龙 46",
+      "聚己二酰丁二胺",
+      "polyamide 46"
+    ]
+  },
+  {
+    "term": "PPA 高温尼龙",
+    "cardId": "mat-ppa",
+    "aliases": [
+      "PPA",
+      "高温尼龙",
+      "半芳香族尼龙",
+      "PPA 树脂",
+      "polyphthalamide"
+    ]
+  },
+  {
+    "term": "PC/ABS 合金",
+    "cardId": "mat-pc-abs",
+    "aliases": [
+      "PC/ABS",
+      "PC+ABS",
+      "聚碳酸酯 ABS 共混物",
+      "PC/ABS blend"
+    ]
+  },
+  {
+    "term": "玻纤增强尼龙 PA6-GF30",
+    "cardId": "mat-pa6-gf30",
+    "aliases": [
+      "PA6-GF30",
+      "GF30 尼龙",
+      "玻纤 30 尼龙",
+      "PA6 玻纤增强级",
+      "glass fiber reinforced nylon"
+    ]
+  },
+  {
+    "term": "PETG 共聚酯",
+    "cardId": "mat-petg",
+    "aliases": [
+      "PETG",
+      "改性 PET",
+      "GPET",
+      "PETG 共聚酯",
+      "glycol-modified PET"
+    ]
+  },
+  {
+    "term": "EVA 乙烯-醋酸乙烯共聚物",
+    "cardId": "mat-eva",
+    "aliases": [
+      "EVA",
+      "乙烯-醋酸乙烯共聚物",
+      "乙烯醋酸乙烯共聚物",
+      "醋酸乙烯共聚物",
+      "ethylene-vinyl acetate"
+    ]
+  },
+  {
+    "term": "PVB 聚乙烯醇缩丁醛",
+    "cardId": "mat-pvb",
+    "aliases": [
+      "PVB",
+      "聚乙烯醇缩丁醛",
+      "夹层膜 PVB",
+      "polyvinyl butyral"
+    ]
+  },
+  {
+    "term": "CPVC 氯化聚氯乙烯",
+    "cardId": "mat-cpvc",
+    "aliases": [
+      "CPVC",
+      "氯化聚氯乙烯",
+      "氯化 PVC",
+      "过氯乙烯",
+      "chlorinated polyvinyl chloride"
+    ]
+  },
+  {
+    "term": "HIPS 高抗冲聚苯乙烯",
+    "cardId": "mat-hips",
+    "aliases": [
+      "HIPS",
+      "高抗冲聚苯乙烯",
+      "高抗冲 PS",
+      "改性聚苯乙烯",
+      "high-impact polystyrene"
+    ]
+  },
+  {
+    "term": "SAN 苯乙烯-丙烯腈共聚物",
+    "cardId": "mat-san",
+    "aliases": [
+      "SAN",
+      "AS 树脂",
+      "苯乙烯-丙烯腈共聚物",
+      "苯乙烯丙烯腈共聚物",
+      "styrene-acrylonitrile copolymer"
+    ]
+  },
+  {
+    "term": "COC/COP 环烯烃共聚物",
+    "cardId": "mat-coc-cop",
+    "aliases": [
+      "COC",
+      "COP",
+      "环烯烃共聚物",
+      "环烯烃聚合物",
+      "cyclic olefin copolymer"
+    ]
+  },
+  {
+    "term": "CPE 氯化聚乙烯",
+    "cardId": "mat-cpe",
+    "aliases": [
+      "CPE",
+      "氯化聚乙烯",
+      "CPE 抗冲改性剂",
+      "chlorinated polyethylene"
+    ]
+  },
+  {
+    "term": "PPSU 聚苯砜",
+    "cardId": "mat-ppsu",
+    "aliases": [
+      "PPSU",
+      "聚苯砜",
+      "聚亚苯基砜",
+      "polyphenylsulfone"
+    ]
+  },
+  {
+    "term": "PSU 聚砜",
+    "cardId": "mat-psu",
+    "aliases": [
+      "PSU",
+      "聚砜",
+      "双酚 A 聚砜",
+      "polysulfone"
+    ]
+  },
+  {
+    "term": "PEKK 聚醚酮酮",
+    "cardId": "mat-pekk",
+    "aliases": [
+      "PEKK",
+      "聚醚酮酮",
+      "PAEK 家族 PEKK 级",
+      "polyetherketoneketone"
+    ]
+  },
+  {
+    "term": "UF 脲醛树脂",
+    "cardId": "mat-uf",
+    "aliases": [
+      "UF",
+      "脲醛树脂",
+      "脲醛胶",
+      "氨基树脂 UF 胶",
+      "urea-formaldehyde resin"
+    ]
+  },
+  {
+    "term": "MF 三聚氰胺树脂",
+    "cardId": "mat-mf",
+    "aliases": [
+      "MF",
+      "三聚氰胺树脂",
+      "三聚氰胺甲醛树脂",
+      "密胺树脂",
+      "melamine-formaldehyde resin"
+    ]
+  },
+  {
+    "term": "呋喃树脂",
+    "cardId": "mat-furan-resin",
+    "aliases": [
+      "呋喃树脂",
+      "糠醇树脂",
+      "呋喃自硬树脂",
+      "Furan resin"
+    ]
+  },
+  {
+    "term": "有机硅树脂",
+    "cardId": "mat-silicone-resin",
+    "aliases": [
+      "有机硅树脂",
+      "硅树脂",
+      "聚硅氧烷树脂",
+      "Silicone resin"
+    ]
+  },
+  {
+    "term": "BMI 双马来酰亚胺树脂",
+    "cardId": "mat-bmi",
+    "aliases": [
+      "BMI",
+      "双马来酰亚胺树脂",
+      "双马树脂",
+      "BMI 树脂",
+      "bismaleimide resin"
+    ]
+  },
+  {
+    "term": "氰酸酯树脂",
+    "cardId": "mat-cyanate-ester",
+    "aliases": [
+      "氰酸酯树脂",
+      "CE 树脂",
+      "氰酸酯",
+      "cyanate ester resin"
+    ]
+  },
+  {
+    "term": "PVDF 聚偏氟乙烯",
+    "cardId": "mat-pvdf",
+    "aliases": [
+      "PVDF",
+      "聚偏氟乙烯",
+      "聚偏二氟乙烯",
+      "PVDF 压电膜",
+      "polyvinylidene fluoride"
+    ]
+  },
+  {
+    "term": "PFA 可熔性聚四氟乙烯",
+    "cardId": "mat-pfa",
+    "aliases": [
+      "PFA",
+      "可熔性聚四氟乙烯",
+      "全氟烷氧基树脂",
+      "可熔性 PTFE",
+      "perfluoroalkoxy resin"
+    ]
+  },
+  {
+    "term": "FEP 氟化乙烯丙烯",
+    "cardId": "mat-fep",
+    "aliases": [
+      "FEP",
+      "F46",
+      "氟化乙烯丙烯",
+      "氟化乙烯丙烯共聚物",
+      "fluorinated ethylene propylene"
+    ]
+  },
+  {
+    "term": "LLDPE 线型低密度聚乙烯",
+    "cardId": "mat-lldpe",
+    "aliases": [
+      "LLDPE",
+      "线型低密度聚乙烯",
+      "LL 膜料",
+      "linear low-density polyethylene"
+    ]
+  },
+  {
+    "term": "PE 滚塑储罐",
+    "cardId": "mat-rotomolded-pe",
+    "aliases": [
+      "PE 滚塑储罐",
+      "滚塑罐",
+      "PE 储罐",
+      "滚塑容器",
+      "rotomolded PE tank"
+    ]
+  },
+  {
+    "term": "EVOH 乙烯-乙烯醇共聚物",
+    "cardId": "mat-evoh",
+    "aliases": [
+      "EVOH",
+      "乙烯-乙烯醇共聚物",
+      "乙烯乙烯醇共聚物",
+      "乙烯-乙烯醇树脂",
+      "ethylene-vinyl alcohol copolymer"
+    ]
+  },
+  {
+    "term": "PA1010 尼龙 1010",
+    "cardId": "mat-pa1010",
+    "aliases": [
+      "PA1010",
+      "尼龙 1010",
+      "聚癸二酰癸二胺",
+      "polyamide 1010"
+    ]
+  },
+  {
+    "term": "PES 聚醚砜",
+    "cardId": "mat-pes",
+    "aliases": [
+      "PES",
+      "聚醚砜",
+      "PES 树脂",
+      "polyethersulfone"
+    ]
+  },
+  {
+    "term": "PEBA 聚醚嵌段酰胺",
+    "cardId": "mat-peba",
+    "aliases": [
+      "PEBA",
+      "聚醚嵌段酰胺",
+      "尼龙弹性体",
+      "聚酰胺热塑弹性体",
+      "polyether block amide"
+    ]
+  },
+  {
+    "term": "POE 聚烯烃弹性体",
+    "cardId": "mat-poe",
+    "aliases": [
+      "POE",
+      "聚烯烃弹性体",
+      "乙烯-辛烯共聚物",
+      "茂金属 POE",
+      "polyolefin elastomer"
+    ]
+  },
+  {
+    "term": "PP-R 无规共聚聚丙烯",
+    "cardId": "mat-pp-r",
+    "aliases": [
+      "PP-R",
+      "无规共聚聚丙烯",
+      "三型聚丙烯",
+      "PP-R 管",
+      "random copolymer polypropylene"
+    ]
+  },
+  {
+    "term": "PE-X 交联聚乙烯",
+    "cardId": "mat-pe-x",
+    "aliases": [
+      "PE-X",
+      "PEX",
+      "交联聚乙烯",
+      "PEX 管",
+      "crosslinked polyethylene"
+    ]
+  },
+  {
+    "term": "PVAc 聚醋酸乙烯",
+    "cardId": "mat-pvac",
+    "aliases": [
+      "PVAc",
+      "聚醋酸乙烯",
+      "聚醋酸乙烯酯",
+      "白乳胶",
+      "木工胶",
+      "polyvinyl acetate"
+    ]
+  },
+  {
+    "term": "PVA 聚乙烯醇",
+    "cardId": "mat-pva",
+    "aliases": [
+      "PVA",
+      "聚乙烯醇",
+      "PVAL",
+      "维纶原料",
+      "polyvinyl alcohol"
+    ]
+  },
+  {
+    "term": "PLA 聚乳酸",
+    "cardId": "mat-pla",
+    "aliases": [
+      "PLA",
+      "聚乳酸",
+      "玉米塑料",
+      "PLA 生物降解塑料",
+      "polylactic acid"
+    ]
+  },
+  {
+    "term": "PBAT 聚己二酸对苯二甲酸丁二醇酯",
+    "cardId": "mat-pbat",
+    "aliases": [
+      "PBAT",
+      "PBAT 生物降解塑料",
+      "聚己二酸对苯二甲酸丁二醇酯",
+      "脂肪芳香共聚酯",
+      "polybutylene adipate terephthalate"
+    ]
+  },
+  {
+    "term": "PBS 聚丁二酸丁二醇酯",
+    "cardId": "mat-pbs",
+    "aliases": [
+      "PBS",
+      "聚丁二酸丁二醇酯",
+      "PBS 生物降解塑料",
+      "polybutylene succinate"
+    ]
+  },
+  {
+    "term": "MC 铸型尼龙",
+    "cardId": "mat-mc-nylon",
+    "aliases": [
+      "MC 尼龙",
+      "MC 铸型尼龙",
+      "浇铸尼龙",
+      "单体浇注尼龙 6",
+      "MC nylon"
+    ]
+  },
+  {
+    "term": "ETFE 膜材",
+    "cardId": "mat-etfe",
+    "aliases": [
+      "ETFE",
+      "乙烯-四氟乙烯共聚物",
+      "ETFE 气枕膜",
+      "F-40",
+      "ethylene-tetrafluoroethylene"
+    ]
+  },
+  {
+    "term": "乙烯基酯树脂",
+    "cardId": "mat-vinyl-ester",
+    "aliases": [
+      "乙烯基酯树脂",
+      "VE 树脂",
+      "环氧乙烯基酯",
+      "防腐玻璃钢基体",
+      "vinyl ester resin"
+    ]
+  },
+  {
+    "term": "醇酸树脂",
+    "cardId": "mat-alkyd-resin",
+    "aliases": [
+      "醇酸树脂",
+      "醇酸漆基料",
+      "油改性聚酯树脂",
+      "Alkyd resin"
+    ]
+  },
+  {
+    "term": "离子交换树脂",
+    "cardId": "mat-ion-exchange-resin",
+    "aliases": [
+      "离子交换树脂",
+      "交换树脂",
+      "软水树脂",
+      "阴阳离子交换剂",
+      "ion exchange resin"
+    ]
+  },
+  {
+    "term": "PP-B 嵌段共聚聚丙烯",
+    "cardId": "mat-pp-b",
+    "aliases": [
+      "PP-B",
+      "嵌段共聚 PP",
+      "抗冲 PP",
+      "嵌段共聚聚丙烯",
+      "block copolymer polypropylene"
+    ]
+  },
+  {
+    "term": "PE100 管级高密度聚乙烯",
+    "cardId": "mat-pe100",
+    "aliases": [
+      "PE100",
+      "PE100 管材料",
+      "PE100 管级高密度聚乙烯",
+      "燃气管聚乙烯",
+      "pipe-grade HDPE"
+    ]
+  },
+  {
+    "term": "茂金属聚乙烯",
+    "cardId": "mat-mpe",
+    "aliases": [
+      "mPE",
+      "mLLDPE",
+      "茂金属聚乙烯",
+      "茂金属 LLDPE",
+      "metallocene polyethylene"
+    ]
+  },
+  {
+    "term": "TPO 热塑性聚烯烃",
+    "cardId": "mat-tpo",
+    "aliases": [
+      "TPO",
+      "热塑性聚烯烃",
+      "TP-O",
+      "聚烯烃合金",
+      "thermoplastic polyolefin"
+    ]
+  },
+  {
+    "term": "熔喷与纺粘聚丙烯",
+    "cardId": "mat-pp-nonwoven",
+    "aliases": [
+      "熔喷布",
+      "纺粘布",
+      "SMS 材料",
+      "无纺布 PP",
+      "熔喷与纺粘聚丙烯"
+    ]
+  },
+  {
+    "term": "PB-1 聚丁烯-1",
+    "cardId": "mat-pb-1",
+    "aliases": [
+      "PB-1",
+      "聚丁烯-1",
+      "聚丁烯管",
+      "PB 管",
+      "polybutene-1"
+    ]
+  },
+  {
+    "term": "HDPE 双壁波纹管",
+    "cardId": "mat-hdpe-corrugated",
+    "aliases": [
+      "HDPE 双壁波纹管",
+      "双壁波纹管",
+      "HDPE 排水管",
+      "环刚度管",
+      "double-wall corrugated pipe"
+    ]
+  },
+  {
+    "term": "XLPE 交联聚乙烯电缆料",
+    "cardId": "mat-xlpe-cable",
+    "aliases": [
+      "XLPE",
+      "XLPE 电缆料",
+      "XLPE 绝缘",
+      "交联聚乙烯绝缘",
+      "干法交联料",
+      "XLPE cable insulation"
+    ]
+  },
+  {
+    "term": "PVC 电缆料",
+    "cardId": "mat-pvc-cable",
+    "aliases": [
+      "PVC 电缆料",
+      "软 PVC 电缆料",
+      "电线粒",
+      "PVC cable compound"
+    ]
+  },
+  {
+    "term": "PVC 糊树脂",
+    "cardId": "mat-pvc-paste",
+    "aliases": [
+      "PVC 糊树脂",
+      "糊树脂",
+      "增塑糊 PVC",
+      "塑溶胶",
+      "PVC paste resin"
+    ]
+  },
+  {
+    "term": "PVC 发泡板",
+    "cardId": "mat-pvc-foam-board",
+    "aliases": [
+      "PVC 发泡板",
+      "雪弗板",
+      "安迪板",
+      "结皮发泡板",
+      "PVC foam board"
+    ]
+  },
+  {
+    "term": "EPE 珍珠棉发泡聚乙烯",
+    "cardId": "mat-epe",
+    "aliases": [
+      "EPE",
+      "珍珠棉",
+      "EPE 泡棉",
+      "发泡聚乙烯卷材",
+      "expanded polyethylene"
+    ]
+  },
+  {
+    "term": "聚丙烯中空板",
+    "cardId": "mat-pp-honeycomb-board",
+    "aliases": [
+      "聚丙烯中空板",
+      "万通板",
+      "瓦楞板",
+      "PP 中空板",
+      "polypropylene hollow sheet"
+    ]
+  },
+  {
+    "term": "MBS 树脂",
+    "cardId": "mat-mbs",
+    "aliases": [
+      "MBS",
+      "MBS 树脂",
+      "透明 ABS",
+      "MBS 改性剂",
+      "甲基丙烯酸酯丁二烯苯乙烯"
+    ]
+  },
+  {
+    "term": "PPO/PA 合金",
+    "cardId": "mat-ppo-pa",
+    "aliases": [
+      "PPO/PA",
+      "PPO/PA 合金",
+      "改性聚苯醚合金",
+      "Noryl GTX 类体系",
+      "PPO/PA alloy"
+    ]
+  },
+  {
+    "term": "PC/PBT 合金",
+    "cardId": "mat-pc-pbt",
+    "aliases": [
+      "PC/PBT",
+      "PC/PBT 合金",
+      "聚碳酸酯聚酯合金",
+      "Xenoy 类体系",
+      "PC/PBT alloy"
+    ]
+  },
+  {
+    "term": "PA56 生物基尼龙",
+    "cardId": "mat-pa56",
+    "aliases": [
+      "PA56",
+      "PA56 生物基尼龙",
+      "生物基尼龙 56",
+      "聚己二酰戊二胺",
+      "bio-based polyamide"
+    ]
+  },
+  {
+    "term": "PCT 聚酯",
+    "cardId": "mat-pct",
+    "aliases": [
+      "PCT",
+      "PCT 聚酯",
+      "聚对苯二甲酸环己二醇酯",
+      "PCTG 家族",
+      "PCT polyester"
+    ]
+  },
+  {
+    "term": "PEN 聚萘二甲酸乙二醇酯",
+    "cardId": "mat-pen",
+    "aliases": [
+      "PEN",
+      "聚萘二甲酸乙二醇酯",
+      "萘环聚酯",
+      "polyethylene naphthalate"
+    ]
+  },
+  {
+    "term": "BOPET 双向拉伸聚酯薄膜",
+    "cardId": "mat-bopet",
+    "aliases": [
+      "BOPET",
+      "双向拉伸聚酯薄膜",
+      "聚酯薄膜",
+      "涤纶膜",
+      "PET 膜",
+      "biaxially oriented polyester film"
+    ]
+  },
+  {
+    "term": "BOPP 双向拉伸聚丙烯薄膜",
+    "cardId": "mat-bopp",
+    "aliases": [
+      "BOPP",
+      "双向拉伸聚丙烯薄膜",
+      "双拉 PP 膜",
+      "印刷膜",
+      "胶带膜",
+      "biaxially oriented polypropylene film"
+    ]
+  },
+  {
+    "term": "PVDC 聚偏二氯乙烯",
+    "cardId": "mat-pvdc",
+    "aliases": [
+      "PVDC",
+      "聚偏二氯乙烯",
+      "聚偏氯乙烯",
+      "Saran 类体系",
+      "肠衣膜",
+      "polyvinylidene chloride"
+    ]
+  },
+  {
+    "term": "PVF 聚氟乙烯膜",
+    "cardId": "mat-pvf",
+    "aliases": [
+      "PVF",
+      "聚氟乙烯膜",
+      "聚氟乙烯",
+      "Tedlar 类体系",
+      "polyvinyl fluoride"
+    ]
+  },
+  {
+    "term": "ePTFE 膨体聚四氟乙烯膜",
+    "cardId": "mat-eptfe",
+    "aliases": [
+      "ePTFE",
+      "膨体聚四氟乙烯",
+      "ePTFE 膜",
+      "微孔防水透气膜",
+      "expanded PTFE membrane"
+    ]
+  },
+  {
+    "term": "PPS 纤维滤料",
+    "cardId": "mat-pps-fiber",
+    "aliases": [
+      "PPS 纤维",
+      "PPS 纤维滤料",
+      "聚苯硫醚纤维",
+      "PPS 滤袋",
+      "耐高温滤料",
+      "PPS filter fiber"
+    ]
+  },
+  {
+    "term": "导热塑料",
+    "cardId": "mat-thermal-plastic",
+    "aliases": [
+      "导热塑料",
+      "导热工程塑料",
+      "绝缘导热料",
+      "填充导热塑料",
+      "thermally conductive plastics"
+    ]
+  },
+  {
+    "term": "光敏树脂",
+    "cardId": "mat-sla-resin",
+    "aliases": [
+      "光敏树脂",
+      "光固化树脂",
+      "UV 树脂",
+      "SLA",
+      "DLP 树脂",
+      "photopolymer resin"
+    ]
+  },
+  {
+    "term": "PIR 聚异氰脲酸酯泡沫",
+    "cardId": "mat-pir",
+    "aliases": [
+      "PIR",
+      "聚异氰脲酸酯泡沫",
+      "PIR 保温板",
+      "三聚硬泡",
+      "PIR polyisocyanurate foam"
+    ]
+  },
+  {
+    "term": "酚醛泡沫",
+    "cardId": "mat-phenolic-foam",
+    "aliases": [
+      "酚醛泡沫",
+      "酚醛泡棉",
+      "PF 泡沫",
+      "防火保温板",
+      "phenolic foam"
+    ]
+  },
+  {
+    "term": "PHA 聚羟基脂肪酸酯",
+    "cardId": "mat-pha",
+    "aliases": [
+      "PHA",
+      "聚羟基脂肪酸酯",
+      "细菌塑料",
+      "海洋降解塑料",
+      "polyhydroxyalkanoates"
+    ]
+  },
+  {
+    "term": "PCL 聚己内酯",
+    "cardId": "mat-pcl",
+    "aliases": [
+      "PCL",
+      "聚己内酯",
+      "低温打印丝",
+      "生物降解聚酯",
+      "polycaprolactone"
+    ]
+  },
+  {
+    "term": "透明尼龙",
+    "cardId": "mat-transparent-pa",
+    "aliases": [
+      "透明尼龙",
+      "无定形尼龙",
+      "透明 PA",
+      "PA MACM12 类",
+      "transparent polyamide"
+    ]
+  },
+  {
+    "term": "PVDF 中空纤维超滤膜",
+    "cardId": "mat-pvdf-uf",
+    "aliases": [
+      "PVDF 中空纤维超滤膜",
+      "PVDF 膜丝",
+      "中空纤维膜",
+      "超滤膜",
+      "PVDF hollow fiber UF membrane"
+    ]
+  },
+  {
+    "term": "PP-GF30 玻纤增强聚丙烯",
+    "cardId": "mat-pp-gf30",
+    "aliases": [
+      "PP-GF30",
+      "玻纤增强聚丙烯",
+      "玻纤增强 PP",
+      "GF30 聚丙烯",
+      "增强 PP",
+      "glass fiber reinforced PP"
+    ]
+  },
+  {
+    "term": "聚丙烯编织布",
+    "cardId": "mat-pp-woven",
+    "aliases": [
+      "聚丙烯编织布",
+      "编织袋布",
+      "扁丝布",
+      "吨袋基布",
+      "PP woven fabric"
+    ]
+  },
+  {
+    "term": "PE 农用大棚膜",
+    "cardId": "mat-pe-greenhouse",
+    "aliases": [
+      "PE 农用大棚膜",
+      "大棚膜",
+      "农膜",
+      "长寿流滴膜",
+      "PE agricultural greenhouse film"
+    ]
+  },
+  {
+    "term": "TPU 薄膜",
+    "cardId": "mat-tpu-film",
+    "aliases": [
+      "TPU 薄膜",
+      "TPU 膜",
+      "聚氨酯弹性膜",
+      "充气膜材",
+      "TPU film"
+    ]
+  },
+  {
+    "term": "PVA 水溶膜",
+    "cardId": "mat-pva-film",
+    "aliases": [
+      "PVA 水溶膜",
+      "水溶膜",
+      "PVOH 膜",
+      "凝珠膜",
+      "PVA water-soluble film"
+    ]
+  },
+  {
+    "term": "缠绕膜",
+    "cardId": "mat-stretch-wrap",
+    "aliases": [
+      "缠绕膜",
+      "拉伸缠绕膜",
+      "托盘膜",
+      "PE 拉伸膜",
+      "stretch wrap film"
+    ]
+  },
+  {
+    "term": "气泡膜",
+    "cardId": "mat-bubble-wrap",
+    "aliases": [
+      "气泡膜",
+      "气泡纸",
+      "泡泡膜",
+      "气垫膜",
+      "bubble wrap"
+    ]
+  },
+  {
+    "term": "PBT-GF30 玻纤增强聚酯",
+    "cardId": "mat-pbt-gf30",
+    "aliases": [
+      "PBT-GF30",
+      "玻纤增强聚酯",
+      "玻纤增强 PBT",
+      "增强 PBT",
+      "glass fiber reinforced PBT"
+    ]
+  },
+  {
+    "term": "PE-RT 耐热聚乙烯管材",
+    "cardId": "mat-pe-rt",
+    "aliases": [
+      "PE-RT",
+      "耐热聚乙烯管",
+      "PERT 地暖管",
+      "PE-RT II 型",
+      "heat-resistant PE pipe"
+    ]
+  },
+  {
+    "term": "HDPE 硅芯管",
+    "cardId": "mat-silicone-core-pipe",
+    "aliases": [
+      "HDPE 硅芯管",
+      "硅芯管",
+      "光缆护套管",
+      "气吹管",
+      "HDPE silicone-core duct pipe"
+    ]
+  },
+  {
+    "term": "环氧玻璃布层压板",
+    "cardId": "mat-epoxy-laminate",
+    "aliases": [
+      "环氧玻璃布层压板",
+      "3240 环氧板",
+      "环氧玻纤板",
+      "电工绝缘板",
+      "epoxy glass cloth laminate"
+    ]
+  },
+  {
+    "term": "酚醛模塑料",
+    "cardId": "mat-pf-molding",
+    "aliases": [
+      "酚醛模塑料",
+      "电木粉",
+      "胶木粉",
+      "PF 模塑料",
+      "phenolic molding compound"
+    ]
+  },
+  {
+    "term": "密胺餐具料",
+    "cardId": "mat-melamine-ware",
+    "aliases": [
+      "密胺餐具料",
+      "密胺树脂餐具料",
+      "仿瓷餐具料",
+      "MF 模塑料",
+      "melamine tableware compound"
+    ]
+  },
+  {
+    "term": "ABS/PVC 阻燃合金",
+    "cardId": "mat-abspvc",
+    "aliases": [
+      "ABS/PVC",
+      "ABS/PVC 阻燃合金",
+      "阻燃 ABS",
+      "PVC 共混料",
+      "电视机壳料",
+      "ABS/PVC flame-retardant alloy"
+    ]
+  },
+  {
+    "term": "醋酸纤维素",
+    "cardId": "mat-ca",
+    "aliases": [
+      "醋酸纤维素",
+      "醋酸纤维",
+      "CA",
+      "cellulose acetate"
+    ]
+  },
+  {
+    "term": "纤维素醚",
+    "cardId": "mat-cellulose-ether",
+    "aliases": [
+      "纤维素醚",
+      "纤维素胶",
+      "HPMC",
+      "CMC",
+      "建筑胶粉",
+      "cellulose ether"
+    ]
+  },
+  {
+    "term": "PFA 高纯管路",
+    "cardId": "mat-pfa-pipe",
+    "aliases": [
+      "PFA 高纯管路",
+      "可熔性 PTFE 管",
+      "全氟烷氧基管",
+      "高纯氟管",
+      "PFA high-purity tubing"
+    ]
+  },
+  {
+    "term": "PTT 聚酯",
+    "cardId": "mat-ptt",
+    "aliases": [
+      "PTT",
+      "PTT 聚酯",
+      "聚对苯二甲酸丙二醇酯",
+      "PTT 纤维",
+      "弹性聚酯",
+      "polytrimethylene terephthalate"
+    ]
+  },
+  {
+    "term": "HDPE 土工膜",
+    "cardId": "mat-hdpe-geomembrane",
+    "aliases": [
+      "HDPE 土工膜",
+      "防渗膜",
+      "土工膜",
+      "垃圾场衬垫",
+      "HDPE geomembrane"
+    ]
+  },
+  {
+    "term": "聚乙烯丙纶复合防水卷材",
+    "cardId": "mat-pe-pp-membrane",
+    "aliases": [
+      "聚乙烯丙纶复合防水卷材",
+      "丙纶卷材",
+      "丙纶防水卷材",
+      "PE 丙纶复合卷材",
+      "PE/PP composite waterproof membrane"
+    ]
+  },
+  {
+    "term": "TPU 涂层织物",
+    "cardId": "mat-tpu-coated-fabric",
+    "aliases": [
+      "TPU 涂层织物",
+      "TPU 复合布",
+      "贴膜布",
+      "气密织物",
+      "TPU coated fabric"
+    ]
+  },
+  {
+    "term": "硅胶玻纤布",
+    "cardId": "mat-silicone-glass-cloth",
+    "aliases": [
+      "硅胶玻纤布",
+      "硅胶防火布",
+      "焊接防护毯",
+      "耐火涂层布",
+      "silicone coated fiberglass cloth"
+    ]
+  },
+  {
+    "term": "EPS 装饰构件",
+    "cardId": "mat-eps-ornament",
+    "aliases": [
+      "EPS 装饰构件",
+      "EPS 线条",
+      "泡沫欧式构件",
+      "聚苯装饰线",
+      "EPS decorative moulding"
+    ]
+  },
+  {
+    "term": "BOPA 双向拉伸尼龙薄膜",
+    "cardId": "mat-bopa",
+    "aliases": [
+      "BOPA",
+      "双向拉伸尼龙薄膜",
+      "双拉尼龙膜",
+      "尼龙膜",
+      "BOPA6",
+      "biaxially oriented nylon film"
+    ]
+  },
+  {
+    "term": "EVA 光伏封装胶膜",
+    "cardId": "mat-eva-encapsulant",
+    "aliases": [
+      "EVA 光伏封装胶膜",
+      "光伏胶膜",
+      "EVA 膜",
+      "组件封装膜",
+      "EVA photovoltaic encapsulant film"
+    ]
+  },
+  {
+    "term": "PETG 收缩套标",
+    "cardId": "mat-petg-sleeve",
+    "aliases": [
+      "PETG 收缩套标",
+      "收缩套标",
+      "PETG 标签",
+      "热收缩膜标",
+      "PETG shrink sleeve"
+    ]
+  },
+  {
+    "term": "PVC 门窗型材",
+    "cardId": "mat-pvc-profile",
+    "aliases": [
+      "PVC 门窗型材",
+      "塑钢型材",
+      "UPVC 门窗料",
+      "塑料门窗型材",
+      "PVC window profile"
+    ]
+  },
+  {
+    "term": "PAI 聚酰胺酰亚胺",
+    "cardId": "mat-pai",
+    "aliases": [
+      "PAI",
+      "聚酰胺酰亚胺",
+      "Torlon 类",
+      "polyamide-imide"
+    ]
+  },
+  {
+    "term": "PBI 聚苯并咪唑",
+    "cardId": "mat-pbi",
+    "aliases": [
+      "PBI",
+      "聚苯并咪唑",
+      "polybenzimidazole"
+    ]
+  },
+  {
+    "term": "PCTFE 聚三氟氯乙烯",
+    "cardId": "mat-pctfe",
+    "aliases": [
+      "PCTFE",
+      "聚三氟氯乙烯",
+      "低温氟塑料",
+      "polychlorotrifluoroethylene"
+    ]
+  },
+  {
+    "term": "EAA 乙烯-丙烯酸共聚物",
+    "cardId": "mat-eaa",
+    "aliases": [
+      "EAA",
+      "EAA 树脂",
+      "乙烯-丙烯酸共聚物",
+      "乙烯丙烯酸共聚物",
+      "羧酸共聚聚乙烯",
+      "ethylene acrylic acid copolymer"
+    ]
+  },
+  {
+    "term": "聚对二甲苯涂层",
+    "cardId": "mat-parylene",
+    "aliases": [
+      "聚对二甲苯涂层",
+      "Parylene",
+      "对二甲苯涂层",
+      "气相涂层",
+      "parylene coating"
+    ]
+  },
+  {
+    "term": "聚芳酯",
+    "cardId": "mat-par",
+    "aliases": [
+      "聚芳酯",
+      "PAR",
+      "U 玻璃",
+      "polyarylate"
+    ]
+  },
+  {
+    "term": "PVC-O 双轴取向管",
+    "cardId": "mat-pvc-o",
+    "aliases": [
+      "PVC-O",
+      "取向聚氯乙烯管",
+      "双轴取向 PVC 管",
+      "BO-PVC",
+      "双轴取向管",
+      "oriented PVC pipe"
+    ]
+  },
+  {
+    "term": "PGA 聚乙醇酸",
+    "cardId": "mat-pga",
+    "aliases": [
+      "PGA",
+      "聚乙醇酸",
+      "聚羟基乙酸",
+      "polyglycolic acid"
+    ]
+  },
+  {
+    "term": "PPC 聚碳酸亚丙酯",
+    "cardId": "mat-ppc",
+    "aliases": [
+      "PPC",
+      "聚碳酸亚丙酯",
+      "二氧化碳基塑料",
+      "poly(propylene carbonate)"
+    ]
+  },
+  {
+    "term": "淀粉基降解塑料",
+    "cardId": "mat-starch-blend",
+    "aliases": [
+      "淀粉基降解塑料",
+      "淀粉塑料",
+      "淀粉基共混",
+      "生物降解共混",
+      "starch-based plastic"
+    ]
+  },
+  {
+    "term": "PE 透气膜",
+    "cardId": "mat-breathable-film",
+    "aliases": [
+      "PE 透气膜",
+      "透气膜",
+      "微孔膜",
+      "breathable PE film"
+    ]
+  },
+  {
+    "term": "PE 隔汽膜",
+    "cardId": "mat-vapor-barrier",
+    "aliases": [
+      "PE 隔汽膜",
+      "隔汽膜",
+      "防潮膜",
+      "vapor barrier film"
+    ]
+  },
+  {
+    "term": "离型膜",
+    "cardId": "mat-release-film",
+    "aliases": [
+      "离型膜",
+      "硅油膜",
+      "release liner",
+      "release film"
+    ]
+  },
+  {
+    "term": "PE 保护膜",
+    "cardId": "mat-protective-film",
+    "aliases": [
+      "PE 保护膜",
+      "保护膜",
+      "surface protection",
+      "protective PE film"
+    ]
+  },
+  {
+    "term": "CPP 流延膜",
+    "cardId": "mat-cpp-film",
+    "aliases": [
+      "CPP",
+      "流延聚丙烯",
+      "未拉伸 PP 膜",
+      "CPP 流延膜",
+      "cast polypropylene film"
+    ]
+  },
+  {
+    "term": "镀铝 PET 膜",
+    "cardId": "mat-vmpet",
+    "aliases": [
+      "VMPET",
+      "镀铝 PET 膜",
+      "镀铝膜",
+      "真空镀铝 PET",
+      "metallized PET film"
+    ]
+  },
+  {
+    "term": "XPE 交联发泡聚乙烯",
+    "cardId": "mat-xpe",
+    "aliases": [
+      "XPE",
+      "交联发泡聚乙烯",
+      "交联泡棉",
+      "化学交联 PE 泡",
+      "cross-linked PE foam"
+    ]
+  },
+  {
+    "term": "再生塑料（PCR）",
+    "cardId": "mat-pcr-plastic",
+    "aliases": [
+      "PCR",
+      "再生塑料",
+      "rPET",
+      "rPE",
+      "post-consumer recycled plastic"
+    ]
+  },
+  {
+    "term": "EVA 发泡材料",
+    "cardId": "mat-eva-foam",
+    "aliases": [
+      "EVA 发泡材料",
+      "EVA 泡棉",
+      "发泡 EVA",
+      "鞋中底材料",
+      "EVA foam"
+    ]
+  },
+  {
+    "term": "POF 热收缩膜",
+    "cardId": "mat-pof-shrink",
+    "aliases": [
+      "POF",
+      "POF 热收缩膜",
+      "热收缩膜",
+      "交联收缩膜",
+      "POF shrink film"
+    ]
+  },
+  {
+    "term": "反光膜",
+    "cardId": "mat-retroreflective",
+    "aliases": [
+      "反光膜",
+      "回归反射膜",
+      "反光贴膜",
+      "retroreflective sheeting"
+    ]
+  },
+  {
+    "term": "色母粒与功能母粒",
+    "cardId": "mat-masterbatch",
+    "aliases": [
+      "色母粒",
+      "色母",
+      "功能母粒",
+      "masterbatch"
+    ]
+  },
+  {
+    "term": "密胺泡棉",
+    "cardId": "mat-melamine-foam",
+    "aliases": [
+      "密胺泡棉",
+      "纳米海绵",
+      "三聚氰胺泡沫",
+      "melamine foam"
+    ]
+  },
+  {
+    "term": "保鲜膜",
+    "cardId": "mat-cling-wrap",
+    "aliases": [
+      "保鲜膜",
+      "cling film",
+      "食品自粘膜",
+      "cling wrap"
+    ]
+  },
+  {
+    "term": "集装袋（FIBC）",
+    "cardId": "mat-jumbo-bag",
+    "aliases": [
+      "集装袋",
+      "FIBC",
+      "吨袋",
+      "太空袋",
+      "bulk bag"
+    ]
+  },
+  {
+    "term": "PET 打包带",
+    "cardId": "mat-pet-strapping",
+    "aliases": [
+      "PET 打包带",
+      "PET 带",
+      "塑钢带",
+      "打包带",
+      "PET strapping"
+    ]
+  },
+  {
+    "term": "PC 阳光板",
+    "cardId": "mat-pc-hollow-sheet",
+    "aliases": [
+      "PC 阳光板",
+      "阳光板",
+      "PC 中空板",
+      "聚碳酸酯中空板",
+      "PC hollow sheet"
+    ]
+  },
+  {
+    "term": "塑料建筑模板",
+    "cardId": "mat-pp-formwork",
+    "aliases": [
+      "塑料建筑模板",
+      "塑料模板",
+      "中空塑料模板",
+      "PP 建筑模板",
+      "PP concrete formwork"
+    ]
+  },
+  {
+    "term": "生料带",
+    "cardId": "mat-ptfe-tape",
+    "aliases": [
+      "生料带",
+      "聚四氟乙烯生料带",
+      "密封带",
+      "PTFE thread seal tape"
+    ]
+  },
+  {
+    "term": "增塑剂",
+    "cardId": "mat-plasticizer",
+    "aliases": [
+      "增塑剂",
+      "塑化剂",
+      "DOP",
+      "DOTP",
+      "plasticizer"
+    ]
+  },
+  {
+    "term": "无卤/磷系阻燃剂",
+    "cardId": "mat-halogen-free-fr",
+    "aliases": [
+      "磷系阻燃剂",
+      "无卤阻燃剂",
+      "膨胀阻燃体系",
+      "无卤/磷系阻燃剂"
+    ]
+  },
+  {
+    "term": "PMP 聚甲基戊烯",
+    "cardId": "mat-pmp",
+    "aliases": [
+      "PMP",
+      "TPX",
+      "聚甲基戊烯",
+      "聚4-甲基1-戊烯",
+      "polymethylpentene"
+    ]
+  },
+  {
+    "term": "塑料抗氧剂与光稳定剂",
+    "cardId": "mat-plastic-antioxidant",
+    "aliases": [
+      "抗氧剂",
+      "光稳定剂",
+      "受阻胺",
+      "HALS 受阻胺",
+      "防老剂"
+    ]
+  },
+  {
+    "term": "PVC-U 管材",
+    "cardId": "mat-pvc-pipe",
+    "aliases": [
+      "PVC-U 管材",
+      "UPVC 管",
+      "PVC 给水管",
+      "硬聚氯乙烯管",
+      "PVC-U pipe"
+    ]
+  },
+  {
+    "term": "POE 光伏胶膜",
+    "cardId": "mat-poe-film",
+    "aliases": [
+      "POE 光伏胶膜",
+      "POE 胶膜",
+      "聚烯烃封装膜",
+      "EPE 共挤膜",
+      "POE encapsulant"
+    ]
+  },
+  {
+    "term": "PU 气动软管",
+    "cardId": "mat-pu-tube",
+    "aliases": [
+      "PU 气动软管",
+      "气动软管",
+      "TPU 气管",
+      "PU tubing",
+      "PU pneumatic tubing"
+    ]
+  },
+  {
+    "term": "尼龙扎带",
+    "cardId": "mat-nylon-cable-tie",
+    "aliases": [
+      "尼龙扎带",
+      "扎带",
+      "束线带",
+      "cable tie",
+      "nylon cable tie"
+    ]
+  },
+  {
+    "term": "PVC 电绝缘胶带",
+    "cardId": "mat-pvc-electrical-tape",
+    "aliases": [
+      "PVC 电绝缘胶带",
+      "电工胶带",
+      "绝缘胶布",
+      "PVC 胶带",
+      "PVC electrical tape"
+    ]
+  },
+  {
+    "term": "无菌包材（纸铝塑）",
+    "cardId": "mat-aseptic-carton",
+    "aliases": [
+      "无菌包材",
+      "无菌包",
+      "利乐包类",
+      "纸铝塑复合包材",
+      "aseptic carton stock"
+    ]
+  },
+  {
+    "term": "PVC 人造革",
+    "cardId": "mat-pvc-leather",
+    "aliases": [
+      "PVC 人造革",
+      "PVC 革",
+      "人造革",
+      "乙烯基革",
+      "PVC artificial leather"
+    ]
+  },
+  {
+    "term": "PU 合成革",
+    "cardId": "mat-pu-leather",
+    "aliases": [
+      "PU 合成革",
+      "PU 革",
+      "合成革",
+      "超纤革",
+      "PU synthetic leather"
+    ]
+  },
+  {
+    "term": "低烟无卤阻燃聚烯烃",
+    "cardId": "mat-lszh",
+    "aliases": [
+      "LSZH",
+      "低烟无卤阻燃聚烯烃",
+      "低烟无卤料",
+      "无卤阻燃电缆料",
+      "LSZH compound"
+    ]
+  },
+  {
+    "term": "抗静电与导电塑料",
+    "cardId": "mat-esd-plastic",
+    "aliases": [
+      "防静电塑料",
+      "导电塑料",
+      "ESD 改性料",
+      "抗静电与导电塑料"
+    ]
+  },
+  {
+    "term": "土工格室",
+    "cardId": "mat-geocell",
+    "aliases": [
+      "土工格室",
+      "蜂窝格室",
+      "geocell"
+    ]
+  },
+  {
+    "term": "真空包装袋",
+    "cardId": "mat-vacuum-pouch",
+    "aliases": [
+      "真空包装袋",
+      "真空袋",
+      "nylon vacuum bag",
+      "vacuum pouch"
+    ]
+  },
+  {
+    "term": "PE 地膜",
+    "cardId": "mat-mulch-film",
+    "aliases": [
+      "PE 地膜",
+      "地膜",
+      "农用地膜",
+      "mulch film"
+    ]
+  },
+  {
+    "term": "NR 天然橡胶",
+    "cardId": "mat-nr",
+    "aliases": [
+      "NR",
+      "天然橡胶",
+      "天然胶",
+      "烟片胶",
+      "标准胶",
+      "natural rubber"
+    ]
+  },
+  {
+    "term": "SBR 丁苯橡胶",
+    "cardId": "mat-sbr",
+    "aliases": [
+      "SBR",
+      "丁苯橡胶",
+      "丁苯胶",
+      "溶聚丁苯",
+      "styrene-butadiene rubber"
+    ]
+  },
+  {
+    "term": "BR 顺丁橡胶",
+    "cardId": "mat-br",
+    "aliases": [
+      "BR",
+      "顺丁橡胶",
+      "顺丁胶",
+      "高顺丁",
+      "聚丁二烯橡胶",
+      "cis-polybutadiene"
+    ]
+  },
+  {
+    "term": "NBR 丁腈橡胶",
+    "cardId": "mat-nbr",
+    "aliases": [
+      "NBR",
+      "丁腈橡胶",
+      "丁腈胶",
+      "丁二烯-丙烯腈橡胶",
+      "Buna-N",
+      "nitrile rubber"
+    ]
+  },
+  {
+    "term": "HNBR 氢化丁腈橡胶",
+    "cardId": "mat-hnbr",
+    "aliases": [
+      "HNBR",
+      "氢化丁腈橡胶",
+      "氢化丁腈",
+      "饱和丁腈橡胶",
+      "hydrogenated nitrile rubber"
+    ]
+  },
+  {
+    "term": "ACM 丙烯酸酯橡胶",
+    "cardId": "mat-acm",
+    "aliases": [
+      "ACM",
+      "丙烯酸酯橡胶",
+      "聚丙烯酸酯橡胶",
+      "acrylate rubber"
+    ]
+  },
+  {
+    "term": "EPDM 三元乙丙橡胶",
+    "cardId": "mat-epdm",
+    "aliases": [
+      "EPDM",
+      "三元乙丙橡胶",
+      "三元乙丙",
+      "乙丙橡胶",
+      "EPDM rubber"
+    ]
+  },
+  {
+    "term": "CR 氯丁橡胶",
+    "cardId": "mat-cr",
+    "aliases": [
+      "CR",
+      "氯丁橡胶",
+      "氯丁胶",
+      "氯丁二烯橡胶",
+      "潜水料",
+      "polychloroprene"
+    ]
+  },
+  {
+    "term": "VMQ 硅橡胶",
+    "cardId": "mat-vmq",
+    "aliases": [
+      "VMQ",
+      "硅橡胶",
+      "硅胶",
+      "HTV",
+      "LSR",
+      "silicone rubber"
+    ]
+  },
+  {
+    "term": "FKM 氟橡胶",
+    "cardId": "mat-fkm",
+    "aliases": [
+      "FKM",
+      "氟橡胶",
+      "26 型氟橡胶",
+      "fluoroelastomer"
+    ]
+  },
+  {
+    "term": "FVMQ 氟硅橡胶",
+    "cardId": "mat-fvmq",
+    "aliases": [
+      "FVMQ",
+      "氟硅橡胶",
+      "氟硅弹性体",
+      "fluorosilicone rubber"
+    ]
+  },
+  {
+    "term": "IIR 丁基橡胶",
+    "cardId": "mat-iir",
+    "aliases": [
+      "IIR",
+      "丁基橡胶",
+      "丁基胶",
+      "异丁烯-异戊二烯橡胶",
+      "butyl rubber"
+    ]
+  },
+  {
+    "term": "AU 聚氨酯橡胶",
+    "cardId": "mat-au",
+    "aliases": [
+      "AU",
+      "聚氨酯橡胶",
+      "浇注聚氨酯",
+      "CPU",
+      "cast polyurethane rubber"
+    ]
+  },
+  {
+    "term": "聚氨酯振动筛板",
+    "cardId": "mat-pu-screen",
+    "aliases": [
+      "聚氨酯振动筛板",
+      "聚氨酯筛板",
+      "PU 筛网",
+      "弹性筛板",
+      "polyurethane screen panel"
+    ]
+  },
+  {
+    "term": "CSM 氯磺化聚乙烯",
+    "cardId": "mat-csm",
+    "aliases": [
+      "CSM",
+      "氯磺化聚乙烯",
+      "彩耐候橡胶",
+      "chlorosulfonated polyethylene"
+    ]
+  },
+  {
+    "term": "FFKM 全氟醚橡胶",
+    "cardId": "mat-ffkm",
+    "aliases": [
+      "FFKM",
+      "全氟醚橡胶",
+      "全氟弹性体",
+      "perfluoroelastomer"
+    ]
+  },
+  {
+    "term": "ECO 氯醚橡胶",
+    "cardId": "mat-eco",
+    "aliases": [
+      "ECO",
+      "氯醚橡胶",
+      "氯醇橡胶",
+      "氯醚胶",
+      "epichlorohydrin rubber"
+    ]
+  },
+  {
+    "term": "CM 氯化聚乙烯橡胶",
+    "cardId": "mat-cm",
+    "aliases": [
+      "CM",
+      "氯化聚乙烯橡胶",
+      "CPE 橡胶",
+      "chlorinated polyethylene rubber"
+    ]
+  },
+  {
+    "term": "XNBR 羧基丁腈橡胶",
+    "cardId": "mat-xnbr",
+    "aliases": [
+      "XNBR",
+      "羧基丁腈橡胶",
+      "羧基丁腈",
+      "丁腈羧基胶",
+      "carboxylated nitrile rubber"
+    ]
+  },
+  {
+    "term": "聚硫橡胶",
+    "cardId": "mat-polysulfide",
+    "aliases": [
+      "聚硫橡胶",
+      "液态聚硫胶",
+      "多硫橡胶",
+      "polysulfide rubber"
+    ]
+  },
+  {
+    "term": "TPEE 聚酯弹性体",
+    "cardId": "mat-tpee",
+    "aliases": [
+      "TPEE",
+      "聚酯弹性体",
+      "热塑聚醚酯弹性体",
+      "Hytrel 类对应",
+      "thermoplastic polyester elastomer"
+    ]
+  },
+  {
+    "term": "卤化丁基橡胶",
+    "cardId": "mat-halobutyl",
+    "aliases": [
+      "卤化丁基橡胶",
+      "卤化丁基胶",
+      "溴化丁基",
+      "氯化丁基",
+      "BIIR/CIIR",
+      "halobutyl rubber"
+    ]
+  },
+  {
+    "term": "IR 异戊橡胶",
+    "cardId": "mat-ir",
+    "aliases": [
+      "IR",
+      "异戊橡胶",
+      "合成天然胶",
+      "聚异戊二烯橡胶",
+      "polyisoprene rubber"
+    ]
+  },
+  {
+    "term": "再生胶",
+    "cardId": "mat-reclaimed-rubber",
+    "aliases": [
+      "再生胶",
+      "再生橡胶",
+      "翻胶",
+      "reclaimed rubber"
+    ]
+  },
+  {
+    "term": "海绵橡胶",
+    "cardId": "mat-sponge-rubber",
+    "aliases": [
+      "海绵橡胶",
+      "发泡橡胶",
+      "泡沫橡胶",
+      "sponge rubber"
+    ]
+  },
+  {
+    "term": "SBS 热塑性丁苯橡胶",
+    "cardId": "mat-sbs",
+    "aliases": [
+      "SBS",
+      "SBS 弹性体",
+      "热塑丁苯",
+      "嵌段丁苯",
+      "热塑性丁苯橡胶",
+      "styrene-butadiene-styrene"
+    ]
+  },
+  {
+    "term": "导电橡胶",
+    "cardId": "mat-conductive-rubber",
+    "aliases": [
+      "导电橡胶",
+      "屏蔽橡胶",
+      "导电弹性体",
+      "EMI 橡胶",
+      "conductive rubber"
+    ]
+  },
+  {
+    "term": "天然胶乳",
+    "cardId": "mat-latex",
+    "aliases": [
+      "天然胶乳",
+      "浓缩胶乳",
+      "乳胶",
+      "胶浆",
+      "natural rubber latex"
+    ]
+  },
+  {
+    "term": "RTV 室温硫化硅橡胶",
+    "cardId": "mat-rtv",
+    "aliases": [
+      "RTV",
+      "RTV 室温硫化硅橡胶",
+      "室温硫化硅橡胶",
+      "室温胶",
+      "双组分室温硅橡胶",
+      "room-temperature vulcanizing silicone rubber"
+    ]
+  },
+  {
+    "term": "LSR 液体硅橡胶",
+    "cardId": "mat-lsr",
+    "aliases": [
+      "LSR",
+      "液体硅橡胶",
+      "液态硅橡胶",
+      "液体硅胶",
+      "注射成型硅胶",
+      "liquid silicone rubber"
+    ]
+  },
+  {
+    "term": "丁腈胶乳",
+    "cardId": "mat-nbr-latex",
+    "aliases": [
+      "丁腈胶乳",
+      "NBR 胶乳",
+      "羧基丁腈胶乳",
+      "耐油胶乳",
+      "nitrile rubber latex"
+    ]
+  },
+  {
+    "term": "炭黑",
+    "cardId": "mat-carbon-black",
+    "aliases": [
+      "炭黑",
+      "碳黑",
+      "炉法炭黑",
+      "N 系列炭黑",
+      "carbon black"
+    ]
+  },
+  {
+    "term": "白炭黑",
+    "cardId": "mat-white-silica",
+    "aliases": [
+      "白炭黑",
+      "二氧化硅填料",
+      "沉淀法白炭黑",
+      "气相法白炭黑",
+      "white carbon black",
+      "silica"
+    ]
+  },
+  {
+    "term": "聚异丁烯",
+    "cardId": "mat-pib",
+    "aliases": [
+      "PIB",
+      "聚异丁烯",
+      "异丁烯聚合物",
+      "中分子量聚异丁烯",
+      "polyisobutylene"
+    ]
+  },
+  {
+    "term": "AEM 乙烯丙烯酸酯橡胶",
+    "cardId": "mat-aem",
+    "aliases": [
+      "AEM",
+      "乙烯丙烯酸酯橡胶",
+      "乙烯-丙烯酸酯橡胶",
+      "乙烯丙烯酸酯共聚橡胶",
+      "AEM 弹性体",
+      "ethylene-acrylate rubber"
+    ]
+  },
+  {
+    "term": "SIS 苯乙烯-异戊二烯-苯乙烯",
+    "cardId": "mat-sis",
+    "aliases": [
+      "SIS",
+      "SIS 弹性体",
+      "苯乙烯-异戊二烯-苯乙烯",
+      "热熔压敏胶基料",
+      "苯乙烯类嵌段共聚物",
+      "styrene-isoprene-styrene"
+    ]
+  },
+  {
+    "term": "HTPB 端羟基聚丁二烯",
+    "cardId": "mat-htpb",
+    "aliases": [
+      "HTPB",
+      "端羟基聚丁二烯",
+      "丁羟胶",
+      "液体橡胶 HTPB",
+      "hydroxyl-terminated polybutadiene"
+    ]
+  },
+  {
+    "term": "环氧化天然橡胶",
+    "cardId": "mat-enr",
+    "aliases": [
+      "ENR",
+      "环氧化天然橡胶",
+      "环氧化 NR",
+      "环化环氧胶",
+      "epoxidized natural rubber"
+    ]
+  },
+  {
+    "term": "杜仲胶",
+    "cardId": "mat-gutta-percha",
+    "aliases": [
+      "杜仲胶",
+      "古塔胶",
+      "反式聚异戊二烯",
+      "杜仲橡胶",
+      "gutta-percha"
+    ]
+  },
+  {
+    "term": "氯化橡胶",
+    "cardId": "mat-chlorinated-rubber",
+    "aliases": [
+      "氯化橡胶",
+      "氯化 NR",
+      "CR 树脂",
+      "氯化石蜡配套成膜体",
+      "chlorinated rubber"
+    ]
+  },
+  {
+    "term": "橡胶磁",
+    "cardId": "mat-rubber-magnet",
+    "aliases": [
+      "橡胶磁",
+      "磁性橡胶",
+      "黏结铁氧体磁条",
+      "软磁条",
+      "rubber magnet"
+    ]
+  },
+  {
+    "term": "胶粉",
+    "cardId": "mat-crumb-rubber",
+    "aliases": [
+      "胶粉",
+      "废轮胎胶粉",
+      "碎橡胶颗粒",
+      "橡胶地垫颗粒",
+      "crumb rubber"
+    ]
+  },
+  {
+    "term": "丁苯胶乳",
+    "cardId": "mat-sbr-latex",
+    "aliases": [
+      "丁苯胶乳",
+      "SBR 胶乳",
+      "丁苯橡胶乳液",
+      "羧基丁苯胶乳",
+      "SBR latex"
+    ]
+  },
+  {
+    "term": "粉末丁腈橡胶",
+    "cardId": "mat-powder-nbr",
+    "aliases": [
+      "粉末丁腈橡胶",
+      "PVC 用粉末 NBR",
+      "交联粉末丁腈",
+      "PNBR",
+      "powdered NBR"
+    ]
+  },
+  {
+    "term": "NBR/PVC 共混胶",
+    "cardId": "mat-nbr-pvc",
+    "aliases": [
+      "NBR/PVC",
+      "NBR/PVC 共混胶",
+      "丁腈 PVC 并用胶",
+      "PVC 改性 NBR",
+      "橡塑并用耐油胶",
+      "NBR/PVC blend"
+    ]
+  },
+  {
+    "term": "SEBS 氢化苯乙烯类弹性体",
+    "cardId": "mat-sebs",
+    "aliases": [
+      "SEBS",
+      "SEBS 弹性体",
+      "氢化 SBS",
+      "氢化苯乙烯类弹性体",
+      "苯乙烯-乙烯-丁烯-苯乙烯嵌段共聚物",
+      "styrene-ethylene-butylene-styrene"
+    ]
+  },
+  {
+    "term": "喷涂聚脲",
+    "cardId": "mat-polyurea",
+    "aliases": [
+      "喷涂聚脲",
+      "聚脲弹性体",
+      "SPUA",
+      "双组分喷涂聚脲",
+      "spray polyurea"
+    ]
+  },
+  {
+    "term": "帘子线与帘子布",
+    "cardId": "mat-cord-fabric",
+    "aliases": [
+      "帘子线",
+      "帘子布",
+      "轮胎帘线",
+      "帘布",
+      "骨架纤维",
+      "tire cord fabric"
+    ]
+  },
+  {
+    "term": "氯丁胶乳",
+    "cardId": "mat-cr-latex",
+    "aliases": [
+      "氯丁胶乳",
+      "氯丁二烯胶乳",
+      "水基氯丁",
+      "胶乳型氯丁",
+      "chloroprene rubber latex"
+    ]
+  },
+  {
+    "term": "陶瓷化硅橡胶",
+    "cardId": "mat-ceramifiable-silicone",
+    "aliases": [
+      "陶瓷化硅橡胶",
+      "耐火陶瓷化硅胶",
+      "自支撑陶瓷化硅橡胶",
+      "防火硅胶",
+      "ceramifiable silicone rubber"
+    ]
+  },
+  {
+    "term": "高苯乙烯树脂",
+    "cardId": "mat-high-styrene-resin",
+    "aliases": [
+      "高苯乙烯树脂",
+      "高苯乙烯丁苯树脂",
+      "HSR",
+      "高苯乙烯母胶",
+      "high styrene resin"
+    ]
+  },
+  {
+    "term": "橡胶减振件",
+    "cardId": "mat-anti-vibration",
+    "aliases": [
+      "橡胶减振件",
+      "减振垫",
+      "隔振器",
+      "机脚胶",
+      "rubber anti-vibration mount"
+    ]
+  },
+  {
+    "term": "橡胶护舷",
+    "cardId": "mat-marine-fender",
+    "aliases": [
+      "橡胶护舷",
+      "护舷",
+      "靠船护舷",
+      "码头防撞设施",
+      "marine rubber fender"
+    ]
+  },
+  {
+    "term": "橡胶密封条",
+    "cardId": "mat-rubber-seal-strip",
+    "aliases": [
+      "橡胶密封条",
+      "密封条",
+      "三元乙丙密封条",
+      "车门窗框条",
+      "rubber sealing strip"
+    ]
+  },
+  {
+    "term": "输送带",
+    "cardId": "mat-conveyor-belt",
+    "aliases": [
+      "输送带",
+      "运输带",
+      "胶带输送机带",
+      "皮带",
+      "conveyor belt"
+    ]
+  },
+  {
+    "term": "液压胶管",
+    "cardId": "mat-hydraulic-hose",
+    "aliases": [
+      "液压胶管",
+      "液压软管",
+      "钢丝编织管",
+      "高压油管",
+      "hydraulic hose"
+    ]
+  },
+  {
+    "term": "胶辊",
+    "cardId": "mat-rubber-roller",
+    "aliases": [
+      "胶辊",
+      "包胶辊",
+      "印刷胶辊",
+      "轧辊",
+      "rubber roller"
+    ]
+  },
+  {
+    "term": "丁基胶塞",
+    "cardId": "mat-butyl-stopper",
+    "aliases": [
+      "丁基胶塞",
+      "药用胶塞",
+      "冻干塞",
+      "卤化丁基塞",
+      "bromobutyl rubber stopper"
+    ]
+  },
+  {
+    "term": "丁腈手套",
+    "cardId": "mat-nbr-glove",
+    "aliases": [
+      "丁腈手套",
+      "NBR 手套",
+      "检查手套",
+      "耐油手套",
+      "nitrile glove"
+    ]
+  },
+  {
+    "term": "橡胶止水带",
+    "cardId": "mat-waterstop",
+    "aliases": [
+      "橡胶止水带",
+      "止水带",
+      "中埋式止水带",
+      "防水带",
+      "rubber waterstop"
+    ]
+  },
+  {
+    "term": "丁基阻尼板",
+    "cardId": "mat-butyl-damping",
+    "aliases": [
+      "丁基阻尼板",
+      "丁基减振板",
+      "阻尼胶片",
+      "静音贴片",
+      "butyl damping sheet"
+    ]
+  },
+  {
+    "term": "橡胶膨胀节",
+    "cardId": "mat-rubber-expansion-joint",
+    "aliases": [
+      "橡胶膨胀节",
+      "避震喉",
+      "橡胶接头",
+      "柔性接头",
+      "rubber expansion joint"
+    ]
+  },
+  {
+    "term": "硬质橡胶",
+    "cardId": "mat-ebonite",
+    "aliases": [
+      "硬质橡胶",
+      "胶木橡胶",
+      "硬橡胶",
+      "ebonite",
+      "hard rubber"
+    ]
+  },
+  {
+    "term": "医用硅胶管",
+    "cardId": "mat-medical-silicone-tube",
+    "aliases": [
+      "医用硅胶管",
+      "铂金硅胶管",
+      "植入级硅胶管",
+      "medical grade silicone tubing"
+    ]
+  },
+  {
+    "term": "橡胶空气弹簧",
+    "cardId": "mat-air-spring",
+    "aliases": [
+      "橡胶空气弹簧",
+      "空气弹簧",
+      "气囊式减振器",
+      "空气悬挂囊",
+      "rubber air spring"
+    ]
+  },
+  {
+    "term": "丁基密封胶带",
+    "cardId": "mat-butyl-seal-tape",
+    "aliases": [
+      "丁基密封胶带",
+      "丁基胶带",
+      "防水密封胶带",
+      "中空玻璃丁基条",
+      "butyl seal tape"
+    ]
+  },
+  {
+    "term": "骨架油封",
+    "cardId": "mat-oil-seal",
+    "aliases": [
+      "骨架油封",
+      "油封",
+      "旋转轴唇形密封圈",
+      "TC 油封",
+      "rotary shaft oil seal"
+    ]
+  },
+  {
+    "term": "遇水膨胀橡胶",
+    "cardId": "mat-swelling-rubber",
+    "aliases": [
+      "遇水膨胀橡胶",
+      "遇水膨胀止水条",
+      "膨胀止水条",
+      "自膨胀密封条",
+      "water-swelling rubber"
+    ]
+  },
+  {
+    "term": "结构胶",
+    "cardId": "mat-structural-adhesive",
+    "aliases": [
+      "结构胶",
+      "结构粘接胶",
+      "环氧结构胶",
+      "幕墙胶",
+      "structural adhesive"
+    ]
+  },
+  {
+    "term": "热熔胶",
+    "cardId": "mat-hotmelt",
+    "aliases": [
+      "热熔胶",
+      "热熔胶棒",
+      "EVA 热熔胶",
+      "封箱胶",
+      "hot melt adhesive"
+    ]
+  },
+  {
+    "term": "瞬干胶",
+    "cardId": "mat-cyanoacrylate",
+    "aliases": [
+      "瞬干胶",
+      "502 胶",
+      "氰基丙烯酸酯",
+      "cyanoacrylate",
+      "instant adhesive"
+    ]
+  },
+  {
+    "term": "无石棉橡胶垫板",
+    "cardId": "mat-asbestos-free-gasket",
+    "aliases": [
+      "无石棉橡胶垫板",
+      "无石棉垫板",
+      "NAF 垫板",
+      "法兰垫料",
+      "non-asbestos gasket sheet"
+    ]
+  },
+  {
+    "term": "FEPM 四丙氟橡胶",
+    "cardId": "mat-fepm",
+    "aliases": [
+      "FEPM",
+      "四丙氟橡胶",
+      "Aflas 类",
+      "tetrafluoroethylene-propylene rubber"
+    ]
+  },
+  {
+    "term": "EVM 乙烯-醋酸乙烯橡胶",
+    "cardId": "mat-evm",
+    "aliases": [
+      "EVM",
+      "乙烯-醋酸乙烯橡胶",
+      "EVA 橡胶",
+      "VAMAC 类",
+      "EVM rubber"
+    ]
+  },
+  {
+    "term": "SSBR 溶聚丁苯橡胶",
+    "cardId": "mat-ssbr",
+    "aliases": [
+      "SSBR",
+      "溶聚丁苯橡胶",
+      "溶聚丁苯",
+      "官能化丁苯",
+      "solution SBR"
+    ]
+  },
+  {
+    "term": "浇注型聚氨酯弹性体",
+    "cardId": "mat-cpu-elastomer",
+    "aliases": [
+      "CPU",
+      "浇注型聚氨酯弹性体",
+      "浇注 PU",
+      "cast polyurethane"
+    ]
+  },
+  {
+    "term": "布基胶带",
+    "cardId": "mat-cloth-tape",
+    "aliases": [
+      "布基胶带",
+      "地毯胶带",
+      "duct tape",
+      "cloth duct tape"
+    ]
+  },
+  {
+    "term": "双面胶带",
+    "cardId": "mat-double-sided-tape",
+    "aliases": [
+      "双面胶",
+      "双面胶带",
+      "PSA double-sided",
+      "double-sided tape"
+    ]
+  }
+]
