@@ -2211,7 +2211,7 @@ html[data-theme="dark"] .home-card{--hc-ink:color-mix(in srgb,var(--home-c) 42%,
   font-size:13.5px;line-height:1.5;color:var(--text-2)}
 .home-foot b{margin-right:12px;font-weight:720;color:var(--text)}
 
-/* 动效一：首屏入场。只在首次落到首页时播一次（JS 挂 .is-enter），切语言/切明暗重绘不重播。
+/* 动效一：首页入场。首次落到首页或从其它视图返回首页时播（JS 按 lastViewSig 挂 .is-enter），切语言/切明暗重绘不重播。
    fill 用 backwards：播完交还给常态样式，不压住常态的 transform。
    ⚠️ 牌位（.home-fan-slot）的 transform 就是「选中一张」的姿态本体，入场绝不能动它——
    否则整手牌在入场那 1.2s 里会叠在中心、播完才炸开。所以槽位只淡入，升起与缩放放在内层牌上。 */
@@ -9302,7 +9302,7 @@ function morphSourceOnScreen(){
   return h.getBoundingClientRect().top >= 0;
 }
 
-var homeEntered = false;   /* 首屏入场与滚动浮现只在首次渲染时启用：切语言 / 切明暗 / 从图鉴返回的重绘都不重播 */
+var lastViewSig = '';      /* 上一次渲染的视图签名（'home' / 'overview:<id>' / 'list' / 'term' 等）：切语言/明暗同视图不重播，从其它视图返场首页必重播 */
 /* 首页自用的小图标：与 uiIcon 同一线性语言（24×24、stroke 1.8），只在首页出现，所以不进公共图标表。 */
 var HOME_IC = {
   check: '<path d="m5 12.5 4.5 4.5L19 7.5"/>',
@@ -9754,7 +9754,7 @@ function homeFanLen(prop, v, fromCenter){
    功能区示意里的几个词条名直接取第一部 KB_TERMS 的前几条 name / nameEn（只读字段，不走视图层）。 */
 function renderHomeView(){
   homeStop();   /* 重绘前先拆干净上一份定时器与监听：切语言 / 切明暗 / 从图鉴返回都会走到这里 */
-  var list = ATLAS_LIBRARY.atlases, en = state.lang === 'en', first = !homeEntered;
+  var list = ATLAS_LIBRARY.atlases, en = state.lang === 'en', first = lastViewSig !== 'home' && !vtReduce();
   var cards = '', dots = '', sky = '', fan = '', fanHits = '', pills = '', totalN = 0, topicTotal = 0, mid = (list.length - 1) / 2;
   var fanAct = Math.floor(mid);
   for (var i = 0; i < list.length; i++){
@@ -9896,7 +9896,7 @@ function renderHomeView(){
     esc(ts('homeFootNote', '按主题编排 · 中英界面 · 持续更新')) + '</span></div></footer></div>';
   if (first) homeArm();
   homeStart(sample);
-  homeEntered = true;
+  lastViewSig = 'home';
   view.hidden = false;
   el('termView').hidden = true;
   document.title = withCollection(title + ' · ' + ts('homeMetaTitle', '选一部开始'));
@@ -10798,6 +10798,7 @@ function paint(){
     document.body.classList.remove('is-term', 'is-changelog', 'is-home', 'is-overview', 'is-collection');
     document.body.classList.remove('is-find');
     wasOverviewPage = false;
+    lastViewSig = 'error';
     var message = state.lang === 'en' ? 'Unknown atlas: ' : '图鉴不存在：';
     document.title = withCollection(message + atlasError);
     el('topicView').innerHTML = '<div class="empty-tip" role="alert"><h1>' + esc(message + atlasError) + '</h1></div>';
@@ -10974,6 +10975,14 @@ function paint(){
   }
   if (!state.term){ savedPreview = null; returnHash = ''; }
   wasOverviewPage = ovPage;
+  lastViewSig = state.home ? 'home'
+    : state.term ? 'term'
+    : state.changelog ? 'changelog'
+    : state.practice ? 'practice'
+    : state.compare ? 'compare'
+    : state.find ? 'find'
+    : ovPage ? ('overview:' + (activeAtlas ? activeAtlas.id : ''))
+    : 'list';
   syncTocActive();
   vtPrimed = true;      /* 首屏已落地，之后的切换才有必要做过渡 */
   /* v5（2026-10-08 续 16 修复·F3-lite）：记下「这一屏是什么视图」，供下次进词条时当返回目标 */
@@ -11041,7 +11050,10 @@ function renderApp(){
      现行为：照参考站，在开过渡**之前**先把窗口滚回顶部 —— 两张快照垂直对齐，斜向消失、动画保留
      （见下面 `if (across && scrollY > 0) window.scrollTo(0, 0)` 与 paint() 里的兜底 scrollTo(0,0)）。 */
 
-  if (vtSkip || atlasError !== null || !vtPrimed || !vtSupported()){
+  var homeFresh = !!state.home && lastViewSig !== 'home';
+  /* 返场首页同样绕过 VT（同首屏 vtPrimed 先例）：首页无 morph 目标，若包进 VT，新快照会拍到
+     .home-view.is-enter 起始帧（opacity:0）并叠加 180ms 淡入，吃掉 homeRise 首帧且透出旧页残影。 */
+  if (vtSkip || atlasError !== null || !vtPrimed || homeFresh || !vtSupported()){
     vtSkip = false;
     if (activeTransition && activeTransition.skipTransition) activeTransition.skipTransition();
     activeTransition = null; vtBusy = false;
